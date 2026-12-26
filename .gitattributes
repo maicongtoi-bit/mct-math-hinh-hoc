@@ -1,0 +1,8 @@
+* text=auto
+*.mp4 -text -diff -merge -filter
+*.png -text -diff -merge
+*.html text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.py text eol=lf

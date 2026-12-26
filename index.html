@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Hình Học — MCT MATH · Thầy Mai Công Tới</title>
+<link rel="icon" type="image/png" href="assets/logo-mct-math.png">
+<meta name="description" content="Học hình học theo từng bài: tự làm đề, xem sơ đồ phân tích khi bí, đối chiếu lời giải và xem video lời giải theo từng câu.">
+<style>
+  /* Bảng màu theo giao diện web đề Toán (skill web-de-toan-github):
+     màu chính #85CED1, chữ #1E1A1B, nền pha 13% màu chính,
+     4 nút: #1C7378 · #2C5D96 · #BA3A2C · #8D3567 */
+  :root{
+    --m:#85CED1; --chu:#1E1A1B; --chu-mo:#566;
+    --de:#1C7378; --so-do:#2C5D96; --loi-giai:#BA3A2C; --video:#8D3567;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:var(--chu);
+       font:16px/1.45 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;min-height:100vh}
+  a{color:inherit}
+  .khung{max-width:1080px;margin:0 auto;padding:0 16px}
+  .dau{background:linear-gradient(135deg,var(--m),color-mix(in srgb,var(--m) 88%,#000));
+       color:color-mix(in srgb,var(--m) 24%,#000);padding:26px 0 22px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+  header{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .logo{width:92px;height:92px;flex:0 0 auto;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+  h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:0;line-height:1.2}
+  .phu{font-weight:700;margin-top:4px;font-size:clamp(15px,2.6vw,18px)}
+  .mo-ta{max-width:760px;line-height:1.6;margin:12px 0 0}
+  .trinh-tu{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 2px}
+  .buoc{background:rgba(255,255,255,.55);border:1px solid color-mix(in srgb,var(--m) 55%,#fff);
+        border-radius:999px;padding:7px 14px;font-size:14px}
+  .buoc .so{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;
+            background:var(--de);color:#fff;font-weight:800;font-size:12px;margin-right:7px;vertical-align:-4px}
+  main.khung{padding-top:6px;padding-bottom:10px}
+  .cong-cu{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px;align-items:center}
+  .tim{flex:1 1 240px;background:#fff;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);
+       border-radius:12px;padding:10px 14px;color:var(--chu);font:inherit;outline:none}
+  .tim:focus{border-color:var(--de)}
+  .loc{display:flex;gap:8px;flex-wrap:wrap}
+  .loc button{background:#fff;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);color:var(--chu);
+       border-radius:999px;padding:9px 16px;font-size:14px;cursor:pointer;font:inherit}
+  .loc button[aria-pressed="true"]{background:var(--de);border-color:var(--de);color:#fff;font-weight:700}
+  .thong-ke{color:var(--chu-mo);font-size:14px;margin:8px 0 12px}
+  .luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+  .the{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);
+       border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:9px}
+  .the.sap-co{opacity:.75}
+  .hang-dau{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .ma{font-size:12px;letter-spacing:1.4px;font-weight:800;text-transform:uppercase;
+      color:color-mix(in srgb,var(--m) 50%,#000)}
+  .nhan{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+  .nhan.da-dang{background:#E3F4E6;color:#1D5A2A}
+  .nhan.dang-lam{background:#FDF0D8;color:#7A4B00}
+  .nhan.sap-co{background:#eef;color:#334}
+  .the h2{margin:0;font-size:19px;line-height:1.35}
+  .chu-de{color:var(--chu-mo);font-size:13.5px}
+  .tom-tat{color:#444;line-height:1.55;font-size:14.5px;margin:0;flex:1}
+  .tien-do{height:6px;border-radius:99px;background:color-mix(in srgb,var(--m) 22%,#fff);overflow:hidden}
+  .tien-do i{display:block;height:100%;background:var(--de);border-radius:99px}
+  .phan-so{font-size:12.5px;color:var(--chu-mo)}
+  .nut-luoi{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+  .nut{border:0;color:#fff;border-radius:4px;padding:9px 8px;min-height:40px;
+       font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;
+       display:flex;align-items:center;gap:7px;justify-content:center;text-align:center}
+  .nut.de{background:var(--de)} .nut.soDo{background:var(--so-do)}
+  .nut.loiGiai{background:var(--loi-giai)} .nut.video{background:var(--video)}
+  .nut:hover:not(:disabled){filter:brightness(1.12)}
+  .nut:focus-visible{outline:3px solid #111;outline-offset:2px}
+  .nut:disabled{opacity:.38;cursor:not-allowed;font-weight:500}
+  .nut .bieu{font-size:15px}
+  .trong{grid-column:1/-1;text-align:center;color:var(--chu-mo);padding:40px 10px;background:#fff;
+         border:1px dashed color-mix(in srgb,var(--m) 45%,#ddd);border-radius:14px;line-height:1.7}
+  footer{text-align:center;color:#566;padding:22px 16px 30px;font-size:.93rem;line-height:1.7}
+  /* Hộp xem nội dung */
+  .lop-phu{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;
+           align-items:center;justify-content:center;padding:16px;z-index:50}
+  .lop-phu.mo{display:flex}
+  .hop{background:#fff;border-radius:14px;width:min(920px,100%);max-height:92vh;
+       display:flex;flex-direction:column;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+  .hop-dau{display:flex;align-items:center;gap:12px;padding:12px 16px;
+           background:var(--de);color:#fff}
+  .hop-dau h3{margin:0;font-size:16px;flex:1;line-height:1.4}
+  .hop-dau a,.dong{border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.17);color:#fff;
+       border-radius:8px;padding:6px 12px;font-size:13.5px;cursor:pointer;text-decoration:none;white-space:nowrap;font:inherit}
+  .hop-than{flex:1;min-height:0;display:flex;background:#fff}
+  .hop-than iframe,.hop-than video{width:100%;height:min(76vh,720px);border:0;background:#000}
+  .hop-than img{max-width:100%;max-height:76vh;margin:auto;object-fit:contain;background:#fff}
+  @media (max-width:560px){.logo{width:68px;height:68px}.nut{min-height:44px}}
+  .luoi{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+  .mo-ta{max-width:1048px;text-wrap:pretty}
+  h2{text-wrap:balance}
+  .noi-dung{display:flex;gap:9px;flex:1;flex-direction:column;min-width:0}
+  .noi-bat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.8fr) minmax(240px,1fr);gap:25px;padding:22px 28px;align-items:center;box-shadow:0 5px 20px #245b610c}
+  .noi-bat h2{font-size:clamp(20px,2.15vw,24px);line-height:1.32}
+  .noi-bat .tom-tat{font-size:15.5px;line-height:1.6}
+  .bai-link{color:#123e48;text-decoration:none}
+  .bai-link:hover,.bai-link:focus-visible{text-decoration:underline;text-underline-offset:4px}
+  .minh-hoa{display:flex;align-items:center;justify-content:center}
+  .minh-hoa img{display:block;width:100%;height:auto;max-width:340px}
+  .phan-so{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13.5px}
+  .goi-y{font-size:14px;text-underline-offset:3px;font-weight:650;color:#155c60}
+  .nut{border-radius:8px;min-height:44px}
+  .nut:disabled{background:#eef2f4!important;color:#536369;opacity:1}
+  .nut-luoi{gap:8px}
+  .the.sap-co{opacity:1}
+  .the.sap-co h2{font-size:16px;color:#526467}
+  .hop{width:min(1100px,100%);max-height:96dvh}
+  .hop-than iframe{background:#fff;height: min(83dvh,950px)}
+  .hop-dau h3{min-width:0}
+  .tim{min-width:0}
+  .buoc .so{vertical-align:middle}
+  button:focus-visible, a:focus-visible{outline:3px solid #7a5417;outline-offset:3px}
+  @media(max-width:790px){
+    .noi-bat{grid-template-columns:1fr;gap:10px;padding:18px}
+    .minh-hoa img{max-width:248px}
+    .khung{padding-inline:12px}
+    .loc{gap:5px}
+    .loc button{font-size:14px;padding:9px 12px}
+    .dau{padding:16px 0}
+    .hop-dau{display:grid;grid-template-columns:1fr auto auto;gap:7px;padding:9px 10px}
+    .hop-dau h3{font-size:14px;line-height:1.3}
+    .hop-dau a,.dong{font-size:13px;padding:7px}
+    .lop-phu{padding:4px}
+    .hop{max-height:98dvh}
+    .hop-than iframe{height:85dvh}
+  }
+  @media(max-width:560px){
+    .dau .khung header{flex-wrap:nowrap;gap:12px}
+    .dau .phu{font-size:14px}
+    .dau h1{font-size:1.4rem}
+    .logo{height:56px;width:56px}
+    .mo-ta{font-size:14px;margin-top:9px}
+    .trinh-tu{display:none}
+    .cong-cu{margin-top:10px}
+    .loc{display:grid;width:100%;grid-template-columns:repeat(4,1fr)}
+    .loc button{padding:8px 2px;font-size:13px}
+    .thong-ke{font-size:13px}
+    .noi-bat{padding:14px;gap:14px}
+    .noi-bat .tom-tat{font-size:14.5px}
+    .noi-bat h2{font-size:20px}
+    .nut{font-size:13.5px;gap:4px}
+    .nut .bieu{display:none}
+    .hop-dau h3{overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+    .hop-dau a,.dong{white-space:normal}
+    .hop-dau a{max-width:76px}
+    .hop-dau .dong{max-width:73px}
+  }
+  .nut.video{flex-wrap:wrap}
+  .v-time{font-family:inherit;font-size:.82em;font-variant-numeric:tabular-nums;line-height:1.25;background:#ffffff26;padding:3px 6px;border-radius:5px}
+  @media(max-width:400px){.nut.video{padding:7px 4px}.v-time{padding:3px}}
+  @media(max-width:370px){.nut.video{flex-direction:column;gap:1px}}
+</style>
+</head>
+<body>
+<div class="dau"><div class="khung">
+  <header>
+    <img class="logo" src="assets/logo-mct-math.png" alt="Logo MCT MATH – Toán học trực quan" width="92" height="92">
+    <div>
+      <h1 id="tieu-de">Web Hình Học</h1>
+      <div class="phu" id="phu-de">MCT MATH – Thầy Mai Công Tới</div>
+    </div>
+  </header>
+  <p class="mo-ta" id="mo-ta"></p>
+
+  <div class="trinh-tu" aria-label="Trình tự học mỗi bài">
+    <span class="buoc"><span class="so">1</span><b>Tự làm đề</b> trước</span>
+    <span class="buoc"><span class="so">2</span>Mở <b>gợi ý</b> khi cần</span>
+    <span class="buoc"><span class="so">3</span>Xem <b>sơ đồ phân tích</b></span>
+    <span class="buoc"><span class="so">4</span>Đối chiếu <b>lời giải</b></span>
+    <span class="buoc"><span class="so">5</span>Xem <b>video</b> theo câu</span>
+  </div>
+</div></div>
+
+<main class="khung">
+  <div class="cong-cu">
+    <input class="tim" id="tim" type="search" placeholder="Tìm theo mã bài, tên bài hoặc chủ đề…" aria-label="Tìm bài học">
+    <div class="loc" role="group" aria-label="Lọc theo trạng thái">
+      <button data-loc="tat-ca" aria-pressed="false">Tất cả</button>
+      <button data-loc="da-dang" aria-pressed="true">Đã đăng</button>
+      <button data-loc="dang-lam" aria-pressed="false">Đang làm</button>
+      <button data-loc="sap-co" aria-pressed="false">Sắp có</button>
+    </div>
+  </div>
+  <p class="thong-ke" id="thong-ke" role="status"></p>
+  <div class="luoi" id="luoi"></div>
+
+</main>
+  <footer>
+    <b>MCT MATH – Thầy Mai Công Tới</b><br>
+    Các bài học được cập nhật lần lượt.
+  </footer>
+
+<div class="lop-phu" id="lop-phu" role="dialog" aria-modal="true" aria-labelledby="hop-tieu-de">
+  <div class="hop">
+    <div class="hop-dau">
+      <h3 id="hop-tieu-de"></h3>
+      <a id="mo-tab" href="#" target="_blank" rel="noopener">Mở tab mới ↗</a>
+      <button class="dong" id="dong" type="button">Đóng ✕</button>
+    </div>
+    <div class="hop-than" id="hop-than"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var duLieu = window.WEB_HINH_HOC || {baiHoc:[]};
+  var baiHoc = Array.isArray(duLieu.baiHoc) ? duLieu.baiHoc : [];
+
+  if (duLieu.phuDe) document.getElementById("phu-de").textContent = duLieu.phuDe;
+  document.getElementById("mo-ta").textContent = duLieu.moTa || "";
+
+  var PHAN = [
+    {khoa:"de",       ten:"Đề bài",          bieu:"📝"},
+    {khoa:"soDo",     ten:"Sơ đồ phân tích", bieu:"🧭"},
+    {khoa:"loiGiai",  ten:"Lời giải",        bieu:"✅"},
+    {khoa:"video",    ten:"Video lời giải",     bieu:"▶️"}
+  ];
+  var TRANG_THAI = {"da-dang":"Đã đăng","dang-lam":"Đang làm","sap-co":"Sắp có"};
+  var locHienTai = "da-dang";
+  if (duLieu.tieuDe) {
+    document.getElementById('tieu-de').textContent = duLieu.tieuDe;
+    document.title = duLieu.tieuDe + ' — ' + duLieu.phuDe;
+  }
+
+  function thoat(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function boDau(s){
+    return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
+  }
+  function maYoutube(url){
+    var m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+    return m ? m[1] : null;
+  }
+
+  var luoi = document.getElementById("luoi");
+  var thongKe = document.getElementById("thong-ke");
+
+  function ve(){
+    var tuKhoa = boDau(document.getElementById("tim").value.trim()).replace(/\s+/g," ");
+    var exact = tuKhoa.match(/^(?:bai[\s_-]*)?0*(\d+)$/);
+    var ds = baiHoc.filter(function(b){
+      if (locHienTai !== "tat-ca" && b.trangThai !== locHienTai) return false;
+      if (!tuKhoa) return true;
+      if (exact) return Number((b.ma||"").split("-").pop())===Number(exact[1]);
+      var key = [b.ma,b.ten,b.chuDe,"lop "+(b.lop||""),b.tomTat].join(" ");
+      return boDau(key).indexOf(tuKhoa)!==-1;
+    });
+
+    var soDaDang = baiHoc.filter(function(b){return b.trangThai==="da-dang";}).length;
+    thongKe.textContent = "Tổng " + baiHoc.length + " bài · " + soDaDang + " bài đã đăng"
+      + (ds.length !== baiHoc.length && locHienTai!=="da-dang" || tuKhoa ? " · đang hiện " + ds.length + " bài" : "");
+
+    if (!window.WEB_HINH_HOC){
+      luoi.innerHTML='<div class="trong">Không tải được danh sách. Hãy kiểm tra tệp data.js trong thư mục trang chủ.</div>';
+      return;
+    }
+    if (!ds.length){
+      luoi.innerHTML = '<div class="trong">Chưa có bài nào khớp.<br>Thử xóa từ khóa tìm kiếm hoặc chọn “Tất cả” nhé.</div>';
+      return;
+    }
+
+    luoi.innerHTML = ds.map(function(b){
+      var num=String(Number((b.ma||"").split("-").pop()));
+      if (b.trangThai==="sap-co" && !(b.de||b.soDo||b.loiGiai||b.video)){
+        var name=(b.ten||"").split(" — (đặt tên")[0];
+        return '<article class="the sap-co"><div class="hang-dau"><h2>'+thoat(name||"Bài "+num)+'</h2><span class="nhan sap-co">Sắp có</span></div></article>';
+      }
+      var tt = TRANG_THAI[b.trangThai] ? b.trangThai : "sap-co";
+      var co = PHAN.filter(function(p){ return b[p.khoa]; }).length;
+      var nut = PHAN.map(function(p){
+        var coFile = !!b[p.khoa];
+        return '<button class="nut ' + p.khoa + '" type="button" ' + (coFile ? "" : "disabled")
+          + ' data-ma="' + thoat(b.ma) + '" data-phan="' + p.khoa + '">'
+          + '<span class="bieu">' + p.bieu + '</span>'
+          + (coFile ? p.ten + (p.khoa==="video" && b.thoiLuong ? '<span class="v-time">' + thoat(b.thoiLuong) + '</span>' : "") : p.ten + " · Chưa có") + "</button>";
+      }).join("");
+      var meta = [b.lop ? "Lớp " + b.lop : "", b.chuDe, b.diem].filter(Boolean).join(" · ");
+      var full=b.hinh && b.de;
+      var pic=full?'<a class="minh-hoa" href="'+thoat(b.de)+'" aria-label="Mở đề bài và hình vẽ"><img src="'+thoat(b.hinh)+'" alt="Hình minh họa '+thoat(b.ma)+'"></a>':'';
+      var title=thoat(b.tenNgan||b.ten||"Bài học");
+      var hints=b.goiY?'<a class="goi-y" href="'+thoat(b.goiY)+'">Gợi ý từng câu ↗</a>':'';
+      if(full) title='<a class="bai-link" href="'+thoat(b.de)+'">'+title+'</a>';
+      return '<article class="the ' + tt + (full?' noi-bat':'') + '"><div class="noi-dung">'
+        + '<div class="hang-dau"><span class="ma">' + thoat(b.ma || "") + '</span>'
+        + '<span class="nhan ' + tt + '">' + TRANG_THAI[tt] + "</span></div>"
+        + "<h2>" + title + "</h2>"
+        + (meta ? '<div class="chu-de">' + thoat(meta) + "</div>" : "")
+        + (b.tomTat ? '<p class="tom-tat">' + thoat(b.tomTat) + "</p>" : '<p class="tom-tat"></p>')
+        + '<div class="tien-do"><i style="width:' + (co*25) + '%"></i></div>'
+        + '<div class="phan-so"><span>Đã có ' + co + "/4 phần học liệu</span>" + hints + "</div>"
+        + '<div class="nut-luoi">' + nut + "</div></div>" + pic + "</article>";
+    }).join("");
+  }
+
+  /* ---- Hộp xem nội dung ---- */
+  var lopPhu = document.getElementById("lop-phu");
+  var hopThan = document.getElementById("hop-than");
+  var hopTieuDe = document.getElementById("hop-tieu-de");
+  var moTab = document.getElementById("mo-tab");
+
+  var fromButton=null, selectedLesson=null;
+  function moHop(bai, phan){
+    selectedLesson=bai;
+    document.body.style.overflow="hidden";
+    document.querySelector("main").inert=true;
+    var duong = phan.khoa==="video" && bai.trangVideo ? bai.trangVideo : bai[phan.khoa];
+    hopTieuDe.textContent = phan.ten + " — " + (bai.ten || "");
+    moTab.href = duong;
+    var yt = phan.khoa === "video" ? maYoutube(duong) : null;
+    if (yt){
+      // Video YouTube (kể cả "Không công khai") phát ngay trong trang
+      hopThan.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt
+        + '?rel=0" title="' + thoat(phan.ten) + '" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    } else if (/\.(mp4|webm|mov)(\?|#|$)/i.test(duong)){
+      hopThan.innerHTML = '<video controls playsinline src="' + thoat(duong) + '"></video>';
+    } else if (/\.(png|jpe?g|webp|gif|svg)(\?|#|$)/i.test(duong)){
+      hopThan.innerHTML = '<img alt="' + thoat(phan.ten) + '" src="' + thoat(duong) + '">';
+    } else {
+      // PDF và các file còn lại: trình duyệt tự hiển thị trong khung
+      hopThan.innerHTML = '<iframe allowfullscreen allow="fullscreen; picture-in-picture" src="' + thoat(duong) + '" title="' + thoat(phan.ten) + '"></iframe>';
+    }
+    lopPhu.classList.add("mo");
+    document.getElementById("dong").focus();
+  }
+  function dongHop(){
+    lopPhu.classList.remove("mo");
+    hopThan.innerHTML = "";
+    document.body.style.overflow="";
+    document.querySelector("main").inert=false;
+    selectedLesson=null;
+    if(fromButton) fromButton.focus({preventScroll:true});
+    fromButton=null;
+  }
+
+  luoi.addEventListener("click", function(e){
+    var nut = e.target.closest(".nut:not(:disabled)");
+    if (!nut) return;
+    var bai = baiHoc.filter(function(b){ return b.ma === nut.dataset.ma; })[0];
+    var phan = PHAN.filter(function(p){ return p.khoa === nut.dataset.phan; })[0];
+    if (bai && phan) {
+      fromButton=nut;
+      moHop(bai,phan);
+    }
+  });
+  window.addEventListener("message",function(ev){
+    var frame=hopThan.querySelector("iframe");
+    if(!frame || ev.source!==frame.contentWindow || !selectedLesson || ev.origin!==location.origin || !ev.data) return;
+    if(ev.data.type==="mct-close"){dongHop();return;}
+    if(ev.data.type!=="mct-section") return;
+    var name=({"de":"Đề bài","so-do":"Sơ đồ phân tích","loi-giai":"Lời giải","video":"Video lời giải","tat-ca":"Toàn bộ bài"})[ev.data.tab];
+    if(typeof name!=="string")return;
+    frame.title=name;
+    hopTieuDe.textContent=name+" — "+selectedLesson.ten;
+    moTab.href=moTab.href.split("#")[0]+"#"+ev.data.tab;
+  });
+  document.getElementById("dong").addEventListener("click", dongHop);
+  lopPhu.addEventListener("click", function(e){ if (e.target === lopPhu) dongHop(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && selectedLesson) dongHop(); });
+
+  document.getElementById("tim").addEventListener("input", ve);
+  document.querySelectorAll(".loc button").forEach(function(nut){
+    nut.addEventListener("click", function(){
+      locHienTai = nut.dataset.loc;
+      document.querySelectorAll(".loc button").forEach(function(n){
+        n.setAttribute("aria-pressed", n === nut ? "true" : "false");
+      });
+      ve();
+    });
+  });
+
+  ve();
+})();
+</script>
+</body>
+</html>

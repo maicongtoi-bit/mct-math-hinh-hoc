@@ -1,0 +1,809 @@
+{
+  "ma": "bai-01",
+  "soThuTu": 1,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 1 — Trực tâm, tứ giác nội tiếp và đường tròn qua ba điểm S, M, T",
+  "tenNgan": "Bài 1 — Đường tròn, trực tâm và tứ giác nội tiếp",
+  "chuDe": "Đường tròn & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh trực tâm, tứ giác nội tiếp đường kính BC, cặp tam giác đồng dạng và tính bán kính đường tròn qua S, M, T.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O)$ có $BC$ là dây không qua tâm, $M$ là trung điểm $BC$. Đường trung trực của $BM$ cắt $BC$ tại $D$ và cắt cung lớn $BC$ của $(O)$ tại $A$. Vẽ đường cao $BE$ của $\\triangle ABC$. $BE$ cắt $AD$ tại $H$; $CH$ cắt $AB$ tại $F$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $CF \\perp AB$ và $BFEC$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "$FD$ cắt $(O)$ tại $T$ ($T$ thuộc cung nhỏ $BC$); $AT$ cắt $EF$ tại $S$. Chứng minh $\\widehat{AFE} = \\widehat{ATB}$ và $\\triangle ABS \\backsim \\triangle ATF$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Biết $BC = 8\\text{ (cm)}$. Tính $\\dfrac{BS}{BT}$ và bán kính đường tròn qua $S, M, T$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -1.7321,
+        3.6056
+      ],
+      "B": [
+        -3.4641,
+        -2.0
+      ],
+      "C": [
+        3.4641,
+        -2.0
+      ],
+      "M": [
+        0.0,
+        -2.0
+      ],
+      "D": [
+        -1.7321,
+        -2.0
+      ],
+      "E": [
+        0.2622,
+        1.4542
+      ],
+      "H": [
+        -1.7321,
+        -0.3944
+      ],
+      "F": [
+        -2.8603,
+        -0.0458
+      ],
+      "T": [
+        -0.6038,
+        -3.9542
+      ],
+      "S": [
+        -1.299,
+        0.7042
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $CF \\perp AB$",
+      "moTa": "Tìm hai đường cao đã biết để xác định trực tâm của tam giác $ABC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$CF \\perp AB$ tại $F$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_dc",
+          "content": "$CF$ là đường cao của $\\triangle ABC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ht",
+          "content": "$H$ là trực tâm của $\\triangle ABC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_ch",
+          "content": "$CH$ cắt $AB$ tại $F$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$BE \\perp AC$, $AD \\perp BC$ và $BE \\cap AD = \\{H\\}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_ht"
+        ],
+        [
+          "a1_ht",
+          "a1_dc"
+        ],
+        [
+          "a1_ch",
+          "a1_dc"
+        ],
+        [
+          "a1_dc",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_dc",
+        "a1_ht",
+        "a1_ch",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_ht",
+        "a1_ch",
+        "a1_dc",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $BFEC$ nội tiếp",
+      "moTa": "Hai tam giác vuông có chung cạnh huyền $BC$ sẽ giúp ta xác định một đường tròn.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $BFEC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$B, F, E, C$ cùng thuộc đường tròn đường kính $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_bec",
+          "content": "$\\triangle BEC$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_bfc",
+          "content": "$\\triangle BFC$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle BEC$ vuông tại $E$ ($BE$ là đường cao)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle BFC$ vuông tại $F$ ($CF \\perp AB$, cmt)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_v1",
+          "a2_bec"
+        ],
+        [
+          "a2_v2",
+          "a2_bfc"
+        ],
+        [
+          "a2_bec",
+          "a2_4d"
+        ],
+        [
+          "a2_bfc",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_bec",
+        "a2_bfc",
+        "a2_v1",
+        "a2_v2"
+      ],
+      "forward": [
+        "a2_v1",
+        "a2_v2",
+        "a2_bec",
+        "a2_bfc",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{AFE} = \\widehat{ATB}$",
+      "moTa": "Dùng $\\widehat{ACB}$ làm góc trung gian.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{AFE} = \\widehat{ATB}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_trai",
+          "content": "$\\widehat{AFE} = \\widehat{ACB}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_phai",
+          "content": "$\\widehat{ATB} = \\widehat{ACB}$ (cùng chắn $\\wideparen{AB}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_kb",
+          "content": "$\\widehat{AFE} + \\widehat{BFE} = 180^\\circ$ (kề bù)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_nt",
+          "content": "$\\widehat{BFE} + \\widehat{BCE} = 180^\\circ$ ($BFEC$ nội tiếp)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_kb",
+          "b1_trai"
+        ],
+        [
+          "b1_nt",
+          "b1_trai"
+        ],
+        [
+          "b1_trai",
+          "b1_kl"
+        ],
+        [
+          "b1_phai",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_trai",
+        "b1_phai",
+        "b1_kb",
+        "b1_nt"
+      ],
+      "forward": [
+        "b1_kb",
+        "b1_nt",
+        "b1_trai",
+        "b1_phai",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\triangle ABS \\backsim \\triangle ATF$",
+      "moTa": "Tìm tỉ số cạnh từ hai tam giác $AFS$ và $ATB$, sau đó áp dụng trường hợp cạnh – góc – cạnh.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\triangle ABS \\backsim \\triangle ATF$ (c–g–c)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{AB}{AT} = \\dfrac{AS}{AF}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{BAS} = \\widehat{TAF}$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_ti0",
+          "content": "$\\dfrac{AF}{AT} = \\dfrac{AS}{AB}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle AFS \\backsim \\triangle ATB$ (g–g)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gt1",
+          "content": "$\\widehat{FAS} = \\widehat{TAB}$ và $\\widehat{AFS} = \\widehat{ATB}$ (ý 1)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt1",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti0"
+        ],
+        [
+          "b2_ti0",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ],
+        [
+          "b2_g1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_g1",
+        "b2_ti0",
+        "b2_dd",
+        "b2_gt1"
+      ],
+      "forward": [
+        "b2_gt1",
+        "b2_dd",
+        "b2_ti0",
+        "b2_ti",
+        "b2_g1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính tỉ số $\\dfrac{BS}{BT}$",
+      "moTa": "Dùng $\\widehat{BFT}$ để so sánh hai góc ở đáy của tam giác $BST$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\dfrac{BS}{BT} = 1$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_can",
+          "content": "$\\triangle BST$ cân tại $B \\Rightarrow BS = BT$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_goc",
+          "content": "$\\widehat{BST} = \\widehat{BTS}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_trai",
+          "content": "$\\widehat{BST} = \\widehat{BFT}$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_phai",
+          "content": "$\\widehat{BFD} = \\widehat{BTA}$ (tức $\\widehat{BFT} = \\widehat{BTS}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_kb",
+          "content": "$\\widehat{ASB} = \\widehat{AFT}$ (câu b) và hai cặp góc kề bù",
+          "level": 4,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "c1_bca",
+          "content": "$\\widehat{BFD} = \\widehat{BCA}$ và $\\widehat{BCA} = \\widehat{BTA}$ (câu b)",
+          "level": 4,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_nt",
+          "content": "$\\widehat{AFC} = \\widehat{ADC} = 90^\\circ$ nên tứ giác $AFDC$ nội tiếp",
+          "level": 5,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_kb",
+          "c1_trai"
+        ],
+        [
+          "c1_nt",
+          "c1_bca"
+        ],
+        [
+          "c1_bca",
+          "c1_phai"
+        ],
+        [
+          "c1_trai",
+          "c1_goc"
+        ],
+        [
+          "c1_phai",
+          "c1_goc"
+        ],
+        [
+          "c1_goc",
+          "c1_can"
+        ],
+        [
+          "c1_can",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_can",
+        "c1_goc",
+        "c1_trai",
+        "c1_phai",
+        "c1_kb",
+        "c1_bca",
+        "c1_nt"
+      ],
+      "forward": [
+        "c1_nt",
+        "c1_bca",
+        "c1_phai",
+        "c1_kb",
+        "c1_trai",
+        "c1_goc",
+        "c1_can",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính bán kính đường tròn qua $S, M, T$",
+      "moTa": "Dùng hai cặp tam giác đồng dạng để so sánh $BT$ với $BM$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "Bán kính đường tròn $(SMT)$ là $R = BM = 4\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_tam",
+          "content": "$M, S, T$ cùng thuộc đường tròn tâm $B$, bán kính $BM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_eq",
+          "content": "$BT = BM = BS$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_btbm",
+          "content": "$BT^2 = BM^2 \\Rightarrow BT = BM$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_bsbt",
+          "content": "$BS = BT$ (ý 1) và $BM = \\dfrac{BC}{2} = 4\\,\\text{cm}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_bdbc",
+          "content": "$BT^2 = BD \\cdot BC$ $= \\dfrac{BM}{2} \\cdot 2BM = BM^2$",
+          "level": 4,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_dd1",
+          "content": "$BT^2 = BF \\cdot BA$ ($\\triangle BFT \\backsim \\triangle BTA$, g–g)",
+          "level": 5,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "c2_dd2",
+          "content": "$BF \\cdot BA = BD \\cdot BC$ ($\\triangle BFD \\backsim \\triangle BCA$, g–g)",
+          "level": 5,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "c2_dd1",
+          "c2_bdbc"
+        ],
+        [
+          "c2_dd2",
+          "c2_bdbc"
+        ],
+        [
+          "c2_bdbc",
+          "c2_btbm"
+        ],
+        [
+          "c2_btbm",
+          "c2_eq"
+        ],
+        [
+          "c2_bsbt",
+          "c2_eq"
+        ],
+        [
+          "c2_eq",
+          "c2_tam"
+        ],
+        [
+          "c2_tam",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_tam",
+        "c2_eq",
+        "c2_btbm",
+        "c2_bsbt",
+        "c2_bdbc",
+        "c2_dd1",
+        "c2_dd2"
+      ],
+      "forward": [
+        "c2_dd1",
+        "c2_dd2",
+        "c2_bdbc",
+        "c2_btbm",
+        "c2_bsbt",
+        "c2_eq",
+        "c2_tam",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $CF \\perp AB$ và $BFEC$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $CF \\perp AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AD$ là đường trung trực của $BM$ và $B,M,C$ thẳng hàng nên $AD \\perp BC$ tại $D$. Do đó, $AD$ là đường cao của $\\triangle ABC$.<br>Hai đường cao $AD$ và $BE$ cắt nhau tại $H$ nên $H$ là trực tâm của $\\triangle ABC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Đường thẳng $CH$ chứa đường cao thứ ba của $\\triangle ABC$. Vì $CH$ cắt $AB$ tại $F$ nên $CF \\perp AB$ tại $F$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $BFEC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BE \\perp AC$ và $E$ thuộc $AC$ nên $\\triangle BEC$ vuông tại $E$. Do đó, $E$ nằm trên đường tròn đường kính $BC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $CF \\perp AB$ và $F$ thuộc $AB$ nên $\\triangle BFC$ vuông tại $F$. Do đó, $F$ nằm trên đường tròn đường kính $BC$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $B, F, E, C$ cùng nằm trên đường tròn đường kính $BC$. Vậy tứ giác $BFEC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{AFE} = \\widehat{ATB}$ và $\\triangle ABS \\backsim \\triangle ATF$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{AFE} = \\widehat{ATB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Hai tia $FA$ và $FB$ đối nhau nên $\\widehat{AFE} + \\widehat{BFE} = 180^\\circ$.<br>Vì tứ giác $BFEC$ nội tiếp nên $\\widehat{BFE} + \\widehat{BCE} = 180^\\circ$.<br>Suy ra $\\widehat{AFE} = \\widehat{BCE} = \\widehat{ACB}$, vì $E$ thuộc đoạn $AC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trên đường tròn $(O)$, hai góc nội tiếp $\\widehat{ATB}$ và $\\widehat{ACB}$ cùng chắn cung $AB$ nên $\\widehat{ATB} = \\widehat{ACB}$.<br>Vậy $\\widehat{AFE} = \\widehat{ATB}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\triangle ABS \\backsim \\triangle ATF$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $F$ thuộc đoạn $AB$ và $S$ thuộc các đoạn $AT$, $FE$ nên $\\widehat{FAS} = \\widehat{TAB}$ và $\\widehat{AFS} = \\widehat{AFE} = \\widehat{ATB}$.<br>Suy ra $\\triangle AFS \\backsim \\triangle ATB$ (góc – góc).<br>Do đó $\\dfrac{AF}{AT} = \\dfrac{AS}{AB}$, suy ra $\\dfrac{AB}{AT} = \\dfrac{AS}{AF}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABS$ và $\\triangle ATF$, ta có $\\dfrac{AB}{AT} = \\dfrac{AS}{AF}$ và $\\widehat{BAS} = \\widehat{TAF}$ (cùng là góc tạo bởi hai tia $AB$ và $AT$).<br>Vậy $\\triangle ABS \\backsim \\triangle ATF$ (cạnh – góc – cạnh).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $\\dfrac{BS}{BT}$ và bán kính đường tròn qua $S, M, T$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $\\dfrac{BS}{BT}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\widehat{AFC} = \\widehat{ADC} = 90^\\circ$ nên $F$ và $D$ cùng nằm trên đường tròn đường kính $AC$. Do đó tứ giác $AFDC$ nội tiếp.<br>Ta có $\\widehat{AFD} + \\widehat{ACD} = 180^\\circ$ và $\\widehat{BFD} + \\widehat{AFD} = 180^\\circ$ (kề bù). Suy ra $\\widehat{BFD} = \\widehat{ACD} = \\widehat{BCA}$.<br>Theo câu b, $\\widehat{BCA} = \\widehat{BTA}$. Vì $D$ nằm giữa $F$ và $T$, còn $S$ nằm giữa $A$ và $T$, suy ra $\\widehat{BFT} = \\widehat{BTS} \\quad (3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle ABS \\backsim \\triangle ATF$ suy ra $\\widehat{ASB} = \\widehat{AFT}$.<br>Vì $\\widehat{BST} + \\widehat{ASB} = 180^\\circ$ và $\\widehat{BFT} + \\widehat{AFT} = 180^\\circ$ nên $\\widehat{BST} = \\widehat{BFT} \\quad (4)$.<br>Từ $(3)$ và $(4)$, ta có $\\widehat{BST} = \\widehat{BTS}$. Vậy $\\triangle BST$ cân tại $B$, suy ra $BS = BT$ và $\\dfrac{BS}{BT} = 1$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính bán kính đường tròn qua $S, M, T$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{FBT} = \\widehat{TBA}$ và $\\widehat{BFT} = \\widehat{BTA}$ nên $\\triangle BFT \\backsim \\triangle BTA$ (góc – góc).<br>Suy ra $\\dfrac{BF}{BT} = \\dfrac{BT}{BA}$, do đó $BT^2 = BF \\cdot BA \\quad (5)$.<br>Ta có $\\widehat{FBD} = \\widehat{CBA}$ và $\\widehat{BFD} = \\widehat{BCA}$ nên $\\triangle BFD \\backsim \\triangle BCA$ (góc – góc).<br>Suy ra $\\dfrac{BF}{BC} = \\dfrac{BD}{BA}$, do đó $BF \\cdot BA = BD \\cdot BC \\quad (6)$.<br>Từ $(5)$ và $(6)$, suy ra $BT^2 = BD \\cdot BC$. Vì $D$ là trung điểm của $BM$ và $M$ là trung điểm của $BC$ nên $BD = \\dfrac{BM}{2}$ và $BC = 2BM$.<br>Vậy $BT^2 = \\dfrac{BM}{2} \\cdot 2BM = BM^2$. Suy ra $BT = BM = BS$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ba điểm $S, M, T$ cách đều điểm $B$ nên đường tròn đi qua ba điểm này có tâm $B$.<br>Bán kính cần tìm là $R = BM = \\dfrac{BC}{2} = \\dfrac{8}{2} = 4\\,\\text{cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "$B,D,M,C$ thẳng hàng. Từ tính chất đường trung trực của $BM$, em xác định được thêm đường cao nào của $\\triangle ABC$?",
+        "Xét hai tam giác $BEC$ và $BFC$. Chúng vuông ở đâu và có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "So sánh hai góc cùng bù với $\\widehat{BFE}$. Tiếp theo, tìm hai góc nội tiếp cùng chắn cung $AB$ của $(O)$.",
+        "Xét $\\triangle AFS$ và $\\triangle ATB$ trước. Từ tỉ số các cạnh tương ứng, hãy lập tỉ số cần dùng cho $\\triangle ABS$ và $\\triangle ATF$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Nếu muốn chứng minh $\\triangle BST$ cân tại $B$, em cần so sánh hai góc nào? Hãy dùng góc trung gian $\\widehat{BFT}$.",
+        "Thử biểu diễn $BT^2$ bằng tích $BF \\cdot BA$. Sau đó, dùng $\\triangle BFD$ và $\\triangle BCA$ để đưa tích này về các đoạn nằm trên $BC$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_01_cinema_pro_web.mp4",
+    "tieuDe": "Bài 1 · Đường tròn, trực tâm và tứ giác nội tiếp",
+    "thoiLuong": "03:23",
+    "thoiLuongGiay": 203.5,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 27,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 57,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 85,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 97,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 111,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 126,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 144,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 159,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 185,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

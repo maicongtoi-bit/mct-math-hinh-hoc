@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.log
+*.zip
+.env
+.env.*
+.vscode/
+.idea/
+.antigravity/
+node_modules/
+/PROMPT_ANTIGRAVITY.txt
+/AGENTS.md

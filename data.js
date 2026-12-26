@@ -1,0 +1,508 @@
+// ============================================================
+//  DANH SÁCH 40 BÀI HỌC — WEB HÌNH HỌC (MCT MATH)
+// ============================================================
+//  Cách cập nhật từng bài:
+//  1. Tạo thư mục bai-XX/ (hoặc sao chép từ mau-bai/) và bỏ file bai-XX.html vào đó
+//  2. Điền đường dẫn 3 phần (dùng chung 1 file HTML nhờ hash #de, #so-do, #loi-giai):
+//       de:      "bai-XX/bai-XX.html#de"
+//       soDo:    "bai-XX/bai-XX.html#so-do"
+//       loiGiai: "bai-XX/bai-XX.html#loi-giai"
+//     (Hoặc trỏ tới file PDF/PNG riêng trong de/, so-do/, loi-giai/ như mẫu gốc)
+//  3. Dán link YouTube (Không công khai) hoặc file .mp4 vào trường video
+//     Nếu bài có mục phát kèm mốc thời gian, điền thêm trangVideo và thoiLuong như Bài 1.
+//  4. Đổi trangThai từ "sap-co" -> "dang-lam" hoặc "da-dang"
+// ============================================================
+
+window.WEB_HINH_HOC = {
+  "tieuDe": "Web Hình Học",
+  "phuDe": "MCT MATH – Thầy Mai Công Tới",
+  "moTa": "40 bài hình học chọn lọc dành cho học sinh lớp 9. Hãy thử giải từng câu trước khi mở gợi ý và đối chiếu lời giải.",
+  "baiHoc": [
+    {
+      "ma": "bai-01",
+      "tenNgan": "Bài 1 — Đường tròn, trực tâm và tứ giác nội tiếp",
+      "hinh": "assets/bai-01.svg",
+      "goiY": "bai-01/bai-01.html#goi-y",
+      "diem": "3,0 điểm",
+      "ten": "Bài 1 — Đường tròn, trực tâm và tứ giác nội tiếp (S, M, T)",
+      "chuDe": "Đường tròn · Tứ giác nội tiếp",
+      "lop": "9",
+      "trangThai": "da-dang",
+      "tomTat": "Xác định trực tâm H, chứng minh tứ giác BFEC nội tiếp và hai tam giác ABS, ATF đồng dạng. Từ đó, tính tỉ số BS/BT và bán kính đường tròn qua S, M, T.",
+      "de": "bai-01/bai-01.html#de",
+      "soDo": "bai-01/bai-01.html#so-do",
+      "loiGiai": "bai-01/bai-01.html#loi-giai",
+      "video": "bai-01/video/bai_01_cinema_pro_web.mp4",
+      "trangVideo": "bai-01/bai-01.html#video",
+      "thoiLuong": "03:23"
+    },
+    {
+      "ma": "bai-02",
+      "ten": "Bài 2 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-03",
+      "ten": "Bài 3 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-04",
+      "ten": "Bài 4 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-05",
+      "ten": "Bài 5 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-06",
+      "ten": "Bài 6 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-07",
+      "ten": "Bài 7 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-08",
+      "ten": "Bài 8 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-09",
+      "ten": "Bài 9 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-10",
+      "ten": "Bài 10 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-11",
+      "ten": "Bài 11 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-12",
+      "ten": "Bài 12 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-13",
+      "ten": "Bài 13 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-14",
+      "ten": "Bài 14 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-15",
+      "ten": "Bài 15 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-16",
+      "ten": "Bài 16 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-17",
+      "ten": "Bài 17 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-18",
+      "ten": "Bài 18 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-19",
+      "ten": "Bài 19 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-20",
+      "ten": "Bài 20 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-21",
+      "ten": "Bài 21 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-22",
+      "ten": "Bài 22 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-23",
+      "ten": "Bài 23 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-24",
+      "ten": "Bài 24 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-25",
+      "ten": "Bài 25 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-26",
+      "ten": "Bài 26 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-27",
+      "ten": "Bài 27 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-28",
+      "ten": "Bài 28 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-29",
+      "ten": "Bài 29 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-30",
+      "ten": "Bài 30 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-31",
+      "ten": "Bài 31 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-32",
+      "ten": "Bài 32 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-33",
+      "ten": "Bài 33 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-34",
+      "ten": "Bài 34 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-35",
+      "ten": "Bài 35 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-36",
+      "ten": "Bài 36 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-37",
+      "ten": "Bài 37 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-38",
+      "ten": "Bài 38 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-39",
+      "ten": "Bài 39 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    },
+    {
+      "ma": "bai-40",
+      "ten": "Bài 40 — (đặt tên bài ở đây)",
+      "chuDe": "Hình học",
+      "lop": "9",
+      "trangThai": "sap-co",
+      "tomTat": "",
+      "de": "",
+      "soDo": "",
+      "loiGiai": "",
+      "video": ""
+    }
+  ]
+};

@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Đối chiếu gói Bài 1, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
+import argparse
+import hashlib
+import json
+import re
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
+from urllib.request import Request, urlopen
+
+ROOT = Path(__file__).resolve().parents[1]
+LESSON = 'bai-01/bai-01.html'
+VIDEO = 'bai-01/video/bai_01_cinema_pro_web.mp4'
+FILES = {'5377baa918290a166fd8f583f3ebf8c3a8feb35f24f478bf84c4c40f38b973f7': 'bản tối ưu cho web',
+         '6aa8cb1691f153a14f6b344f72241e33079ecb824fab1c1fcaeac29a7b82d52b': 'bản gốc của giáo viên'}
+RESOURCES = {
+    'index.html': 'text/html', 'data.js': 'application/javascript',
+    'assets/bai-01.svg': 'image/svg+xml', 'assets/logo-mct-math.png': 'image/png',
+    LESSON: 'text/html', 'bai-01/bai-01-data.json': 'application/json', VIDEO: 'video/mp4',
+}
+
+def ensure(test, message):
+    if not test:
+        raise ValueError(message)
+
+def check_local():
+    for name in [*RESOURCES, '.nojekyll']:
+        ensure((ROOT / name).is_file(), 'Thiếu tệp ' + name)
+    home = (ROOT / 'index.html').read_text(encoding='utf-8')
+    source = (ROOT / 'data.js').read_text(encoding='utf-8')
+    lesson = (ROOT / LESSON).read_text(encoding='utf-8')
+    info = json.loads((ROOT / 'bai-01/bai-01-data.json').read_text(encoding='utf-8'))
+    entry = 'window.WEB_HINH_HOC = '
+    ensure(entry in source and 'src="data.js"' in home, 'Không tìm thấy dữ liệu trang chủ.')
+    items = json.loads(source.split(entry, 1)[1].strip().rstrip(';'))['baiHoc']
+    ensure(len(items) == len({b['ma'] for b in items}) == 40, 'Kiểm tra lại 40 mã bài.')
+    first = next(item for item in items if item['ma'] == 'bai-01')
+    ensure(first['trangThai'] == 'da-dang', 'Bài 1 chưa được đánh dấu đã đăng.')
+    for key, anchor in [('de','de'), ('goiY','goi-y'), ('soDo','so-do'),
+                        ('loiGiai','loi-giai'), ('trangVideo','video')]:
+        ensure(first[key] == LESSON + '#' + anchor, 'Sai đường dẫn ' + key)
+        element = anchor if anchor == 'goi-y' else 'sec-' + anchor
+        ensure('id="' + element + '"' in lesson, 'Thiếu mục ' + anchor)
+    embedded = re.search(r'const LESSON_DATA = (.*);', lesson)
+    ensure(embedded and json.loads(embedded[1]) == info, 'Dữ liệu HTML khác tệp JSON.')
+    ensure(len(info['soDoPhanTich']) == 6 and len(info['loiGiai']) == 3, 'Thiếu sơ đồ hoặc lời giải.')
+    video = info['video']
+    ensure(VIDEO == first['video'] == 'bai-01/' + video['src'], 'Sai đường dẫn MP4.')
+    ensure('href="' + video['src'] + '"' in lesson and 'id="lesson-video"' in lesson, 'Thiếu trình phát hoặc liên kết MP4.')
+    ensure(video['thoiLuong'] == first['thoiLuong'] == '03:23', 'Sai thời lượng video.')
+    ensure([c['giay'] for c in video['moc']] == [0,27,57,85,97,111,126,144,159,185], 'Sai mốc video.')
+    ensure({c['loiGiaiCau']:c['giay'] for c in video['moc'] if 'loiGiaiCau' in c}
+           == {'a':97,'b':126,'c':159}, 'Sai liên kết theo câu.')
+    variant = FILES.get(hashlib.sha256((ROOT / VIDEO).read_bytes()).hexdigest())
+    ensure(variant, 'MP4 khác hai bản đã đối chiếu hoặc là tệp con trỏ LFS.')
+    print('OK · Bài 1 có đủ 4 phần, 6 sơ đồ và 10 mốc video. Video đúng tệp · ' + variant + '.')
+
+def check_online(address):
+    u = urlsplit(address)
+    ensure(u.scheme in ('http','https') and u.netloc and not u.query and not u.fragment,
+           'Hãy nhập URL của thư mục xuất bản, gồm cả tên kho nếu có.')
+    base = address.rstrip('/') + '/'
+    for file in RESOURCES:
+        path = urljoin(base, file if file != 'index.html' else './')
+        headers = {'Accept-Encoding':'identity','User-Agent':'MCT-Math-Verifier/1'}
+        if file == VIDEO:
+            headers['Range'] = 'bytes=0-4095'
+        with urlopen(Request(path, headers=headers), timeout=30) as response:
+            if file == VIDEO:
+                ensure(response.status in (200,206), 'Không mở được video.')
+                ensure(response.headers.get_content_type() == 'video/mp4', 'Sai loại nội dung MP4.')
+                piece = response.read(4096)
+                with (ROOT / VIDEO).open('rb') as raw:
+                    ensure(piece == raw.read(4096), 'Dữ liệu đầu tệp MP4 khác bản trên máy.')
+                size = str((ROOT / VIDEO).stat().st_size)
+                if response.status == 206:
+                    ensure(response.headers.get('Content-Range') == 'bytes 0-4095/' + size, 'Sai kích thước hoặc dải byte MP4.')
+                else:
+                    length = response.headers.get('Content-Length')
+                    ensure(length is None or length == size, 'Sai dung lượng MP4.')
+                    print('Lưu ý · Máy chủ trả toàn bộ tệp. Hãy kiểm tra thao tác tua trên trình duyệt.')
+            else:
+                local = (ROOT / file).read_bytes()
+                remote = response.read(len(local)+2048)
+                if file.endswith(('.html','.js','.json','.svg')):
+                    local, remote = [v.replace(b'\r\n', b'\n') for v in (local,remote)]
+                ensure(remote == local, 'Khác bản đã kiểm tra tại ' + path)
+            print('OK',response.status,path)
+
+class Preview(BaseHTTPRequestHandler):
+    # Chỉ phục vụ các tệp của bài và trang chủ trên chính máy người dùng.
+    def do_HEAD(self):
+        self.respond(False)
+
+    def do_GET(self):
+        self.respond(True)
+
+    def respond(self, include_body):
+        key = unquote(urlsplit(self.path).path).lstrip('/') or 'index.html'
+        if key not in RESOURCES:
+            self.send_error(404)
+            return
+        file = ROOT / key
+        size = file.stat().st_size
+        first, last = 0, size - 1
+        partial = self.headers.get('Range') if key == VIDEO else None
+        if partial:
+            match = re.fullmatch(r'bytes=(\d*)-(\d*)', partial.strip())
+            if match and any(match.groups()):
+                begin, end = match.groups()
+                first = int(begin) if begin else max(0, size - int(end))
+                if begin and end:
+                    last = min(int(end), last)
+            else:
+                first = size
+            if first > last:
+                self.send_response(416)
+                self.send_header('Content-Range','bytes */' + str(size))
+                self.end_headers()
+                return
+        self.send_response(206 if partial else 200)
+        self.send_header('Content-Type',RESOURCES[key])
+        self.send_header('Content-Length',str(last - first + 1))
+        self.send_header('Cache-Control','no-cache')
+        if key == VIDEO:
+            self.send_header('Accept-Ranges','bytes')
+        if partial:
+            self.send_header('Content-Range',f'bytes {first}-{last}/{size}')
+        self.end_headers()
+        if include_body:
+            try:
+                with file.open('rb') as stream:
+                    stream.seek(first)
+                    length = last - first + 1
+                    while length:
+                        block = stream.read(min(65536, length))
+                        if not block:
+                            break
+                        self.wfile.write(block)
+                        length -= len(block)
+            except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+                pass
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    cmd = ap.add_mutually_exclusive_group()
+    cmd.add_argument('--serve', action='store_true', help='Xem thử tại 127.0.0.1')
+    cmd.add_argument('--url', help='Kiểm tra địa chỉ thư mục trang chủ sau khi đăng')
+    ap.add_argument('--port', type=int, default=8000, help='Cổng xem thử')
+    args = ap.parse_args()
+    check_local()
+    if args.url:
+        check_online(args.url)
+    if args.serve:
+        with ThreadingHTTPServer(('127.0.0.1',args.port),Preview) as server:
+            print(f'http://127.0.0.1:{server.server_port}/   ·   Ctrl+C để dừng.', flush=True)
+            server.serve_forever()
+
+if __name__ == '__main__':
+    try:
+        main()
+    except KeyboardInterrupt:
+        pass
+    except (ValueError,OSError,KeyError,StopIteration) as err:
+        raise SystemExit('Kiểm tra thất bại · ' + str(err))
