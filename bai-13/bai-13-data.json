@@ -1,0 +1,665 @@
+{
+  "ma": "bai-13",
+  "soThuTu": 13,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 13 — Hình vuông nội tiếp, tứ giác AICJ nội tiếp và diện tích AJC",
+  "tenNgan": "Bài 13 — AICJ nội tiếp và diện tích AJC",
+  "chuDe": "Đường tròn · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh F là trung điểm IJ, DF · DG = DC² = BI · BJ, tứ giác AICJ nội tiếp và góc OJC = góc AJF. Biết AB = 5, DF = √5, tính BI = √5 và S_ΔAJC = 25.",
+  "deBai": {
+    "moDau": "Cho hình vuông $ABCD$ nội tiếp đường tròn tâm $O$. Lấy $F$ là điểm bất kì trên cung nhỏ $AD$; $DF$ cắt $CA$ tại $G$. Vẽ đường tròn tâm $H$ đường kính $DG$; $(H)$ cắt $BF$ tại $I$ và $J$ ($BI < BF$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $F$ là trung điểm của $IJ$ và $DF \\cdot DG = DC^2 = BI \\cdot BJ$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $AICJ$ là tứ giác nội tiếp và $\\widehat{OJC} = \\widehat{AJF}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Biết $DF = \\sqrt{5}$; $AB = 5$. Tính $BI$ và diện tích của $\\triangle AJC$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "A": [
+        0.0,
+        5.0
+      ],
+      "B": [
+        5.0,
+        5.0
+      ],
+      "C": [
+        5.0,
+        0.0
+      ],
+      "D": [
+        0.0,
+        0.0
+      ],
+      "O": [
+        2.5,
+        2.5
+      ],
+      "F": [
+        -1.0221,
+        2.808
+      ],
+      "G": [
+        -2.8616,
+        7.8616
+      ],
+      "H": [
+        -1.4308,
+        3.9308
+      ],
+      "I": [
+        2.7449,
+        4.1792
+      ],
+      "J": [
+        -4.7891,
+        1.4368
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $F$ là trung điểm của $IJ$",
+      "moTa": "Từ $\\widehat{BFD} = 90^\\circ$, suy ra $HF \\perp IJ$ là đường cao đồng thời là đường trung tuyến của $\\triangle HIJ$ cân tại $H$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$F$ là trung điểm của $IJ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$\\triangle HIJ$ cân tại $H$, $HF$ là đường cao nên $HF$ là trung tuyến",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$BD$ là đường kính của $(O) \\Rightarrow \\widehat{BFD} = 90^\\circ \\Rightarrow DG \\perp BJ$ tại $F$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$HI = HJ$ (bán kính $(H)$) và $H \\in DG \\Rightarrow HF \\perp IJ$ tại $F$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s1"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $DF \\cdot DG = DC^2 = BI \\cdot BJ$",
+      "moTa": "Cả ba tích đều bằng $DO \\cdot DB$ nhờ ba cặp tam giác đồng dạng.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$DF \\cdot DG = DC^2 = BI \\cdot BJ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$DF \\cdot DG = DO \\cdot DB$ $(1)$, $BI \\cdot BJ = DO \\cdot DB$ $(2)$, $DC^2 = DO \\cdot DB$ $(3)$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\triangle DOG \\backsim \\triangle DFB$ (g.g); $\\triangle DOC \\backsim \\triangle DCB$ (g.g)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{DOG} = 90^\\circ \\Rightarrow O \\in (H)$; $\\triangle BID \\backsim \\triangle BOJ$ (g.g) với $BO = DO$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_s1"
+        ],
+        [
+          "a2_g2",
+          "a2_s1"
+        ],
+        [
+          "a2_s1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_s1",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_s1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AICJ$ là tứ giác nội tiếp",
+      "moTa": "Chứng minh $DA = DC = DJ = DI$ để bốn điểm $A, I, C, J$ cùng thuộc đường tròn tâm $D$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AICJ$ là tứ giác nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$DA = DC = DJ = DI$ nên $A, C, J, I$ cùng thuộc đường tròn tâm $D$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{DJG} = 90^\\circ \\Rightarrow \\triangle DJF \\backsim \\triangle DGJ \\Rightarrow DJ^2 = DF \\cdot DG = DC^2 \\Rightarrow DC = DJ$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$DG$ là đường trung trực của $IJ \\Rightarrow DJ = DI$; hình vuông $ABCD \\Rightarrow DA = DC$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_s1"
+        ],
+        [
+          "b1_g2",
+          "b1_s1"
+        ],
+        [
+          "b1_s1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_s1",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_s1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{OJC} = \\widehat{AJF}$",
+      "moTa": "$\\triangle OJC \\backsim \\triangle OCI$ cho $\\widehat{OJC} = \\widehat{OCI}$, rồi tứ giác $AICJ$ nội tiếp nối sang $\\widehat{AJF}$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{OJC} = \\widehat{AJF}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$AICJ$ nội tiếp $\\Rightarrow \\widehat{OCI} = \\widehat{AJF}$ (cùng chắn cung $AI$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\triangle OJC \\backsim \\triangle OCI$ (c.g.c): $\\widehat{JOC} = \\widehat{IOC}$ và $\\dfrac{OJ}{OC} = \\dfrac{OC}{OI} \\Rightarrow \\widehat{OJC} = \\widehat{OCI}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$GI = GJ \\Rightarrow \\widehat{GOJ} = \\widehat{GOI} \\Rightarrow \\widehat{JOC} = \\widehat{IOC}$ và $\\widehat{JOD} = \\widehat{IOB}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$DOIJ$ nội tiếp $\\Rightarrow \\widehat{ODJ} = \\widehat{OIB} \\Rightarrow \\triangle DOJ \\backsim \\triangle IOB \\Rightarrow OC^2 = OI \\cdot OJ$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_g2",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_t1"
+        ],
+        [
+          "b2_t1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_t1",
+        "b2_s1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_s1",
+        "b2_t1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $BI$",
+      "moTa": "Từ $JF = 2\\sqrt{5}$ suy ra $IJ = 4\\sqrt{5}$, thay vào $DC^2 = BI \\cdot BJ$ giải phương trình bậc hai theo $BI$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$BI = \\sqrt{5}$ (loại nghiệm $-5\\sqrt{5}$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$BI^2 + 4\\sqrt{5}\\,BI - 25 = 0$ (từ $DC^2 = BI(BI + IJ)$)",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$DJ = DC = 5$, $DF = \\sqrt{5} \\Rightarrow JF = \\sqrt{25 - 5} = 2\\sqrt{5}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$F$ trung điểm $IJ \\Rightarrow IJ = 2JF = 4\\sqrt{5}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_s1"
+        ],
+        [
+          "c1_g2",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle AJC$",
+      "moTa": "Chứng minh $J, D, C$ thẳng hàng để $AD$ là đường cao ứng với cạnh đáy $JC = 10$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle AJC} = \\dfrac{1}{2} \\cdot AD \\cdot JC = \\dfrac{1}{2} \\cdot 5 \\cdot 10 = 25$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_t1",
+          "content": "$\\widehat{AJF} = \\widehat{OJD} = \\widehat{OJC} \\Rightarrow J, D, C$ thẳng hàng, $AD \\perp JC$, $JC = 10$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\triangle AOJ \\backsim \\triangle FDJ$ (c.g.c) $\\Rightarrow \\widehat{AJO} = \\widehat{FJD} \\Rightarrow \\widehat{AJF} = \\widehat{OJD}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g1",
+          "content": "$BJ = 5\\sqrt{5}$, $BD = 5\\sqrt{2}$, $OA = \\dfrac{5\\sqrt{2}}{2}$; $\\triangle DOJ \\backsim \\triangle DJB$ (g.g) $\\Rightarrow OJ = \\dfrac{5\\sqrt{10}}{2}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_g2",
+          "content": "$\\dfrac{AO}{FD} = \\dfrac{OJ}{DJ} = \\dfrac{\\sqrt{10}}{2}$ và $\\widehat{AOJ} = \\widehat{FDJ}$ (chắn cung $GJ$ của $(H)$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g1",
+          "c2_s1"
+        ],
+        [
+          "c2_g2",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_t1"
+        ],
+        [
+          "c2_t1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_t1",
+        "c2_s1",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g1",
+        "c2_g2",
+        "c2_s1",
+        "c2_t1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $F$ là trung điểm của $IJ$ và $DF \\cdot DG = DC^2 = BI \\cdot BJ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $F$ là trung điểm của $IJ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Do $ABCD$ là hình vuông nội tiếp $(O)$ nên $AC, BD$ là đường kính của $(O)$. Xét $(O)$, ta có $\\widehat{BFD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) $\\Rightarrow GD \\perp BJ$ tại $F$.<br>Xét $\\triangle HIJ$ có $HI = HJ$ (bán kính $(H)$) $\\Rightarrow \\triangle HIJ$ cân tại $H$. Mà $HF$ là đường cao ($HF \\perp IJ$ tại $F$, vì $H \\in DG$) $\\Rightarrow HF$ cũng là đường trung tuyến $\\Rightarrow F$ là trung điểm của $IJ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $DF \\cdot DG = DC^2 = BI \\cdot BJ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Do $ABCD$ là hình vuông nên $AC \\perp BD$ tại $O \\Rightarrow \\widehat{DOG} = \\widehat{DOC} = \\widehat{BOC} = 90^\\circ$.<br>Xét $\\triangle DOG$ và $\\triangle DFB$ có $\\widehat{FDO}$ chung và $\\widehat{DOG} = \\widehat{DFB} = 90^\\circ \\Rightarrow \\triangle DOG \\backsim \\triangle DFB$ (g.g) $\\Rightarrow \\dfrac{DO}{DF} = \\dfrac{DG}{DB} \\Rightarrow DF \\cdot DG = DO \\cdot DB$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle DOG$ vuông tại $O \\Rightarrow O$ thuộc đường tròn đường kính $DG$, tức $O \\in (H)$.<br>Xét $\\triangle BID$ và $\\triangle BOJ$ có $\\widehat{IBO}$ chung và $\\widehat{BDI} = \\widehat{BJO}$ (hai góc nội tiếp cùng chắn cung $IO$ của $(H)$) $\\Rightarrow \\triangle BID \\backsim \\triangle BOJ$ (g.g) $\\Rightarrow \\dfrac{BI}{BO} = \\dfrac{BD}{BJ} \\Rightarrow BI \\cdot BJ = BO \\cdot BD$. Mà $BO = DO \\Rightarrow BI \\cdot BJ = DO \\cdot DB$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle DOC$ và $\\triangle DCB$ có $\\widehat{ODC}$ chung và $\\widehat{DOC} = \\widehat{DCB} = 90^\\circ \\Rightarrow \\triangle DOC \\backsim \\triangle DCB$ (g.g) $\\Rightarrow \\dfrac{DO}{DC} = \\dfrac{DC}{DB} \\Rightarrow DC^2 = DO \\cdot DB$ $(3)$.<br>Từ $(1)$, $(2)$ và $(3)$ suy ra $DF \\cdot DG = DC^2 = BI \\cdot BJ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AICJ$ là tứ giác nội tiếp và $\\widehat{OJC} = \\widehat{AJF}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AICJ$ là tứ giác nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $ABCD$ là hình vuông $\\Rightarrow DA = DC$ $(4)$. Xét $(H)$ có $\\widehat{DJG} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Xét $\\triangle DJF$ và $\\triangle DGJ$ có $\\widehat{FDJ}$ chung và $\\widehat{DFJ} = \\widehat{DJG} = 90^\\circ \\Rightarrow \\triangle DJF \\backsim \\triangle DGJ$ (g.g) $\\Rightarrow \\dfrac{DJ}{DG} = \\dfrac{DF}{DJ} \\Rightarrow DJ^2 = DF \\cdot DG$. Mà $DC^2 = DF \\cdot DG$ (câu a) $\\Rightarrow DC^2 = DJ^2 \\Rightarrow DC = DJ$ $(5)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $DG \\perp IJ$ tại $F$ và $F$ là trung điểm $IJ$ nên $DG$ là đường trung trực của $IJ \\Rightarrow DJ = DI$ $(6)$.<br>Từ $(4)$, $(5)$ và $(6)$ suy ra $DA = DC = DJ = DI \\Rightarrow A, C, J, I$ cùng thuộc đường tròn tâm $D \\Rightarrow AICJ$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{OJC} = \\widehat{AJF}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $DG$ là đường trung trực của $IJ$ nên $GI = GJ \\Rightarrow \\triangle GIJ$ cân tại $G \\Rightarrow \\widehat{GIJ} = \\widehat{GJI}$. Mà $\\widehat{GIJ} = \\widehat{GOJ}$ (cùng chắn cung $GJ$ của $(H)$) và $\\widehat{GJI} = \\widehat{GOI}$ (cùng chắn cung $GI$ của $(H)$) $\\Rightarrow \\widehat{GOJ} = \\widehat{GOI}$.<br>Hai cặp góc kề bù suy ra $\\widehat{JOC} = \\widehat{IOC}$. Mà $\\widehat{DOC} = \\widehat{BOC} = 90^\\circ$, tia $OD$ nằm trong $\\widehat{JOC}$ và tia $OB$ nằm trong $\\widehat{IOC}$ nên $\\widehat{JOD} = \\widehat{IOB}$.<br>Vì $D, O, I, J \\in (H)$ nên tứ giác $DOIJ$ nội tiếp $\\Rightarrow \\widehat{ODJ} + \\widehat{OIJ} = 180^\\circ$; mà $\\widehat{OIB} + \\widehat{OIJ} = 180^\\circ \\Rightarrow \\widehat{ODJ} = \\widehat{OIB}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle DOJ$ và $\\triangle IOB$ có $\\widehat{JOD} = \\widehat{IOB}$ và $\\widehat{ODJ} = \\widehat{OIB} \\Rightarrow \\triangle DOJ \\backsim \\triangle IOB$ (g.g) $\\Rightarrow \\dfrac{OD}{OI} = \\dfrac{OJ}{OB} \\Rightarrow OD \\cdot OB = OI \\cdot OJ$. Mà $OD = OB = OC$ nên $OC^2 = OI \\cdot OJ \\Rightarrow \\dfrac{OJ}{OC} = \\dfrac{OC}{OI}$.<br>Xét $\\triangle OJC$ và $\\triangle OCI$ có $\\widehat{JOC} = \\widehat{IOC}$ và $\\dfrac{OJ}{OC} = \\dfrac{OC}{OI} \\Rightarrow \\triangle OJC \\backsim \\triangle OCI$ (c.g.c) $\\Rightarrow \\widehat{OJC} = \\widehat{OCI}$.<br>Xét tứ giác $AICJ$ nội tiếp $\\Rightarrow \\widehat{OCI} = \\widehat{AJF}$ (cùng chắn cung $AI$). Vậy $\\widehat{OJC} = \\widehat{AJF}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Biết $DF = \\sqrt{5}$; $AB = 5$. Tính $BI$ và diện tích của $\\triangle AJC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $BI$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $ABCD$ là hình vuông $\\Rightarrow DC = AB = 5 \\Rightarrow DJ = 5$ (câu b). Xét $\\triangle DJF$ vuông tại $F$: $JF^2 = DJ^2 - DF^2 = 5^2 - (\\sqrt{5})^2 = 20 \\Rightarrow JF = 2\\sqrt{5}$ (do $JF > 0$) $\\Rightarrow IJ = 2 \\cdot 2\\sqrt{5} = 4\\sqrt{5}$ ($F$ là trung điểm $IJ$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $DC^2 = BI \\cdot BJ = BI(BI + IJ) \\Rightarrow 5^2 = BI(BI + 4\\sqrt{5}) \\Rightarrow BI^2 + 4\\sqrt{5}\\,BI - 25 = 0 \\Rightarrow BI = \\sqrt{5}$ (nhận) hoặc $BI = -5\\sqrt{5}$ (loại vì $BI > 0$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $S_{\\triangle AJC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $BJ = BI + IJ = \\sqrt{5} + 4\\sqrt{5} = 5\\sqrt{5}$. Hình vuông $ABCD$ cạnh $5$ có $AC = BD = 5\\sqrt{2}$ nên $OA = OB = OC = OD = \\dfrac{5\\sqrt{2}}{2}$.<br>Xét $\\triangle DIJ$ có $DI = DJ$ nên cân tại $D \\Rightarrow \\widehat{DIJ} = \\widehat{DJI}$; mà $\\widehat{DIJ} = \\widehat{DOJ}$ (cùng chắn cung $DJ$ của $(H)$) $\\Rightarrow \\widehat{DOJ} = \\widehat{DJI}$.<br>Xét $\\triangle DOJ$ và $\\triangle DJB$ có $\\widehat{ODJ}$ chung và $\\widehat{DOJ} = \\widehat{DJI} \\Rightarrow \\triangle DOJ \\backsim \\triangle DJB$ (g.g) $\\Rightarrow \\dfrac{DJ}{DB} = \\dfrac{OJ}{JB} \\Rightarrow OJ = \\dfrac{DJ \\cdot JB}{DB} = \\dfrac{5 \\cdot 5\\sqrt{5}}{5\\sqrt{2}} = \\dfrac{5\\sqrt{10}}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\dfrac{AO}{FD} = \\dfrac{5\\sqrt{2}/2}{\\sqrt{5}} = \\dfrac{\\sqrt{10}}{2}$ và $\\dfrac{OJ}{DJ} = \\dfrac{5\\sqrt{10}/2}{5} = \\dfrac{\\sqrt{10}}{2} \\Rightarrow \\dfrac{AO}{FD} = \\dfrac{OJ}{DJ}$.<br>Xét $\\triangle AOJ$ và $\\triangle FDJ$ có $\\widehat{AOJ} = \\widehat{FDJ}$ (cùng chắn cung $GJ$ của $(H)$) và $\\dfrac{AO}{FD} = \\dfrac{OJ}{DJ} \\Rightarrow \\triangle AOJ \\backsim \\triangle FDJ$ (c.g.c) $\\Rightarrow \\widehat{AJO} = \\widehat{FJD} \\Rightarrow \\widehat{AJF} = \\widehat{OJD}$.<br>Mà $\\widehat{AJF} = \\widehat{OJC}$ (câu b) $\\Rightarrow \\widehat{OJD} = \\widehat{OJC} \\Rightarrow J, D, C$ thẳng hàng $\\Rightarrow AD \\perp JC$ và $JC = DJ + DC = 5 + 5 = 10$. Vậy $S_{\\triangle AJC} = \\dfrac{1}{2} AD \\cdot JC = \\dfrac{1}{2} \\cdot 5 \\cdot 10 = 25$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Dùng góc nội tiếp chắn nửa đường tròn $\\widehat{BFD} = 90^\\circ$ để có $HF \\perp IJ$ trong $\\triangle HIJ$ cân tại $H$.",
+        "Chứng minh $O \\in (H)$ rồi dùng ba cặp tam giác đồng dạng $\\triangle DOG \\backsim \\triangle DFB$, $\\triangle BID \\backsim \\triangle BOJ$, $\\triangle DOC \\backsim \\triangle DCB$ để cùng bằng $DO \\cdot DB$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $DJ^2 = DF \\cdot DG = DC^2$ để suy ra $DA = DC = DJ = DI$ (bốn điểm cùng cách đều $D$).",
+        "Dùng $DOIJ$ nội tiếp để chứng minh $\\triangle DOJ \\backsim \\triangle IOB \\Rightarrow OC^2 = OI \\cdot OJ \\Rightarrow \\triangle OJC \\backsim \\triangle OCI$, rồi nối qua $AICJ$ nội tiếp."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tính $JF = 2\\sqrt{5}$, $IJ = 4\\sqrt{5}$ rồi giải phương trình $BI^2 + 4\\sqrt{5}\\,BI - 25 = 0$ (loại nghiệm âm).",
+        "Chứng minh $\\triangle DOJ \\backsim \\triangle DJB$ tính $OJ = \\dfrac{5\\sqrt{10}}{2}$, rồi $\\triangle AOJ \\backsim \\triangle FDJ$ suy ra $J, D, C$ thẳng hàng, $JC = 10$ và $S_{\\triangle AJC} = 25$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_13_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 13 · AICJ nội tiếp và diện tích AJC",
+    "thoiLuong": "07:15",
+    "thoiLuongGiay": 434.52,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 51,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 83,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 126,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 152,
+        "ten": "Câu a (1) · F trung điểm IJ",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 171,
+        "ten": "Câu a (2) · DF · DG = DC² = BI · BJ"
+      },
+      {
+        "giay": 204,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 232,
+        "ten": "Câu b (1) · AICJ nội tiếp",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 257,
+        "ten": "Câu b (2) · ∠OJC = ∠AJF"
+      },
+      {
+        "giay": 307,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 335,
+        "ten": "Câu c (1) · Tính BI",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 357,
+        "ten": "Câu c (2) · Tính OJ và ΔAOJ ∽ ΔFDJ"
+      },
+      {
+        "giay": 382,
+        "ten": "Câu c (3) · J, D, C thẳng hàng và S_ΔAJC"
+      },
+      {
+        "giay": 402,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

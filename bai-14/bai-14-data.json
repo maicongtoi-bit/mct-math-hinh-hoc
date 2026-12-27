@@ -1,0 +1,630 @@
+{
+  "ma": "bai-14",
+  "soThuTu": 14,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 14 — Tứ giác MNQC nội tiếp, A-K-N thẳng hàng và tính góc BAC, DK",
+  "tenNgan": "Bài 14 — MNQC nội tiếp và tính DK",
+  "chuDe": "Đường tròn · Phân giác · Hệ thức lượng",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh AEDF nội tiếp, DF/MQ = AD/AM, MNQC nội tiếp và ba điểm A, K, N thẳng hàng. Cho AB = 5 cm, AC = 8 cm, BC = 7 cm, tính góc BAC = 60° và DK = (140√3)/169 cm.",
+  "deBai": {
+    "moDau": "Cho tam giác nhọn $ABC$ ($AB < AC$) nội tiếp $(O; R)$. Đường phân giác của góc $BAC$ cắt $BC$ và $(O)$ lần lượt tại $D, M$ ($M$ khác $A$). Vẽ $DE \\perp AB$ tại $E$, $DF \\perp AC$ tại $F$; $MQ \\perp AC$ tại $Q$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $AEDF$ nội tiếp và $\\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "$OM$ cắt $BC$ tại $N$. Vẽ $DK \\perp BC$ ($K$ thuộc $EF$). Chứng minh $MNQC$ nội tiếp và $A, K, N$ thẳng hàng."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Cho $AB = 5\\text{ cm}$; $AC = 8\\text{ cm}$; $BC = 7\\text{ cm}$. Tính góc $BAC$ và $DK$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "A": [
+        0.7143,
+        4.9487
+      ],
+      "B": [
+        0.0,
+        0.0
+      ],
+      "C": [
+        7.0,
+        0.0
+      ],
+      "D": [
+        2.6923,
+        0.0
+      ],
+      "E": [
+        0.0549,
+        0.3807
+      ],
+      "F": [
+        4.3407,
+        2.0937
+      ],
+      "M": [
+        3.5,
+        -2.0207
+      ],
+      "N": [
+        3.5,
+        0.0
+      ],
+      "O": [
+        3.5,
+        2.0207
+      ],
+      "Q": [
+        5.8214,
+        0.9279
+      ],
+      "K": [
+        2.6923,
+        1.4348
+      ],
+      "T": [
+        2.6786,
+        3.4022
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AEDF$ nội tiếp",
+      "moTa": "Hai tam giác vuông $ADE$ và $ADF$ cùng có cạnh huyền $AD$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $AEDF$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$A, E, D, F$ cùng thuộc đường tròn đường kính $AD$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\triangle ADE$ vuông tại $E$ ($DE \\perp AB$) $\\Rightarrow A, D, E$ thuộc đường tròn đường kính $AD$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$\\triangle ADF$ vuông tại $F$ ($DF \\perp AC$) $\\Rightarrow A, D, F$ thuộc đường tròn đường kính $AD$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s1"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$",
+      "moTa": "$DF$ và $MQ$ cùng vuông góc với $AC$ nên song song, áp dụng hệ quả định lí Thalès trong $\\triangle AMQ$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_s1",
+          "content": "Trong $\\triangle AMQ$ có $DF \\parallel MQ$ $\\Rightarrow$ hệ quả Thalès: $\\dfrac{AD}{AM} = \\dfrac{DF}{MQ}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g0",
+          "content": "$DF \\perp AC$ và $MQ \\perp AC$ $\\Rightarrow DF \\parallel MQ$; $D \\in AM$, $F \\in AQ$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g0",
+          "a2_s1"
+        ],
+        [
+          "a2_s1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_s1",
+        "a2_g0"
+      ],
+      "forward": [
+        "a2_g0",
+        "a2_s1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $MNQC$ nội tiếp",
+      "moTa": "Từ phân giác $AM$, chứng minh $ON$ là đường trung trực của $BC$, rồi hai tam giác vuông $MNC, MQC$ cùng cạnh huyền $MC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "Tứ giác $MNQC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$\\triangle MNC$ vuông tại $N$ và $\\triangle MQC$ vuông tại $Q$ cùng thuộc đường tròn đường kính $MC$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{BOM} = \\widehat{COM}$, $\\triangle OBC$ cân tại $O \\Rightarrow ON \\perp BC$ tại trung điểm $N$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$MQ \\perp AC$ tại $Q$ $\\Rightarrow \\triangle MQC$ vuông tại $Q$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_s1"
+        ],
+        [
+          "b1_g2",
+          "b1_s1"
+        ],
+        [
+          "b1_s1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_s1",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_s1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $A, K, N$ thẳng hàng",
+      "moTa": "$\\triangle DKF \\backsim \\triangle MNQ$ nối tỉ số $\\dfrac{DK}{MN}$ với câu a, rồi $\\triangle ADK \\backsim \\triangle AMN$ (c.g.c).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{DAK} = \\widehat{MAN} \\Rightarrow$ tia $AK$ trùng tia $AN$, tức $A, K, N$ thẳng hàng",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$KD \\parallel OM \\Rightarrow \\widehat{ADK} = \\widehat{AMN}$; cùng với $\\dfrac{AD}{AM} = \\dfrac{DK}{MN} \\Rightarrow \\triangle ADK \\backsim \\triangle AMN$ (c.g.c)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\triangle DKF \\backsim \\triangle MNQ$ (g.g) $\\Rightarrow \\dfrac{DK}{MN} = \\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$ (câu a2)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$MNQC$ nội tiếp $\\Rightarrow \\widehat{NMQ} = \\widehat{NCQ} = \\widehat{FDK}$ (cùng phụ $\\widehat{FDC}$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$AEDF$ nội tiếp và các góc cùng chắn cung $\\Rightarrow \\widehat{EFD} = \\widehat{NQM}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_g2",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_t1"
+        ],
+        [
+          "b2_t1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_t1",
+        "b2_s1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_s1",
+        "b2_t1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính góc $BAC$",
+      "moTa": "Kẻ $BT \\perp AC$, áp dụng định lí Pythagore hai lần để tính $\\cos \\widehat{BAC} = \\dfrac{1}{2}$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\widehat{BAC} = 60^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\cos \\widehat{BAC} = \\dfrac{AB^2 + AC^2 - BC^2}{2 \\cdot AB \\cdot AC} = \\dfrac{25 + 64 - 49}{2 \\cdot 5 \\cdot 8} = \\dfrac{1}{2}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "Kẻ $BT \\perp AC$ tại $T$: $AT = AB \\cdot \\cos \\widehat{BAC}$; $BC^2 = BT^2 + (AC - AT)^2$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $DK$",
+      "moTa": "Tính $AD, AM$ từ $AD^2 = AB \\cdot AC - BD \\cdot CD$, tính $MN$ từ góc $30^\\circ$, rồi dùng $\\dfrac{AD}{AM} = \\dfrac{KD}{MN}$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$DK = \\dfrac{140\\sqrt{3}}{169}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$AD = \\dfrac{40\\sqrt{3}}{13}\\text{ cm}$, $AM = \\dfrac{13\\sqrt{3}}{3}\\text{ cm}$, $MN = \\dfrac{7\\sqrt{3}}{6}\\text{ cm}$; $\\dfrac{AD}{AM} = \\dfrac{KD}{MN}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g1",
+          "content": "Phân giác $AD$: $DB = \\dfrac{35}{13}\\text{ cm}$, $DC = \\dfrac{56}{13}\\text{ cm}$; $AD^2 = AB \\cdot AC - BD \\cdot CD = \\dfrac{4800}{169}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_g2",
+          "content": "$NC = \\dfrac{7}{2}\\text{ cm}$, $\\widehat{MCN} = \\widehat{BAM} = 30^\\circ \\Rightarrow MN = NC \\cdot \\tan 30^\\circ = \\dfrac{7\\sqrt{3}}{6}\\text{ cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g1",
+          "c2_s1"
+        ],
+        [
+          "c2_g2",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g1",
+        "c2_g2",
+        "c2_s1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AEDF$ nội tiếp và $\\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AEDF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "$\\triangle ADE$ vuông tại $E$ ($DE \\perp AB$ tại $E$) $\\Rightarrow A, D, E$ cùng thuộc đường tròn đường kính $AD$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "$\\triangle ADF$ vuông tại $F$ ($DF \\perp AC$ tại $F$) $\\Rightarrow A, D, F$ cùng thuộc đường tròn đường kính $AD$ $(2)$. Từ $(1)$ và $(2)$ suy ra $A, E, D, F$ cùng thuộc đường tròn đường kính $AD$, tức tứ giác $AEDF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $DF \\perp AC$ và $MQ \\perp AC$ nên $DF \\parallel MQ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle AMQ$ có $DF \\parallel MQ$ ($D \\in AM$, $F \\in AQ$) nên theo hệ quả của định lí Thalès: $\\dfrac{AD}{AM} = \\dfrac{DF}{MQ}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MNQC$ nội tiếp và $A, K, N$ thẳng hàng",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $MNQC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BAM} = \\dfrac{1}{2}\\widehat{BOM}$ và $\\widehat{CAM} = \\dfrac{1}{2}\\widehat{COM}$ (góc nội tiếp và góc ở tâm cùng chắn cung $BM, CM$ của $(O)$). Mà $\\widehat{BAM} = \\widehat{CAM}$ nên $\\widehat{BOM} = \\widehat{COM}$, tức $ON$ là phân giác của $\\widehat{BOC}$. $\\triangle OBC$ cân tại $O$ ($OB = OC = R$) nên $ON$ là đường trung trực của $BC$; do đó $ON \\perp BC$ tại $N$ và $N$ là trung điểm của $BC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "$\\triangle MNC$ vuông tại $N$ ($OM \\perp BC$ tại $N$) $\\Rightarrow M, N, C$ cùng thuộc đường tròn đường kính $MC$ $(3)$.<br>$\\triangle MQC$ vuông tại $Q$ ($MQ \\perp AC$ tại $Q$) $\\Rightarrow M, Q, C$ cùng thuộc đường tròn đường kính $MC$ $(4)$.<br>Từ $(3)$ và $(4)$ suy ra $M, N, Q, C$ cùng thuộc một đường tròn, tức tứ giác $MNQC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $A, K, N$ thẳng hàng",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $MNQC$ nội tiếp nên $\\widehat{NMQ} = \\widehat{NCQ}$ (cùng chắn cung $NQ$). Mà $\\widehat{ACB} = \\widehat{FDK}$ (cùng phụ với $\\widehat{FDC}$: trong $\\triangle DFC$ vuông tại $F$ và vì $DK \\perp BC$) nên $\\widehat{NMQ} = \\widehat{FDK}$.<br>Vì $AEDF$ nội tiếp nên $\\widehat{EAD} = \\widehat{EFD}$ (cùng chắn cung $ED$). Mà $\\widehat{BAM} = \\widehat{BCM}$ (cùng chắn cung $BM$ của $(O)$) nên $\\widehat{EFD} = \\widehat{DCM}$. Vì $MNQC$ nội tiếp nên $\\widehat{NCM} = \\widehat{NQM}$ (cùng chắn cung $MN$), do đó $\\widehat{EFD} = \\widehat{NQM}$.<br>Xét $\\triangle DKF$ và $\\triangle MNQ$ có $\\widehat{KDF} = \\widehat{NMQ}$ và $\\widehat{KFD} = \\widehat{NQM} \\Rightarrow \\triangle DKF \\backsim \\triangle MNQ$ (g.g) $\\Rightarrow \\dfrac{DK}{MN} = \\dfrac{DF}{MQ}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $\\dfrac{DF}{MQ} = \\dfrac{AD}{AM}$ (câu a) nên $\\dfrac{AD}{AM} = \\dfrac{DK}{MN}$. Ta lại có $KD \\perp BC$ và $OM \\perp BC$ nên $KD \\parallel OM$, do đó $\\widehat{ADK} = \\widehat{AMN}$ (đồng vị).<br>Xét $\\triangle ADK$ và $\\triangle AMN$ có $\\widehat{ADK} = \\widehat{AMN}$ và $\\dfrac{AD}{AM} = \\dfrac{DK}{MN} \\Rightarrow \\triangle ADK \\backsim \\triangle AMN$ (c.g.c) $\\Rightarrow \\widehat{DAK} = \\widehat{MAN}$. Vì $A, D, M$ thẳng hàng nên tia $AK$ trùng tia $AN$, tức $A, K, N$ thẳng hàng.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính góc $BAC$ và $DK$ khi $AB = 5\\text{ cm}$, $AC = 8\\text{ cm}$, $BC = 7\\text{ cm}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính góc $BAC$ và $BD, CD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Kẻ $BT \\perp AC$ tại $T$. $\\triangle ABT$ vuông tại $T$ nên $AT = AB \\cdot \\cos \\widehat{BAC}$. $\\triangle BCT$ vuông tại $T$ nên theo định lí Pythagore: $BC^2 = BT^2 + (AC - AT)^2 = (BT^2 + AT^2) + AC^2 - 2 \\cdot AC \\cdot AT = AB^2 + AC^2 - 2 \\cdot AB \\cdot AC \\cdot \\cos \\widehat{BAC}$.<br>Do đó $\\cos \\widehat{BAC} = \\dfrac{AB^2 + AC^2 - BC^2}{2 \\cdot AB \\cdot AC} = \\dfrac{25 + 64 - 49}{2 \\cdot 5 \\cdot 8} = \\dfrac{1}{2} \\Rightarrow \\widehat{BAC} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AD$ là phân giác của góc $BAC$ nên $\\dfrac{DB}{DC} = \\dfrac{AB}{AC} = \\dfrac{5}{8} \\Rightarrow \\dfrac{DC}{8} = \\dfrac{DB}{5} = \\dfrac{7}{13} \\Rightarrow DC = \\dfrac{56}{13}\\text{ cm}$, $DB = \\dfrac{35}{13}\\text{ cm}$.<br>Chứng minh $\\triangle ABD \\backsim \\triangle AMC$ (g.g) $\\Rightarrow AB \\cdot AC = AM \\cdot AD$, và $\\triangle ABD \\backsim \\triangle CMD$ (g.g) $\\Rightarrow AD \\cdot MD = BD \\cdot CD$. Mà $MD = AM - AD$ nên $AD^2 = AD \\cdot AM - BD \\cdot CD = AB \\cdot AC - BD \\cdot CD$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $AD, AM, MN$ và $DK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Thay số: $AD^2 = 5 \\cdot 8 - \\dfrac{35}{13} \\cdot \\dfrac{56}{13} = 40 - \\dfrac{1960}{169} = \\dfrac{4800}{169} \\Rightarrow AD = \\dfrac{40\\sqrt{3}}{13}\\text{ cm}$.<br>Từ $AB \\cdot AC = AM \\cdot AD \\Rightarrow AM = \\dfrac{40}{40\\sqrt{3}/13} = \\dfrac{13\\sqrt{3}}{3}\\text{ cm}$.<br>$N$ là trung điểm $BC$ nên $NC = \\dfrac{7}{2}\\text{ cm}$. Ta có $\\widehat{MCN} = \\widehat{BAM} = 30^\\circ$ (cùng chắn cung $BM$ của $(O)$) $\\Rightarrow MN = NC \\cdot \\tan 30^\\circ = \\dfrac{7}{2} \\cdot \\dfrac{\\sqrt{3}}{3} = \\dfrac{7\\sqrt{3}}{6}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Theo câu b, $\\dfrac{AD}{AM} = \\dfrac{KD}{MN} \\Rightarrow \\dfrac{40\\sqrt{3}/13}{13\\sqrt{3}/3} = \\dfrac{KD}{7\\sqrt{3}/6} \\Rightarrow KD = \\dfrac{140\\sqrt{3}}{169}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chỉ ra hai tam giác vuông $ADE$ và $ADF$ cùng có cạnh huyền $AD$ để suy ra $AEDF$ nội tiếp đường tròn đường kính $AD$.",
+        "Từ $DF \\parallel MQ$ (cùng vuông góc $AC$), áp dụng hệ quả định lí Thalès trong $\\triangle AMQ$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Dùng $\\widehat{BOM} = \\widehat{COM}$ trong $\\triangle OBC$ cân để có $ON \\perp BC$ tại trung điểm $N$, rồi chỉ ra $M, N, Q, C$ cùng thuộc đường tròn đường kính $MC$.",
+        "Chứng minh $\\triangle DKF \\backsim \\triangle MNQ$ (g.g) $\\Rightarrow \\dfrac{DK}{MN} = \\dfrac{AD}{AM}$, kết hợp $KD \\parallel OM$ để có $\\triangle ADK \\backsim \\triangle AMN$ (c.g.c)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Kẻ $BT \\perp AC$ để tính $\\cos \\widehat{BAC} = \\dfrac{1}{2} \\Rightarrow \\widehat{BAC} = 60^\\circ$, và dùng tính chất phân giác tìm $DB = \\dfrac{35}{13}\\text{ cm}$, $DC = \\dfrac{56}{13}\\text{ cm}$.",
+        "Tính $AD = \\dfrac{40\\sqrt{3}}{13}\\text{ cm}$, $AM = \\dfrac{13\\sqrt{3}}{3}\\text{ cm}$, $MN = \\dfrac{7\\sqrt{3}}{6}\\text{ cm}$ rồi suy ra $DK = \\dfrac{140\\sqrt{3}}{169}\\text{ cm}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_14_hinh_hoc.mp4",
+    "tieuDe": "Bài 14 · MNQC nội tiếp và tính DK",
+    "thoiLuong": "10:14",
+    "thoiLuongGiay": 613.62,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 86,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 140,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 186,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 229,
+        "ten": "Câu b · Sơ đồ (1) · MNQC nội tiếp"
+      },
+      {
+        "giay": 283,
+        "ten": "Câu b · Sơ đồ (2) · A, K, N thẳng hàng"
+      },
+      {
+        "giay": 342,
+        "ten": "Câu b · Lời giải (1) · MNQC nội tiếp",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 361,
+        "ten": "Câu b · Lời giải (2) · A, K, N thẳng hàng"
+      },
+      {
+        "giay": 415,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 467,
+        "ten": "Câu c · Lời giải (1) · Góc BAC và BD, CD",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 510,
+        "ten": "Câu c · Lời giải (2) · Tính AD, AM, MN và DK"
+      },
+      {
+        "giay": 562,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

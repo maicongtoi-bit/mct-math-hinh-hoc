@@ -1,6 +1,6 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 12** (28 bài sau ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 14** (26 bài sau ở trạng thái **Sắp có**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
@@ -20,17 +20,8 @@ Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giả
 | [Bài 10](bai-10/bai-10.html) | Đường kính MN, tứ giác ATOH nội tiếp và diện tích hình giới hạn | 3,0 điểm (12 bước) | [08:14 · 11 mốc](bai-10/bai-10.html#video) |
 | [Bài 11](bai-11/bai-11.html) | Tứ giác AEMF nội tiếp, TM ∥ AD và diện tích tam giác TOA | 3,0 điểm (12 bước) | [06:44 · 11 mốc](bai-11/bai-11.html#video) |
 | [Bài 12](bai-12/bai-12.html) | Song song OC ∥ BD, tứ giác CSOH nội tiếp và diện tích hai cung | 3,0 điểm (12 bước) | [04:18 · 12 mốc](bai-12/bai-12.html#video) |
-
-### Các mốc trong video Bài 12
-
-| Thời gian | Nội dung | Thời gian | Nội dung |
-| --- | --- | --- | --- |
-| 00:00 | Đề bài | 02:05 | Câu b (1) · QI ∥ CD |
-| 00:22 | Giả thiết và kết luận | 02:25 | Câu b (2) · CSOH nội tiếp |
-| 00:37 | Dựng hình từng bước | 02:44 | Câu c · Sơ đồ |
-| 01:12 | Câu a · Sơ đồ | 03:02 | Câu c (1) · Tâm T và nửa hình tròn (T) |
-| 01:28 | Câu a · Lời giải | 03:27 | Câu c (2) · Diện tích giới hạn hai cung |
-| 01:47 | Câu b · Sơ đồ | 03:56 | Sai lầm thường gặp |
+| [Bài 13](bai-13/bai-13.html) | Hình vuông nội tiếp, tứ giác AICJ nội tiếp và diện tích AJC | 3,0 điểm (12 bước) | [07:15 · 14 mốc](bai-13/bai-13.html#video) |
+| [Bài 14](bai-14/bai-14.html) | Tứ giác MNQC nội tiếp, A-K-N thẳng hàng và tính góc BAC, DK | 3,0 điểm (12 bước) | [10:14 · 13 mốc](bai-14/bai-14.html#video) |
 
 ## Chạy thử và kiểm tra
 

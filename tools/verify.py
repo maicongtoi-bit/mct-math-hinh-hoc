@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Đối chiếu gói Bài 1–12, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
+"""Đối chiếu gói Bài 1–14, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
 import argparse
 import hashlib
 import json
@@ -166,6 +166,32 @@ LESSONS = [
         'solutions': {'a': 88, 'b': 125, 'c': 182},
         'hashes': {
             '2d06719281e5d8c7c1b00f0bcb1e3b03e85e4665c219371f815075648ce64900': 'bản MP4 Bài 12 (faststart, 720p manim dark)',
+        },
+    },
+    {
+        'ma': 'bai-13',
+        'html': 'bai-13/bai-13.html',
+        'json': 'bai-13/bai-13-data.json',
+        'hinh': 'assets/bai-13.svg',
+        'video': 'bai-13/video/bai_13_hinh_hoc_manim.mp4',
+        'duration': '07:15',
+        'cues': [0, 51, 83, 126, 152, 171, 204, 232, 257, 307, 335, 357, 382, 402],
+        'solutions': {'a': 152, 'b': 232, 'c': 335},
+        'hashes': {
+            '465b88e61e6a54bb35ae14cd28fa8102e83a943c36d4f900d80225acc6e54be8': 'bản MP4 Bài 13 (faststart, 720p manim)',
+        },
+    },
+    {
+        'ma': 'bai-14',
+        'html': 'bai-14/bai-14.html',
+        'json': 'bai-14/bai-14-data.json',
+        'hinh': 'assets/bai-14.svg',
+        'video': 'bai-14/video/bai_14_hinh_hoc.mp4',
+        'duration': '10:14',
+        'cues': [0, 53, 86, 140, 186, 229, 283, 342, 361, 415, 467, 510, 562],
+        'solutions': {'a': 186, 'b': 342, 'c': 467},
+        'hashes': {
+            'c62375e4aa71ecf2e008ab6c3238e0296440194fd62c0e1bbe28f15343f57be9': 'bản MP4 Bài 14 (faststart, 720p)',
         },
     },
 ]
