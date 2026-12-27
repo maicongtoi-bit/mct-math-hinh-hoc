@@ -1,0 +1,583 @@
+{
+  "ma": "bai-04",
+  "soThuTu": 4,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 4 — Đường cao, đường kính AK và tam giác IHJ (TS10 TP.HCM 2026)",
+  "tenNgan": "Bài 4 — Tứ giác nội tiếp, song song và diện tích (TS10 TP.HCM 2026)",
+  "chuDe": "Đường cao · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Trích đề TS10 TP.HCM 2026–2027: chứng minh BFEC nội tiếp, tam giác ABD đồng dạng AKC, AF · AK = AH · AC, HK ∥ IJ và tính diện tích tam giác IHJ theo R.",
+  "deBai": {
+    "moDau": "Cho tam giác $ABC$ nhọn nội tiếp đường tròn $(O; R)$ ($AB < AC$) có các đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $BFEC$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ đường kính $AK$ của đường tròn $(O)$. Chứng minh $\\triangle ABD \\backsim \\triangle AKC$ và $AF \\cdot AK = AH \\cdot AC$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $I$ là giao điểm của $EF$ và $AH$; $J$ là giao điểm của $AK$ và $BC$.<br>i) Chứng minh $HK \\parallel IJ$.<br>ii) Biết $\\widehat{BAC} = 60^\\circ$, $\\widehat{ACB} = 45^\\circ$, tính diện tích tam giác $IHJ$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.5,
+        0.5
+      ],
+      "A": [
+        0.0,
+        1.366
+      ],
+      "B": [
+        -0.366,
+        0.0
+      ],
+      "C": [
+        1.366,
+        0.0
+      ],
+      "D": [
+        0.0,
+        0.0
+      ],
+      "K": [
+        1.0,
+        -0.366
+      ],
+      "H": [
+        0.0,
+        0.366
+      ],
+      "E": [
+        0.5,
+        0.866
+      ],
+      "F": [
+        -0.25,
+        0.433
+      ],
+      "I": [
+        0.0,
+        0.5774
+      ],
+      "J": [
+        0.7887,
+        0.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a — Chứng minh tứ giác $BFEC$ nội tiếp",
+      "moTa": "Tìm hai tam giác vuông có chung cạnh huyền $BC$ để chỉ ra bốn điểm cùng thuộc một đường tròn.",
+      "nodes": [
+        {
+          "id": "a_kl",
+          "content": "$B, F, E, C$ cùng thuộc một đường tròn, tức $BFEC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a_g1",
+          "content": "$BE$ là đường cao $\\Rightarrow \\triangle BEC$ vuông tại $E$: $B, E, C$ thuộc đường tròn đường kính $BC$",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a_g2",
+          "content": "$CF$ là đường cao $\\Rightarrow \\triangle BFC$ vuông tại $F$: $B, F, C$ thuộc đường tròn đường kính $BC$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a_g1",
+          "a_kl"
+        ],
+        [
+          "a_g2",
+          "a_kl"
+        ]
+      ],
+      "backward": [
+        "a_kl",
+        "a_g1",
+        "a_g2"
+      ],
+      "forward": [
+        "a_g1",
+        "a_g2",
+        "a_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\triangle ABD \\backsim \\triangle AKC$",
+      "moTa": "Tìm hai cặp góc bằng nhau: một cặp góc vuông và một cặp góc nội tiếp cùng chắn cung $AC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle ABD \\backsim \\triangle AKC$ (g–g) $\\Rightarrow \\widehat{BAD} = \\widehat{KAC}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{ABD} = \\widehat{AKC}$ (hai góc nội tiếp cùng chắn $\\wideparen{AC}$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{ADB} = 90^\\circ$ ($AD$ là đường cao) và $\\widehat{ACK} = 90^\\circ$ (chắn nửa đường tròn)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_kl"
+        ],
+        [
+          "b1_g2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AF \\cdot AK = AH \\cdot AC$",
+      "moTa": "Tận dụng ngay $\\widehat{BAD} = \\widehat{KAC}$ từ ý 1 để chứng minh hai tam giác vuông đồng dạng.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AF \\cdot AK = AH \\cdot AC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\triangle AFH \\backsim \\triangle ACK$ (g–g) $\\Rightarrow \\dfrac{AF}{AC} = \\dfrac{AH}{AK}$ $(3)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_gt",
+          "content": "Từ ý 1: $\\widehat{FAH} = \\widehat{CAK}$; lại có $\\widehat{AFH} = \\widehat{ACK} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_gt"
+      ],
+      "forward": [
+        "b2_gt",
+        "b2_ti",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý i — Chứng minh $HK \\parallel IJ$",
+      "moTa": "Kết hợp tỉ số $(3)$ từ câu b với một tỉ số mới của $\\triangle AFI \\backsim \\triangle ACJ$ rồi dùng Thalès đảo.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$IJ \\parallel HK$ (định lí Thalès đảo)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_t1",
+          "content": "Từ $(3)$ và $(4)$: $\\dfrac{AH}{AK} = \\dfrac{AI}{AJ}$ trong $\\triangle AHK$ ($I \\in AH$, $J \\in AK$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$\\triangle AFI \\backsim \\triangle ACJ$ (g–g) $\\Rightarrow \\dfrac{AF}{AC} = \\dfrac{AI}{AJ}$ $(4)$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g2",
+          "content": "Từ $(3)$ ở câu b: $\\dfrac{AF}{AC} = \\dfrac{AH}{AK}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_t1"
+        ],
+        [
+          "c1_g2",
+          "c1_t1"
+        ],
+        [
+          "c1_t1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_t1",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_t1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý ii (1) — Tính $IH$ và $DJ$ theo $R$",
+      "moTa": "Dùng các góc đặc biệt $60^\\circ, 45^\\circ, 30^\\circ, 15^\\circ$ và tỉ số song song $\\dfrac{AI}{AJ} = \\dfrac{AH}{AK}$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$IH = \\dfrac{R(3 - \\sqrt{3})}{6}$, $DJ = \\dfrac{R(3 + \\sqrt{3})}{6}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_t1",
+          "content": "$AH = R$; từ $\\dfrac{AI}{AJ} = \\dfrac{AH}{AK} = \\dfrac{1}{2}$ suy ra $AI = \\dfrac{R(3 + \\sqrt{3})}{6}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\widehat{AOB} = 90^\\circ \\Rightarrow AB = R\\sqrt{2}$, $AE = \\dfrac{R\\sqrt{2}}{2}$, $AC = \\dfrac{R(\\sqrt{2} + \\sqrt{6})}{2}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_s2",
+          "content": "$AD = DC = \\dfrac{R(\\sqrt{3} + 1)}{2}$; $DJ = AD\\tan 30^\\circ = \\dfrac{R(3 + \\sqrt{3})}{6}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "$\\widehat{BAC} = 60^\\circ$, $\\widehat{ACB} = 45^\\circ \\Rightarrow \\widehat{BAD} = \\widehat{CAK} = 15^\\circ$, $\\widehat{DAJ} = 30^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_g0",
+          "c2_s2"
+        ],
+        [
+          "c2_s1",
+          "c2_t1"
+        ],
+        [
+          "c2_s2",
+          "c2_t1"
+        ],
+        [
+          "c2_t1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_t1",
+        "c2_s1",
+        "c2_s2",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_s2",
+        "c2_t1",
+        "c2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c3",
+      "tieuDe": "Câu c · Ý ii (2) — Tính diện tích tam giác $IHJ$ theo $R$",
+      "moTa": "Nhận ra $DJ$ chính là đường cao của $\\triangle IHJ$ ứng với đáy $IH$.",
+      "nodes": [
+        {
+          "id": "c3_kl",
+          "content": "$S_{IHJ} = \\dfrac{1}{2} \\cdot \\dfrac{R(3 - \\sqrt{3})}{6} \\cdot \\dfrac{R(3 + \\sqrt{3})}{6} = \\dfrac{R^2}{12}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c3_s1",
+          "content": "Lấy $IH$ làm đáy thì chiều cao tương ứng là $DJ$: $S_{IHJ} = \\dfrac{1}{2} \\cdot IH \\cdot DJ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c3_g0",
+          "content": "$AD \\perp BC$ tại $D$ và $J \\in BC$ nên $DJ$ là khoảng cách từ $J$ đến đường thẳng $AH$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c3_g0",
+          "c3_s1"
+        ],
+        [
+          "c3_s1",
+          "c3_kl"
+        ]
+      ],
+      "backward": [
+        "c3_kl",
+        "c3_s1",
+        "c3_g0"
+      ],
+      "forward": [
+        "c3_g0",
+        "c3_s1",
+        "c3_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $BFEC$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $B, F, E, C$ cùng thuộc một đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "$\\triangle BEC$ vuông tại $E$ (vì $BE$ là đường cao) suy ra $B, E, C$ cùng thuộc đường tròn đường kính $BC$ $(1)$.<br>$\\triangle BFC$ vuông tại $F$ (vì $CF$ là đường cao) suy ra $B, F, C$ cùng thuộc đường tròn đường kính $BC$ $(2)$.",
+              "diem": "0,5 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra $B, F, E, C$ cùng thuộc một đường tròn hay tứ giác $BFEC$ nội tiếp.",
+              "diem": "0,5 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\triangle ABD \\backsim \\triangle AKC$ và $AF \\cdot AK = AH \\cdot AC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle ABD \\backsim \\triangle AKC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $AK$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABD$ và $\\triangle AKC$ có $\\widehat{ABD} = \\widehat{AKC}$ (hai góc nội tiếp cùng chắn cung $AC$) và $\\widehat{ADB} = \\widehat{ACK} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AF \\cdot AK = AH \\cdot AC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Suy ra $\\triangle ABD \\backsim \\triangle AKC$ (góc – góc). Do đó $\\widehat{BAD} = \\widehat{KAC}$.<br>Xét $\\triangle AFH$ và $\\triangle ACK$ có $\\widehat{FAH} = \\widehat{CAK}$ (chứng minh trên) và $\\widehat{AFH} = \\widehat{ACK} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle AFH \\backsim \\triangle ACK$ (góc – góc), do đó $\\dfrac{AF}{AC} = \\dfrac{AH}{AK}$ $(3)$. Suy ra $AF \\cdot AK = AH \\cdot AC$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $HK \\parallel IJ$ và tính diện tích tam giác $IHJ$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "i) Chứng minh $HK \\parallel IJ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BFEC$ nội tiếp nên $\\widehat{AFI} = \\widehat{ACJ}$ (cùng bù với $\\widehat{BFE}$). Xét $\\triangle AFI$ và $\\triangle ACJ$ có $\\widehat{AFI} = \\widehat{ACJ}$ và $\\widehat{FAI} = \\widehat{CAJ}$, suy ra $\\triangle AFI \\backsim \\triangle ACJ$ (góc – góc), do đó $\\dfrac{AF}{AC} = \\dfrac{AI}{AJ}$ $(4)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "ii) Tính diện tích tam giác $IHJ$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $(3)$ và $(4)$ suy ra $\\dfrac{AH}{AK} = \\dfrac{AI}{AJ}$. Trong $\\triangle AHK$, điểm $I \\in AH$, $J \\in AK$ nên theo định lí Thalès đảo, $IJ \\parallel HK$ (đpcm).<br>Do $\\widehat{ACB} = 45^\\circ$ nên $\\widehat{AOB} = 90^\\circ$, suy ra $AB = R\\sqrt{2}$; $BE = EC = \\dfrac{R\\sqrt{6}}{2}$; $AE = \\dfrac{R\\sqrt{2}}{2}$, do đó $AC = \\dfrac{R(\\sqrt{2} + \\sqrt{6})}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "$\\triangle ADC$ vuông cân tại $D$ nên $AD = DC = AC\\cos 45^\\circ = \\dfrac{R(\\sqrt{3} + 1)}{2}$.<br>Ta có $\\widehat{BAD} = \\widehat{CAK} = 15^\\circ \\Rightarrow \\widehat{DAJ} = 30^\\circ$, suy ra $DJ = AD\\tan 30^\\circ = \\dfrac{R(3 + \\sqrt{3})}{6}$ và $AJ = \\dfrac{AD}{\\cos 30^\\circ} = \\dfrac{R(3 + \\sqrt{3})}{3}$.<br>$\\triangle AHE$ vuông cân tại $E$ nên $AH = \\dfrac{AE}{\\cos 45^\\circ} = R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do $HK \\parallel IJ$ nên $\\dfrac{AI}{AJ} = \\dfrac{AH}{AK} = \\dfrac{1}{2}$, suy ra $AI = \\dfrac{R(3 + \\sqrt{3})}{6}$ và $IH = AH - AI = \\dfrac{R(3 - \\sqrt{3})}{6}$.<br>Vì $AD \\perp BC$ tại $D$ và $J \\in BC$ nên $DJ$ là chiều cao của $\\triangle IHJ$ ứng với đáy $IH$. Vậy $S_{IHJ} = \\dfrac{1}{2} \\cdot IH \\cdot DJ = \\dfrac{1}{2} \\cdot \\dfrac{R(3 - \\sqrt{3})}{6} \\cdot \\dfrac{R(3 + \\sqrt{3})}{6} = \\dfrac{R^2}{12}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác $BEC$ và $BFC$ được tạo bởi hai đường cao $BE$ và $CF$. Chúng vuông ở đỉnh nào?",
+        "Hai tam giác vuông có chung cạnh huyền $BC$ thì bốn đỉnh cùng thuộc đường tròn đường kính nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "So sánh hai góc nội tiếp cùng chắn cung $AC$ và lưu ý $\\widehat{ACK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $AK$).",
+        "Từ $\\triangle ABD \\backsim \\triangle AKC$, suy ra $\\widehat{BAD} = \\widehat{KAC}$, rồi xét cặp tam giác vuông $\\triangle AFH$ và $\\triangle ACK$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Để chứng minh $HK \\parallel IJ$, chứng minh $\\triangle AFI \\backsim \\triangle ACJ$ để nối $\\dfrac{AI}{AJ} = \\dfrac{AF}{AC} = \\dfrac{AH}{AK}$ rồi dùng định lí Thalès đảo.",
+        "Ở ý ii, tính lần lượt $AB = R\\sqrt{2}$, $AC$, $AD$, $DJ$, $AH = R$, $AI$ và $IH$; nhận ra $DJ$ là chiều cao ứng với đáy $IH$ của $\\triangle IHJ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_4_ts10_hcm_2026_cinematic_16x9.mp4",
+    "tieuDe": "Bài 4 · Tứ giác nội tiếp, song song và diện tích (TS10 TP.HCM 2026)",
+    "thoiLuong": "06:31",
+    "thoiLuongGiay": 391.11,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 54,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 101,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 142,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 159,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 188,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 208,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 248,
+        "ten": "Câu c (i) · Sơ đồ"
+      },
+      {
+        "giay": 266,
+        "ten": "Câu c (i) · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 287,
+        "ten": "Câu c (ii) · Tính diện tích"
+      },
+      {
+        "giay": 357,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
