@@ -1,0 +1,619 @@
+{
+  "ma": "bai-03",
+  "soThuTu": 3,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 3 — Tiếp tuyến, tứ giác nội tiếp và tam giác DHE (TS10 TP.HCM 2025)",
+  "tenNgan": "Bài 3 — Tiếp tuyến và tứ giác nội tiếp (TS10 TP.HCM 2025)",
+  "chuDe": "Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Trích đề TS10 TP.HCM 2025–2026: chứng minh tam giác BED vuông, ABHE nội tiếp, OD² = OH · OA, góc HDO = góc HBE và tính chu vi, diện tích tam giác DHE theo R.",
+  "deBai": {
+    "moDau": "Từ một điểm $A$ nằm ngoài đường tròn $(O; R)$ với $OA = 2R$, kẻ hai tiếp tuyến $AB$, $AC$ đến đường tròn ($B$, $C$ là các tiếp điểm). Vẽ đường kính $BD$ của đường tròn $(O)$. Gọi $E$ là giao điểm thứ hai của đường thẳng $AD$ với $(O)$. Đường thẳng $BC$ và $AO$ cắt nhau tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh rằng tam giác $BED$ vuông và $ABHE$ là tứ giác nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh rằng $OD^2 = OH \\cdot OA$ và $\\widehat{HDO} = \\widehat{HBE}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tính theo $R$ chu vi và diện tích tam giác $DHE$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        2.0,
+        0.0
+      ],
+      "B": [
+        0.5,
+        0.866
+      ],
+      "C": [
+        0.5,
+        -0.866
+      ],
+      "D": [
+        -0.5,
+        -0.866
+      ],
+      "H": [
+        0.5,
+        0.0
+      ],
+      "E": [
+        0.9286,
+        -0.3712
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tam giác $BED$ vuông",
+      "moTa": "Khai thác tính chất góc nội tiếp chắn nửa đường tròn đường kính $BD$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\triangle BED$ vuông tại $E$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\widehat{BED}$ là góc nội tiếp chắn nửa đường tròn nên $\\widehat{BED} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$BD$ là đường kính của $(O)$ và $E \\in (O)$, $E$ khác $B$, $D$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_g1"
+        ],
+        [
+          "a1_g1",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g1",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_g1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $ABHE$ là tứ giác nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông $AHB$ và $AEB$ có chung cạnh huyền $AB$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$A, B, H, E$ cùng thuộc một đường tròn, tức $ABHE$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$\\triangle AHB$ vuông tại $H$ và $\\triangle AEB$ vuông tại $E$ cùng nội tiếp đường tròn đường kính $AB$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$AB = AC$ (hai tiếp tuyến) và $OB = OC = R$ nên $OA$ là trung trực của $BC$: $OA \\perp BC$ tại $H$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "Đã có ở ý 1: $\\widehat{BED} = 90^\\circ$, mà $E \\in AD$ nên $\\widehat{AEB} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_s1"
+        ],
+        [
+          "a2_g2",
+          "a2_s1"
+        ],
+        [
+          "a2_s1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_s1",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_s1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $OD^2 = OH \\cdot OA$",
+      "moTa": "Chuyển $OD$ về $OB$ (cùng bằng $R$) rồi dùng hai tam giác vuông đồng dạng.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$OD^2 = OH \\cdot OA$ (vì $OD = OB = R$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ti",
+          "content": "$\\dfrac{OH}{OB} = \\dfrac{OB}{OA} \\Rightarrow OB^2 = OH \\cdot OA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\widehat{BOH}$ chung nên $\\triangle OHB \\backsim \\triangle OBA$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$OA \\perp BC$ tại $H$ (câu a) và $OB \\perp AB$ (tiếp tuyến): $\\widehat{OHB} = \\widehat{OBA} = 90^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ti"
+        ],
+        [
+          "b1_ti",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ti",
+        "b1_dd",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_dd",
+        "b1_ti",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{HDO} = \\widehat{HBE}$",
+      "moTa": "Dùng góc trung gian $\\widehat{OAD}$ (cũng là $\\widehat{HAE}$) qua tam giác đồng dạng và tứ giác nội tiếp.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{HDO} = \\widehat{HBE}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$\\widehat{HDO} = \\widehat{OAD}$, mà $\\widehat{HAE}$ chính là $\\widehat{OAD}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g1",
+          "content": "Từ ý 1: $\\dfrac{OD}{OA} = \\dfrac{OH}{OD}$ và $\\widehat{DOH}$ chung $\\Rightarrow \\triangle ODH \\backsim \\triangle OAD$ (c–g–c)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$ABHE$ nội tiếp (câu a) nên $\\widehat{HBE} = \\widehat{HAE}$ (cùng chắn $\\wideparen{HE}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_t1"
+        ],
+        [
+          "b2_g2",
+          "b2_t1"
+        ],
+        [
+          "b2_t1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_t1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_t1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính chu vi tam giác $DHE$ theo $R$",
+      "moTa": "Tính lần lượt $AB, HB, AD, DE, BE$, rồi dùng cặp tam giác đồng dạng để suy ra $HE$ và $HD$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Chu vi $\\triangle DHE = DE + EH + HD = \\dfrac{9\\sqrt{7}}{7}R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_t1",
+          "content": "$HE = \\dfrac{3\\sqrt{7}}{14}R$ và $HD = \\dfrac{\\sqrt{7}}{2}R$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\triangle ABD$ vuông tại $B$: $AD = R\\sqrt{7}$; $DE = \\dfrac{BD^2}{AD} = \\dfrac{4\\sqrt{7}}{7}R$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_s2",
+          "content": "$BE = \\sqrt{BD^2 - DE^2} = \\dfrac{2\\sqrt{21}}{7}R$; $\\triangle HDB \\backsim \\triangle HBE$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "$OA = 2R \\Rightarrow \\widehat{BOA} = 60^\\circ$, $AB = R\\sqrt{3}$, $HB = \\dfrac{R\\sqrt{3}}{2}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_g0",
+          "c1_s2"
+        ],
+        [
+          "c1_s1",
+          "c1_t1"
+        ],
+        [
+          "c1_s2",
+          "c1_t1"
+        ],
+        [
+          "c1_t1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_t1",
+        "c1_s1",
+        "c1_s2",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_s2",
+        "c1_t1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích tam giác $DHE$ theo $R$",
+      "moTa": "Kẻ đường cao $HK$ của $\\triangle HED$ và chứng minh $\\widehat{HED} = 60^\\circ$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{DHE} = \\dfrac{1}{2} \\cdot HK \\cdot DE = \\dfrac{3\\sqrt{3}}{14}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_t1",
+          "content": "$HK = HE \\cdot \\sin 60^\\circ = \\dfrac{3\\sqrt{7}}{14}R \\cdot \\dfrac{\\sqrt{3}}{2} = \\dfrac{3\\sqrt{21}}{28}R$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\widehat{ABH} = \\widehat{BOA} = 60^\\circ$ và $\\widehat{HED} = \\widehat{ABH}$ ($ABHE$ nội tiếp) $\\Rightarrow \\widehat{HED} = 60^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "Kẻ đường cao $HK \\perp DE$ ($K \\in DE$); đã có $HE = \\dfrac{3\\sqrt{7}}{14}R$, $DE = \\dfrac{4\\sqrt{7}}{7}R$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_t1"
+        ],
+        [
+          "c2_t1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_t1",
+        "c2_s1",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_t1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tam giác $BED$ vuông và $ABHE$ là tứ giác nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tam giác $BED$ vuông",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BED}$ là góc nội tiếp chắn nửa đường tròn $(O)$ (vì $BD$ là đường kính) nên $\\widehat{BED} = 90^\\circ$.<br>Từ đó suy ra $\\triangle BED$ vuông tại $E$.",
+              "diem": "0,5 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $ABHE$ là tứ giác nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (hai tiếp tuyến cắt nhau) và $OB = OC = R$ nên $OA$ là đường trung trực của $BC$, từ đó suy ra $OA \\perp BC$ tại $H$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle AHB$ vuông tại $H$ nội tiếp đường tròn đường kính $AB$; $\\triangle AEB$ vuông tại $E$ (vì $\\widehat{AEB}$ kề bù với $\\widehat{BED} = 90^\\circ$) cũng nội tiếp đường tròn đường kính $AB$.<br>Từ đó suy ra $A, B, H, E$ cùng thuộc đường tròn đường kính $AB$. Vậy tứ giác $ABHE$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $OD^2 = OH \\cdot OA$ và $\\widehat{HDO} = \\widehat{HBE}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OD^2 = OH \\cdot OA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OHB$ và $\\triangle OBA$ có $\\widehat{OHB} = \\widehat{OBA} = 90^\\circ$ (vì $OA \\perp BC$ và $AB$ là tiếp tuyến nên $OB \\perp AB$) và $\\widehat{BOH}$ chung.<br>Nên $\\triangle OHB \\backsim \\triangle OBA$ (góc – góc), suy ra $\\dfrac{OH}{OB} = \\dfrac{OB}{OA}$, dẫn đến $OB^2 = OH \\cdot OA$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $OB = OD = R$ nên $OD^2 = OH \\cdot OA$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{HDO} = \\widehat{HBE}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $OD^2 = OH \\cdot OA$ suy ra $\\dfrac{OD}{OA} = \\dfrac{OH}{OD}$, mà $\\widehat{DOH}$ chung nên $\\triangle ODH \\backsim \\triangle OAD$ (cạnh – góc – cạnh).<br>Từ đó suy ra $\\widehat{HDO} = \\widehat{OAD}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì tứ giác $ABHE$ nội tiếp nên $\\widehat{HBE} = \\widehat{HAE}$ (hai góc nội tiếp cùng chắn cung $HE$), mà $\\widehat{HAE}$ chính là $\\widehat{OAD}$.<br>Suy ra $\\widehat{HDO} = \\widehat{HBE}$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính theo $R$ chu vi và diện tích tam giác $DHE$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính chu vi tam giác $DHE$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\cos\\widehat{BOA} = \\dfrac{OB}{OA} = \\dfrac{R}{2R} = \\dfrac{1}{2}$, suy ra $\\widehat{BOA} = 60^\\circ$.<br>Khi đó $AB = OA \\cdot \\sin\\widehat{BOA} = R\\sqrt{3}$ và $HB = OB \\cdot \\sin\\widehat{BOH} = \\dfrac{R\\sqrt{3}}{2}$.<br>Vì $AB$ là tiếp tuyến nên $\\triangle ABD$ vuông tại $B$, do đó $AD = \\sqrt{AB^2 + BD^2} = \\sqrt{3R^2 + 4R^2} = R\\sqrt{7}$.<br>Trong $\\triangle BED$ và $\\triangle ABD$, $\\cos\\widehat{BDE} = \\dfrac{DE}{BD} = \\dfrac{BD}{AD}$ nên $DE = \\dfrac{BD^2}{AD} = \\dfrac{4R^2}{R\\sqrt{7}} = \\dfrac{4\\sqrt{7}}{7}R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $BE = \\sqrt{BD^2 - DE^2} = \\sqrt{4R^2 - \\dfrac{16}{7}R^2} = \\dfrac{2\\sqrt{21}}{7}R$.<br>Xét $\\triangle HDB$ và $\\triangle HBE$ có $\\widehat{HDB} = \\widehat{HBE}$ (câu b) và $\\widehat{HEB} = \\widehat{HBD}$ (cùng bằng $\\widehat{BAO}$) nên $\\triangle HDB \\backsim \\triangle HBE$ (góc – góc).<br>Suy ra $\\dfrac{BE}{BD} = \\dfrac{HE}{HB} = \\dfrac{HB}{HD}$, từ đó $HE = \\dfrac{3\\sqrt{7}}{14}R$ và $HD = \\dfrac{\\sqrt{7}}{2}R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vậy chu vi tam giác $DHE$ là $EH + HD + ED = \\left(\\dfrac{3\\sqrt{7}}{14} + \\dfrac{\\sqrt{7}}{2} + \\dfrac{4\\sqrt{7}}{7}\\right)R = \\dfrac{9\\sqrt{7}}{7}R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích tam giác $DHE$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Kẻ đường cao $HK$ của $\\triangle HED$. Ta có $\\widehat{ABH} = \\widehat{BOA} = 60^\\circ$ (cùng phụ với $\\widehat{HBO}$) và $\\widehat{HED} = \\widehat{ABH}$ (cùng bù với $\\widehat{AEH}$ do $ABHE$ nội tiếp).<br>Suy ra $\\widehat{HED} = 60^\\circ$ và $HK = HE \\cdot \\sin 60^\\circ = \\dfrac{3\\sqrt{7}}{14}R \\cdot \\dfrac{\\sqrt{3}}{2} = \\dfrac{3\\sqrt{21}}{28}R$.<br>Vậy diện tích tam giác $DHE$ bằng $\\dfrac{1}{2} \\cdot HK \\cdot DE = \\dfrac{1}{2} \\cdot \\dfrac{3\\sqrt{21}}{28}R \\cdot \\dfrac{4\\sqrt{7}}{7}R = \\dfrac{3\\sqrt{3}}{14}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Vì $BD$ là đường kính của $(O)$ và $E \\in (O)$, góc $\\widehat{BED}$ là góc nội tiếp chắn hình gì?",
+        "Chứng minh $OA$ là trung trực của $BC$ để có $\\widehat{AHB} = 90^\\circ$, rồi chỉ ra $H$ và $E$ cùng nhìn đoạn $AB$ dưới góc $90^\\circ$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Thay $OD$ bằng $OB$ rồi xét hai tam giác vuông $\\triangle OHB$ và $\\triangle OBA$ để lập tỉ số dẫn tới $OB^2 = OH \\cdot OA$.",
+        "Từ $OD^2 = OH \\cdot OA$, chứng minh $\\triangle ODH \\backsim \\triangle OAD$ (c–g–c) để nối hai góc $\\widehat{HDO}$ và $\\widehat{HBE}$ qua góc trung gian $\\widehat{OAD}$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ $OA = 2R$, suy ra $\\widehat{BOA} = 60^\\circ$, rồi tính $AB, HB, AD, DE, BE$. Sau đó chứng minh $\\triangle HDB \\backsim \\triangle HBE$ để tính $HE$ và $HD$.",
+        "Để tính diện tích $\\triangle DHE$, kẻ đường cao $HK \\perp DE$ và dùng tứ giác nội tiếp $ABHE$ chứng minh $\\widehat{HED} = \\widehat{ABH} = 60^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_3_ts10_hcm_2025_cinematic_16x9.mp4",
+    "tieuDe": "Bài 3 · Tiếp tuyến và tứ giác nội tiếp (TS10 TP.HCM 2025)",
+    "thoiLuong": "09:06",
+    "thoiLuongGiay": 546.45,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 56,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 102,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 156,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 194,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 239,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 283,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 341,
+        "ten": "Câu c · Sơ đồ chu vi"
+      },
+      {
+        "giay": 378,
+        "ten": "Câu c · Sơ đồ diện tích"
+      },
+      {
+        "giay": 404,
+        "ten": "Câu c · Lời giải chu vi",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 459,
+        "ten": "Câu c · Lời giải diện tích"
+      },
+      {
+        "giay": 500,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Đối chiếu gói Bài 1 & Bài 2, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
+"""Đối chiếu gói Bài 1, Bài 2 & Bài 3, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
 import argparse
 import hashlib
 import json
@@ -36,6 +36,19 @@ LESSONS = [
         'solutions': {'a': 146, 'b': 216, 'c': 287},
         'hashes': {
             'fb5218e9937ab0c8d5a38503745a3a4a5e07dec5280e95071dc3f611e21ea3b0': 'bản MP4 Bài 2 (720p dark MCT)',
+        },
+    },
+    {
+        'ma': 'bai-03',
+        'html': 'bai-03/bai-03.html',
+        'json': 'bai-03/bai-03-data.json',
+        'hinh': 'assets/bai-03.svg',
+        'video': 'bai-03/video/bai_3_ts10_hcm_2025_cinematic_16x9.mp4',
+        'duration': '09:06',
+        'cues': [0, 56, 102, 156, 194, 239, 283, 341, 378, 404, 459, 500],
+        'solutions': {'a': 194, 'b': 283, 'c': 404},
+        'hashes': {
+            '6648db0c60030b10a267a32334fdac4cd7f6488b4043785c7eec3e7a64f55ab7': 'bản MP4 Bài 3 (720p cinematic 16:9)',
         },
     },
 ]
@@ -100,7 +113,7 @@ def check_local():
                f"Sai liên kết theo câu ở {spec['ma']}.")
         variant = spec['hashes'].get(hashlib.sha256((ROOT / spec['video']).read_bytes()).hexdigest())
         ensure(variant, f"MP4 của {spec['ma']} khác bản đã đối chiếu hoặc là tệp con trỏ LFS.")
-        print(f"OK · {spec['ma'].upper()} có đủ 4 phần, 6 sơ đồ và 10 mốc video ({spec['duration']}). Video đúng tệp · {variant}.")
+        print(f"OK · {spec['ma'].upper()} có đủ 4 phần, 6 sơ đồ và {len(spec['cues'])} mốc video ({spec['duration']}). Video đúng tệp · {variant}.")
 
 def check_online(address):
     u = urlsplit(address)
@@ -137,7 +150,6 @@ def check_online(address):
             print('OK', response.status, path)
 
 class Preview(BaseHTTPRequestHandler):
-    # Chỉ phục vụ các tệp của các bài đã đăng và trang chủ trên chính máy người dùng.
     def do_HEAD(self):
         self.respond(False)
 
