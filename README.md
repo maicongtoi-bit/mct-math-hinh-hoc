@@ -1,6 +1,6 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 10** (30 bài sau ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 11** (29 bài sau ở trạng thái **Sắp có**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
@@ -18,17 +18,18 @@ Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giả
 | [Bài 8](bai-08/bai-08.html) | Tiếp tuyến CD, năm điểm đồng viên và hình chữ nhật DFHM | 3,0 điểm (12 bước) | [07:11 · 13 mốc](bai-08/bai-08.html#video) |
 | [Bài 9](bai-09/bai-09.html) | Hai tứ giác nội tiếp, ba điểm thẳng hàng A, T, S và tỉ số 1/4 | 3,0 điểm (12 bước) | [06:13 · 11 mốc](bai-09/bai-09.html#video) |
 | [Bài 10](bai-10/bai-10.html) | Đường kính MN, tứ giác ATOH nội tiếp và diện tích hình giới hạn | 3,0 điểm (12 bước) | [08:14 · 11 mốc](bai-10/bai-10.html#video) |
+| [Bài 11](bai-11/bai-11.html) | Tứ giác AEMF nội tiếp, TM ∥ AD và diện tích tam giác TOA | 3,0 điểm (12 bước) | [06:44 · 11 mốc](bai-11/bai-11.html#video) |
 
-### Các mốc trong video Bài 10
+### Các mốc trong video Bài 11
 
 | Thời gian | Nội dung | Thời gian | Nội dung |
 | --- | --- | --- | --- |
-| 00:00 | Đề bài | 04:59 | Câu b (1) · AD · AN = AE · AO |
-| 00:57 | Giả thiết và kết luận | 05:25 | Câu b (2) · ATOH nội tiếp và tâm I |
-| 01:20 | Dựng hình từng bước | 05:50 | Câu c · Sơ đồ |
-| 02:45 | Câu a · Sơ đồ | 06:32 | Câu c · Lời giải |
-| 03:29 | Câu a · Lời giải | 07:19 | Sai lầm thường gặp |
-| 04:09 | Câu b · Sơ đồ | | |
+| 00:00 | Đề bài | 03:27 | Câu b · Lời giải |
+| 00:55 | Giả thiết và kết luận | 04:25 | Câu c · Sơ đồ |
+| 01:35 | Dựng hình từng bước | 04:34 | Câu c · Bước 1 · TM ∥ AD và TI = MG |
+| 02:23 | Câu a · Sơ đồ | 05:09 | Câu c · Bước 2 · Tính độ dài và S_ΔTOA |
+| 02:42 | Câu a · Lời giải | 06:02 | Sai lầm thường gặp |
+| 03:09 | Câu b · Sơ đồ | | |
 
 ## Chạy thử và kiểm tra
 

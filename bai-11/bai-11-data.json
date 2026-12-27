@@ -1,0 +1,574 @@
+{
+  "ma": "bai-11",
+  "soThuTu": 11,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 11 — Tứ giác AEMF nội tiếp, TM ∥ AD và diện tích tam giác TOA",
+  "tenNgan": "Bài 11 — AEMF nội tiếp và diện tích tam giác TOA",
+  "chuDe": "Đường tròn · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh tứ giác AEMF nội tiếp, góc MEF = góc MAF, ΔKBC đồng dạng ΔMEF và góc TMF = góc MKC. Biết R = 4 cm, BC = 4√3 cm, AM = 5,5 cm, chứng minh TM ∥ AD và tính S_ΔTOA = √2415/16 ≈ 3,07 cm².",
+  "deBai": {
+    "moDau": "Cho tam giác $ABC$ ($AB < AC$) nội tiếp $(O; 4\\text{ cm})$. Vẽ $M$ là trung điểm $BC$; $ME \\perp AB$ tại $E$; $MF \\perp AC$ tại $F$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $AEMF$ nội tiếp và $\\widehat{MEF} = \\widehat{MAF}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "$AM$ cắt $(O)$ tại $K$ ($K$ khác $A$). Gọi $T$ là trung điểm $EF$. Chứng minh $\\triangle KBC \\backsim \\triangle MEF$ và $\\widehat{TMF} = \\widehat{MKC}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $BC = 4\\sqrt{3}\\text{ cm}$; $AM = 5{,}5\\text{ cm}$. Tính $S_{\\triangle TOA}$ (kết quả làm tròn đến chữ số thập phân thứ hai, đơn vị $\\text{cm}^2$)."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -3.0714,
+        2.5625
+      ],
+      "B": [
+        -3.4641,
+        -2.0
+      ],
+      "C": [
+        3.4641,
+        -2.0
+      ],
+      "D": [
+        3.0714,
+        -2.5625
+      ],
+      "K": [
+        1.2184,
+        -3.8099
+      ],
+      "M": [
+        0.0,
+        -2.0
+      ],
+      "E": [
+        -3.4386,
+        -1.704
+      ],
+      "F": [
+        1.1351,
+        -0.3741
+      ],
+      "T": [
+        -1.1518,
+        -1.0391
+      ],
+      "I": [
+        -0.168,
+        0.1401
+      ],
+      "H": [
+        0.8823,
+        -0.7361
+      ],
+      "G": [
+        0.9838,
+        -0.8208
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $AEMF$ nội tiếp",
+      "moTa": "Hai điểm $E$ và $F$ cùng nhìn đoạn $AM$ dưới góc vuông nên cùng thuộc đường tròn đường kính $AM$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$A, E, M, F$ cùng thuộc đường tròn đường kính $AM$, tức $AEMF$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$A, E, M$ cùng thuộc đường tròn đường kính $AM$ $(1)$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_s2",
+          "content": "$A, F, M$ cùng thuộc đường tròn đường kính $AM$ $(2)$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\triangle MEA$ vuông tại $E$ ($ME \\perp AB$ tại $E$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$\\triangle MFA$ vuông tại $F$ ($MF \\perp AC$ tại $F$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s2"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ],
+        [
+          "a1_s2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_s2",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_s2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\widehat{MEF} = \\widehat{MAF}$",
+      "moTa": "Khai thác hai góc nội tiếp cùng chắn cung $MF$ của tứ giác nội tiếp $AEMF$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\widehat{MEF} = \\widehat{MAF}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_g0",
+          "content": "Trong tứ giác $AEMF$ nội tiếp: $\\widehat{MEF}$ và $\\widehat{MAF}$ là hai góc nội tiếp cùng chắn cung $MF$",
+          "level": 1,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g0",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_g0"
+      ],
+      "forward": [
+        "a2_g0",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\triangle KBC \\backsim \\triangle MEF$",
+      "moTa": "Bắc cầu hai cặp góc nội tiếp cùng chắn cung $KC$ và cung $KB$ của $(O)$ với tứ giác $AEMF$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle KBC \\backsim \\triangle MEF$ (g.g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_g1",
+          "content": "Trong $(O)$: $\\widehat{MAF} = \\widehat{KBC}$ (cùng chắn cung $KC$); mà $\\widehat{MEF} = \\widehat{MAF}$ (câu a) $\\Rightarrow \\widehat{KBC} = \\widehat{MEF}$",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "Trong $AEMF$: $\\widehat{MFE} = \\widehat{MAE}$ (cùng chắn cung $ME$); trong $(O)$: $\\widehat{MAE} = \\widehat{KCB}$ (cùng chắn cung $KB$) $\\Rightarrow \\widehat{KCB} = \\widehat{MFE}$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_kl"
+        ],
+        [
+          "b1_g2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{TMF} = \\widehat{MKC}$",
+      "moTa": "Chứng minh $\\triangle KCM \\backsim \\triangle MFT$ (c.g.c) nhờ hai trung điểm $M$ và $T$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{MKC} = \\widehat{TMF}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\triangle KCM \\backsim \\triangle MFT$ (c.g.c): $\\widehat{KCM} = \\widehat{MFT}$ và $\\dfrac{CK}{FM} = \\dfrac{CM}{FT}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g0",
+          "content": "$M$ trung điểm $BC \\Rightarrow BC = 2CM$; $T$ trung điểm $EF \\Rightarrow EF = 2FT$; $\\triangle KBC \\backsim \\triangle MEF \\Rightarrow \\dfrac{CK}{FM} = \\dfrac{BC}{EF} = \\dfrac{2CM}{2FT} = \\dfrac{CM}{FT}$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g0",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_s1",
+        "b2_g0"
+      ],
+      "forward": [
+        "b2_g0",
+        "b2_s1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $TM \\parallel AD$ và $TI = MG$",
+      "moTa": "Vẽ đường kính $AD$ để có $MF \\parallel CD$, rồi dùng cặp góc đồng vị để suy ra hình bình hành $TMGI$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$TM \\parallel AD$ và $TI = MG$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "Vẽ $TI \\perp AD$ tại $I$, $MG \\perp AD$ tại $G \\Rightarrow TI \\parallel MG$; cùng với $TM \\parallel IG$ nên $TMGI$ là hình bình hành",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "Đường kính $AD$: $\\widehat{ACD} = 90^\\circ \\Rightarrow MF \\parallel CD$. Gọi $H = AD \\cap MF$: $\\widehat{AHF} = \\widehat{ADC} = \\widehat{AKC} = \\widehat{TMF}$ (đồng vị) $\\Rightarrow TM \\parallel AD$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $S_{\\triangle TOA}$",
+      "moTa": "Lần lượt tính $MK = \\dfrac{24}{11}\\text{ cm}$, $DK = \\dfrac{\\sqrt{2415}}{22}\\text{ cm}$, $MG = \\dfrac{\\sqrt{2415}}{32}\\text{ cm}$ rồi suy ra diện tích.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle TOA} = \\dfrac{1}{2} AO \\cdot TI = \\dfrac{1}{2} AO \\cdot MG = \\dfrac{\\sqrt{2415}}{16} \\approx 3{,}07\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\triangle ADK$ vuông tại $K$: $DK = \\sqrt{8^2 - (169/22)^2} = \\dfrac{\\sqrt{2415}}{22}\\text{ cm}$; $\\triangle AMG \\backsim \\triangle ADK \\Rightarrow MG = \\dfrac{\\sqrt{2415}}{32}\\text{ cm}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "$MB = MC = 2\\sqrt{3}\\text{ cm}$; $\\triangle MAB \\backsim \\triangle MCK$ (g.g) $\\Rightarrow MK = \\dfrac{24}{11}\\text{ cm}$, $AK = AM + MK = \\dfrac{169}{22}\\text{ cm}$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $AEMF$ nội tiếp và $\\widehat{MEF} = \\widehat{MAF}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AEMF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $ME \\perp AB$, $MF \\perp AC \\Rightarrow \\widehat{MEA} = \\widehat{MFA} = 90^\\circ$. Xét $\\triangle MEA$ vuông tại $E \\Rightarrow \\triangle MEA$ nội tiếp đường tròn đường kính $AM \\Rightarrow A, E, M$ cùng thuộc đường tròn đường kính $AM$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MFA$ vuông tại $F \\Rightarrow \\triangle MFA$ nội tiếp đường tròn đường kính $AM \\Rightarrow A, F, M$ cùng thuộc đường tròn đường kính $AM$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra $A, E, M, F$ cùng thuộc đường tròn đường kính $AM \\Rightarrow$ Tứ giác $AEMF$ nội tiếp đường tròn đường kính $AM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{MEF} = \\widehat{MAF}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét tứ giác $AEMF$ nội tiếp, ta có: $\\widehat{MEF} = \\widehat{MAF}$ (hai góc nội tiếp cùng chắn cung $MF$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\triangle KBC \\backsim \\triangle MEF$ và $\\widehat{TMF} = \\widehat{MKC}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle KBC \\backsim \\triangle MEF$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$, ta có: $\\widehat{MAF} = \\widehat{KBC}$ (hai góc nội tiếp cùng chắn cung $KC$). Mà $\\widehat{MEF} = \\widehat{MAF}$ (chứng minh trên) $\\Rightarrow \\widehat{KBC} = \\widehat{MEF}$.<br>Xét tứ giác $AEMF$ nội tiếp, ta có: $\\widehat{MFE} = \\widehat{MAE}$ (hai góc nội tiếp cùng chắn cung $ME$). Xét $(O)$, ta có: $\\widehat{MAE} = \\widehat{KCB}$ (hai góc nội tiếp cùng chắn cung $KB$). Mà $\\widehat{MFE} = \\widehat{MAE}$ (chứng minh trên) $\\Rightarrow \\widehat{KCB} = \\widehat{MFE}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle KBC$ và $\\triangle MEF$ có $\\widehat{KBC} = \\widehat{MEF}$ (chứng minh trên) và $\\widehat{KCB} = \\widehat{MFE}$ (chứng minh trên) $\\Rightarrow \\triangle KBC \\backsim \\triangle MEF$ (g.g).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{TMF} = \\widehat{MKC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $M$ là trung điểm của $BC$ nên $BC = 2BM = 2CM$. Ta có $T$ là trung điểm của $EF$ nên $EF = 2ET = 2FT$.<br>Ta có $\\triangle KBC \\backsim \\triangle MEF$ (chứng minh trên) $\\Rightarrow \\widehat{KCM} = \\widehat{MFT}$ và $\\dfrac{CK}{FM} = \\dfrac{BC}{EF} = \\dfrac{2CM}{2FT} = \\dfrac{CM}{FT}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle KCM$ và $\\triangle MFT$ có $\\widehat{KCM} = \\widehat{MFT}$ (chứng minh trên) và $\\dfrac{CK}{FM} = \\dfrac{CM}{FT}$ (chứng minh trên) $\\Rightarrow \\triangle KCM \\backsim \\triangle MFT$ (c.g.c) $\\Rightarrow \\widehat{MKC} = \\widehat{TMF}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $BC = 4\\sqrt{3}\\text{ cm}$; $AM = 5{,}5\\text{ cm}$. Tính $S_{\\triangle TOA}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $TM \\parallel AD$ và $TI = MG$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vẽ đường kính $AD$ của $(O)$. Xét $(O)$, ta có: $\\widehat{ACD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) $\\Rightarrow AC \\perp CD$. Mà $MF \\perp AC \\Rightarrow MF \\parallel CD$.<br>Gọi $H$ là giao điểm của $AD$ và $MF$. Ta có $MF \\parallel CD$ (chứng minh trên) $\\Rightarrow \\widehat{AHF} = \\widehat{ADC}$ (hai góc đồng vị). Mà $\\widehat{ADC} = \\widehat{AKC}$ (hai góc nội tiếp cùng chắn cung $AC$ của $(O)$) và $\\widehat{AKC} = \\widehat{TMF}$ (chứng minh trên) $\\Rightarrow \\widehat{AHF} = \\widehat{TMF}$.<br>Mà hai góc này ở vị trí đồng vị $\\Rightarrow TM \\parallel AD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vẽ $TI \\perp AD$ tại $I$, $MG \\perp AD$ tại $G \\Rightarrow TI \\parallel MG$.<br>Xét tứ giác $TMGI$ có $TI \\parallel MG$ (chứng minh trên) và $TM \\parallel IG$ (chứng minh trên) $\\Rightarrow TMGI$ là hình bình hành $\\Rightarrow TI = MG$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài $MK$, $DK$, $MG$ và diện tích $S_{\\triangle TOA}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $M$ là trung điểm của $BC \\Rightarrow MB = MC = \\dfrac{BC}{2} = \\dfrac{4\\sqrt{3}}{2} = 2\\sqrt{3}$ (cm).<br>Xét $\\triangle MAB$ và $\\triangle MCK$ có $\\widehat{AMB} = \\widehat{CMK}$ (hai góc đối đỉnh) và $\\widehat{MBA} = \\widehat{MKC}$ (hai góc nội tiếp cùng chắn cung $AC$ của $(O)$) $\\Rightarrow \\triangle MAB \\backsim \\triangle MCK$ (g.g) $\\Rightarrow \\dfrac{MA}{MC} = \\dfrac{MB}{MK} \\Rightarrow \\dfrac{5{,}5}{2\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{MK} \\Rightarrow MK = \\dfrac{(2\\sqrt{3})^2}{5{,}5} = \\dfrac{24}{11}$ (cm) $\\Rightarrow AK = AM + MK = 5{,}5 + \\dfrac{24}{11} = \\dfrac{169}{22}$ (cm).<br>Xét $(O)$, ta có $\\widehat{AKD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) $\\Rightarrow \\triangle ADK$ vuông tại $K$. Theo định lí Pythagore: $AD^2 = AK^2 + DK^2 \\Rightarrow DK^2 = AD^2 - AK^2 = (2 \\cdot 4)^2 - \\left(\\dfrac{169}{22}\\right)^2 = \\dfrac{2415}{484} \\Rightarrow DK = \\dfrac{\\sqrt{2415}}{22}$ (cm) (do $DK > 0$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AMG$ và $\\triangle ADK$ có $\\widehat{MAG}$ chung và $\\widehat{AGM} = \\widehat{AKD} = 90^\\circ \\Rightarrow \\triangle AMG \\backsim \\triangle ADK$ (g.g) $\\Rightarrow \\dfrac{AM}{AD} = \\dfrac{MG}{DK} \\Rightarrow MG = \\dfrac{AM \\cdot DK}{AD} = \\dfrac{5{,}5 \\cdot \\frac{\\sqrt{2415}}{22}}{2 \\cdot 4} = \\dfrac{\\sqrt{2415}}{32}$ (cm).<br>Ta có: $S_{\\triangle TOA} = \\dfrac{1}{2} AO \\cdot TI = \\dfrac{1}{2} AO \\cdot MG = \\dfrac{1}{2} \\cdot 4 \\cdot \\dfrac{\\sqrt{2415}}{32} = \\dfrac{\\sqrt{2415}}{16} \\approx 3{,}07$ ($\\text{cm}^2$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chứng minh $\\triangle MEA$ và $\\triangle MFA$ cùng vuông để suy ra $A, E, M, F$ cùng thuộc đường tròn đường kính $AM$.",
+        "Trong tứ giác nội tiếp $AEMF$, xác định hai góc nội tiếp $\\widehat{MEF}$ và $\\widehat{MAF}$ cùng chắn cung $MF$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Dùng câu a kết hợp các góc nội tiếp cùng chắn cung $KC$, $ME$, $KB$ để chứng minh $\\triangle KBC \\backsim \\triangle MEF$ (g.g).",
+        "Từ $BC = 2CM$ và $EF = 2FT$, lập tỉ số $\\dfrac{CK}{FM} = \\dfrac{CM}{FT}$ và chứng minh $\\triangle KCM \\backsim \\triangle MFT$ (c.g.c)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Vẽ đường kính $AD$, chứng minh $MF \\parallel CD$ rồi dùng cặp góc đồng vị $\\widehat{AHF} = \\widehat{TMF}$ để có $TM \\parallel AD$ và hình bình hành $TMGI$ ($TI = MG$).",
+        "Giữ nguyên phân số khi tính $MK = \\dfrac{24}{11}\\text{ cm}$, $AK = \\dfrac{169}{22}\\text{ cm}$, $DK = \\dfrac{\\sqrt{2415}}{22}\\text{ cm}$ và $MG = \\dfrac{\\sqrt{2415}}{32}\\text{ cm}$ trước khi làm tròn ở bước cuối."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_11_hinh_hoc_cinematic_16x9_web.mp4",
+    "tieuDe": "Bài 11 · AEMF nội tiếp và diện tích tam giác TOA",
+    "thoiLuong": "06:44",
+    "thoiLuongGiay": 403.58,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 55,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 95,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 143,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 162,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 189,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 207,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 265,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 274,
+        "ten": "Câu c · Bước 1 · TM ∥ AD và TI = MG",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 309,
+        "ten": "Câu c · Bước 2 · Tính độ dài và S_ΔTOA"
+      },
+      {
+        "giay": 362,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
