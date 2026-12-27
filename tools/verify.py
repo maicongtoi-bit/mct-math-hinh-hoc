@@ -82,6 +82,12 @@ def check_local():
         embedded = re.search(r'const LESSON_DATA = (.*);', lesson)
         ensure(embedded and json.loads(embedded[1]) == info, f"Dữ liệu HTML khác tệp JSON ở {spec['ma']}.")
         ensure(len(info['soDoPhanTich']) == 6 and len(info['loiGiai']) == 3, f"Thiếu sơ đồ hoặc lời giải ở {spec['ma']}.")
+        ensure(all({'cau','nhanhId','tieuDe','moTa','nodes','edges','backward','forward'} <= set(d) for d in info['soDoPhanTich']),
+               f"Cấu trúc sơ đồ chưa đồng bộ ở {spec['ma']}.")
+        ensure(all({'cau','tieuDe','tongDiem','cacY'} <= set(lg) for lg in info['loiGiai']),
+               f"Cấu trúc lời giải chưa đồng bộ ở {spec['ma']}.")
+        ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
+               f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
         video = info['video']
         prefix = spec['ma'] + '/'

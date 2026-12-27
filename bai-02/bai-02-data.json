@@ -27,74 +27,648 @@
         "nhan": "c)",
         "noiDung": "Biết rằng $BI = 3\\text{ cm}$. Chứng minh rằng $KI^2 = KB \\cdot KC - IB \\cdot IC$, từ đó tính $KB, KC$."
       }
-    ]
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        0.0,
+        4.1667
+      ],
+      "B": [
+        -4.0,
+        1.1667
+      ],
+      "C": [
+        4.0,
+        1.1667
+      ],
+      "H": [
+        0.0,
+        1.1667
+      ],
+      "D": [
+        0.0,
+        -4.1667
+      ],
+      "I": [
+        -1.0,
+        1.1667
+      ],
+      "K": [
+        -2.5,
+        -3.3333
+      ]
+    }
   },
   "soDoPhanTich": [
     {
       "cau": "a",
       "nhanhId": "a1",
-      "tieuDe": "Sơ đồ a1 — Chứng minh $AH \\cdot AD = AB^2$"
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AH \\cdot AD = AB^2$",
+      "moTa": "Xác định $OA$ là đường trung trực của $BC$ và dùng góc nội tiếp chắn nửa đường tròn.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$AH \\cdot AD = AB^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_ti",
+          "content": "Tỉ số đồng dạng: $\\dfrac{AH}{AB} = \\dfrac{AB}{AD}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_dd",
+          "content": "$\\widehat{AHB} = \\widehat{ABD} = 90^\\circ$ và $\\widehat{BAH}$ chung $\\Rightarrow \\triangle AHB \\backsim \\triangle ABD$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$AB = AC$ và $OB = OC$ nên $OA$ là trung trực của $BC$: $OA \\perp BC$ tại $H$, $H$ là trung điểm $BC$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$AD$ là đường kính của $(O)$, $B \\in (O)$ nên $\\widehat{ABD} = 90^\\circ$ (chắn nửa đường tròn)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g0",
+          "content": "$\\triangle ABC$ cân tại $A$ nội tiếp $(O)$; $OA$ cắt $BC$ tại $H$, cắt $(O)$ tại $D$ ($D \\neq A$)",
+          "level": 4,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g0",
+          "a1_g1"
+        ],
+        [
+          "a1_g0",
+          "a1_g2"
+        ],
+        [
+          "a1_g1",
+          "a1_dd"
+        ],
+        [
+          "a1_g2",
+          "a1_dd"
+        ],
+        [
+          "a1_dd",
+          "a1_ti"
+        ],
+        [
+          "a1_ti",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_ti",
+        "a1_dd",
+        "a1_g1",
+        "a1_g2",
+        "a1_g0"
+      ],
+      "forward": [
+        "a1_g0",
+        "a1_g1",
+        "a1_g2",
+        "a1_dd",
+        "a1_ti",
+        "a1_kl"
+      ]
     },
     {
       "cau": "a",
       "nhanhId": "a2",
-      "tieuDe": "Sơ đồ a2 — Tính bán kính đường tròn $(O)$"
+      "tieuDe": "Câu a · Ý 2 — Tính bán kính đường tròn $(O)$",
+      "moTa": "Áp dụng định lí Pythagore trong $\\triangle AHB$ rồi thay vào hệ thức $AH \\cdot AD = AB^2$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Bán kính $R = \\dfrac{AD}{2} = \\dfrac{25}{6}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_ad",
+          "content": "$AD = \\dfrac{AB^2}{AH} = \\dfrac{25}{3}\\text{ cm}$, mà $AD$ là đường kính của $(O)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ah",
+          "content": "$\\triangle AHB$ vuông tại $H$, Pythagore: $AH = \\sqrt{AB^2 - HB^2} = \\sqrt{25 - 16} = 3\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_a1",
+          "content": "Đã có ở ý 1: $AH \\cdot AD = AB^2$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g0",
+          "content": "$AB = 5\\text{ cm}$, $BC = 8\\text{ cm}$, $H$ là trung điểm $BC$ nên $HB = \\dfrac{BC}{2} = 4\\text{ cm}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g0",
+          "a2_ah"
+        ],
+        [
+          "a2_g0",
+          "a2_a1"
+        ],
+        [
+          "a2_ah",
+          "a2_ad"
+        ],
+        [
+          "a2_a1",
+          "a2_ad"
+        ],
+        [
+          "a2_ad",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_ad",
+        "a2_ah",
+        "a2_a1",
+        "a2_g0"
+      ],
+      "forward": [
+        "a2_g0",
+        "a2_ah",
+        "a2_a1",
+        "a2_ad",
+        "a2_kl"
+      ]
     },
     {
       "cau": "b",
       "nhanhId": "b1",
-      "tieuDe": "Sơ đồ b1 — Chứng minh $KA$ là phân giác của $\\widehat{BKC}$"
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $KA$ là phân giác của $\\widehat{BKC}$",
+      "moTa": "Chuyển hai góc ở đỉnh $K$ về hai góc ở đáy của tam giác cân $ABC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$KA$ là tia phân giác của $\\widehat{BKC}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_eq",
+          "content": "$\\widehat{AKB} = \\widehat{AKC}$ và tia $KA$ (tức $KI$) nằm giữa hai tia $KB, KC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$\\widehat{AKB} = \\widehat{ACB}$ (cùng chắn cung nhỏ $\\wideparen{AB}$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_s2",
+          "content": "$\\widehat{AKC} = \\widehat{ABC}$ (cùng chắn cung nhỏ $\\wideparen{AC}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g0",
+          "content": "$\\triangle ABC$ cân tại $A$ nên $\\widehat{ABC} = \\widehat{ACB}$; $I$ nằm giữa $B$ và $C$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g0",
+          "b1_s1"
+        ],
+        [
+          "b1_g0",
+          "b1_s2"
+        ],
+        [
+          "b1_s1",
+          "b1_eq"
+        ],
+        [
+          "b1_s2",
+          "b1_eq"
+        ],
+        [
+          "b1_eq",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_eq",
+        "b1_s1",
+        "b1_s2",
+        "b1_g0"
+      ],
+      "forward": [
+        "b1_g0",
+        "b1_s1",
+        "b1_s2",
+        "b1_eq",
+        "b1_kl"
+      ]
     },
     {
       "cau": "b",
       "nhanhId": "b2",
-      "tieuDe": "Sơ đồ b2 — Chứng minh $KB \\cdot KC = KI \\cdot KA$"
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $KB \\cdot KC = KI \\cdot KA$",
+      "moTa": "Đưa đẳng thức tích về tỉ số hai cạnh tương ứng của hai tam giác đồng dạng $KBI$ và $KAC$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$KB \\cdot KC = KI \\cdot KA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "Tỉ số đồng dạng: $\\dfrac{KB}{KA} = \\dfrac{KI}{KC}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle KBI \\backsim \\triangle KAC$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "Từ ý 1: $\\widehat{AKB} = \\widehat{AKC}$, mà $I \\in KA$ nên $\\widehat{BKI} = \\widehat{AKC}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{KBI} = \\widehat{KAC}$ (hai góc nội tiếp cùng chắn cung nhỏ $\\wideparen{KC}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_ti",
+        "b2_kl"
+      ]
     },
     {
       "cau": "c",
       "nhanhId": "c1",
-      "tieuDe": "Sơ đồ c1 — Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$"
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$",
+      "moTa": "Thay $KB \\cdot KC$ từ câu b và $IB \\cdot IC$ nhờ phương tích hai dây $BC, AK$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$KI^2 = KB \\cdot KC - IB \\cdot IC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_res",
+          "content": "$KB \\cdot KC - IB \\cdot IC = KI \\cdot KA - KI \\cdot IA = KI(KA - IA) = KI \\cdot KI$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s1",
+          "content": "Đã có ở câu b: $KB \\cdot KC = KI \\cdot KA$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_s2",
+          "content": "$\\triangle IAB \\backsim \\triangle ICK$ (g–g) $\\Rightarrow IA \\cdot IK = IB \\cdot IC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "$I$ nằm giữa $B$ và $C$ nên $I$ nằm giữa $A$ và $K$: $KA - IA = KI$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_g0",
+          "c1_s2"
+        ],
+        [
+          "c1_s1",
+          "c1_res"
+        ],
+        [
+          "c1_s2",
+          "c1_res"
+        ],
+        [
+          "c1_res",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_res",
+        "c1_s1",
+        "c1_s2",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_s2",
+        "c1_res",
+        "c1_kl"
+      ]
     },
     {
       "cau": "c",
       "nhanhId": "c2",
-      "tieuDe": "Sơ đồ c2 — Tính $KB, KC$ khi $BI = 3$ cm"
+      "tieuDe": "Câu c · Ý 2 — Tính $KB, KC$ khi $BI = 3\\text{ cm}$",
+      "moTa": "Tìm tích $KB \\cdot KC$ từ ý 1 và tỉ số $\\dfrac{KB}{KC}$ nhờ tính chất đường phân giác.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$KC = \\dfrac{5\\sqrt{10}}{2}\\text{ cm}$, $KB = \\dfrac{3\\sqrt{10}}{2}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_t1",
+          "content": "Từ ý 1: $KB \\cdot KC = KI^2 + IB \\cdot IC = \\dfrac{45}{2} + 15 = \\dfrac{75}{2}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_t2",
+          "content": "$KI$ là phân giác $\\triangle KBC$ nên $\\dfrac{KB}{KC} = \\dfrac{IB}{IC} = \\dfrac{3}{5}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\triangle AHI$ vuông tại $H$: $AI = \\sqrt{AH^2 + IH^2} = \\sqrt{10}\\text{ cm}$; suy ra $KI = \\dfrac{15}{\\sqrt{10}} = \\dfrac{3\\sqrt{10}}{2}\\text{ cm}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "$BI = 3\\text{ cm}$, $BC = 8\\text{ cm} \\Rightarrow IC = 5\\text{ cm}$; $IH = BH - BI = 1\\text{ cm}$; $AH = 3\\text{ cm}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_t1"
+        ],
+        [
+          "c2_s1",
+          "c2_t2"
+        ],
+        [
+          "c2_t1",
+          "c2_kl"
+        ],
+        [
+          "c2_t2",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_t1",
+        "c2_t2",
+        "c2_s1",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_t1",
+        "c2_t2",
+        "c2_kl"
+      ]
     }
   ],
   "loiGiai": [
     {
       "cau": "a",
-      "tieuDe": "a) Chứng minh $AH \\cdot AD = AB^2$ và tính bán kính đường tròn $(O)$"
+      "tieuDe": "Câu a) Chứng minh $AH \\cdot AD = AB^2$ và tính bán kính đường tròn $(O)$",
+      "tongDiem": "",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AH \\cdot AD = AB^2$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle ABC$ cân tại $A$ nên $AB = AC$. Lại có $O$ là tâm đường tròn ngoại tiếp $\\triangle ABC$ nên $OB = OC$. Suy ra đường thẳng $OA$ là đường trung trực của đoạn thẳng $BC$.<br>Do đó $OA \\perp BC$ tại $H$ và $H$ là trung điểm của $BC$, suy ra $\\widehat{AHB} = 90^\\circ$ và $HB = HC = \\dfrac{BC}{2} = \\dfrac{8}{2} = 4\\text{ cm}$.",
+              "diem": ""
+            },
+            {
+              "noiDung": "Vì $AD$ là đường kính của đường tròn $(O)$ và $B \\in (O)$ nên $\\widehat{ABD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Xét $\\triangle AHB$ và $\\triangle ABD$ có $\\widehat{AHB} = \\widehat{ABD} = 90^\\circ$ và $\\widehat{BAH}$ là góc chung.<br>Suy ra $\\triangle AHB \\backsim \\triangle ABD$ (góc – góc). Do đó $\\dfrac{AH}{AB} = \\dfrac{AB}{AD}$, suy ra $AH \\cdot AD = AB^2$ (đpcm).",
+              "diem": ""
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính bán kính đường tròn $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AHB$ vuông tại $H$, áp dụng định lí Pythagore ta có:<br>$AH^2 + HB^2 = AB^2 \\Rightarrow AH = \\sqrt{AB^2 - HB^2} = \\sqrt{5^2 - 4^2} = 3\\text{ cm}$.",
+              "diem": ""
+            },
+            {
+              "noiDung": "Thay $AH = 3\\text{ cm}$ và $AB = 5\\text{ cm}$ vào đẳng thức $AH \\cdot AD = AB^2$, ta được $AD = \\dfrac{AB^2}{AH} = \\dfrac{5^2}{3} = \\dfrac{25}{3}\\text{ cm}$.<br>Vì $AD$ là đường kính của $(O)$ nên bán kính đường tròn $(O)$ là $R = \\dfrac{AD}{2} = \\dfrac{25}{6}\\text{ cm}$.",
+              "diem": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "cau": "b",
-      "tieuDe": "b) Chứng minh $KA$ là phân giác của $\\widehat{BKC}$ và $KB \\cdot KC = KI \\cdot KA$"
+      "tieuDe": "Câu b) Chứng minh $KA$ là phân giác của $\\widehat{BKC}$ và $KB \\cdot KC = KI \\cdot KA$",
+      "tongDiem": "",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $KA$ là phân giác của $\\widehat{BKC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle ABC$ cân tại $A$ nên $\\widehat{ABC} = \\widehat{ACB}$. Xét đường tròn $(O)$, ta có $\\widehat{AKB} = \\widehat{ACB}$ (hai góc nội tiếp cùng chắn cung nhỏ $\\wideparen{AB}$) và $\\widehat{AKC} = \\widehat{ABC}$ (hai góc nội tiếp cùng chắn cung nhỏ $\\wideparen{AC}$).",
+              "diem": ""
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{AKB} = \\widehat{AKC}$. Mặt khác, điểm $I$ nằm giữa $B$ và $C$ nên tia $KI$ (tức tia $KA$) nằm giữa hai tia $KB$ và $KC$. Vậy $KA$ là tia phân giác của $\\widehat{BKC}$ (đpcm).",
+              "diem": ""
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $KB \\cdot KC = KI \\cdot KA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle KBI$ và $\\triangle KAC$ có $\\widehat{BKI} = \\widehat{AKC}$ (vì $\\widehat{AKB} = \\widehat{AKC}$ và $I \\in KA$) và $\\widehat{KBI} = \\widehat{KAC}$ (hai góc nội tiếp cùng chắn cung nhỏ $\\wideparen{KC}$ của $(O)$).",
+              "diem": ""
+            },
+            {
+              "noiDung": "Suy ra $\\triangle KBI \\backsim \\triangle KAC$ (góc – góc). Từ đó $\\dfrac{KB}{KA} = \\dfrac{KI}{KC}$, suy ra $KB \\cdot KC = KI \\cdot KA$ (đpcm).",
+              "diem": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "cau": "c",
-      "tieuDe": "c) Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$ và tính $KB, KC$"
+      "tieuDe": "Câu c) Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$ và tính $KB, KC$",
+      "tongDiem": "",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle IAB$ và $\\triangle ICK$ có $\\widehat{AIB} = \\widehat{CIK}$ (hai góc đối đỉnh) và $\\widehat{IAB} = \\widehat{ICK}$ (hai góc nội tiếp cùng chắn cung nhỏ $\\wideparen{KB}$ của $(O)$).<br>Suy ra $\\triangle IAB \\backsim \\triangle ICK$ (góc – góc), do đó $\\dfrac{IA}{IC} = \\dfrac{IB}{IK} \\Rightarrow IA \\cdot IK = IB \\cdot IC$.",
+              "diem": ""
+            },
+            {
+              "noiDung": "Vì $I$ nằm trên đoạn $BC$ (bên trong đường tròn $(O)$) nên $I$ nằm giữa $A$ và $K$, suy ra $KA - IA = KI$.<br>Kết hợp với $KB \\cdot KC = KI \\cdot KA$ (câu b), ta có $KB \\cdot KC - IB \\cdot IC = KI \\cdot KA - KI \\cdot IA = KI(KA - IA) = KI^2$ (đpcm).",
+              "diem": ""
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $KB$ và $KC$ khi $BI = 3\\text{ cm}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $I$ thuộc đoạn $BC$ với $BC = 8\\text{ cm}$, $BI = 3\\text{ cm}$ nên $IC = BC - BI = 5\\text{ cm}$.<br>Vì $BH = 4\\text{ cm}$ và $BI = 3\\text{ cm} < BH$ nên $I$ nằm giữa $B$ và $H$, suy ra $IH = BH - BI = 1\\text{ cm}$.<br>Trong $\\triangle AHI$ vuông tại $H$, áp dụng định lí Pythagore: $AI^2 = AH^2 + IH^2 = 3^2 + 1^2 = 10 \\Rightarrow AI = \\sqrt{10}\\text{ cm}$.",
+              "diem": ""
+            },
+            {
+              "noiDung": "Từ $IA \\cdot IK = IB \\cdot IC$, ta có $KI = \\dfrac{IB \\cdot IC}{IA} = \\dfrac{15}{\\sqrt{10}} = \\dfrac{3\\sqrt{10}}{2}\\text{ cm}$.<br>Thay vào hệ thức ở ý 1: $KB \\cdot KC = KI^2 + IB \\cdot IC = \\dfrac{45}{2} + 15 = \\dfrac{75}{2}$.<br>Trong $\\triangle KBC$ có $KI$ là đường phân giác trong (câu b) nên $\\dfrac{KB}{KC} = \\dfrac{IB}{IC} = \\dfrac{3}{5} \\Rightarrow KB = \\dfrac{3}{5}KC$.<br>Thế vào tích trên: $\\dfrac{3}{5}KC^2 = \\dfrac{75}{2} \\Rightarrow KC^2 = \\dfrac{125}{2} = \\dfrac{250}{4}$. Vì $KC > 0$ nên $KC = \\dfrac{5\\sqrt{10}}{2}\\text{ cm}$ và $KB = \\dfrac{3\\sqrt{10}}{2}\\text{ cm}$.",
+              "diem": ""
+            }
+          ]
+        }
+      ]
     }
   ],
   "goiY": [
     {
       "cau": "a",
       "cacMuc": [
-        "Chứng minh <i>OA</i> là đường trung trực của <i>BC</i> để suy ra <i>OA</i> ⊥ <i>BC</i> tại <i>H</i> và <i>HB</i> = <i>HC</i> = 4 cm. Kẻ thêm đường phụ <i>BD</i>: góc <i>ABD</i> chắn nửa đường tròn nên bằng bao nhiêu độ?",
-        "Xét hai tam giác vuông <i>AHB</i> và <i>ABD</i> có chung góc nhọn <i>BAH</i> để rút ra <i>AH · AD</i> = <i>AB</i>². Sau đó dùng định lí Pythagore tính <i>AH</i>, rồi suy ra đường kính <i>AD</i> và bán kính <i>R</i>."
+        "Chứng minh $OA$ là đường trung trực của $BC$ để suy ra $OA \\perp BC$ tại $H$ và $HB = HC = 4\\text{ cm}$. Kẻ thêm đường phụ $BD$: $\\widehat{ABD}$ chắn nửa đường tròn nên bằng bao nhiêu độ?",
+        "Xét hai tam giác vuông $\\triangle AHB$ và $\\triangle ABD$ có chung $\\widehat{BAH}$ để rút ra $AH \\cdot AD = AB^2$. Sau đó dùng Pythagore tính $AH$, rồi suy ra $AD$ và $R$."
       ]
     },
     {
       "cau": "b",
       "cacMuc": [
-        "Vì tam giác <i>ABC</i> cân tại <i>A</i> nên ∠<i>ABC</i> = ∠<i>ACB</i>. Tìm hai góc nội tiếp cùng chắn cung nhỏ <i>AB</i> và cung nhỏ <i>AC</i> để so sánh ∠<i>AKB</i> với ∠<i>AKC</i>.",
-        "Để có <i>KB · KC</i> = <i>KI · KA</i>, hãy lập tỉ số <i>KB / KA</i> = <i>KI / KC</i> và chứng minh hai tam giác <i>KBI</i> và <i>KAC</i> đồng dạng (g.g) nhờ ∠<i>BKI</i> = ∠<i>AKC</i> và hai góc nội tiếp cùng chắn cung nhỏ <i>KC</i>."
+        "Vì $\\triangle ABC$ cân tại $A$ nên $\\widehat{ABC} = \\widehat{ACB}$. Tìm hai góc nội tiếp cùng chắn $\\wideparen{AB}$ và $\\wideparen{AC}$ để so sánh $\\widehat{AKB}$ với $\\widehat{AKC}$.",
+        "Để chứng minh $KB \\cdot KC = KI \\cdot KA$, hãy lập tỉ số $\\dfrac{KB}{KA} = \\dfrac{KI}{KC}$ và chứng minh $\\triangle KBI \\backsim \\triangle KAC$ (g–g)."
       ]
     },
     {
       "cau": "c",
       "cacMuc": [
-        "Từ câu b đã có <i>KB · KC</i> = <i>KI · KA</i>. Hãy chứng minh ∆<i>IAB</i> ∽ ∆<i>ICK</i> (g.g) để suy ra <i>IB · IC</i> = <i>IA · IK</i>, rồi trừ hai vế và dùng <i>KA</i> − <i>IA</i> = <i>KI</i>.",
-        "Khi <i>BI</i> = 3 cm, tính <i>IC</i>, <i>IH</i>, <i>AI</i> (Pythagore trong ∆<i>AHI</i>) rồi suy ra <i>KI</i> và tích <i>KB · KC</i>. Kết hợp tính chất đường phân giác <i>KB / KC</i> = <i>IB / IC</i> = 3/5 trong ∆<i>KBC</i> để tính <i>KB</i> và <i>KC</i>."
+        "Chứng minh $\\triangle IAB \\backsim \\triangle ICK$ (g–g) để suy ra $IB \\cdot IC = IA \\cdot IK$, rồi kết hợp với $KB \\cdot KC = KI \\cdot KA$ và $KA - IA = KI$.",
+        "Khi $BI = 3\\text{ cm}$, tính $IC, IH, AI$ (Pythagore trong $\\triangle AHI$), rồi tính $KI$ và tích $KB \\cdot KC$. Kết hợp tính chất phân giác $\\dfrac{KB}{KC} = \\dfrac{IB}{IC} = \\dfrac{3}{5}$ để tìm $KB, KC$."
       ]
     }
   ],
