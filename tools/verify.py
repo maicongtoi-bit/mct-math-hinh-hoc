@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Đối chiếu gói Bài 1–6, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
+"""Đối chiếu gói Bài 1–7, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
 import argparse
 import hashlib
 import json
@@ -88,6 +88,19 @@ LESSONS = [
         'solutions': {'a': 240, 'b': 321, 'c': 413},
         'hashes': {
             'ee1d5fe71dc3d542da665ec42ffba328144db5c716fdde6aff9b6a95d19d449d': 'bản MP4 Bài 6 tối ưu web (faststart, 720p cinematic 16:9)',
+        },
+    },
+    {
+        'ma': 'bai-07',
+        'html': 'bai-07/bai-07.html',
+        'json': 'bai-07/bai-07-data.json',
+        'hinh': 'assets/bai-07.svg',
+        'video': 'bai-07/video/bai_7_hinh_hoc_cinematic_16x9_web.mp4',
+        'duration': '05:55',
+        'cues': [0, 45, 80, 122, 163, 200, 232, 257, 314],
+        'solutions': {'a': 122, 'b': 200, 'c': 232},
+        'hashes': {
+            'a989bb5477ed0277a6ef2815dee16400c07cef510323f6bfff00d1677b9f6c92': 'bản MP4 Bài 7 tối ưu web (faststart, 720p cinematic 16:9)',
         },
     },
 ]
