@@ -1,0 +1,630 @@
+{
+  "ma": "bai-12",
+  "soThuTu": 12,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 12 — Song song OC ∥ BD, tứ giác CSOH nội tiếp và diện tích hai cung",
+  "tenNgan": "Bài 12 — CSOH nội tiếp và diện tích hai cung",
+  "chuDe": "Đường tròn · Diện tích hình quạt",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh OC ∥ BD, HO/OB = HQ/QD, QI ∥ CD và tứ giác CSOH nội tiếp. Khi CA = 4 cm, chứng minh MDKC là hình chữ nhật, T là trung điểm BC và tính diện tích phần hình giới hạn bởi hai cung bằng (2π/3 + 4√3) cm².",
+  "deBai": {
+    "moDau": "Cho đường tròn tâm $O$ đường kính $AB = 8\\text{ cm}$; $C \\in (O)$ thỏa $CA < CB$. Vẽ $CH \\perp AB$ tại $H$; $AK \\perp CO$ tại $K$; $AK$ cắt $(O)$ tại $D$ ($D$ khác $A$). $HD$ cắt $CO$ tại $Q$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $OC \\parallel BD$ và $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "$CH$ cắt $AK$ tại $I$; $HK$ cắt $CD$ tại $S$. Chứng minh $QI \\parallel CD$ và $CSOH$ nội tiếp."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "$BD$ cắt $HS$ tại $M$. Gọi $(T)$ là đường tròn qua $C, B, M$. Giả sử $CA = 4\\text{ cm}$. Tính diện tích phần hình giới hạn bởi cung $CDB$ của $(O)$ và cung $CMB$ của $(T)$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -4.0,
+        0.0
+      ],
+      "B": [
+        4.0,
+        0.0
+      ],
+      "C": [
+        -2.0,
+        3.4641
+      ],
+      "H": [
+        -2.0,
+        0.0
+      ],
+      "D": [
+        2.0,
+        3.4641
+      ],
+      "S": [
+        -0.0,
+        3.4641
+      ],
+      "I": [
+        -2.0,
+        1.1547
+      ],
+      "K": [
+        -1.0,
+        1.7321
+      ],
+      "Q": [
+        -0.6667,
+        1.1547
+      ],
+      "N": [
+        -1.3333,
+        1.1547
+      ],
+      "M": [
+        1.0,
+        5.1962
+      ],
+      "T": [
+        1.0,
+        1.7321
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OC \\parallel BD$",
+      "moTa": "Đường thẳng $AD$ cùng vuông góc với $BD$ và với $OC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OC \\parallel BD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$AD \\perp BD$ tại $D$ và $OC \\perp AD$ tại $K$ nên $BD \\parallel OC$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\widehat{ADB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$) $\\Rightarrow AD \\perp BD$ tại $D$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$AK \\perp CO$ tại $K$ (giả thiết), $D \\in AK \\Rightarrow OC \\perp AD$ tại $K$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s1"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$",
+      "moTa": "Áp dụng định lí Thalès trong $\\triangle HDB$ với $OQ \\parallel BD$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$\\dfrac{HO}{HB} = \\dfrac{HQ}{HD}$ (Thalès), suy ra $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g0",
+          "content": "Trong $\\triangle HDB$: $OQ \\parallel BD$ ($Q \\in CO$, $OC \\parallel BD$ ở câu a1), $O \\in HB$, $Q \\in HD$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g0",
+          "a2_s1"
+        ],
+        [
+          "a2_s1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_s1",
+        "a2_g0"
+      ],
+      "forward": [
+        "a2_g0",
+        "a2_s1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $QI \\parallel CD$",
+      "moTa": "$I$ là trực tâm của $\\triangle OCA$ nên $OI \\parallel BC$, bắc cầu tỉ số sang Thalès đảo trong $\\triangle HCD$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$QI \\parallel CD$ (Thalès đảo trong $\\triangle HCD$: $I \\in HC$, $Q \\in HD$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$\\dfrac{IH}{IC} = \\dfrac{OH}{OB}$ và $\\dfrac{OH}{OB} = \\dfrac{HQ}{QD}$ (câu a2) $\\Rightarrow \\dfrac{IH}{IC} = \\dfrac{HQ}{QD}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$CH, AK$ là đường cao $\\triangle OCA \\Rightarrow I$ là trực tâm, $OI \\perp AC$; mà $AC \\perp BC \\Rightarrow OI \\parallel BC$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "Thalès trong $\\triangle HCB$: $\\dfrac{IH}{IC} = \\dfrac{OH}{OB}$; kết hợp $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$ (câu a2)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_s1"
+        ],
+        [
+          "b1_g2",
+          "b1_s1"
+        ],
+        [
+          "b1_s1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_s1",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_s1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $CSOH$ nội tiếp",
+      "moTa": "Chuỗi tỉ số nhờ $IQ \\parallel CD$ cho $CS = SD$, suy ra $OS \\perp CD$; $S$ và $H$ cùng nhìn $OC$ dưới góc vuông.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$C, S, O, H$ nội tiếp đường tròn đường kính $OC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$OS \\perp CD$ tại $S \\Rightarrow \\triangle CSO$ vuông tại $S$; $\\triangle CHO$ vuông tại $H$ nên cùng thuộc đường tròn đường kính $OC$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$N = IQ \\cap HK$; $IQ \\parallel CD$ cho $\\dfrac{IN}{CS} = \\dfrac{HI}{HC} = \\dfrac{IQ}{CD} = \\dfrac{IK}{KD} = \\dfrac{IN}{SD} \\Rightarrow CS = SD$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$OC = OD = R$ nên $OS$ là đường trung trực của $CD \\Rightarrow OS \\perp CD$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_g2",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_s1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_s1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Xác định tâm $T$ và diện tích nửa hình tròn $(T)$",
+      "moTa": "$MDKC$ là hình chữ nhật nên $\\triangle CMB$ vuông tại $M$, suy ra $T$ là trung điểm của $BC$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$T$ là trung điểm $BC$; phần giới hạn bởi cung $CMB$ và dây $CB$ bằng $6\\pi\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$MDKC$ là hình chữ nhật $\\Rightarrow MD \\perp CM \\Rightarrow \\triangle CMB$ vuông tại $M$; $BC = 4\\sqrt{3}\\text{ cm} \\Rightarrow S_{(T)} = 12\\pi\\text{ cm}^2$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$MD \\parallel CK$ cho $\\dfrac{MS}{SK} = \\dfrac{SD}{SC} = 1 \\Rightarrow S$ trung điểm $MK$ và $CD$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$MDKC$ là hình bình hành có $\\widehat{CKD} = 90^\\circ$ nên là hình chữ nhật; $CA = 4\\text{ cm}$, $AB = 8\\text{ cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_s1"
+        ],
+        [
+          "c1_g2",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích phần hình giới hạn bởi hai cung",
+      "moTa": "Lấy diện tích nửa hình tròn $(T)$ trừ đi hình viên phân của $(O)$ cắt bởi dây $CB$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S = 6\\pi - \\left(\\dfrac{16\\pi}{3} - 4\\sqrt{3}\\right) = \\dfrac{2\\pi}{3} + 4\\sqrt{3}\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "Hình viên phân cung $CDB$ dây $CB$ của $(O)$ bằng quạt $COB$ trừ $S_{\\triangle COB}$: $\\dfrac{16\\pi}{3} - 4\\sqrt{3}\\text{ cm}^2$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g1",
+          "content": "$OC = OA = AC = 4\\text{ cm} \\Rightarrow \\triangle OCA$ đều, $\\widehat{COB} = 120^\\circ$; $OT = 2\\text{ cm}$, $OT \\perp BC$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_g2",
+          "content": "Quạt $COB$: $\\dfrac{\\pi \\cdot 4^2 \\cdot 120}{360} = \\dfrac{16\\pi}{3}\\text{ cm}^2$; $S_{\\triangle COB} = \\dfrac{1}{2} \\cdot 2 \\cdot 4\\sqrt{3} = 4\\sqrt{3}\\text{ cm}^2$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g1",
+          "c2_s1"
+        ],
+        [
+          "c2_g2",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g1",
+        "c2_g2",
+        "c2_s1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OC \\parallel BD$ và $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OC \\parallel BD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có: $\\widehat{ADB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$) $\\Rightarrow AD \\perp BD$ tại $D$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $AK \\perp CO$ tại $K$ (giả thiết) và $D \\in AK$ nên $OC \\perp AD$ tại $K$. Do đó $BD \\parallel OC$ (cùng vuông góc với $AD$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle HDB$, ta có $OQ \\parallel BD$ (vì $Q \\in CO$ và $OC \\parallel BD$), $O \\in HB$, $Q \\in HD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Theo định lí Thalès, $\\dfrac{HO}{HB} = \\dfrac{HQ}{HD}$; từ đó suy ra $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $QI \\parallel CD$ và $CSOH$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $QI \\parallel CD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle OCA$, $CH$ là đường cao ($CH \\perp AB$) và $AK$ là đường cao ($AK \\perp OC$); hai đường cao cắt nhau tại $I$ nên $I$ là trực tâm của $\\triangle OCA$, do đó $OI \\perp AC$ $(1)$.<br>Mà $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$) nên $AC \\perp BC$ tại $C$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra $OI \\parallel BC$ (cùng vuông góc với $AC$). Theo định lí Thalès trong $\\triangle HCB$ ($I \\in HC$, $O \\in HB$), $\\dfrac{HI}{HC} = \\dfrac{HO}{HB}$, từ đó $\\dfrac{IH}{IC} = \\dfrac{OH}{OB}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $\\dfrac{OH}{OB} = \\dfrac{HQ}{QD}$ (câu a) nên $\\dfrac{IH}{IC} = \\dfrac{HQ}{QD}$. Trong $\\triangle HCD$ có $I \\in HC$, $Q \\in HD$ nên theo định lí Thalès đảo, $IQ \\parallel CD$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $CSOH$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $N = IQ \\cap HK$. Vì $IQ \\parallel CD$ (chứng minh trên) nên:<br>$\\dfrac{IN}{CS} = \\dfrac{HI}{HC}$ (Thalès trong $\\triangle HSC$: $I \\in HC$, $N \\in HS$, $IN \\parallel CS$);<br>$\\dfrac{HI}{HC} = \\dfrac{IQ}{CD}$ (Thalès trong $\\triangle HCD$: $I \\in HC$, $Q \\in HD$, $IQ \\parallel CD$);<br>$\\dfrac{IQ}{CD} = \\dfrac{IK}{KD}$ (hệ quả Thalès với hai đường thẳng $AD$ và $CO$ cắt nhau tại $K$, $IQ \\parallel CD$);<br>$\\dfrac{IK}{KD} = \\dfrac{IN}{SD}$ (Thalès trong $\\triangle KSD$: $I \\in KD$, $N \\in KS$, $IN \\parallel SD$).<br>Suy ra $\\dfrac{IN}{CS} = \\dfrac{IN}{SD}$, do đó $CS = SD$, tức $S$ là trung điểm của $CD$. Mà $OC = OD$ (bán kính của $(O)$) nên $OS$ là đường trung trực của $CD$, do đó $OS \\perp CD$ tại $S$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle CHO$ vuông tại $H$ ($CH \\perp AB$) nên $C, H, O$ cùng thuộc đường tròn đường kính $OC$; $\\triangle CSO$ vuông tại $S$ ($OS \\perp CD$) nên $C, S, O$ cùng thuộc đường tròn đường kính $OC$.<br>Do đó $C, S, O, H$ cùng thuộc đường tròn đường kính $OC$, tức tứ giác $CSOH$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích phần hình giới hạn bởi cung $CDB$ của $(O)$ và cung $CMB$ của $(T)$, biết $CA = 4\\text{ cm}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Xác định tâm $T$ và diện tích nửa hình tròn $(T)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $MD \\parallel CK$ (vì $M \\in BD$, $K \\in CO$ và $BD \\parallel OC$) nên $\\dfrac{MS}{SK} = \\dfrac{SD}{SC}$ (hai tam giác $MSD$ và $KSC$ đồng dạng).<br>Mà $SC = SD$ (câu b) nên $MS = SK$, tức $S$ là trung điểm của $MK$; $S$ cũng là trung điểm của $CD$ nên tứ giác $MDKC$ có hai đường chéo cắt nhau tại trung điểm của mỗi đường, do đó $MDKC$ là hình bình hành.<br>Mà $\\widehat{CKD} = 90^\\circ$ ($AK \\perp CO$ tại $K$) nên $MDKC$ là hình chữ nhật, do đó $MD \\perp CM$ tại $M$. Vì $M \\in BD$ nên $\\triangle CMB$ vuông tại $M$, do đó $C, M, B$ cùng thuộc đường tròn đường kính $BC$. Vậy $(T)$ có đường kính $BC$, tâm $T$ là trung điểm của $BC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ACB$ vuông tại $C$, theo định lí Pythagore: $BC^2 = AB^2 - AC^2 = 8^2 - 4^2 = 48 \\Rightarrow BC = 4\\sqrt{3}\\text{ cm}$.<br>Bán kính của $(T)$ bằng $\\dfrac{BC}{2} = 2\\sqrt{3}\\text{ cm}$ nên $S_{(T)} = \\pi(2\\sqrt{3})^2 = 12\\pi\\text{ cm}^2$. Vì $BC$ là đường kính của $(T)$ nên diện tích phần hình giới hạn bởi cung $CMB$ và dây $CB$ của $(T)$ là $\\dfrac{S_{(T)}}{2} = 6\\pi\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích phần hình giới hạn bởi hai cung",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OC = OA = \\dfrac{AB}{2} = 4\\text{ cm}$ và $AC = 4\\text{ cm}$ nên $\\triangle OCA$ đều, do đó $\\widehat{COA} = 60^\\circ \\Rightarrow \\widehat{COB} = 180^\\circ - 60^\\circ = 120^\\circ$.<br>Diện tích hình quạt $COB$ của $(O)$ là $\\dfrac{\\pi \\cdot 4^2 \\cdot 120}{360} = \\dfrac{16\\pi}{3}\\text{ cm}^2$.<br>$T$ là trung điểm của $BC$, $O$ là trung điểm của $AB$ nên $OT$ là đường trung bình của $\\triangle ACB$, do đó $OT = \\dfrac{AC}{2} = 2\\text{ cm}$ và $OT \\parallel AC$; mà $AC \\perp BC$ nên $OT \\perp BC$. Vậy $S_{\\triangle COB} = \\dfrac{1}{2} \\cdot OT \\cdot BC = \\dfrac{1}{2} \\cdot 2 \\cdot 4\\sqrt{3} = 4\\sqrt{3}\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Diện tích phần hình giới hạn bởi cung $CDB$ và dây $CB$ của $(O)$ bằng diện tích hình quạt $COB$ trừ diện tích $\\triangle COB$, tức $\\left(\\dfrac{16\\pi}{3} - 4\\sqrt{3}\\right)\\text{ cm}^2$.<br>Phần hình cần tính là hiệu của hai phần hình cùng giới hạn bởi dây $CB$: phần của $(T)$ trừ phần của $(O)$, nên diện tích cần tìm là: $S = 6\\pi - \\left(\\dfrac{16\\pi}{3} - 4\\sqrt{3}\\right) = \\dfrac{2\\pi}{3} + 4\\sqrt{3}\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chứng minh $AD$ cùng vuông góc với $BD$ (góc nội tiếp chắn nửa đường tròn) và với $OC$ (giả thiết).",
+        "Áp dụng định lí Thalès trong $\\triangle HDB$ với $OQ \\parallel BD$ để suy ra $\\dfrac{HO}{OB} = \\dfrac{HQ}{QD}$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chỉ ra $I$ là trực tâm của $\\triangle OCA$ để có $OI \\parallel BC$, lập tỉ số $\\dfrac{IH}{IC} = \\dfrac{OH}{OB} = \\dfrac{HQ}{QD}$ rồi dùng Thalès đảo.",
+        "Gọi $N = IQ \\cap HK$, dùng chuỗi tỉ số Thalès từ $IQ \\parallel CD$ để suy ra $CS = SD$, từ đó $OS \\perp CD$ và $C, S, O, H$ cùng thuộc đường tròn đường kính $OC$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh $MDKC$ là hình bình hành có $\\widehat{CKD} = 90^\\circ$ nên là hình chữ nhật, suy ra $\\triangle CMB$ vuông tại $M$ và $T$ là trung điểm của $BC$.",
+        "Tính nửa hình tròn $(T)$ bằng $6\\pi\\text{ cm}^2$ rồi trừ đi hình viên phân $CDB$ của $(O)$ (bằng quạt $COB$ trừ $S_{\\triangle COB}$)."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_12_hinh_hoc_manim_dark.mp4",
+    "tieuDe": "Bài 12 · CSOH nội tiếp và diện tích hai cung",
+    "thoiLuong": "04:18",
+    "thoiLuongGiay": 258.49,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 22,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 37,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 72,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 88,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 107,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 125,
+        "ten": "Câu b (1) · QI ∥ CD",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 145,
+        "ten": "Câu b (2) · CSOH nội tiếp"
+      },
+      {
+        "giay": 164,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 182,
+        "ten": "Câu c (1) · Tâm T và nửa hình tròn (T)",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 207,
+        "ten": "Câu c (2) · Diện tích giới hạn hai cung"
+      },
+      {
+        "giay": 236,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
