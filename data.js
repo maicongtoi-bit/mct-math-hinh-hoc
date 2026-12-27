@@ -38,15 +38,20 @@ window.WEB_HINH_HOC = {
     },
     {
       "ma": "bai-02",
-      "ten": "Bài 2 — (đặt tên bài ở đây)",
-      "chuDe": "Hình học",
+      "tenNgan": "Bài 2 — Đường tròn ngoại tiếp và góc nội tiếp",
+      "hinh": "assets/bai-02.svg",
+      "goiY": "bai-02/bai-02.html#goi-y",
+      "ten": "Bài 2 — Đường tròn ngoại tiếp, góc nội tiếp và tam giác đồng dạng",
+      "chuDe": "Đường tròn · Góc nội tiếp",
       "lop": "9",
-      "trangThai": "sap-co",
-      "tomTat": "",
-      "de": "",
-      "soDo": "",
-      "loiGiai": "",
-      "video": ""
+      "trangThai": "da-dang",
+      "tomTat": "Chứng minh AH · AD = AB², tính bán kính đường tròn ngoại tiếp tam giác cân ABC, chứng minh KA là phân giác góc BKC, KB · KC = KI · KA, KI² = KB · KC − IB · IC và tính KB, KC.",
+      "de": "bai-02/bai-02.html#de",
+      "soDo": "bai-02/bai-02.html#so-do",
+      "loiGiai": "bai-02/bai-02.html#loi-giai",
+      "video": "bai-02/video/bai_2_hinh_hoc_9_dark_mct.mp4",
+      "trangVideo": "bai-02/bai-02.html#video",
+      "thoiLuong": "06:23"
     },
     {
       "ma": "bai-03",

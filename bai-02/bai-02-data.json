@@ -1,0 +1,152 @@
+{
+  "ma": "bai-02",
+  "soThuTu": 2,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 2 — Đường tròn ngoại tiếp, góc nội tiếp và tam giác đồng dạng",
+  "tenNgan": "Bài 2 — Đường tròn ngoại tiếp và góc nội tiếp",
+  "chuDe": "Đường tròn · Góc nội tiếp",
+  "lop": "9",
+  "diemToiDa": "",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh AH · AD = AB², tính bán kính đường tròn ngoại tiếp tam giác cân ABC, chứng minh KA là phân giác góc BKC, KB · KC = KI · KA, KI² = KB · KC − IB · IC và tính KB, KC.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ cân tại $A$ nội tiếp đường tròn $(O)$ có $AB = AC = 5\\text{ cm}$; $BC = 8\\text{ cm}$. Đường thẳng $OA$ cắt $BC$ tại $H$ và cắt đường tròn tại điểm $D$ ($D$ khác $A$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh rằng $AH \\cdot AD = AB^2$ và tính bán kính đường tròn $(O)$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Trên đoạn $BC$ lấy điểm $I$, khác $B$ và $C$, $AI$ cắt đường tròn tại điểm $K$ ($K$ khác $A$). Chứng minh rằng $KA$ là phân giác của $\\widehat{BKC}$ và $KB \\cdot KC = KI \\cdot KA$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Biết rằng $BI = 3\\text{ cm}$. Chứng minh rằng $KI^2 = KB \\cdot KC - IB \\cdot IC$, từ đó tính $KB, KC$."
+      }
+    ]
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Sơ đồ a1 — Chứng minh $AH \\cdot AD = AB^2$"
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Sơ đồ a2 — Tính bán kính đường tròn $(O)$"
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Sơ đồ b1 — Chứng minh $KA$ là phân giác của $\\widehat{BKC}$"
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Sơ đồ b2 — Chứng minh $KB \\cdot KC = KI \\cdot KA$"
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Sơ đồ c1 — Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$"
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Sơ đồ c2 — Tính $KB, KC$ khi $BI = 3$ cm"
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "a) Chứng minh $AH \\cdot AD = AB^2$ và tính bán kính đường tròn $(O)$"
+    },
+    {
+      "cau": "b",
+      "tieuDe": "b) Chứng minh $KA$ là phân giác của $\\widehat{BKC}$ và $KB \\cdot KC = KI \\cdot KA$"
+    },
+    {
+      "cau": "c",
+      "tieuDe": "c) Chứng minh $KI^2 = KB \\cdot KC - IB \\cdot IC$ và tính $KB, KC$"
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chứng minh <i>OA</i> là đường trung trực của <i>BC</i> để suy ra <i>OA</i> ⊥ <i>BC</i> tại <i>H</i> và <i>HB</i> = <i>HC</i> = 4 cm. Kẻ thêm đường phụ <i>BD</i>: góc <i>ABD</i> chắn nửa đường tròn nên bằng bao nhiêu độ?",
+        "Xét hai tam giác vuông <i>AHB</i> và <i>ABD</i> có chung góc nhọn <i>BAH</i> để rút ra <i>AH · AD</i> = <i>AB</i>². Sau đó dùng định lí Pythagore tính <i>AH</i>, rồi suy ra đường kính <i>AD</i> và bán kính <i>R</i>."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Vì tam giác <i>ABC</i> cân tại <i>A</i> nên ∠<i>ABC</i> = ∠<i>ACB</i>. Tìm hai góc nội tiếp cùng chắn cung nhỏ <i>AB</i> và cung nhỏ <i>AC</i> để so sánh ∠<i>AKB</i> với ∠<i>AKC</i>.",
+        "Để có <i>KB · KC</i> = <i>KI · KA</i>, hãy lập tỉ số <i>KB / KA</i> = <i>KI / KC</i> và chứng minh hai tam giác <i>KBI</i> và <i>KAC</i> đồng dạng (g.g) nhờ ∠<i>BKI</i> = ∠<i>AKC</i> và hai góc nội tiếp cùng chắn cung nhỏ <i>KC</i>."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ câu b đã có <i>KB · KC</i> = <i>KI · KA</i>. Hãy chứng minh ∆<i>IAB</i> ∽ ∆<i>ICK</i> (g.g) để suy ra <i>IB · IC</i> = <i>IA · IK</i>, rồi trừ hai vế và dùng <i>KA</i> − <i>IA</i> = <i>KI</i>.",
+        "Khi <i>BI</i> = 3 cm, tính <i>IC</i>, <i>IH</i>, <i>AI</i> (Pythagore trong ∆<i>AHI</i>) rồi suy ra <i>KI</i> và tích <i>KB · KC</i>. Kết hợp tính chất đường phân giác <i>KB / KC</i> = <i>IB / IC</i> = 3/5 trong ∆<i>KBC</i> để tính <i>KB</i> và <i>KC</i>."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_2_hinh_hoc_9_dark_mct.mp4",
+    "tieuDe": "Bài 2 · Đường tròn ngoại tiếp và góc nội tiếp",
+    "thoiLuong": "06:23",
+    "thoiLuongGiay": 383.28,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 85,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 127,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 146,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 197,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 216,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 268,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 287,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 354,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
