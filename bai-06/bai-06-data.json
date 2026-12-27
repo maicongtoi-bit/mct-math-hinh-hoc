@@ -1,0 +1,595 @@
+{
+  "ma": "bai-06",
+  "soThuTu": 6,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 6 — Đường cao, tứ giác nội tiếp AEKI và tính DL, DH",
+  "tenNgan": "Bài 6 — Trực tâm, tứ giác AEKI và tính DL, DH",
+  "chuDe": "Đường cao · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh BE là đường cao, AD ⊥ BC, tứ giác AEKI nội tiếp và AI ⊥ AJ. Biết S_ABC = (2/9)S_AIJ, BD = 2 cm và CD = 8 cm, tính DL = 4 cm và DH = 2 cm.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn nội tiếp đường tròn $(O)$ ($AB < AC$), đường tròn $(M)$ đường kính $BC$ cắt $AC$, $AB$ lần lượt tại $E$, $F$ ($E$ khác $C$; $F$ khác $B$); $BE$ cắt $CF$ tại $H$; $AH$ cắt $BC$ tại $D$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh rằng $BE$ là đường cao của $\\triangle ABC$ và $AD \\perp BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Đường thẳng $AH$ cắt đường tròn $(M)$ tại $L$, $K$ ($L$ nằm giữa $A$ và $H$), đường thẳng qua $K$ song song với $BC$ cắt đường thẳng $BE$ và $CF$ theo thứ tự tại $I$ và $J$. Chứng minh rằng $AEKI$ nội tiếp và $AI \\perp AJ$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Biết rằng $S_{\\triangle ABC} = \\dfrac{2}{9}S_{\\triangle AIJ}$, $BD = 2\\text{ cm}$ và $CD = 8\\text{ cm}$. Tính $DL$, $DH$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "A": [
+        0.0,
+        8.0
+      ],
+      "B": [
+        -2.0,
+        0.0
+      ],
+      "C": [
+        8.0,
+        0.0
+      ],
+      "D": [
+        0.0,
+        0.0
+      ],
+      "H": [
+        0.0,
+        2.0
+      ],
+      "M": [
+        3.0,
+        0.0
+      ],
+      "O": [
+        3.0,
+        3.0
+      ],
+      "L": [
+        0.0,
+        4.0
+      ],
+      "K": [
+        0.0,
+        -4.0
+      ],
+      "E": [
+        3.0,
+        5.0
+      ],
+      "F": [
+        -1.4118,
+        2.3529
+      ],
+      "I": [
+        -6.0,
+        -4.0
+      ],
+      "J": [
+        24.0,
+        -4.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a — $BE$ là đường cao của $\\triangle ABC$ và $AD \\perp BC$",
+      "moTa": "Khai thác góc nội tiếp chắn nửa đường tròn $(M)$ tại $E$ và $F$ để xác định trực tâm $H$ của $\\triangle ABC$.",
+      "nodes": [
+        {
+          "id": "a_kl",
+          "content": "$BE$ là đường cao của $\\triangle ABC$ và $AD \\perp BC$ tại $D$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a_t1",
+          "content": "$BE$, $CF$ là hai đường cao cắt nhau tại $H$ nên $H$ là trực tâm của $\\triangle ABC$, do đó $AD$ là đường cao thứ ba",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a_g1",
+          "content": "Trong $(M)$: $\\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) nên $BE \\perp AC$ tại $E$, $BE$ là đường cao của $\\triangle ABC$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a_g2",
+          "content": "Trong $(M)$: $\\widehat{BFC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) nên $CF \\perp AB$ tại $F$, $CF$ là đường cao của $\\triangle ABC$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a_g1",
+          "a_t1"
+        ],
+        [
+          "a_g2",
+          "a_t1"
+        ],
+        [
+          "a_t1",
+          "a_kl"
+        ]
+      ],
+      "backward": [
+        "a_kl",
+        "a_t1",
+        "a_g1",
+        "a_g2"
+      ],
+      "forward": [
+        "a_g1",
+        "a_g2",
+        "a_t1",
+        "a_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AEKI$ nội tiếp",
+      "moTa": "Tìm hai tam giác vuông $\\triangle AIK$ và $\\triangle AIE$ cùng nhận đoạn $AI$ làm cạnh huyền.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AEKI$ nội tiếp, suy ra $\\widehat{IAK} = \\widehat{IEK}$ (hai góc nội tiếp cùng chắn cung $IK$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_t1",
+          "content": "Từ $(1)$ và $(2)$: $A$, $I$, $K$, $E$ cùng thuộc đường tròn đường kính $AI$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$AK \\perp BC$ và $BC \\parallel IK$ nên $IK \\perp AK$ tại $K$: $\\triangle AIK$ vuông tại $K$, $A, I, K$ thuộc đường tròn đường kính $AI$ $(1)$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\triangle AIE$ vuông tại $E$ ($BE \\perp AC$ tại $E$): $A, I, E$ thuộc đường tròn đường kính $AI$ $(2)$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_t1"
+        ],
+        [
+          "b1_g2",
+          "b1_t1"
+        ],
+        [
+          "b1_t1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_t1",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_t1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AI \\perp AJ$",
+      "moTa": "Tương tự ý 1, chứng minh $AJKF$ nội tiếp rồi cộng hai góc $\\widehat{IAK}$ và $\\widehat{KAJ}$ thành $\\widehat{BEC} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AI \\perp AJ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_s1",
+          "content": "Trong $(M)$: $\\widehat{KFC} = \\widehat{KEC}$ (cùng chắn cung $CK$) nên $\\widehat{KAJ} = \\widehat{KEC}$; lại có $\\widehat{IAK} = \\widehat{IEK}$ (câu b1), cộng lại được $\\widehat{IAJ} = \\widehat{BEC} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g0",
+          "content": "$\\triangle AJK$ vuông tại $K$ ($AK \\perp KJ$) và $\\triangle AFJ$ vuông tại $F$ ($CF \\perp AB$) cùng nội tiếp đường tròn đường kính $AJ$ nên $AJKF$ nội tiếp, suy ra $\\widehat{KFJ} = \\widehat{KAJ}$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g0",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_s1",
+        "b2_g0"
+      ],
+      "forward": [
+        "b2_g0",
+        "b2_s1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $DL$",
+      "moTa": "Xét hai tam giác vuông đồng dạng trong $\\triangle BLC$ vuông tại $L$ có đường cao $LD$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$DL^2 = DB \\cdot DC = 2 \\cdot 8 = 16$ nên $DL = 4\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\triangle DLB \\backsim \\triangle DCL$ (g.g): hai góc vuông tại $D$ và $\\widehat{DLB} = \\widehat{DCL}$ (cùng phụ $\\widehat{DLC}$), suy ra $\\dfrac{DL}{DC} = \\dfrac{DB}{DL}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "Trong $(M)$: $\\widehat{BLC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) nên $BL \\perp LC$ tại $L$, $\\triangle BLC$ vuông tại $L$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Biểu diễn $AK$ và $IJ$ theo $x = DH$",
+      "moTa": "Đặt $DH = x$ ($x < 4$), chứng minh $DL = DK = 4\\text{ cm}$, rồi dùng đồng dạng và định lí Thalès để tính $AD$, $AK$ và $IJ$ theo $x$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$AK = \\dfrac{4(4 + x)}{x}$, $IJ = \\dfrac{10(x + 4)}{x}$, $HK = x + 4$, $BC = 10\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\triangle BDH \\backsim \\triangle ADC$ (g.g) $\\Rightarrow AD \\cdot DH = BD \\cdot DC$, $AD = \\dfrac{16}{x}$ và $AK = AD + DK = \\dfrac{4(4 + x)}{x}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_s2",
+          "content": "Trong $\\triangle HIK$, $BD \\parallel IK \\Rightarrow \\dfrac{HB}{HI} = \\dfrac{HD}{HK}$; trong $\\triangle HIJ$, $BC \\parallel IJ \\Rightarrow \\dfrac{BC}{IJ} = \\dfrac{HB}{HI}$; suy ra $IJ = \\dfrac{HK \\cdot BC}{HD} = \\dfrac{(x + 4) \\cdot 10}{x}$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "$\\triangle MDL = \\triangle MDK$ (ch–cgv) nên $DL = DK = 4\\text{ cm}$; đặt $DH = x\\text{ cm}$ ($x < 4$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_g0",
+          "c2_s2"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ],
+        [
+          "c2_s2",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_s2",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_s2",
+        "c2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c3",
+      "tieuDe": "Câu c · Ý 3 — Tính $DH$ từ tỉ số diện tích",
+      "moTa": "Thay $AD, BC, AK, IJ$ vào tỉ số $\\dfrac{S_{\\triangle ABC}}{S_{\\triangle AIJ}} = \\dfrac{2}{9}$ để lập phương trình bậc hai theo $x$.",
+      "nodes": [
+        {
+          "id": "c3_kl",
+          "content": "$x = 2$ (nhận, vì $x < 4$) hoặc $x = 8$ (loại), vậy $DH = 2\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c3_s1",
+          "content": "$9 \\cdot AD \\cdot BC = 2 \\cdot AK \\cdot IJ$, thay $AD = \\dfrac{16}{x}$, $BC = 10$, $AK = \\dfrac{4(4 + x)}{x}$, $IJ = \\dfrac{10(x + 4)}{x}$ được $x^2 - 10x + 16 = 0$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c3_g0",
+          "content": "$S_{\\triangle ABC} = \\dfrac{2}{9}S_{\\triangle AIJ}$, với $S_{\\triangle ABC} = \\dfrac{1}{2}AD \\cdot BC$ và $S_{\\triangle AIJ} = \\dfrac{1}{2}AK \\cdot IJ$ ($AK \\perp IJ$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c3_g0",
+          "c3_s1"
+        ],
+        [
+          "c3_s1",
+          "c3_kl"
+        ]
+      ],
+      "backward": [
+        "c3_kl",
+        "c3_s1",
+        "c3_g0"
+      ],
+      "forward": [
+        "c3_g0",
+        "c3_s1",
+        "c3_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh rằng $BE$ là đường cao của $\\triangle ABC$ và $AD \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $BE$, $CF$ là đường cao và $AD \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(M)$ ta có: $\\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Nên $BE \\perp AC$ tại $E$. Suy ra $BE$ là đường cao của $\\triangle ABC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Chứng minh $AD \\perp BC$: xét $(M)$ ta có $\\widehat{BFC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) nên $CF \\perp AB$ tại $F$. Suy ra $CF$ là đường cao của $\\triangle ABC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABC$, ta có: $BE$, $CF$ là đường cao và $BE$ cắt $CF$ tại $H$. Suy ra $H$ là trực tâm của $\\triangle ABC$ $\\Rightarrow AD$ là đường cao của $\\triangle ABC$. Do đó $AD \\perp BC$ tại $D$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh rằng $AEKI$ nội tiếp và $AI \\perp AJ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AEKI$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có: $AK \\perp BC$, $BC \\parallel IK \\Rightarrow IK \\perp AK$ tại $K \\Rightarrow \\triangle AIK$ vuông tại $K \\Rightarrow \\triangle AIK$ nội tiếp đường tròn đường kính $AI \\Rightarrow A, I, K$ thuộc đường tròn đường kính $AI$. $(1)$",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có: $\\triangle AIE$ vuông tại $E$ ($BE \\perp AC$ tại $E$) $\\Rightarrow \\triangle AIE$ nội tiếp đường tròn đường kính $AI \\Rightarrow A, I, E$ thuộc đường tròn đường kính $AI$. $(2)$<br>$(1), (2) \\Rightarrow A, I, K, E$ thuộc đường tròn đường kính $AI$. Do đó, $AIKE$ nội tiếp $\\Rightarrow \\widehat{IAK} = \\widehat{IEK}$ (góc nội tiếp cùng chắn cung $IK$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AI \\perp AJ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle AJK$ vuông tại $K$ ($AK \\perp KJ$) $\\Rightarrow A, J, K$ thuộc đường tròn đường kính $AJ$. $(3)$<br>Ta có $\\triangle AFJ$ vuông tại $F$ ($CF \\perp AB$ tại $F$) $\\Rightarrow A, F, J$ thuộc đường tròn đường kính $AJ$. $(4)$<br>$(3), (4)$ suy ra $A, J, K, F$ thuộc đường tròn đường kính $AJ \\Rightarrow AJKF$ nội tiếp $\\Rightarrow \\widehat{KFJ} = \\widehat{KAJ}$ (góc nội tiếp cùng chắn cung $KJ$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $\\widehat{KFC} = \\widehat{KEC}$ (góc nội tiếp cùng chắn cung $CK$ của $(M)$). Suy ra $\\widehat{KAJ} = \\widehat{KEC}$.<br>Lại có: $\\widehat{IAK} = \\widehat{IEK}$ (chứng minh trên). Do đó: $\\widehat{KAJ} + \\widehat{IAK} = \\widehat{KEC} + \\widehat{IEK} \\Rightarrow \\widehat{IAJ} = \\widehat{BEC} = 90^\\circ \\Rightarrow IA \\perp AJ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Biết $S_{\\triangle ABC} = \\dfrac{2}{9}S_{\\triangle AIJ}$, $BD = 2\\text{ cm}$ và $CD = 8\\text{ cm}$. Tính $DL$, $DH$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $DL$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(M)$ ta có $\\widehat{BLC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) nên $BL \\perp LC$ tại $L$, hay $\\triangle BLC$ vuông tại $L$.<br>Xét $\\triangle DLB$ và $\\triangle DCL$, ta có: $\\widehat{LDB} = \\widehat{LDC} = 90^\\circ$ ($AD \\perp BC$ tại $D$) và $\\widehat{DLB} = \\widehat{DCL}$ (cùng phụ với $\\widehat{DLC}$). Suy ra $\\triangle DLB \\backsim \\triangle DCL$ (g.g) $\\Rightarrow \\dfrac{DL}{DC} = \\dfrac{DB}{DL} \\Rightarrow DL^2 = DB \\cdot DC = 2 \\cdot 8 = 16 \\Rightarrow DL = 4\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $DH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MDL$ và $\\triangle MDK$ vuông tại $D$, ta có: $ML = MK$ (bán kính $(M)$) và $MD$ là cạnh chung $\\Rightarrow \\triangle MDL = \\triangle MDK$ (cạnh huyền – cạnh góc vuông) $\\Rightarrow DL = DK = 4\\text{ cm}$.<br>Đặt $DH = x\\text{ cm}$ ($DH < DL = 4$). Xét $\\triangle BDH$ và $\\triangle ADC$, có $\\widehat{BDH} = \\widehat{ADC} = 90^\\circ$ và $\\widehat{HBD} = \\widehat{DAC}$ (cùng phụ $\\widehat{ACB}$) $\\Rightarrow \\triangle BDH \\backsim \\triangle ADC$ (g.g) $\\Rightarrow \\dfrac{BD}{AD} = \\dfrac{DH}{DC} \\Rightarrow AD \\cdot DH = BD \\cdot DC \\Rightarrow AD = \\dfrac{16}{x}$.<br>Ta có: $AK = AD + DK = \\dfrac{16}{x} + 4 = \\dfrac{4(4 + x)}{x}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có: $HK = HD + DK = x + 4$; $BC = BD + CD = 2 + 8 = 10$.<br>Xét $\\triangle HIK$, có $BD \\parallel IK \\Rightarrow \\dfrac{HB}{HI} = \\dfrac{HD}{HK}$. Xét $\\triangle HIJ$, có $BC \\parallel IJ \\Rightarrow \\dfrac{BC}{IJ} = \\dfrac{HB}{HI}$.<br>Suy ra $\\dfrac{BC}{IJ} = \\dfrac{HD}{HK} \\Rightarrow IJ = \\dfrac{HK \\cdot BC}{HD} = \\dfrac{(x + 4) \\cdot 10}{x}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có: $\\dfrac{S_{\\triangle ABC}}{S_{\\triangle AIJ}} = \\dfrac{2}{9} \\Rightarrow \\dfrac{\\dfrac{1}{2} \\cdot AD \\cdot BC}{\\dfrac{1}{2} \\cdot AK \\cdot IJ} = \\dfrac{2}{9} \\Rightarrow 9 \\cdot AD \\cdot BC = 2 \\cdot AK \\cdot IJ$.<br>Thay số: $9 \\cdot \\dfrac{16}{x} \\cdot 10 = 2 \\cdot \\dfrac{4(4 + x)}{x} \\cdot \\dfrac{(x + 4) \\cdot 10}{x} \\Rightarrow 18x = (4 + x)(x + 4) \\Rightarrow x^2 - 10x + 16 = 0 \\Rightarrow x = 2$ (nhận) hoặc $x = 8$ (loại).<br>Vậy $DH = 2\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Trong đường tròn $(M)$ đường kính $BC$, các góc $\\widehat{BEC}$ và $\\widehat{BFC}$ chắn nửa đường tròn nên có số đo bằng bao nhiêu?",
+        "Khi $BE$ và $CF$ là hai đường cao cắt nhau tại $H$, thì $H$ đóng vai trò gì trong $\\triangle ABC$ để suy ra $AD \\perp BC$?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $AEKI$ nội tiếp đường tròn đường kính $AI$ (vì $\\widehat{AKI} = \\widehat{AEI} = 90^\\circ$), rồi làm tương tự với $AJKF$ nội tiếp đường tròn đường kính $AJ$.",
+        "Đổi hai góc $\\widehat{IAK}$ và $\\widehat{KAJ}$ lần lượt sang $\\widehat{IEK}$ và $\\widehat{KEC}$ (nhờ $(M)$), rồi cộng lại để so sánh với $\\widehat{BEC} = 90^\\circ$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng $\\triangle DLB \\backsim \\triangle DCL$ trong tam giác vuông $BLC$ để tính $DL^2 = DB \\cdot DC$, sau đó suy ra $DK = DL = 4\\text{ cm}$.",
+        "Đặt $DH = x$ ($x < 4$), biểu diễn $AD$, $AK$ bằng $\\triangle BDH \\backsim \\triangle ADC$ và $IJ$ bằng hệ quả định lí Thalès, rồi thay vào tỉ số diện tích $\\dfrac{S_{\\triangle ABC}}{S_{\\triangle AIJ}} = \\dfrac{2}{9}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_6_hinh_hoc_cinematic_16x9_web.mp4",
+    "tieuDe": "Bài 6 · Trực tâm, tứ giác AEKI và tính DL, DH",
+    "thoiLuong": "09:22",
+    "thoiLuongGiay": 561.87,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 77,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 148,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 218,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 240,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 292,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 321,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 381,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 413,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 504,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
