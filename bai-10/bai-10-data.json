@@ -1,0 +1,587 @@
+{
+  "ma": "bai-10",
+  "soThuTu": 10,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 10 — Đường kính MN, tứ giác ATOH nội tiếp và diện tích hình giới hạn",
+  "tenNgan": "Bài 10 — ATOH nội tiếp và diện tích hai cung TS",
+  "chuDe": "Đường tròn · Diện tích hình quạt",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh ΔACD đồng dạng ΔANH, AC · AH = AD · AN = AE · AO, ATOH nội tiếp (tâm I là trung điểm OA). Biết AH = (√15/2)R, tính diện tích phần hình giới hạn bởi hai cung nhỏ TS bằng ((4π − 3√3)/6)R².",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ đường kính $MN$. Gọi $H$ là trung điểm của $OM$. Trên đường thẳng vuông góc với $MN$ tại $H$, lấy điểm $A$ bất kỳ thỏa $A$ nằm ngoài $(O)$; $AN$ cắt $(O)$ tại điểm thứ hai là $D$; $MD$ cắt $AH$ tại $C$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $\\triangle ACD \\backsim \\triangle ANH$ và $AC \\cdot AH = AD \\cdot AN$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Vẽ $CE \\perp AO$ tại $E$; $CE$ cắt $(O)$ tại $T$ ($T$ thuộc cung nhỏ $DN$). Chứng minh $AD \\cdot AN = AE \\cdot AO$ và $ATOH$ nội tiếp đồng thời xác định tâm $I$ của đường tròn ngoại tiếp $ATOH$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $S$ là giao điểm của $(I; IA)$ và $(O)$ ($S$ khác $T$). Tính diện tích phần hình giới hạn bởi cung nhỏ $TS$ của $(O)$ và cung nhỏ $TS$ của $(I)$ theo $R$. Biết $AH = \\dfrac{\\sqrt{15}}{2}R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "M": [
+        -1.0,
+        0.0
+      ],
+      "N": [
+        1.0,
+        0.0
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "A": [
+        -0.5,
+        1.9365
+      ],
+      "I": [
+        -0.25,
+        0.9682
+      ],
+      "D": [
+        0.25,
+        0.9682
+      ],
+      "C": [
+        -0.5,
+        0.3873
+      ],
+      "E": [
+        -0.125,
+        0.4841
+      ],
+      "T": [
+        0.7135,
+        0.7006
+      ],
+      "S": [
+        -0.9635,
+        0.2676
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $\\triangle ACD \\backsim \\triangle ANH$",
+      "moTa": "Từ góc nội tiếp chắn nửa đường tròn $\\widehat{MDN} = 90^\\circ$, tìm góc chung tại $A$ và hai góc vuông.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\triangle ACD \\backsim \\triangle ANH$ (g.g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$\\widehat{CAD}$ là góc chung và $\\widehat{ADC} = \\widehat{AHN} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\widehat{MDN} = 90^\\circ$ (chắn nửa đường tròn $(O)$) $\\Rightarrow MD \\perp AN$, $\\widehat{ADC} = 90^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$AH \\perp MN$ tại $H$ (giả thiết) $\\Rightarrow \\widehat{AHN} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s1"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $AC \\cdot AH = AD \\cdot AN$",
+      "moTa": "Viết tỉ số đồng dạng từ câu a1 rồi nhân chéo thành đẳng thức tích.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$AC \\cdot AH = AD \\cdot AN$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$\\dfrac{AC}{AN} = \\dfrac{AD}{AH}$ (tỉ số các cạnh tương ứng)",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g0",
+          "content": "$\\triangle ACD \\backsim \\triangle ANH$ (câu a1)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g0",
+          "a2_s1"
+        ],
+        [
+          "a2_s1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_s1",
+        "a2_g0"
+      ],
+      "forward": [
+        "a2_g0",
+        "a2_s1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AD \\cdot AN = AE \\cdot AO$",
+      "moTa": "Chứng minh $\\triangle ACE \\backsim \\triangle AOH$ để nối qua tích trung gian $AC \\cdot AH$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AD \\cdot AN = AE \\cdot AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_t1",
+          "content": "$AC \\cdot AH = AE \\cdot AO$ và $AC \\cdot AH = AD \\cdot AN$ (câu a2)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_g0",
+          "content": "$\\triangle ACE \\backsim \\triangle AOH$ (g.g): $\\widehat{HAO}$ chung, $\\widehat{AEC} = \\widehat{AHO} = 90^\\circ \\Rightarrow \\dfrac{AC}{AO} = \\dfrac{AE}{AH}$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g0",
+          "b1_t1"
+        ],
+        [
+          "b1_t1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_t1",
+        "b1_g0"
+      ],
+      "forward": [
+        "b1_g0",
+        "b1_t1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $ATOH$ nội tiếp và xác định tâm $I$",
+      "moTa": "Chứng minh $ON^2 = OE \\cdot OA$, thay $ON = OT$ để có $\\widehat{OTA} = 90^\\circ$, suy ra $T$ và $H$ cùng nhìn $OA$ dưới góc vuông.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$ATOH$ nội tiếp đường tròn đường kính $OA$; tâm $I$ là trung điểm của $OA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$\\widehat{OTA} = 90^\\circ$ và $\\widehat{AHO} = 90^\\circ$ nên $A, T, O, H$ cùng thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$OT^2 = OE \\cdot OA \\Rightarrow \\triangle OTE \\backsim \\triangle OAT$ (c.g.c) $\\Rightarrow \\widehat{OTA} = \\widehat{OET} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$AE \\cdot AO = AD \\cdot AN \\Rightarrow \\triangle AEN \\backsim \\triangle ADO$ (c.g.c) $\\Rightarrow \\widehat{OEN} = \\widehat{ONA}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\triangle ONE \\backsim \\triangle OAN$ (g.g) $\\Rightarrow ON^2 = OE \\cdot OA$; mà $ON = OT = R$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_g2",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_t1"
+        ],
+        [
+          "b2_t1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_t1",
+        "b2_s1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_s1",
+        "b2_t1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $OA$ và nhận diện hai tam giác đều $SIO$, $ITO$",
+      "moTa": "Từ $AH = \\dfrac{\\sqrt{15}}{2}R$ suy ra $OA = 2R$, do đó $IO = IT = IS = OS = OT = R$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\triangle SIO$ và $\\triangle ITO$ đều, $S_{\\triangle SIO} = S_{\\triangle ITO} = \\dfrac{R^2\\sqrt{3}}{4}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$IO = IT = IS = IA = R$ và $OS = OT = OI = R \\Rightarrow IS = IO = OS = IT = OT = R$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "$\\triangle AHO$ vuông tại $H$: $OA^2 = AH^2 + OH^2 = \\dfrac{15R^2}{4} + \\dfrac{R^2}{4} = 4R^2 \\Rightarrow OA = 2R$, $IO = IA = R$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích phần hình giới hạn bởi hai cung nhỏ $TS$",
+      "moTa": "Lấy tổng diện tích hai hình quạt $120^\\circ$ trừ đi diện tích hai tam giác đều cạnh $R$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S = \\dfrac{\\pi R^2}{3} + \\dfrac{\\pi R^2}{3} - 2 \\cdot \\dfrac{R^2\\sqrt{3}}{4} = \\dfrac{4\\pi - 3\\sqrt{3}}{6}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "Hai hình quạt $SOT$ và $SIT$ cùng bán kính $R$, góc ở tâm $120^\\circ$ nên mỗi quạt có diện tích $\\dfrac{\\pi R^2}{3}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "$\\triangle SIO$, $\\triangle ITO$ đều (câu c1) $\\Rightarrow \\widehat{SOT} = 60^\\circ + 60^\\circ = 120^\\circ$ và $\\widehat{SIT} = 60^\\circ + 60^\\circ = 120^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $\\triangle ACD \\backsim \\triangle ANH$ và $AC \\cdot AH = AD \\cdot AN$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle ACD \\backsim \\triangle ANH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{MDN} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$) $\\Rightarrow MD \\perp AN$ tại $D$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ACD$ và $\\triangle ANH$, ta có $\\widehat{CAD}$ là góc chung và $\\widehat{ADC} = \\widehat{AHN} = 90^\\circ$ ($MD \\perp AN$ tại $D$, $AH \\perp MN$ tại $H$) $\\Rightarrow \\triangle ACD \\backsim \\triangle ANH$ (g.g).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AC \\cdot AH = AD \\cdot AN$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $\\triangle ACD \\backsim \\triangle ANH$ suy ra tỉ số các cạnh tương ứng: $\\dfrac{AC}{AN} = \\dfrac{AD}{AH}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Nhân chéo, ta được $AC \\cdot AH = AD \\cdot AN$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AD \\cdot AN = AE \\cdot AO$ và $ATOH$ nội tiếp, xác định tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AD \\cdot AN = AE \\cdot AO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ACE$ và $\\triangle AOH$, ta có $\\widehat{HAO}$ là góc chung và $\\widehat{AEC} = \\widehat{AHO} = 90^\\circ$ ($CE \\perp AO$ tại $E$, $AH \\perp MN$ tại $H$) $\\Rightarrow \\triangle ACE \\backsim \\triangle AOH$ (g.g) $\\Rightarrow \\dfrac{AC}{AO} = \\dfrac{AE}{AH} \\Rightarrow AC \\cdot AH = AE \\cdot AO$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $AC \\cdot AH = AD \\cdot AN$ (câu a) nên $AE \\cdot AO = AD \\cdot AN$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $ATOH$ nội tiếp và xác định tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $AE \\cdot AO = AD \\cdot AN$ suy ra $\\dfrac{AE}{AD} = \\dfrac{AN}{AO}$. Xét $\\triangle AEN$ và $\\triangle ADO$ có $\\widehat{OAN}$ chung và $\\dfrac{AE}{AD} = \\dfrac{AN}{AO} \\Rightarrow \\triangle AEN \\backsim \\triangle ADO$ (c.g.c) $\\Rightarrow \\widehat{ADO} = \\widehat{AEN}$.<br>Hai cặp góc kề bù suy ra $\\widehat{ODN} = \\widehat{OEN}$ $(1)$. Mà $OD = ON = R \\Rightarrow \\triangle ODN$ cân tại $O \\Rightarrow \\widehat{ODN} = \\widehat{OND}$ $(2)$. Từ $(1)$ và $(2)$ suy ra $\\widehat{OEN} = \\widehat{ONA}$.<br>Xét $\\triangle ONE$ và $\\triangle OAN$ có $\\widehat{AON}$ chung và $\\widehat{OEN} = \\widehat{ONA} \\Rightarrow \\triangle ONE \\backsim \\triangle OAN$ (g.g) $\\Rightarrow ON^2 = OE \\cdot OA$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $ON = OT = R$ nên $OT^2 = OE \\cdot OA \\Rightarrow \\dfrac{OT}{OA} = \\dfrac{OE}{OT}$. Xét $\\triangle OTE$ và $\\triangle OAT$ có $\\widehat{TOA}$ chung và $\\dfrac{OT}{OA} = \\dfrac{OE}{OT} \\Rightarrow \\triangle OTE \\backsim \\triangle OAT$ (c.g.c) $\\Rightarrow \\widehat{OTA} = \\widehat{OET} = 90^\\circ$ ($CE \\perp AO$).<br>Suy ra $A, T, O$ cùng thuộc đường tròn đường kính $OA$ $(3)$. Lại có $\\triangle AHO$ vuông tại $H$ nên $A, H, O$ cùng thuộc đường tròn đường kính $OA$ $(4)$.<br>Từ $(3)$ và $(4)$ suy ra tứ giác $ATOH$ nội tiếp đường tròn đường kính $OA$; tâm $I$ là trung điểm của $OA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích phần hình giới hạn bởi hai cung nhỏ $TS$ khi $AH = \\dfrac{\\sqrt{15}}{2}R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Tính $OA$, nhận diện hai tam giác đều và tính diện tích cần tìm",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AHO$ vuông tại $H$: $OA^2 = AH^2 + OH^2$. Mà $OH = \\dfrac{R}{2}$ nên $OA^2 = \\left(\\dfrac{\\sqrt{15}}{2}R\\right)^2 + \\left(\\dfrac{R}{2}\\right)^2 = \\dfrac{15R^2}{4} + \\dfrac{R^2}{4} = 4R^2 \\Rightarrow OA = 2R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $I$ là trung điểm của $OA$ nên $IO = IA = R$; mà $T, S$ thuộc $(I; IA)$ và $(O; R)$ nên $IT = IS = IA = R$ và $OS = OT = R$.<br>Do đó $IS = IO = OS = R$ và $IT = IO = OT = R \\Rightarrow \\triangle SIO$ và $\\triangle ITO$ là hai tam giác đều cạnh $R \\Rightarrow S_{\\triangle SIO} = S_{\\triangle ITO} = \\dfrac{R^2\\sqrt{3}}{4}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tia $OI$ nằm trong $\\widehat{SOT}$ và tia $IE$ nằm trong $\\widehat{SIT}$ ($E \\in AO$), nên $\\widehat{SOT} = 60^\\circ + 60^\\circ = 120^\\circ$ và $\\widehat{SIT} = 60^\\circ + 60^\\circ = 120^\\circ$.<br>Diện tích hình quạt $SOT$ của $(O)$ và hình quạt $SIT$ của $(I)$ đều bằng $\\dfrac{\\pi R^2 \\cdot 120}{360} = \\dfrac{\\pi R^2}{3}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Phần hình giới hạn bởi hai cung nhỏ $TS$ gồm hai hình quạt $SOT$, $SIT$ bỏ đi hai tam giác đều $SIO$, $ITO$, nên diện tích cần tìm là $S = \\dfrac{\\pi R^2}{3} + \\dfrac{\\pi R^2}{3} - 2 \\cdot \\dfrac{R^2\\sqrt{3}}{4} = \\dfrac{4\\pi - 3\\sqrt{3}}{6}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Dùng góc nội tiếp chắn nửa đường tròn đường kính $MN$ để suy ra $MD \\perp AN$ tại $D$.",
+        "Xét $\\triangle ACD$ và $\\triangle ANH$ có $\\widehat{CAD}$ chung và hai góc vuông tại $D, H$, rồi nhân chéo tỉ số đồng dạng."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $\\triangle ACE \\backsim \\triangle AOH$ (g.g) để được $AC \\cdot AH = AE \\cdot AO$, rồi bắc cầu với câu a.",
+        "Chứng minh $\\triangle AEN \\backsim \\triangle ADO \\Rightarrow \\triangle ONE \\backsim \\triangle OAN \\Rightarrow ON^2 = OE \\cdot OA$, thay $ON = OT$ để có $\\widehat{OTA} = 90^\\circ$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng định lí Pythagore trong $\\triangle AHO$ vuông tại $H$ để tính $OA = 2R$, suy ra $IO = IT = IS = OS = OT = R$ và hai tam giác đều $SIO, ITO$.",
+        "Lấy tổng diện tích hai hình quạt $120^\\circ$ ($SOT$ và $SIT$) trừ đi diện tích hai tam giác đều cạnh $R$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_10_hinh_hoc_cinematic_16x9.mp4",
+    "tieuDe": "Bài 10 · ATOH nội tiếp và diện tích hai cung TS",
+    "thoiLuong": "08:14",
+    "thoiLuongGiay": 494.31,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 57,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 80,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 165,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 209,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 249,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 299,
+        "ten": "Câu b (1) · AD · AN = AE · AO",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 325,
+        "ten": "Câu b (2) · ATOH nội tiếp và tâm I"
+      },
+      {
+        "giay": 350,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 392,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 439,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
