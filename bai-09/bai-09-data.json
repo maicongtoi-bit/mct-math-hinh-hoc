@@ -1,0 +1,579 @@
+{
+  "ma": "bai-09",
+  "soThuTu": 9,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 9 — Hai tứ giác nội tiếp, ba điểm thẳng hàng A, T, S và tỉ số 1/4",
+  "tenNgan": "Bài 9 — BFEC, FSMB, A-T-S thẳng hàng và tỉ số 1/4",
+  "chuDe": "Đường tròn · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh BFEC và FSMB nội tiếp, ΔESF đồng dạng ΔCMB và ba điểm A, T, S thẳng hàng. Giả sử góc BAC = 60°, chứng minh AC = 2AF và tính tỉ số diện tích S_ASF / (S_AMC + S_BMC) = 1/4.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn ($AB < AC$) có đường cao $AD$, $BE$, $CF$ cắt nhau tại $H$. Gọi $I$ là trung điểm của $BC$; $AI$ cắt $FC$ tại $M$; $MS \\perp BE$ tại $S$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $BFEC$ nội tiếp và $FSMB$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $T$ là trung điểm $EF$. Chứng minh $\\triangle ESF \\backsim \\triangle CMB$ và $A$, $T$, $S$ thẳng hàng."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $\\widehat{BAC} = 60^\\circ$. Chứng minh $AC = 2AF$ và tính $\\dfrac{S_{\\triangle ASF}}{S_{\\triangle AMC} + S_{\\triangle BMC}}$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "A": [
+        -0.5598,
+        1.5873
+      ],
+      "B": [
+        -1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        0.0
+      ],
+      "D": [
+        -0.5598,
+        0.0
+      ],
+      "E": [
+        0.0175,
+        0.9998
+      ],
+      "F": [
+        -0.8572,
+        0.515
+      ],
+      "H": [
+        -0.5598,
+        0.4326
+      ],
+      "I": [
+        0.0,
+        0.0
+      ],
+      "M": [
+        -0.1084,
+        0.3074
+      ],
+      "S": [
+        -0.3928,
+        0.5967
+      ],
+      "T": [
+        -0.4199,
+        0.7574
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $BFEC$ nội tiếp",
+      "moTa": "Hai điểm $F$ và $E$ cùng nhìn đoạn $BC$ dưới góc vuông nên cùng thuộc đường tròn đường kính $BC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$B, F, E, C$ cùng thuộc đường tròn đường kính $BC$, tức $BFEC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\triangle BFC$ vuông tại $F$ ($CF$ là đường cao): $B, F, C$ thuộc đường tròn đường kính $BC$ $(1)$",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$\\triangle BEC$ vuông tại $E$ ($BE$ là đường cao): $B, E, C$ thuộc đường tròn đường kính $BC$ $(2)$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_kl"
+        ],
+        [
+          "a1_g2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $FSMB$ nội tiếp",
+      "moTa": "Hai điểm $S$ và $F$ cùng nhìn đoạn $BM$ dưới góc vuông nên cùng thuộc đường tròn đường kính $BM$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$F, S, M, B$ cùng thuộc đường tròn đường kính $BM$, tức $FSMB$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\triangle BSM$ vuông tại $S$ ($MS \\perp BE$ tại $S$): $B, S, M$ thuộc đường tròn đường kính $BM$ $(3)$",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\triangle BFM$ vuông tại $F$ ($CF \\perp AB$ tại $F$): $B, F, M$ thuộc đường tròn đường kính $BM$ $(4)$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_kl"
+        ],
+        [
+          "a2_g2",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\triangle ESF \\backsim \\triangle CMB$",
+      "moTa": "Phối hợp hai tứ giác nội tiếp $BFEC$, $FSMB$ và các cặp góc kề bù để tìm hai cặp góc bằng nhau.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle ESF \\backsim \\triangle CMB$ (g.g), suy ra $\\widehat{SFE} = \\widehat{MBC}$ và $\\dfrac{FS}{BM} = \\dfrac{FE}{BC} = \\dfrac{FT}{BI}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_g1",
+          "content": "Trong đường tròn ngoại tiếp $BFEC$: $\\widehat{SEF} = \\widehat{MCB}$ (hai góc nội tiếp cùng chắn cung $BF$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "Trong đường tròn ngoại tiếp $FSMB$: $\\widehat{FSB} = \\widehat{FMB}$ (cùng chắn cung $BF$), kết hợp kề bù suy ra $\\widehat{FSE} = \\widehat{BMC}$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_kl"
+        ],
+        [
+          "b1_g2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $A$, $T$, $S$ thẳng hàng",
+      "moTa": "Chứng minh $\\widehat{FTS} = \\widehat{ATE}$ (qua hai cặp tam giác đồng dạng c.g.c) để suy ra $\\widehat{ATS} = 180^\\circ$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$A, T, S$ thẳng hàng ($\\widehat{ATS} = 180^\\circ$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_t1",
+          "content": "Từ $(5)$ và $(6)$: $\\widehat{FTS} = \\widehat{ATE}$; mà $\\widehat{ATE} + \\widehat{ATF} = 180^\\circ$ nên $\\widehat{FTS} + \\widehat{ATF} = 180^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\triangle FTS \\backsim \\triangle BIM$ (c.g.c): $\\widehat{SFT} = \\widehat{MBI}$ và $\\dfrac{FS}{BM} = \\dfrac{FT}{BI} \\Rightarrow \\widehat{FTS} = \\widehat{BIM}$ $(5)$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_s2",
+          "content": "$\\triangle AET \\backsim \\triangle ABI$ (c.g.c): $\\widehat{AET} = \\widehat{ABI}$ và $\\dfrac{EA}{BA} = \\dfrac{ET}{BI} \\Rightarrow \\widehat{ATE} = \\widehat{AIB}$ $(6)$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g0",
+          "content": "$BFEC$ nội tiếp $\\Rightarrow \\widehat{AFE} = \\widehat{ACB}$, xét $\\triangle AEF \\backsim \\triangle ABC$ (g.g) cho $\\widehat{AEF} = \\widehat{ABC}$ và $\\dfrac{EA}{BA} = \\dfrac{EF}{BC} = \\dfrac{ET}{BI}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g0",
+          "b2_s2"
+        ],
+        [
+          "b2_s1",
+          "b2_t1"
+        ],
+        [
+          "b2_s2",
+          "b2_t1"
+        ],
+        [
+          "b2_t1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_t1",
+        "b2_s1",
+        "b2_s2",
+        "b2_g0"
+      ],
+      "forward": [
+        "b2_g0",
+        "b2_s1",
+        "b2_s2",
+        "b2_t1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $AC = 2AF$",
+      "moTa": "Áp dụng tỉ số $\\cos 60^\\circ = \\dfrac{1}{2}$ trong tam giác vuông $AFC$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\cos 60^\\circ = \\dfrac{AF}{AC} \\Rightarrow \\dfrac{1}{2} = \\dfrac{AF}{AC}$, tức $AC = 2AF$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_g0",
+          "content": "$\\triangle AFC$ vuông tại $F$ ($CF$ là đường cao) và $\\widehat{FAC} = 60^\\circ$: $\\cos\\widehat{FAC} = \\dfrac{AF}{AC}$",
+          "level": 1,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính tỉ số diện tích $\\dfrac{S_{\\triangle ASF}}{S_{\\triangle AMC} + S_{\\triangle BMC}}$",
+      "moTa": "Tách $S_{\\triangle ASF} = S_{\\triangle AFT} + S_{\\triangle FTS}$, mỗi phần bằng $\\dfrac{1}{4}$ tam giác đồng dạng tương ứng.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$\\dfrac{S_{\\triangle ASF}}{S_{\\triangle AMC} + S_{\\triangle BMC}} = \\dfrac{1}{4}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_t1",
+          "content": "$S_{\\triangle ASF} = S_{\\triangle AFT} + S_{\\triangle FTS} = \\dfrac{1}{4}S_{\\triangle ACI} + \\dfrac{1}{4}S_{\\triangle BIM} = \\dfrac{1}{4}(S_{\\triangle AMC} + S_{\\triangle BMC})$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\triangle AFT \\backsim \\triangle ACI$ (c.g.c) $\\Rightarrow \\dfrac{S_{\\triangle AFT}}{S_{\\triangle ACI}} = \\left(\\dfrac{AF}{AC}\\right)^2 = \\dfrac{1}{4}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_s2",
+          "content": "$\\triangle FTS \\backsim \\triangle BIM$ (câu b2) và $\\dfrac{FT}{BI} = \\dfrac{AF}{AC} = \\dfrac{1}{2} \\Rightarrow \\dfrac{S_{\\triangle FTS}}{S_{\\triangle BIM}} = \\dfrac{1}{4}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_s1",
+          "c2_t1"
+        ],
+        [
+          "c2_s2",
+          "c2_t1"
+        ],
+        [
+          "c2_t1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_t1",
+        "c2_s1",
+        "c2_s2"
+      ],
+      "forward": [
+        "c2_s1",
+        "c2_s2",
+        "c2_t1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $BFEC$ nội tiếp và $FSMB$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BFEC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Do $AD, BE, CF$ là đường cao của $\\triangle ABC$ nên $AD \\perp BC$, $BE \\perp AC$, $CF \\perp AB$ $\\Rightarrow \\widehat{AFC} = \\widehat{BFC} = \\widehat{ADB} = \\widehat{ADC} = \\widehat{AEB} = \\widehat{BEC} = 90^\\circ$.<br>Xét $\\triangle BFC$ vuông tại $F \\Rightarrow$ 3 điểm $B, F, C$ cùng thuộc đường tròn đường kính $BC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BEC$ vuông tại $E \\Rightarrow$ 3 điểm $B, E, C$ cùng thuộc đường tròn đường kính $BC$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra 4 điểm $B, F, E, C$ cùng thuộc đường tròn đường kính $BC \\Rightarrow$ Tứ giác $BFEC$ nội tiếp đường tròn đường kính $BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $FSMB$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Do $MS \\perp BE$ tại $S$ (giả thiết) nên $\\widehat{MSB} = \\widehat{MSE} = 90^\\circ$. Xét $\\triangle BSM$ vuông tại $S \\Rightarrow$ 3 điểm $B, S, M$ cùng thuộc đường tròn đường kính $BM$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BFM$ vuông tại $F \\Rightarrow$ 3 điểm $B, F, M$ cùng thuộc đường tròn đường kính $BM$ $(4)$.<br>Từ $(3)$ và $(4)$ suy ra 4 điểm $F, S, M, B$ cùng thuộc đường tròn đường kính $BM \\Rightarrow$ Tứ giác $FSMB$ nội tiếp đường tròn đường kính $BM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\triangle ESF \\backsim \\triangle CMB$ và $A$, $T$, $S$ thẳng hàng",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle ESF \\backsim \\triangle CMB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn ngoại tiếp tứ giác $BFEC$, ta có $\\widehat{SEF} = \\widehat{MCB}$ (hai góc nội tiếp cùng chắn cung $BF$).<br>Xét đường tròn ngoại tiếp tứ giác $FSMB$, ta có $\\widehat{FSB} = \\widehat{FMB}$ (hai góc nội tiếp cùng chắn cung $BF$). Mà $\\widehat{FSB} + \\widehat{FSE} = 180^\\circ$ và $\\widehat{FMB} + \\widehat{BMC} = 180^\\circ$ (hai cặp góc kề bù) $\\Rightarrow \\widehat{FSE} = \\widehat{BMC}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ESF$ và $\\triangle CMB$ có $\\widehat{SEF} = \\widehat{MCB}$ và $\\widehat{FSE} = \\widehat{BMC}$ (chứng minh trên) $\\Rightarrow \\triangle ESF \\backsim \\triangle CMB$ (g.g).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $A$, $T$, $S$ thẳng hàng",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $T$ là trung điểm của $EF$ và $I$ là trung điểm của $BC$ nên $EF = 2ET = 2FT$, $BC = 2BI = 2CI$.<br>Từ $\\triangle ESF \\backsim \\triangle CMB$ suy ra $\\widehat{SFE} = \\widehat{MBC}$ và $\\dfrac{FS}{BM} = \\dfrac{FE}{BC} = \\dfrac{2FT}{2BI} = \\dfrac{FT}{BI}$.<br>Xét $\\triangle FTS$ và $\\triangle BIM$ có $\\widehat{SFT} = \\widehat{MBI}$ và $\\dfrac{FS}{BM} = \\dfrac{FT}{BI} \\Rightarrow \\triangle FTS \\backsim \\triangle BIM$ (c.g.c) $\\Rightarrow \\widehat{FTS} = \\widehat{BIM}$ $(5)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tứ giác $BFEC$ nội tiếp $\\Rightarrow \\widehat{BFE} + \\widehat{ACB} = 180^\\circ$. Mà $\\widehat{BFE} + \\widehat{AFE} = 180^\\circ \\Rightarrow \\widehat{AFE} = \\widehat{ACB}$.<br>Xét $\\triangle AEF$ và $\\triangle ABC$ có $\\widehat{EAF}$ chung và $\\widehat{AFE} = \\widehat{ACB} \\Rightarrow \\triangle AEF \\backsim \\triangle ABC$ (g.g) $\\Rightarrow \\widehat{AEF} = \\widehat{ABC}$ và $\\dfrac{EA}{BA} = \\dfrac{EF}{BC} = \\dfrac{2ET}{2BI} = \\dfrac{ET}{BI}$.<br>Xét $\\triangle AET$ và $\\triangle ABI$ có $\\widehat{AET} = \\widehat{ABI}$ và $\\dfrac{EA}{BA} = \\dfrac{ET}{BI} \\Rightarrow \\triangle AET \\backsim \\triangle ABI$ (c.g.c) $\\Rightarrow \\widehat{ATE} = \\widehat{AIB}$ $(6)$.<br>Từ $(5)$ và $(6)$ suy ra $\\widehat{FTS} = \\widehat{ATE}$, mà $\\widehat{ATE} + \\widehat{ATF} = 180^\\circ \\Rightarrow \\widehat{FTS} + \\widehat{ATF} = 180^\\circ \\Rightarrow \\widehat{ATS} = 180^\\circ$. Vậy $A, T, S$ thẳng hàng.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $AC = 2AF$ và tính $\\dfrac{S_{\\triangle ASF}}{S_{\\triangle AMC} + S_{\\triangle BMC}}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AC = 2AF$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AFC$ vuông tại $F$, ta có $\\cos\\widehat{FAC} = \\dfrac{AF}{AC} \\Rightarrow \\cos 60^\\circ = \\dfrac{AF}{AC} \\Rightarrow \\dfrac{1}{2} = \\dfrac{AF}{AC} \\Rightarrow AC = 2AF$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính tỉ số diện tích $\\dfrac{S_{\\triangle ASF}}{S_{\\triangle AMC} + S_{\\triangle BMC}}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $\\triangle AEF \\backsim \\triangle ABC$ (chứng minh trên) suy ra $\\dfrac{EF}{BC} = \\dfrac{AF}{AC} = \\dfrac{1}{2} \\Rightarrow \\dfrac{2FT}{2BI} = \\dfrac{1}{2} \\Rightarrow \\dfrac{FT}{BI} = \\dfrac{1}{2}$.<br>Mà $\\triangle FTS \\backsim \\triangle BIM$ (chứng minh trên) $\\Rightarrow \\dfrac{S_{\\triangle FTS}}{S_{\\triangle BIM}} = \\left(\\dfrac{FT}{BI}\\right)^2 = \\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{1}{4} \\Rightarrow S_{\\triangle FTS} = \\dfrac{1}{4}S_{\\triangle BIM}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle AEF \\backsim \\triangle ABC$ còn có $\\widehat{AFE} = \\widehat{ACB}$ và $\\dfrac{FA}{CA} = \\dfrac{FE}{CB} = \\dfrac{2FT}{2CI} = \\dfrac{FT}{CI}$.<br>Xét $\\triangle AFT$ và $\\triangle ACI$ có $\\widehat{AFT} = \\widehat{ACI}$ và $\\dfrac{FA}{CA} = \\dfrac{FT}{CI} \\Rightarrow \\triangle AFT \\backsim \\triangle ACI$ (c.g.c) $\\Rightarrow \\dfrac{S_{\\triangle AFT}}{S_{\\triangle ACI}} = \\left(\\dfrac{AF}{AC}\\right)^2 = \\dfrac{1}{4} \\Rightarrow S_{\\triangle AFT} = \\dfrac{1}{4}S_{\\triangle ACI}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Khi đó: $S_{\\triangle ASF} = S_{\\triangle AFT} + S_{\\triangle FTS} = \\dfrac{1}{4}S_{\\triangle ACI} + \\dfrac{1}{4}S_{\\triangle BIM} = \\dfrac{1}{4}(S_{\\triangle AMC} + S_{\\triangle MIC} + S_{\\triangle BIM}) = \\dfrac{1}{4}(S_{\\triangle AMC} + S_{\\triangle BMC})$.<br>Vậy $\\dfrac{S_{\\triangle ASF}}{S_{\\triangle AMC} + S_{\\triangle BMC}} = \\dfrac{1}{4}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Với tứ giác $BFEC$, xét hai tam giác vuông $\\triangle BFC$ và $\\triangle BEC$ có chung cạnh huyền nào?",
+        "Với tứ giác $FSMB$, xét hai tam giác vuông $\\triangle BSM$ và $\\triangle BFM$ có chung cạnh huyền $BM$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Dùng hai tứ giác nội tiếp $BFEC$ và $FSMB$ để suy ra $\\widehat{SEF} = \\widehat{MCB}$ và $\\widehat{FSE} = \\widehat{BMC}$ (qua cặp góc kề bù).",
+        "Chứng minh hai cặp tam giác đồng dạng c.g.c là $\\triangle FTS \\backsim \\triangle BIM$ và $\\triangle AET \\backsim \\triangle ABI$ để có $\\widehat{FTS} = \\widehat{ATE}$ rồi suy ra $\\widehat{ATS} = 180^\\circ$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Trong $\\triangle AFC$ vuông tại $F$, dùng $\\cos 60^\\circ = \\dfrac{AF}{AC} = \\dfrac{1}{2}$ để chứng minh $AC = 2AF$.",
+        "Tách $S_{\\triangle ASF} = S_{\\triangle AFT} + S_{\\triangle FTS}$; dùng bình phương tỉ số đồng dạng $\\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{1}{4}$ cho $\\triangle FTS \\backsim \\triangle BIM$ và $\\triangle AFT \\backsim \\triangle ACI$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_9_hinh_hoc_cinematic_16x9_web.mp4",
+    "tieuDe": "Bài 9 · BFEC, FSMB, A-T-S thẳng hàng và tỉ số 1/4",
+    "thoiLuong": "06:13",
+    "thoiLuongGiay": 373.0,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 52,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 86,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 127,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 143,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 167,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 193,
+        "ten": "Câu b (1) · Lời giải ΔESF ∽ ΔCMB",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 216,
+        "ten": "Câu b (2) · Lời giải A, T, S thẳng hàng"
+      },
+      {
+        "giay": 249,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 269,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 327,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
