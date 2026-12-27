@@ -1,0 +1,600 @@
+{
+  "ma": "bai-05",
+  "soThuTu": 5,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 5 — Hai tiếp tuyến cắt nhau, hình bình hành và tỉ số TH/CS",
+  "tenNgan": "Bài 5 — Tiếp tuyến, hình bình hành và tỉ số TH/CS",
+  "chuDe": "Tiếp tuyến · Hình bình hành",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh tam giác ABO và tứ giác ABOC nội tiếp (tâm I), EB ∥ FA và AFEG là hình bình hành. Khi OA = 8 cm, tính góc BEC = 60° và tỉ số TH/CS = 1/2.",
+  "deBai": {
+    "moDau": "Cho điểm $A$ nằm ngoài đường tròn $(O; 4\\text{ cm})$ thỏa $OA > 7\\text{ cm}$. Vẽ $AB$, $AC$ là tiếp tuyến của $(O)$ ($B$, $C$ là tiếp điểm).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $\\triangle ABO$ nội tiếp đường tròn đường kính $AO$. Chứng minh tứ giác $ABOC$ nội tiếp và xác định tâm $I$ của đường tròn ngoại tiếp tứ giác $ABOC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Trên cung nhỏ $OC$ của đường tròn $(I; IO)$ lấy điểm $F$ sao cho $FO < FC$; $CF$ cắt $(O)$ tại điểm thứ hai là $E$; đường thẳng $EB$ cắt $(I)$ tại $G$ ($G$ khác $B$). Chứng minh $EB \\parallel FA$ và $AFEG$ là hình bình hành."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "$AE$ cắt $FG$ tại $T$; $AO$ cắt $BC$ tại $H$; $FA$ cắt $CG$ tại $S$. Giả sử $OA = 8\\text{ cm}$. Tính $\\widehat{BEC}$ và $\\dfrac{TH}{CS}$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        8.0,
+        0.0
+      ],
+      "I": [
+        4.0,
+        0.0
+      ],
+      "B": [
+        2.0,
+        3.4641
+      ],
+      "C": [
+        2.0,
+        -3.4641
+      ],
+      "H": [
+        2.0,
+        0.0
+      ],
+      "F": [
+        0.2412,
+        -1.3681
+      ],
+      "E": [
+        -3.0642,
+        2.5712
+      ],
+      "G": [
+        4.6946,
+        3.9392
+      ],
+      "T": [
+        2.4679,
+        1.2856
+      ],
+      "S": [
+        2.9358,
+        -0.893
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a — $\\triangle ABO$ nội tiếp đường tròn đường kính $AO$; $ABOC$ nội tiếp, tâm $I$",
+      "moTa": "Hai tam giác vuông $\\triangle ABO$ và $\\triangle ACO$ có chung cạnh huyền $AO$ nên cùng nội tiếp đường tròn đường kính $AO$.",
+      "nodes": [
+        {
+          "id": "a_kl",
+          "content": "Tâm $I$ của đường tròn ngoại tiếp $ABOC$ là trung điểm của $AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a_t1",
+          "content": "Từ $(1)$ và $(2)$: $A$, $B$, $O$, $C$ cùng thuộc đường tròn đường kính $AO$, tức tứ giác $ABOC$ nội tiếp",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a_g1",
+          "content": "$AB$ là tiếp tuyến nên $AB \\perp BO$, $\\triangle ABO$ vuông tại $B$: $A$, $B$, $O$ thuộc đường tròn đường kính $AO$ $(1)$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a_g2",
+          "content": "$AC$ là tiếp tuyến nên $AC \\perp CO$, $\\triangle ACO$ vuông tại $C$: $A$, $C$, $O$ thuộc đường tròn đường kính $AO$ $(2)$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a_g1",
+          "a_t1"
+        ],
+        [
+          "a_g2",
+          "a_t1"
+        ],
+        [
+          "a_t1",
+          "a_kl"
+        ]
+      ],
+      "backward": [
+        "a_kl",
+        "a_t1",
+        "a_g1",
+        "a_g2"
+      ],
+      "forward": [
+        "a_g1",
+        "a_g2",
+        "a_t1",
+        "a_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $EB \\parallel FA$",
+      "moTa": "Dùng góc trung gian $\\widehat{AOC}$ để nối $\\widehat{BEC}$ (trong $(O)$) với $\\widehat{AFC}$ (trong $(I)$).",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$EB \\parallel FA$ (hai góc đồng vị bằng nhau)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_t1",
+          "content": "$\\widehat{BEC} = \\widehat{AFC}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$OA$ là phân giác $\\widehat{BOC}$: $\\widehat{AOC} = \\widehat{AOB} = \\dfrac{1}{2}\\widehat{BOC}$; trong $(O)$, $\\widehat{BEC} = \\dfrac{1}{2}\\widehat{BOC}$ nên $\\widehat{BEC} = \\widehat{AOC}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "Trong $(I)$: $\\widehat{AOC} = \\widehat{AFC}$ (hai góc nội tiếp cùng chắn cung $AC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_t1"
+        ],
+        [
+          "b1_g2",
+          "b1_t1"
+        ],
+        [
+          "b1_t1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_t1",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_t1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AFEG$ là hình bình hành",
+      "moTa": "Đã có $EG \\parallel FA$, chỉ cần chứng minh cặp cạnh đối còn lại $EF \\parallel AG$ qua cặp góc so le trong bằng nhau.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AFEG$ có $EG \\parallel FA$ và $EF \\parallel AG$ nên là hình bình hành",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\widehat{BOA} = \\widehat{AFC}$ (cùng bằng $\\dfrac{1}{2}\\widehat{BOC}$) nên $\\widehat{FAG} = \\widehat{AFC}$ (so le trong) $\\Rightarrow EC \\parallel AG$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g0",
+          "content": "$EB \\parallel FA \\Rightarrow BGAF$ là hình thang: $\\widehat{BGA} + \\widehat{FAG} = 180^\\circ$; $BGAO$ nội tiếp $(I) \\Rightarrow \\widehat{BGA} + \\widehat{BOA} = 180^\\circ$, suy ra $\\widehat{BOA} = \\widehat{FAG}$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g0",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_s1",
+        "b2_g0"
+      ],
+      "forward": [
+        "b2_g0",
+        "b2_s1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $\\widehat{BEC}$ khi $OA = 8\\text{ cm}$",
+      "moTa": "Dùng tỉ số lượng giác $\\cos$ trong tam giác vuông $OAC$ và kết quả $\\widehat{BEC} = \\widehat{AOC}$ từ câu b.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\widehat{BEC} = \\widehat{AOC} = 60^\\circ$ (theo câu b)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\widehat{AOC} = 60^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g0",
+          "content": "$\\triangle OAC$ vuông tại $C$, $OC = 4\\text{ cm}$, $OA = 8\\text{ cm}$: $\\cos\\widehat{AOC} = \\dfrac{OC}{OA} = \\dfrac{4}{8} = \\dfrac{1}{2}$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g0",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g0"
+      ],
+      "forward": [
+        "c1_g0",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Chứng minh $BF \\parallel CG$",
+      "moTa": "Chứng minh hai góc đồng vị $\\widehat{EFB}$ và $\\widehat{FCG}$ cùng bằng $60^\\circ$ bằng cách phối hợp $(I)$ và hình bình hành $AFEG$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$\\widehat{EFB} = \\widehat{FCG} = 60^\\circ$ nên $BF \\parallel CG$ (hai góc đồng vị bằng nhau)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\widehat{EFB} = 180^\\circ - \\widehat{BFC} = 60^\\circ$ ($E$, $F$, $C$ thẳng hàng)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_s2",
+          "content": "$AFEG$ là hình bình hành nên $\\widehat{FAG} = \\widehat{BEF} = 60^\\circ$; trong $(I)$, $\\widehat{FCG} = \\widehat{FAG} = 60^\\circ$ (cùng chắn cung $FG$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g0",
+          "content": "$OA$ là phân giác $\\widehat{BOC}$ nên $\\widehat{BOC} = 2\\widehat{AOC} = 120^\\circ$; trong $(I)$, $\\widehat{BFC} = \\widehat{BOC} = 120^\\circ$ (cùng chắn cung $BC$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g0",
+          "c2_s1"
+        ],
+        [
+          "c2_g0",
+          "c2_s2"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ],
+        [
+          "c2_s2",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_s2",
+        "c2_g0"
+      ],
+      "forward": [
+        "c2_g0",
+        "c2_s1",
+        "c2_s2",
+        "c2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c3",
+      "tieuDe": "Câu c · Ý 3 — Tính $\\dfrac{TH}{CS}$",
+      "moTa": "Chứng minh $BGSF$ là hình bình hành để $T$ là trung điểm $BS$, kết hợp $H$ là trung điểm $BC$ suy ra $TH$ là đường trung bình $\\triangle SBC$.",
+      "nodes": [
+        {
+          "id": "c3_kl",
+          "content": "$TH = \\dfrac{1}{2}CS$ nên $\\dfrac{TH}{CS} = \\dfrac{1}{2}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c3_t1",
+          "content": "Trong $\\triangle SBC$: $H$ là trung điểm của $BC$, $T$ là trung điểm của $BS$ nên $TH$ là đường trung bình",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c3_g1",
+          "content": "Tứ giác $BGSF$ có $BF \\parallel SG$ và $BG \\parallel FS$ nên là hình bình hành; $T$ là trung điểm $GF$ (hình bình hành $AFEG$) nên $T$ là trung điểm $BS$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c3_g2",
+          "content": "$OB = OC$ và $AB = AC$ nên $OA$ là đường trung trực của $BC$, do đó $H$ là trung điểm của $BC$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c3_g1",
+          "c3_t1"
+        ],
+        [
+          "c3_g2",
+          "c3_t1"
+        ],
+        [
+          "c3_t1",
+          "c3_kl"
+        ]
+      ],
+      "backward": [
+        "c3_kl",
+        "c3_t1",
+        "c3_g1",
+        "c3_g2"
+      ],
+      "forward": [
+        "c3_g1",
+        "c3_g2",
+        "c3_t1",
+        "c3_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $\\triangle ABO$ nội tiếp đường tròn đường kính $AO$; tứ giác $ABOC$ nội tiếp và xác định tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $\\triangle ABO$ và tứ giác $ABOC$ nội tiếp, xác định tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$ có $AB$ là tiếp tuyến $\\Rightarrow AB \\perp BO \\Rightarrow \\triangle ABO$ vuông tại $B \\Rightarrow \\triangle ABO$ nội tiếp đường tròn đường kính $AO \\Rightarrow$ 3 điểm $A$, $B$, $O$ cùng thuộc đường tròn đường kính $AO$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $(O)$ có $AC$ là tiếp tuyến $\\Rightarrow AC \\perp CO \\Rightarrow \\triangle ACO$ vuông tại $C \\Rightarrow \\triangle ACO$ nội tiếp đường tròn đường kính $AO \\Rightarrow$ 3 điểm $A$, $C$, $O$ cùng thuộc đường tròn đường kính $AO$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra 4 điểm $A$, $B$, $O$, $C$ cùng thuộc đường tròn đường kính $AO$.<br>$\\Rightarrow$ Tứ giác $ABOC$ nội tiếp đường tròn đường kính $AO$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Gọi $I$ là trung điểm của $AO$. Khi đó $I$ là tâm của đường tròn ngoại tiếp tứ giác $ABOC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $EB \\parallel FA$ và $AFEG$ là hình bình hành",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $EB \\parallel FA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$ ta có $AB$, $AC$ là hai tiếp tuyến cắt nhau $\\Rightarrow OA$ là phân giác của $\\widehat{BOC} \\Rightarrow \\widehat{AOC} = \\widehat{AOB} = \\dfrac{1}{2}\\widehat{BOC}$.<br>Xét $(O)$ ta có $\\widehat{BEC} = \\dfrac{1}{2}\\widehat{BOC}$ (góc nội tiếp bằng $\\dfrac{1}{2}$ góc ở tâm cùng chắn cung $BC$). Mà $\\widehat{AOC} = \\dfrac{1}{2}\\widehat{BOC}$ (chứng minh trên) $\\Rightarrow \\widehat{BEC} = \\widehat{AOC}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $(I)$ ta có $\\widehat{AOC} = \\widehat{AFC}$ (hai góc nội tiếp cùng chắn cung $AC$).<br>Mà $\\widehat{BEC} = \\widehat{AOC}$ (chứng minh trên) $\\Rightarrow \\widehat{BEC} = \\widehat{AFC}$. Mà hai góc này ở vị trí đồng vị $\\Rightarrow EB \\parallel FA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AFEG$ là hình bình hành",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $EB \\parallel FA \\Rightarrow BGAF$ là hình thang $\\Rightarrow \\widehat{BGA} + \\widehat{FAG} = 180^\\circ$.<br>Ta có $B$, $G$, $A$, $O$ cùng thuộc $(I) \\Rightarrow$ tứ giác $BGAO$ nội tiếp $\\Rightarrow \\widehat{BGA} + \\widehat{BOA} = 180^\\circ$.<br>Mà $\\widehat{BGA} + \\widehat{FAG} = 180^\\circ \\Rightarrow \\widehat{BOA} = \\widehat{FAG}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác $\\widehat{BOA} = \\widehat{AFC}$ $\\left(= \\dfrac{1}{2}\\widehat{BOC}\\right) \\Rightarrow \\widehat{FAG} = \\widehat{AFC}$. Mà hai góc này ở vị trí so le trong $\\Rightarrow EC \\parallel AG$.<br>Xét tứ giác $AFEG$ có $EG \\parallel FA$ (chứng minh trên) và $EF \\parallel AG$ (chứng minh trên) $\\Rightarrow AFEG$ là hình bình hành.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $\\widehat{BEC}$ và $\\dfrac{TH}{CS}$ khi $OA = 8\\text{ cm}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $\\widehat{BEC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OAC$ vuông tại $C$, ta có $\\cos\\widehat{AOC} = \\dfrac{OC}{OA} = \\dfrac{4}{8} = \\dfrac{1}{2} \\Rightarrow \\widehat{AOC} = 60^\\circ$.<br>Mà $\\widehat{BEC} = \\widehat{AOC}$ (chứng minh trên) $\\Rightarrow \\widehat{BEC} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $BF \\parallel CG$ và tính $\\dfrac{TH}{CS}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OA$ là phân giác của $\\widehat{BOC} \\Rightarrow \\widehat{BOC} = 2\\widehat{AOC} = 2 \\cdot 60^\\circ = 120^\\circ$. Xét $(I)$ ta có $\\widehat{BFC} = \\widehat{BOC} = 120^\\circ$ (hai góc nội tiếp cùng chắn cung $BC$) $\\Rightarrow \\widehat{EFB} = 180^\\circ - \\widehat{BFC} = 60^\\circ$.<br>Tứ giác $AFEG$ là hình bình hành nên $\\widehat{FAG} = \\widehat{BEF} = 60^\\circ$. Xét $(I)$ ta có $\\widehat{FCG} = \\widehat{FAG} = 60^\\circ$ (hai góc nội tiếp cùng chắn cung $FG$) $\\Rightarrow \\widehat{EFB} = \\widehat{FCG}$ ($= 60^\\circ$). Mà hai góc này ở vị trí đồng vị $\\Rightarrow BF \\parallel CG$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét tứ giác $BGSF$ có $BF \\parallel SG$ và $BG \\parallel FS \\Rightarrow BGSF$ là hình bình hành (tứ giác có hai cặp cạnh đối song song).<br>Mà $T$ là trung điểm của $GF$ (do $AFEG$ là hình bình hành) $\\Rightarrow T$ là trung điểm của $BS$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $(O)$ có $OB = OC$ (bán kính $(O)$) và $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) $\\Rightarrow OA$ là đường trung trực của $BC \\Rightarrow H$ là trung điểm của $BC$.<br>Xét $\\triangle SBC$ có $H$ là trung điểm của $BC$ và $T$ là trung điểm của $BS \\Rightarrow TH$ là đường trung bình của $\\triangle SBC \\Rightarrow TH = \\dfrac{1}{2}CS \\Rightarrow \\dfrac{TH}{CS} = \\dfrac{1}{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Dùng tính chất tiếp tuyến vuông góc với bán kính để chỉ ra $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$.",
+        "Hai tam giác vuông có chung cạnh huyền $AO$ thì $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$; tâm $I$ là trung điểm của $AO$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Liên hệ cả $\\widehat{BEC}$ (trong $(O)$) và $\\widehat{AFC}$ (trong $(I)$) với cùng một góc trung gian $\\widehat{AOC}$ để suy ra hai góc đồng vị bằng nhau.",
+        "Sau khi có $EB \\parallel FA$, dùng hình thang $BGAF$ và tứ giác $BGAO$ nội tiếp $(I)$ để chứng minh $\\widehat{FAG} = \\widehat{BOA} = \\widehat{AFC}$, từ đó $EC \\parallel AG$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tính $\\widehat{AOC}$ bằng $\\cos\\widehat{AOC} = \\dfrac{OC}{OA} = \\dfrac{1}{2}$ để suy ra $\\widehat{BEC} = 60^\\circ$ và $\\widehat{BOC} = 120^\\circ$, rồi chứng minh hai góc đồng vị $\\widehat{EFB} = \\widehat{FCG} = 60^\\circ$ để có $BF \\parallel CG$.",
+        "Khi đó $BGSF$ là hình bình hành nên đường chéo $BS$ đi qua trung điểm $T$ của $FG$; kết hợp $H$ là trung điểm $BC$, dùng đường trung bình của $\\triangle SBC$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_5_hinh_hoc_cinematic_16x9.mp4",
+    "tieuDe": "Bài 5 · Tiếp tuyến, hình bình hành và tỉ số TH/CS",
+    "thoiLuong": "08:46",
+    "thoiLuongGiay": 525.99,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 74,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 137,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 209,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 229,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 280,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 312,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 369,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 410,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 478,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

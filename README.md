@@ -1,6 +1,6 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1, Bài 2, Bài 3 và Bài 4** (36 bài sau ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1, Bài 2, Bài 3, Bài 4 và Bài 5** (35 bài sau ở trạng thái **Sắp có**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
@@ -12,17 +12,17 @@ Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giả
 | [Bài 2](bai-02/bai-02.html) | Đường tròn ngoại tiếp, góc nội tiếp và tam giác đồng dạng | — | [06:23 · 10 mốc](bai-02/bai-02.html#video) |
 | [Bài 3](bai-03/bai-03.html) | Tiếp tuyến, tứ giác nội tiếp và tam giác DHE (TS10 TP.HCM 2025) | 3,0 điểm (11 bước) | [09:06 · 12 mốc](bai-03/bai-03.html#video) |
 | [Bài 4](bai-04/bai-04.html) | Đường cao, đường kính AK và tam giác IHJ (TS10 TP.HCM 2026) | 3,0 điểm (10 bước) | [06:31 · 11 mốc](bai-04/bai-04.html#video) |
+| [Bài 5](bai-05/bai-05.html) | Hai tiếp tuyến cắt nhau, hình bình hành và tỉ số TH/CS | 3,0 điểm (12 bước) | [08:46 · 10 mốc](bai-05/bai-05.html#video) |
 
-### Các mốc trong video Bài 4
+### Các mốc trong video Bài 5
 
 | Thời gian | Nội dung | Thời gian | Nội dung |
 | --- | --- | --- | --- |
-| 00:00 | Đề bài | 03:28 | Câu b · Lời giải |
-| 00:54 | Giả thiết và kết luận | 04:08 | Câu c (i) · Sơ đồ |
-| 01:41 | Dựng hình từng bước | 04:26 | Câu c (i) · Lời giải |
-| 02:22 | Câu a · Sơ đồ | 04:47 | Câu c (ii) · Tính diện tích |
-| 02:39 | Câu a · Lời giải | 05:57 | Sai lầm thường gặp |
-| 03:08 | Câu b · Sơ đồ | | |
+| 00:00 | Đề bài | 04:40 | Câu b · Sơ đồ |
+| 01:14 | Giả thiết và kết luận | 05:12 | Câu b · Lời giải |
+| 02:17 | Dựng hình từng bước | 06:09 | Câu c · Sơ đồ |
+| 03:29 | Câu a · Sơ đồ | 06:50 | Câu c · Lời giải |
+| 03:49 | Câu a · Lời giải | 07:58 | Sai lầm thường gặp |
 
 ## Chạy thử và kiểm tra
 
