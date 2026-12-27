@@ -1,0 +1,614 @@
+{
+  "ma": "bai-08",
+  "soThuTu": 8,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 8 — Tiếp tuyến CD, năm điểm đồng viên và hình chữ nhật DFHM",
+  "tenNgan": "Bài 8 — Tiếp tuyến CD, FD ⊥ DM và diện tích DFHM",
+  "chuDe": "Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh góc ABC = DBC, CD là tiếp tuyến của (B), năm điểm C, A, B, M, D đồng viên và FD ⊥ DM. Tính HM = 8/3 cm và diện tích hình chữ nhật DFHM = (32√2)/9 cm².",
+  "deBai": {
+    "moDau": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 4\\text{ cm}$, $AC = 4\\sqrt{2}\\text{ cm}$. Vẽ đường tròn tâm $B$ bán kính $BA$; $AH \\perp BC$ ($H \\in BC$); $AH$ cắt $(B)$ tại điểm thứ hai là $D$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $\\widehat{ABC} = \\widehat{DBC}$ và $CD$ là tiếp tuyến của $(B)$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Vẽ đường kính $AE$ của $(B)$; $CE$ cắt $(B)$ tại điểm thứ hai là $F$. Vẽ $BM \\perp EF$ ($M \\in EF$). Chứng minh $C, A, B, M, D$ cùng thuộc một đường tròn và $FD \\perp DM$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tính $HM$ và diện tích tứ giác $DFHM$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "B": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -4.0,
+        0.0
+      ],
+      "E": [
+        4.0,
+        0.0
+      ],
+      "C": [
+        -4.0,
+        5.6569
+      ],
+      "H": [
+        -1.3333,
+        1.8856
+      ],
+      "D": [
+        1.3333,
+        3.7712
+      ],
+      "F": [
+        -1.3333,
+        3.7712
+      ],
+      "M": [
+        1.3333,
+        1.8856
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $\\widehat{ABC} = \\widehat{DBC}$",
+      "moTa": "Nhận ra $\\triangle BAD$ cân tại $B$ có đường cao $BH$ nên $BH$ đồng thời là phân giác.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\widehat{ABC} = \\widehat{DBC}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$BH$ là đường phân giác của $\\triangle BAD$ nên $\\widehat{ABH} = \\widehat{DBH}$, mà $H \\in BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$BA = BD$ (bán kính của $(B)$) $\\Rightarrow \\triangle BAD$ cân tại $B$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$AD \\perp BC$ tại $H \\Rightarrow BH$ là đường cao của $\\triangle BAD$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s1"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $CD$ là tiếp tuyến của $(B)$",
+      "moTa": "Chứng minh $\\triangle ABC = \\triangle DBC$ (c.g.c) để suy ra $\\widehat{BDC} = \\widehat{BAC} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$CD$ là tiếp tuyến của $(B)$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_t1",
+          "content": "$BD \\perp CD$ tại $D$ và $D \\in (B)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$\\triangle ABC = \\triangle DBC$ (c.g.c) nên $\\widehat{BDC} = \\widehat{BAC} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g0",
+          "content": "$BA = BD$ (bán kính $(B)$), $\\widehat{ABC} = \\widehat{DBC}$ (câu a1), $BC$ là cạnh chung",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g0",
+          "a2_s1"
+        ],
+        [
+          "a2_s1",
+          "a2_t1"
+        ],
+        [
+          "a2_t1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_t1",
+        "a2_s1",
+        "a2_g0"
+      ],
+      "forward": [
+        "a2_g0",
+        "a2_s1",
+        "a2_t1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $C, A, B, M, D$ cùng thuộc một đường tròn",
+      "moTa": "Ba tam giác vuông $\\triangle CAB$, $\\triangle CBM$, $\\triangle BCD$ cùng nhận $BC$ làm cạnh huyền.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$C, A, B, M, D$ cùng thuộc đường tròn đường kính $BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\triangle CAB$ vuông tại $A$ $(1)$ và $\\triangle CBM$ vuông tại $M$ ($BM \\perp EF$) $(2)$",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\triangle BCD$ vuông tại $D$ ($BD \\perp CD$, câu a2) $(3)$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_kl"
+        ],
+        [
+          "b1_g2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $FD \\perp DM$",
+      "moTa": "Chuyển hai góc tại $M$ và $F$ trong $\\triangle DFM$ về $\\widehat{DAC}$ và $\\widehat{DAE}$ có tổng bằng $90^\\circ$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{FDM} = 90^\\circ$, tức $FD \\perp DM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_s1",
+          "content": "Trên $CE$ theo thứ tự $C - F - M - E$: trong $\\triangle DFM$, $\\widehat{DMF} + \\widehat{DFM} = \\widehat{DMC} + \\widehat{DFE} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$A, C, D, M$ nội tiếp đường kính $BC$ nên $\\widehat{DMC} = \\widehat{DAC}$ (cùng chắn cung $CD$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$D, F, A, E \\in (B)$ nên $\\widehat{DFE} = \\widehat{DAE}$ (cùng chắn cung $DE$); $\\widehat{DAC} + \\widehat{DAE} = \\widehat{CAE} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_g2",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_s1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_s1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $HM$",
+      "moTa": "Chứng minh $\\dfrac{CH}{CB} = \\dfrac{CM}{CE} = \\dfrac{2}{3}$ rồi dùng định lí Thalès đảo suy ra $HM \\parallel BE$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$HM = \\dfrac{2}{3}BE = \\dfrac{8}{3}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "Trong $\\triangle CBE$: $\\dfrac{CH}{CB} = \\dfrac{CM}{CE} = \\dfrac{2}{3} \\Rightarrow HM \\parallel BE$ (Thalès đảo) và $\\dfrac{HM}{BE} = \\dfrac{2}{3}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$BC = 4\\sqrt{3}\\text{ cm}$; $\\triangle CAH \\backsim \\triangle CBA$ nên $CA^2 = CH \\cdot CB$, $\\dfrac{CH}{CB} = \\dfrac{32}{48} = \\dfrac{2}{3}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$AE = 8\\text{ cm}$, $CE = 4\\sqrt{6}\\text{ cm}$; $\\triangle EBM \\backsim \\triangle ECA$ nên $EM = \\dfrac{4\\sqrt{6}}{3}\\text{ cm}$, $\\dfrac{CM}{CE} = \\dfrac{2}{3}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_s1"
+        ],
+        [
+          "c1_g2",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích tứ giác $DFHM$",
+      "moTa": "Chứng minh $\\triangle CFH \\backsim \\triangle CBE$ để tính $FH = \\dfrac{4\\sqrt{2}}{3}\\text{ cm}$, rồi chứng minh $DFHM$ là hình chữ nhật.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{DFHM} = HM \\cdot FH = \\dfrac{8}{3} \\cdot \\dfrac{4\\sqrt{2}}{3} = \\dfrac{32\\sqrt{2}}{9}\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\widehat{FDM} = \\widehat{DFH} = \\widehat{FHM} = 90^\\circ$ nên $DFHM$ là hình chữ nhật",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_g1",
+          "content": "$\\triangle CFH \\backsim \\triangle CBE$ (c.g.c) $\\Rightarrow FH = \\dfrac{4\\sqrt{2}}{3}\\text{ cm}$; $FM^2 = \\dfrac{32}{3} = HM^2 + HF^2 \\Rightarrow \\widehat{FHM} = 90^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g2",
+          "content": "$\\widehat{CHF} = \\widehat{CEB} = \\widehat{FDA}$ và $\\widehat{CHF} + \\widehat{FHD} = 90^\\circ \\Rightarrow \\widehat{DFH} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g1",
+          "c2_s1"
+        ],
+        [
+          "c2_g2",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g1",
+        "c2_g2",
+        "c2_s1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $\\widehat{ABC} = \\widehat{DBC}$ và $CD$ là tiếp tuyến của $(B)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{ABC} = \\widehat{DBC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có: $BA = BD$ (bán kính của $(B)$) nên $\\triangle BAD$ cân tại $B$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $BH$ là đường cao của $\\triangle BAD$ ($AD \\perp BC$ tại $H$) nên $BH$ cũng là đường phân giác của $\\triangle BAD$ $\\Rightarrow \\widehat{ABC} = \\widehat{DBC}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $CD$ là tiếp tuyến của $(B)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$ và $\\triangle DBC$, ta có: $BA = BD$ (chứng minh trên); $\\widehat{ABC} = \\widehat{DBC}$ (chứng minh trên); $BC$ là cạnh chung. Suy ra $\\triangle ABC = \\triangle DBC$ (c.g.c).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "$\\Rightarrow \\widehat{BAC} = \\widehat{BDC} = 90^\\circ \\Rightarrow BD \\perp CD$ tại $D$ mà $D \\in (B)$. Do đó $CD$ là tiếp tuyến của $(B)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $C, A, B, M, D$ cùng thuộc một đường tròn và $FD \\perp DM$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $C, A, B, M, D$ cùng thuộc một đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle CAB$ vuông tại $A \\Rightarrow C, A, B$ cùng thuộc đường tròn đường kính $BC$ $(1)$.<br>Ta lại có $\\triangle CBM$ vuông tại $M$ ($BM \\perp EF$ tại $M$) $\\Rightarrow C, B, M$ cùng thuộc đường tròn đường kính $BC$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle BCD$ vuông tại $D$ ($BD \\perp CD$) $\\Rightarrow B, C, D$ cùng thuộc đường tròn đường kính $BC$ $(3)$.<br>Từ $(1), (2), (3)$ suy ra $C, A, B, M, D$ cùng thuộc một đường tròn đường kính $BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $FD \\perp DM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $A, C, D, M$ cùng thuộc đường tròn đường kính $BC$ nên tứ giác $ACDM$ nội tiếp đường tròn đường kính $BC \\Rightarrow \\widehat{DMC} = \\widehat{DAC}$ (góc nội tiếp cùng chắn cung $CD$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $\\widehat{DFE} = \\widehat{DAE}$ (góc nội tiếp cùng chắn cung $DE$ của $(B)$). Do đó $\\widehat{DMC} + \\widehat{DFE} = \\widehat{DAC} + \\widehat{DAE} = 90^\\circ$ (tia $AD$ nằm trong $\\widehat{CAE} = 90^\\circ$).<br>Thứ tự các điểm trên $CE$ là $C - F - M - E$ nên tia $MF$ trùng tia $MC$, tia $FM$ trùng tia $FE$; trong $\\triangle DFM$, $\\widehat{DMC} + \\widehat{DFE} = 90^\\circ \\Rightarrow \\widehat{FDM} = 90^\\circ \\Rightarrow FD \\perp DM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $HM$ và diện tích tứ giác $DFHM$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $HM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$ vuông tại $A$: $BC^2 = AB^2 + AC^2 = 4^2 + (4\\sqrt{2})^2 = 48 \\Rightarrow BC = 4\\sqrt{3}\\text{ cm}$.<br>Xét $\\triangle CAH$ và $\\triangle CBA$ có $\\widehat{ACB}$ chung và $\\widehat{AHC} = \\widehat{CAB} = 90^\\circ \\Rightarrow \\triangle CAH \\backsim \\triangle CBA$ (g.g) $\\Rightarrow CA^2 = CH \\cdot CB$.<br>Suy ra $\\dfrac{CH}{CB} = \\dfrac{CA^2}{BC^2} = \\dfrac{(4\\sqrt{2})^2}{(4\\sqrt{3})^2} = \\dfrac{2}{3}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $AE = 2AB = 8\\text{ cm}$. Xét $\\triangle ACE$ vuông tại $A$: $CE^2 = AC^2 + AE^2 = (4\\sqrt{2})^2 + 8^2 = 96 \\Rightarrow CE = 4\\sqrt{6}\\text{ cm}$.<br>Xét $\\triangle EBM$ và $\\triangle ECA$ có $\\widehat{CEA}$ chung và $\\widehat{EMB} = \\widehat{EAC} = 90^\\circ \\Rightarrow \\triangle EBM \\backsim \\triangle ECA$ (g.g) $\\Rightarrow EM = \\dfrac{EA \\cdot EB}{EC} = \\dfrac{8 \\cdot 4}{4\\sqrt{6}} = \\dfrac{4\\sqrt{6}}{3}\\text{ cm}$.<br>Suy ra $\\dfrac{CM}{CE} = \\dfrac{CE - EM}{CE} = \\dfrac{2}{3}$. Xét $\\triangle CBE$ có $\\dfrac{CH}{CB} = \\dfrac{CM}{CE} = \\dfrac{2}{3} \\Rightarrow HM \\parallel BE$ (Thalès đảo) $\\Rightarrow \\dfrac{HM}{BE} = \\dfrac{2}{3} \\Rightarrow HM = \\dfrac{2}{3} \\cdot 4 = \\dfrac{8}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích tứ giác $DFHM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(B)$ có $\\widehat{AFE} = 90^\\circ$ (chắn nửa đường tròn) $\\Rightarrow AF \\perp EF$. Xét $\\triangle CAF \\backsim \\triangle CEA$ (g.g) $\\Rightarrow CA^2 = CE \\cdot CF$. Mà $CA^2 = CH \\cdot CB \\Rightarrow CE \\cdot CF = CH \\cdot CB \\Rightarrow \\dfrac{CF}{CB} = \\dfrac{CH}{CE}$.<br>Xét $\\triangle CFH$ và $\\triangle CBE$ có $\\widehat{BCE}$ chung và $\\dfrac{CF}{CB} = \\dfrac{CH}{CE} \\Rightarrow \\triangle CFH \\backsim \\triangle CBE$ (c.g.c) $\\Rightarrow FH = \\dfrac{BE \\cdot CH}{CE} = \\dfrac{4 \\cdot \\frac{2}{3} \\cdot 4\\sqrt{3}}{4\\sqrt{6}} = \\dfrac{4\\sqrt{2}}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $BF = BE$ nên $\\triangle BEF$ cân tại $B$, $BM \\perp EF \\Rightarrow M$ là trung điểm $EF \\Rightarrow MF = ME = \\dfrac{4\\sqrt{6}}{3}\\text{ cm}$.<br>Trong $\\triangle HFM$: $FM^2 = \\dfrac{32}{3}$ và $HM^2 + HF^2 = \\left(\\dfrac{8}{3}\\right)^2 + \\left(\\dfrac{4\\sqrt{2}}{3}\\right)^2 = \\dfrac{32}{3} \\Rightarrow \\widehat{FHM} = 90^\\circ$.<br>Lại có $\\widehat{CHF} = \\widehat{CEB} = \\widehat{FDA}$ (cùng chắn cung $AF$ của $(B)$) và $\\widehat{CHF} + \\widehat{FHD} = 90^\\circ \\Rightarrow \\widehat{FDA} + \\widehat{FHD} = 90^\\circ \\Rightarrow \\widehat{HFD} = 90^\\circ$.<br>Tứ giác $DFHM$ có $\\widehat{FDM} = \\widehat{DFH} = \\widehat{FHM} = 90^\\circ$ nên là hình chữ nhật. Vậy $S_{DFHM} = HM \\cdot FH = \\dfrac{8}{3} \\cdot \\dfrac{4\\sqrt{2}}{3} = \\dfrac{32\\sqrt{2}}{9}\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét tam giác $BAD$ có $BA = BD$ (bán kính $(B)$) và đường cao $BH$, suy ra $BH$ cũng là đường phân giác.",
+        "Sau khi có $\\widehat{ABC} = \\widehat{DBC}$, chứng minh $\\triangle ABC = \\triangle DBC$ (c.g.c) để suy ra $BD \\perp CD$ tại $D \\in (B)$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Xét ba tam giác vuông $\\triangle CAB$, $\\triangle CBM$ và $\\triangle BCD$ cùng có cạnh huyền $BC$ để chỉ ra năm điểm đồng viên.",
+        "Đổi hai góc $\\widehat{DMC} = \\widehat{DAC}$ (đường tròn đường kính $BC$) và $\\widehat{DFE} = \\widehat{DAE}$ (trong $(B)$), cộng lại bằng $\\widehat{CAE} = 90^\\circ$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tính $BC = 4\\sqrt{3}\\text{ cm}$, $CE = 4\\sqrt{6}\\text{ cm}$, dùng $\\triangle CAH \\backsim \\triangle CBA$ và $\\triangle EBM \\backsim \\triangle ECA$ để tìm $\\dfrac{CH}{CB} = \\dfrac{CM}{CE} = \\dfrac{2}{3} \\Rightarrow HM = \\dfrac{8}{3}\\text{ cm}$.",
+        "Chứng minh $\\triangle CFH \\backsim \\triangle CBE$ để tính $FH = \\dfrac{4\\sqrt{2}}{3}\\text{ cm}$, kiểm tra $\\widehat{FHM} = \\widehat{DFH} = 90^\\circ$ rồi tính diện tích hình chữ nhật $DFHM$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_8_hinh_hoc_cinematic_16x9.mp4",
+    "tieuDe": "Bài 8 · Tiếp tuyến CD, FD ⊥ DM và diện tích DFHM",
+    "thoiLuong": "07:11",
+    "thoiLuongGiay": 431.33,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 51,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 72,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 125,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 166,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 201,
+        "ten": "Câu b (1) · Sơ đồ đồng viên"
+      },
+      {
+        "giay": 222,
+        "ten": "Câu b (2) · Sơ đồ FD ⊥ DM"
+      },
+      {
+        "giay": 248,
+        "ten": "Câu b (1) · Lời giải đồng viên",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 267,
+        "ten": "Câu b (2) · Lời giải FD ⊥ DM"
+      },
+      {
+        "giay": 292,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 329,
+        "ten": "Câu c (1) · Tính HM",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 352,
+        "ten": "Câu c (2) · Tính diện tích DFHM"
+      },
+      {
+        "giay": 385,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
