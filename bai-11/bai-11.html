@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bài 11 — AEMF nội tiếp và diện tích tam giác TOA | MCT MATH</title>
+<title>Bài 11 — Nội dung có mật khẩu | MCT MATH</title>
 <link rel="icon" type="image/png" href="../assets/logo-mct-math.png">
 <style>
   /* Đồng bộ bảng màu Web Hình Học — MCT MATH */
@@ -479,10 +479,13 @@
   }
   @media print{#sec-video,.watch-cue{display:none!important}}
 
-  /* Khóa mật khẩu Sơ đồ phân tích, Lời giải, Video (Bài 11–14) */
+
+  /* Khóa mật khẩu toàn bộ Bài 11–14 (Đề bài, Gợi ý, Sơ đồ, Lời giải, Video) */
   .section-card[data-locked="true"] { display: none !important; }
   .tab-btn .lock-ico, .jump button .lock-ico { font-size: .88em; opacity: .88; }
   body.is-unlocked .lock-ico { display: none !important; }
+  body:not(.is-unlocked) .ten-mo-khoa { display: none; }
+  body.is-unlocked .ten-bi-khoa { display: none; }
   .lock-reset-btn {
     border: 1px solid #e3c6c2; background: #fff7f6; color: var(--loi-giai);
     border-radius: 8px; padding: 7px 11px; font: inherit; font-size: 13.5px;
@@ -533,11 +536,14 @@
   }
   .khoa-back { margin-top: 18px; padding-top: 14px; border-top: 1px solid #edf5f6; }
   .khoa-de-btn {
+    display: inline-block; text-decoration: none;
     border: 1px solid var(--vien); background: #f3f9f9; color: #13585b;
     border-radius: 9px; padding: 9px 15px; font: inherit; font-size: 14px;
     font-weight: 650; cursor: pointer; min-height: 40px;
   }
   .khoa-de-btn:hover { background: #e5f3f4; }
+  body.in-iframe #khoa-home-link { display: none; }
+  body:not(.in-iframe) #khoa-close-btn { display: none; }
   @keyframes mctShake {
     0%, 100% { transform: translateX(0); }
     25% { transform: translateX(-6px); }
@@ -1978,7 +1984,7 @@
     <img class="logo" src="../assets/logo-mct-math.png" alt="Logo MCT MATH" width="72" height="72">
     <div class="dau-info">
       <span class="ma-bai">Bài 11 / 40 · Luyện giải tuyển sinh 10 · 3,0 điểm</span>
-      <h1>Tứ giác AEMF nội tiếp, TM ∥ AD và diện tích tam giác TOA</h1>
+      <h1><span class="ten-bi-khoa">Bài 11 · Nội dung có mật khẩu</span><span class="ten-mo-khoa">Tứ giác AEMF nội tiếp, TM ∥ AD và diện tích tam giác TOA</span></h1>
       <div class="phu">Web Hình Học — MCT MATH · Thầy Mai Công Tới</div>
     </div>
     <a class="retour" id="home" href="../index.html" hidden>← Danh sách bài</a>
@@ -1988,19 +1994,41 @@
 <div class="nav-wrap">
   <div class="khung nav-bar">
     <button class="tab-btn active" data-tab="tat-ca" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Xem toàn bộ bài</button>
-    <button class="tab-btn" data-tab="de" type="button">Đề bài</button>
+    <button class="tab-btn" data-tab="de" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Đề bài</button>
     <button class="tab-btn" data-tab="so-do" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Sơ đồ<span class="detail"> phân tích</span></button>
     <button class="tab-btn" data-tab="loi-giai" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Lời giải<span class="detail"> chi tiết</span></button>
     <button class="tab-btn" data-tab="video" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Video<span class="detail"> lời giải</span></button>
     <span class="nav-spacer"></span>
-    <button class="lock-reset-btn" id="lock-reset-btn" type="button" hidden title="Khóa lại Sơ đồ, Lời giải và Video">🔒 Khóa<span class="detail"> lại</span></button>
+    <button class="lock-reset-btn" id="lock-reset-btn" type="button" hidden title="Khóa lại toàn bộ bài học">🔒 Khóa<span class="detail"> lại</span></button>
     <button class="print-btn" type="button" onclick="window.print()" aria-label="In hoặc lưu PDF phần đang xem">In<span class="detail"> / Lưu PDF</span></button>
   </div>
 </div>
 
 <main class="khung">
   <!-- PHẦN 1: ĐỀ BÀI -->
-  <section class="section-card" id="sec-de">
+  <!-- HỘP MỞ KHÓA MẬT KHẨU (BÀI 11) -->
+  <section class="section-card hidden" id="sec-khoa" aria-labelledby="khoa-heading">
+    <div class="khoa-box" id="khoa-box">
+      <span class="khoa-badge">🔒 Bài 11 · Nội dung có mật khẩu</span>
+      <h2 id="khoa-heading">Nhập mật khẩu để mở <span id="khoa-muc">Đề bài và hình vẽ</span></h2>
+      <p class="khoa-desc">Toàn bộ <strong>Bài 11</strong> (gồm <strong>Đề bài</strong>, hình vẽ, <strong>Gợi ý từng bước</strong>, <strong>Sơ đồ phân tích</strong>, <strong>Lời giải chi tiết</strong> và <strong>Video lời giải</strong>) được bảo vệ bằng mật khẩu từ <strong>Thầy Mai Công Tới</strong>.</p>
+      <form class="khoa-form" id="khoa-form" autocomplete="off">
+        <div class="khoa-input-wrap">
+          <input class="khoa-input" id="khoa-input" type="password" inputmode="numeric"
+                 placeholder="Nhập mật khẩu mở bài…" aria-label="Mật khẩu mở bài học"
+                 aria-describedby="khoa-loi" required>
+          <button class="khoa-eye" id="khoa-eye" type="button" aria-pressed="false" aria-label="Hiện mật khẩu">Hiện</button>
+        </div>
+        <button class="khoa-submit" type="submit">Mở khóa</button>
+      </form>
+      <p class="khoa-loi" id="khoa-loi" role="alert" hidden></p>
+      <div class="khoa-back">
+        <a class="khoa-de-btn" id="khoa-home-link" href="../index.html">← Quay lại danh sách bài</a>
+        <button type="button" class="khoa-de-btn" id="khoa-close-btn">← Đóng hộp thoại</button>
+      </div>
+    </div>
+  </section>
+  <section class="section-card hidden" id="sec-de" data-locked="true">
     <div class="sec-head">
       <span class="sec-badge de">PHẦN 1</span>
       <h2>Đề bài và hình vẽ</h2>
@@ -2082,31 +2110,10 @@
 <details><summary>Câu c · Đường kính AD, TM ∥ AD và diện tích ΔTOA</summary><p>Vẽ đường kính <span class="gom"><svg class="eq" role="img" aria-label="AD" style="width:1.6406em;height:0.7733em;vertical-align:-0.0em" viewBox="0 0 15.133 7.133"><use href="#fx11"/></svg>,</span> chứng minh <svg class="eq" role="img" aria-label="MF song song với CD" style="width:4.8224em;height:1.0801em;vertical-align:-0.27em" viewBox="0 0 44.482 9.963"><use href="#fx51"/></svg> rồi dùng cặp góc đồng vị <svg class="eq" role="img" aria-label="góc AHF bằng góc TMF" style="width:6.8004em;height:1.1528em;vertical-align:-0.0em" viewBox="0 0 62.727 10.634"><use href="#fx113"/></svg> để có <svg class="eq" role="img" aria-label="TM song song với AD" style="width:4.7394em;height:1.0801em;vertical-align:-0.27em" viewBox="0 0 43.716 9.963"><use href="#fx68"/></svg> và hình bình hành <svg class="eq" role="img" aria-label="TMGI" style="width:3.3069em;height:0.7852em;vertical-align:-0.0238em" viewBox="0 0 30.502 7.243"><use href="#fx70"/></svg> (<span class="gom"><svg class="eq" role="img" aria-label="TI bằng MG" style="width:4.7413em;height:0.7852em;vertical-align:-0.0238em" viewBox="0 0 43.734 7.243"><use href="#fx65"/></svg>)</span>.</p><details><summary>Xem gợi ý thứ hai</summary><p>Giữ nguyên phân số khi tính <span class="gom"><svg class="eq" role="img" aria-label="MK bằng (24) trên (11) cm" style="width:6.6121em;height:2.2028em;vertical-align:-0.7409em" viewBox="0 0 60.99 20.318"><use href="#fx59"/></svg>,</span> <span class="gom"><svg class="eq" role="img" aria-label="AK bằng (169) trên (22) cm" style="width:6.8042em;height:2.1909em;vertical-align:-0.7409em" viewBox="0 0 62.762 20.209"><use href="#fx15"/></svg>,</span> <svg class="eq" role="img" aria-label="DK bằng (căn 2415) trên (22) cm" style="width:8.3531em;height:2.4082em;vertical-align:-0.7409em" viewBox="0 0 77.049 22.213"><use href="#fx28"/></svg> và <svg class="eq" role="img" aria-label="MG bằng (căn 2415) trên (32) cm" style="width:8.4469em;height:2.432em;vertical-align:-0.7646em" viewBox="0 0 77.914 22.433"><use href="#fx56"/></svg> trước khi làm tròn ở bước cuối.</p></details></details>
 </div>
     </div>
-    <div class="jump"><button type="button" class="next" data-jump="so-do"><span class="lock-ico" aria-hidden="true">🔒 </span>Xem sơ đồ phân tích →</button><button class="solution" type="button" data-jump="loi-giai"><span class="lock-ico" aria-hidden="true">🔒 </span>Xem lời giải →</button></div>
+    <div class="jump"><button type="button" class="next" data-jump="so-do">Xem sơ đồ phân tích →</button><button class="solution" type="button" data-jump="loi-giai">Xem lời giải →</button></div>
   </section>
 
   <!-- PHẦN 2: SƠ ĐỒ PHÂN TÍCH ĐI LÊN -->
-    <!-- HỘP MỞ KHÓA MẬT KHẨU (BÀI 11) -->
-  <section class="section-card hidden" id="sec-khoa" aria-labelledby="khoa-heading">
-    <div class="khoa-box" id="khoa-box">
-      <span class="khoa-badge">🔒 Bài 11 · Nội dung có mật khẩu</span>
-      <h2 id="khoa-heading">Nhập mật khẩu để mở <span id="khoa-muc">Sơ đồ phân tích</span></h2>
-      <p class="khoa-desc">Bài học này cần mật khẩu từ <strong>Thầy Mai Công Tới</strong> để xem <strong>Sơ đồ phân tích</strong>, <strong>Lời giải chi tiết</strong> và <strong>Video lời giải</strong>. Phần <strong>Đề bài</strong>, hình vẽ tương tác và <strong>Gợi ý từng bước</strong> vẫn mở tự do để em tự làm bài trước.</p>
-      <form class="khoa-form" id="khoa-form" autocomplete="off">
-        <div class="khoa-input-wrap">
-          <input class="khoa-input" id="khoa-input" type="password" inputmode="numeric"
-                 placeholder="Nhập mật khẩu mở bài…" aria-label="Mật khẩu mở bài học"
-                 aria-describedby="khoa-loi" required>
-          <button class="khoa-eye" id="khoa-eye" type="button" aria-pressed="false" aria-label="Hiện mật khẩu">Hiện</button>
-        </div>
-        <button class="khoa-submit" type="submit">Mở khóa</button>
-      </form>
-      <p class="khoa-loi" id="khoa-loi" role="alert" hidden></p>
-      <div class="khoa-back">
-        <button type="button" class="khoa-de-btn" data-jump="de">← Xem Đề bài &amp; Gợi ý từng bước</button>
-      </div>
-    </div>
-  </section>
   <section class="section-card hidden" id="sec-so-do" data-locked="true">
     <div class="sec-head">
       <span class="sec-badge so-do">PHẦN 2</span>
@@ -2203,10 +2210,18 @@ function mathText(text) {
   const LOCK_SALT = "mct-math-lop9-2026:";
   const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";
   const LOCK_KEY = "mct_unlock_11_14_v1";
-  const PROTECTED_TABS = new Set(["tat-ca", "so-do", "loi-giai", "video"]);
-  const TAB_LABELS = {"so-do": "Sơ đồ phân tích", "loi-giai": "Lời giải chi tiết", "video": "Video lời giải", "tat-ca": "Toàn bộ bài học"};
+  const PROTECTED_TABS = new Set(["tat-ca", "de", "so-do", "loi-giai", "video"]);
+  const TAB_LABELS = {
+    "de": "Đề bài và hình vẽ",
+    "goi-y": "Đề bài và gợi ý từng bước",
+    "so-do": "Sơ đồ phân tích",
+    "loi-giai": "Lời giải chi tiết",
+    "video": "Video lời giải",
+    "tat-ca": "Toàn bộ bài học"
+  };
   let memUnlocked = false;
-  let pendingLockedTab = "so-do";
+  let pendingLockedTab = "de";
+  let pendingScrollGoiY = false;
 
   function sha256Hex(str) {
     const K = [
@@ -2270,17 +2285,21 @@ function mathText(text) {
   const gateInput = document.getElementById("khoa-input");
   const gateEye = document.getElementById("khoa-eye");
   const gateErr = document.getElementById("khoa-loi");
+  const gateCloseBtn = document.getElementById("khoa-close-btn");
   const lockResetBtn = document.getElementById("lock-reset-btn");
+  const FULL_PAGE_TITLE = LESSON_DATA.ten + " — MCT MATH";
 
   function syncLockState() {
     const ok = isUnlocked();
     document.body.classList.toggle("is-unlocked", ok);
-    ["so-do", "loi-giai", "video"].forEach(k => {
+    document.title = ok ? FULL_PAGE_TITLE : "Bài " + LESSON_DATA.soThuTu + " — Nội dung có mật khẩu | MCT MATH";
+    ["de", "so-do", "loi-giai", "video"].forEach(k => {
       if (ok) sections[k].removeAttribute("data-locked");
       else sections[k].setAttribute("data-locked", "true");
     });
     if (lockResetBtn) lockResetBtn.hidden = !ok;
   }
+
 
   const tabBtns = Array.from(document.querySelectorAll(".tab-btn"));
 
@@ -2351,17 +2370,19 @@ function mathText(text) {
   player.addEventListener("error",()=>notice("Chưa phát được video. Hãy thử mở tệp MP4 bên trên hoặc xem phần lời giải bằng chữ."));
   window.addEventListener("pagehide",()=>player.pause());
   function setTab(tab) {
+    const isGoiY = tab === "goi-y";
     const valid = ["tat-ca", "de", "so-do", "loi-giai", "video"].includes(tab) ? tab : "de";
     syncLockState();
     tabBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===valid)));
     tabBtns.forEach(b => b.classList.toggle("active", b.dataset.tab === valid));
     if (PROTECTED_TABS.has(valid) && !isUnlocked()) {
       pendingLockedTab = valid;
+      pendingScrollGoiY = isGoiY || window.location.hash.slice(1) === "goi-y";
       if (!player.paused) player.pause();
       diagramStates.forEach(s=>s.pause());
       document.querySelector(".print-btn").hidden = true;
       Object.keys(sections).forEach(k => sections[k].classList.add("hidden"));
-      gateMuc.textContent = TAB_LABELS[valid] || "nội dung này";
+      gateMuc.textContent = pendingScrollGoiY ? TAB_LABELS["goi-y"] : (TAB_LABELS[valid] || "nội dung bài học");
       gateErr.hidden = true;
       gateSec.classList.remove("hidden");
       setTimeout(() => gateInput.focus({preventScroll: true}), 30);
@@ -2391,8 +2412,8 @@ function mathText(text) {
   document.querySelectorAll("[data-jump]").forEach(btn=>btn.addEventListener("click",()=>selectTab(btn.dataset.jump)));
   function syncHash() {
     const h=window.location.hash.slice(1);
-    setTab(h==="goi-y"?"de":h);
-    if(h==="goi-y") document.getElementById("goi-y").scrollIntoView({block:"center"});
+    setTab(h);
+    if(h==="goi-y" && isUnlocked()) document.getElementById("goi-y").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", syncHash);
 
@@ -2650,6 +2671,13 @@ function mathText(text) {
     gateInput.focus({preventScroll: true});
   });
   gateInput.addEventListener("input", () => { if (!gateErr.hidden) gateErr.hidden = true; });
+  if (gateCloseBtn) {
+    gateCloseBtn.addEventListener("click", () => {
+      if (window.self !== window.top) {
+        window.parent.postMessage({type: "mct-close"}, location.origin === "null" ? "*" : location.origin);
+      }
+    });
+  }
   gateForm.addEventListener("submit", e => {
     e.preventDefault();
     const cleaned = gateInput.value.replace(/\s+/g, "");
@@ -2662,8 +2690,15 @@ function mathText(text) {
       gateEye.setAttribute("aria-pressed", "false");
       gateErr.hidden = true;
       syncLockState();
-      setTab(pendingLockedTab || "so-do");
+      const targetTab = pendingLockedTab || "de";
+      const scrollHint = pendingScrollGoiY;
+      pendingScrollGoiY = false;
+      setTab(targetTab);
+      if (scrollHint) document.getElementById("goi-y").scrollIntoView({block: "center"});
       setTimeout(window.redrawAllArrows, 80);
+      if (window.self !== window.top) {
+        window.parent.postMessage({type: "mct-unlocked", tab: targetTab}, location.origin === "null" ? "*" : location.origin);
+      }
     } else {
       gateErr.textContent = "Mật khẩu chưa đúng. Em vui lòng kiểm tra và nhập lại.";
       gateErr.hidden = false;
@@ -2681,7 +2716,10 @@ function mathText(text) {
     player.load();
     diagramStates.forEach(s => s.pause());
     syncLockState();
-    selectTab("de");
+    setTab(pendingLockedTab || "de");
+    if (window.self !== window.top) {
+      window.parent.postMessage({type: "mct-locked"}, location.origin === "null" ? "*" : location.origin);
+    }
   });
   const directMp4 = document.querySelector(".direct-mp4");
   if (directMp4) directMp4.addEventListener("click", e => { if (!isUnlocked()) e.preventDefault(); });

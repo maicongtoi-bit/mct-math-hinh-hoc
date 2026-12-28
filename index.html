@@ -52,8 +52,6 @@
   .nhan.da-dang{background:#E3F4E6;color:#1D5A2A}
   .nhan.dang-lam{background:#FDF0D8;color:#7A4B00}
   .nhan.sap-co{background:#eef;color:#334}
-  .nhan.khoa{background:#FDF0ED;color:#9E2B1E;border:1px solid #F2C9C3}
-  .hang-nhan{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
   .the h2{margin:0;font-size:19px;line-height:1.35}
   .chu-de{color:var(--chu-mo);font-size:13.5px}
   .tom-tat{color:#444;line-height:1.55;font-size:14.5px;margin:0;flex:1}
@@ -151,7 +149,15 @@
   .v-time{font-family:inherit;font-size:.82em;font-variant-numeric:tabular-nums;line-height:1.25;background:#ffffff26;padding:3px 6px;border-radius:5px}
   @media(max-width:400px){.nut.video{padding:7px 4px}.v-time{padding:3px}}
   @media(max-width:370px){.nut.video{flex-direction:column;gap:1px}}
+
+  .nhan.khoa{background:#FDF0ED;color:#9E2B1E;border:1px solid #F2C9C3}
+  .hang-nhan{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
   .khoa-chi{display:none}@media(max-width:560px){.khoa-chi{display:inline}}
+  .khung-khoa-hinh{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:210px;width:100%;max-width:340px;margin:0 auto;padding:20px 16px;border-radius:12px;border:1.5px dashed #c7dfe1;background:#f6fbfb;color:#174f54;text-decoration:none;text-align:center}
+  .khung-khoa-hinh:hover{background:#edf7f8;border-color:var(--de)}
+  .khung-khoa-hinh .bieu-khoa{font-size:32px;line-height:1}
+  .khung-khoa-hinh b{font-size:15px}
+  .khung-khoa-hinh span{font-size:13px;color:var(--chu-mo)}
 </style>
 </head>
 <body>
@@ -240,6 +246,15 @@
     return m ? m[1] : null;
   }
 
+
+  var LOCK_KEY_HOME = "mct_unlock_11_14_v1";
+  var LOCK_HASH_HOME = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";
+  var memUnlockedHome = false;
+  function daMoKhoa(){
+    if (memUnlockedHome) return true;
+    try { return sessionStorage.getItem(LOCK_KEY_HOME) === LOCK_HASH_HOME; }
+    catch(e) { return false; }
+  }
   var luoi = document.getElementById("luoi");
   var thongKe = document.getElementById("thong-ke");
 
@@ -250,7 +265,9 @@
       if (locHienTai !== "tat-ca" && b.trangThai !== locHienTai) return false;
       if (!tuKhoa) return true;
       if (exact) return Number((b.ma||"").split("-").pop())===Number(exact[1]);
-      var key = [b.ma,b.ten,b.chuDe,"lop "+(b.lop||""),b.tomTat].join(" ");
+      var dangKhoa = !!(b.khoa && !daMoKhoa());
+      var key = dangKhoa ? [b.ma, "bai " + Number((b.ma||"").split("-").pop()), "lop "+(b.lop||""), "mat khau"].join(" ")
+                         : [b.ma,b.ten,b.chuDe,"lop "+(b.lop||""),b.tomTat].join(" ");
       return boDau(key).indexOf(tuKhoa)!==-1;
     });
 
@@ -274,31 +291,53 @@
         return '<article class="the sap-co"><div class="hang-dau"><h2>'+thoat(name||"Bài "+num)+'</h2><span class="nhan sap-co">Sắp có</span></div></article>';
       }
       var tt = TRANG_THAI[b.trangThai] ? b.trangThai : "sap-co";
+      var dangKhoa = !!(b.khoa && !daMoKhoa());
       var co = PHAN.filter(function(p){ return b[p.khoa]; }).length;
       var nut = PHAN.map(function(p){
         var coFile = !!b[p.khoa];
-        var biKhoa = !!(b.khoa && p.khoa !== "de");
-        var icon = biKhoa ? "🔒" : p.bieu;
+        var biKhoa = !!b.khoa;
+        var icon = dangKhoa ? "🔒" : p.bieu;
         return '<button class="nut ' + p.khoa + '" type="button" ' + (coFile ? "" : "disabled")
-          + (biKhoa ? ' title="Nhập mật khẩu để mở ' + thoat(p.ten) + '"' : "")
+          + (dangKhoa ? ' title="Nhập mật khẩu để mở ' + thoat(p.ten) + '"' : "")
           + ' data-ma="' + thoat(b.ma) + '" data-phan="' + p.khoa + '">'
           + '<span class="bieu">' + icon + '</span>'
-          + (biKhoa ? '<span class="khoa-chi" aria-hidden="true">🔒 </span>' : "")
+          + (dangKhoa ? '<span class="khoa-chi" aria-hidden="true">🔒 </span>' : "")
           + (coFile ? p.ten + (p.khoa==="video" && b.thoiLuong ? '<span class="v-time">' + thoat(b.thoiLuong) + '</span>' : "") : p.ten + " · Chưa có") + "</button>";
       }).join("");
-      var meta = [b.lop ? "Lớp " + b.lop : "", b.chuDe, b.diem].filter(Boolean).join(" · ");
-      var full=b.hinh && b.de;
-      var pic=full?'<a class="minh-hoa" href="'+thoat(b.de)+'" aria-label="Mở đề bài và hình vẽ"><img src="'+thoat(b.hinh)+'" alt="Hình minh họa '+thoat(b.ma)+'"></a>':'';
-      var title=thoat(b.tenNgan||b.ten||"Bài học");
-      var hints=b.goiY?'<a class="goi-y" href="'+thoat(b.goiY)+'">Gợi ý từng câu ↗</a>':'';
-      if(full) title='<a class="bai-link" href="'+thoat(b.de)+'">'+title+'</a>';
+      var meta = dangKhoa
+        ? [b.lop ? "Lớp " + b.lop : "", "Luyện giải tuyển sinh 10", b.diem].filter(Boolean).join(" · ")
+        : [b.lop ? "Lớp " + b.lop : "", b.chuDe, b.diem].filter(Boolean).join(" · ");
+      var full = b.hinh && b.de;
+      var pic = "";
+      if (full) {
+        pic = dangKhoa
+          ? '<a class="minh-hoa" href="#" data-open-ma="' + thoat(b.ma) + '" data-open-phan="de" aria-label="Nhập mật khẩu mở đề bài và hình vẽ">'
+            + '<span class="khung-khoa-hinh"><span class="bieu-khoa" aria-hidden="true">🔒</span>'
+            + '<b>Đề bài &amp; Hình vẽ đã khóa</b><span>Bấm để nhập mật khẩu mở bài</span></span></a>'
+          : '<a class="minh-hoa" href="' + thoat(b.de) + '" aria-label="Mở đề bài và hình vẽ"><img src="' + thoat(b.hinh) + '" alt="Hình minh họa ' + thoat(b.ma) + '"></a>';
+      }
+      var rawTitle = dangKhoa ? ("Bài " + num + " — Bài luyện giải có mật khẩu") : (b.tenNgan || b.ten || "Bài học");
+      var title = thoat(rawTitle);
+      var hints = b.goiY
+        ? (dangKhoa
+            ? '<a class="goi-y" href="' + thoat(b.goiY) + '" data-open-ma="' + thoat(b.ma) + '" data-open-phan="de">🔒 Gợi ý từng câu ↗</a>'
+            : '<a class="goi-y" href="' + thoat(b.goiY) + '">Gợi ý từng câu ↗</a>')
+        : '';
+      if (full) {
+        title = dangKhoa
+          ? '<a class="bai-link" href="' + thoat(b.de) + '" data-open-ma="' + thoat(b.ma) + '" data-open-phan="de">' + title + '</a>'
+          : '<a class="bai-link" href="' + thoat(b.de) + '">' + title + '</a>';
+      }
+      var tomTatText = dangKhoa
+        ? "Toàn bộ Đề bài, Hình vẽ, Gợi ý, Sơ đồ phân tích, Lời giải và Video lời giải của Bài " + num + " cần mật khẩu từ Thầy Mai Công Tới để mở."
+        : (b.tomTat || "");
       return '<article class="the ' + tt + (full?' noi-bat':'') + '"><div class="noi-dung">'
         + '<div class="hang-dau"><span class="ma">' + thoat(b.ma || "") + '</span>'
-        + '<span class="hang-nhan">' + (b.khoa ? '<span class="nhan khoa" title="Sơ đồ phân tích, Lời giải và Video có mật khẩu">🔒 Có mật khẩu</span>' : '')
+        + '<span class="hang-nhan">' + (b.khoa ? '<span class="nhan khoa">' + (dangKhoa ? '🔒 Có mật khẩu' : '🔓 Đã mở khóa') + '</span>' : '')
         + '<span class="nhan ' + tt + '">' + TRANG_THAI[tt] + "</span></span></div>"
         + "<h2>" + title + "</h2>"
         + (meta ? '<div class="chu-de">' + thoat(meta) + "</div>" : "")
-        + (b.tomTat ? '<p class="tom-tat">' + thoat(b.tomTat) + "</p>" : '<p class="tom-tat"></p>')
+        + (tomTatText ? '<p class="tom-tat">' + thoat(tomTatText) + "</p>" : '<p class="tom-tat"></p>')
         + '<div class="tien-do"><i style="width:' + (co*25) + '%"></i></div>'
         + '<div class="phan-so"><span>Đã có ' + co + "/4 phần học liệu</span>" + hints + "</div>"
         + '<div class="nut-luoi">' + nut + "</div></div>" + pic + "</article>";
@@ -311,17 +350,23 @@
   var hopTieuDe = document.getElementById("hop-tieu-de");
   var moTab = document.getElementById("mo-tab");
 
-  var fromButton=null, selectedLesson=null;
-  function moHop(bai, phan){
+  var fromButton=null, selectedLesson=null, selectedPartName="";
+  function tenHienThiBai(bai){
+    if (bai && bai.khoa && !daMoKhoa()) {
+      return "Bài " + Number((bai.ma||"").split("-").pop()) + " (Có mật khẩu)";
+    }
+    return (bai && bai.ten) || "";
+  }
+  function moHop(bai, phan, customHash){
     selectedLesson=bai;
+    selectedPartName=phan.ten;
     document.body.style.overflow="hidden";
     document.querySelector("main").inert=true;
-    var duong = phan.khoa==="video" && bai.trangVideo ? bai.trangVideo : bai[phan.khoa];
-    hopTieuDe.textContent = phan.ten + " — " + (bai.ten || "");
+    var duong = customHash || (phan.khoa==="video" && bai.trangVideo ? bai.trangVideo : bai[phan.khoa]);
+    hopTieuDe.textContent = phan.ten + " — " + tenHienThiBai(bai);
     moTab.href = duong;
     var yt = phan.khoa === "video" ? maYoutube(duong) : null;
     if (yt){
-      // Video YouTube (kể cả "Không công khai") phát ngay trong trang
       hopThan.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt
         + '?rel=0" title="' + thoat(phan.ten) + '" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
     } else if (/\.(mp4|webm|mov)(\?|#|$)/i.test(duong)){
@@ -329,7 +374,6 @@
     } else if (/\.(png|jpe?g|webp|gif|svg)(\?|#|$)/i.test(duong)){
       hopThan.innerHTML = '<img alt="' + thoat(phan.ten) + '" src="' + thoat(duong) + '">';
     } else {
-      // PDF và các file còn lại: trình duyệt tự hiển thị trong khung
       hopThan.innerHTML = '<iframe allowfullscreen allow="fullscreen; picture-in-picture" src="' + thoat(duong) + '" title="' + thoat(phan.ten) + '"></iframe>';
     }
     lopPhu.classList.add("mo");
@@ -341,11 +385,23 @@
     document.body.style.overflow="";
     document.querySelector("main").inert=false;
     selectedLesson=null;
-    if(fromButton) fromButton.focus({preventScroll:true});
+    if(fromButton && document.body.contains(fromButton)) fromButton.focus({preventScroll:true});
     fromButton=null;
   }
 
   luoi.addEventListener("click", function(e){
+    var openLink = e.target.closest("[data-open-ma]");
+    if (openLink && !e.ctrlKey && !e.metaKey && !e.shiftKey) {
+      e.preventDefault();
+      var baiL = baiHoc.filter(function(b){ return b.ma === openLink.dataset.openMa; })[0];
+      var phanL = PHAN.filter(function(p){ return p.khoa === openLink.dataset.openPhan; })[0];
+      if (baiL && phanL) {
+        fromButton = openLink;
+        var customH = openLink.classList.contains("goi-y") ? baiL.goiY : null;
+        moHop(baiL, phanL, customH);
+      }
+      return;
+    }
     var nut = e.target.closest(".nut:not(:disabled)");
     if (!nut) return;
     var bai = baiHoc.filter(function(b){ return b.ma === nut.dataset.ma; })[0];
@@ -357,13 +413,22 @@
   });
   window.addEventListener("message",function(ev){
     var frame=hopThan.querySelector("iframe");
-    if(!frame || ev.source!==frame.contentWindow || !selectedLesson || ev.origin!==location.origin || !ev.data) return;
+    if(!frame || ev.source!==frame.contentWindow || !selectedLesson || (location.origin!=="null" && ev.origin!==location.origin) || !ev.data) return;
     if(ev.data.type==="mct-close"){dongHop();return;}
+    if(ev.data.type==="mct-unlocked" || ev.data.type==="mct-locked"){
+      memUnlockedHome = (ev.data.type==="mct-unlocked");
+      ve();
+      var tabMap={"de":"Đề bài","so-do":"Sơ đồ phân tích","loi-giai":"Lời giải","video":"Video lời giải","tat-ca":"Toàn bộ bài"};
+      var curName = tabMap[ev.data.tab] || selectedPartName || "Đề bài";
+      hopTieuDe.textContent = curName + " — " + tenHienThiBai(selectedLesson);
+      return;
+    }
     if(ev.data.type!=="mct-section") return;
     var name=({"de":"Đề bài","so-do":"Sơ đồ phân tích","loi-giai":"Lời giải","video":"Video lời giải","tat-ca":"Toàn bộ bài"})[ev.data.tab];
     if(typeof name!=="string")return;
+    selectedPartName=name;
     frame.title=name;
-    hopTieuDe.textContent=name+" — "+selectedLesson.ten;
+    hopTieuDe.textContent=name+" — "+tenHienThiBai(selectedLesson);
     moTab.href=moTab.href.split("#")[0]+"#"+ev.data.tab;
   });
   document.getElementById("dong").addEventListener("click", dongHop);

@@ -250,7 +250,7 @@ def check_local():
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,
                    f"Thiếu hộp khóa mật khẩu chuẩn ở {spec['ma']}.")
-            for sec_id in ('sec-so-do', 'sec-loi-giai', 'sec-video'):
+            for sec_id in ('sec-de', 'sec-so-do', 'sec-loi-giai', 'sec-video'):
                 ensure(bool(re.search(rf'id="{sec_id}"[^>]*data-locked="true"', lesson)),
                        f"Mục {sec_id} chưa đặt data-locked ở {spec['ma']}.")
         else:
