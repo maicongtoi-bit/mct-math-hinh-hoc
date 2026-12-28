@@ -52,6 +52,8 @@
   .nhan.da-dang{background:#E3F4E6;color:#1D5A2A}
   .nhan.dang-lam{background:#FDF0D8;color:#7A4B00}
   .nhan.sap-co{background:#eef;color:#334}
+  .nhan.khoa{background:#FDF0ED;color:#9E2B1E;border:1px solid #F2C9C3}
+  .hang-nhan{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
   .the h2{margin:0;font-size:19px;line-height:1.35}
   .chu-de{color:var(--chu-mo);font-size:13.5px}
   .tom-tat{color:#444;line-height:1.55;font-size:14.5px;margin:0;flex:1}
@@ -149,6 +151,7 @@
   .v-time{font-family:inherit;font-size:.82em;font-variant-numeric:tabular-nums;line-height:1.25;background:#ffffff26;padding:3px 6px;border-radius:5px}
   @media(max-width:400px){.nut.video{padding:7px 4px}.v-time{padding:3px}}
   @media(max-width:370px){.nut.video{flex-direction:column;gap:1px}}
+  .khoa-chi{display:none}@media(max-width:560px){.khoa-chi{display:inline}}
 </style>
 </head>
 <body>
@@ -274,9 +277,13 @@
       var co = PHAN.filter(function(p){ return b[p.khoa]; }).length;
       var nut = PHAN.map(function(p){
         var coFile = !!b[p.khoa];
+        var biKhoa = !!(b.khoa && p.khoa !== "de");
+        var icon = biKhoa ? "🔒" : p.bieu;
         return '<button class="nut ' + p.khoa + '" type="button" ' + (coFile ? "" : "disabled")
+          + (biKhoa ? ' title="Nhập mật khẩu để mở ' + thoat(p.ten) + '"' : "")
           + ' data-ma="' + thoat(b.ma) + '" data-phan="' + p.khoa + '">'
-          + '<span class="bieu">' + p.bieu + '</span>'
+          + '<span class="bieu">' + icon + '</span>'
+          + (biKhoa ? '<span class="khoa-chi" aria-hidden="true">🔒 </span>' : "")
           + (coFile ? p.ten + (p.khoa==="video" && b.thoiLuong ? '<span class="v-time">' + thoat(b.thoiLuong) + '</span>' : "") : p.ten + " · Chưa có") + "</button>";
       }).join("");
       var meta = [b.lop ? "Lớp " + b.lop : "", b.chuDe, b.diem].filter(Boolean).join(" · ");
@@ -287,7 +294,8 @@
       if(full) title='<a class="bai-link" href="'+thoat(b.de)+'">'+title+'</a>';
       return '<article class="the ' + tt + (full?' noi-bat':'') + '"><div class="noi-dung">'
         + '<div class="hang-dau"><span class="ma">' + thoat(b.ma || "") + '</span>'
-        + '<span class="nhan ' + tt + '">' + TRANG_THAI[tt] + "</span></div>"
+        + '<span class="hang-nhan">' + (b.khoa ? '<span class="nhan khoa" title="Sơ đồ phân tích, Lời giải và Video có mật khẩu">🔒 Có mật khẩu</span>' : '')
+        + '<span class="nhan ' + tt + '">' + TRANG_THAI[tt] + "</span></span></div>"
         + "<h2>" + title + "</h2>"
         + (meta ? '<div class="chu-de">' + thoat(meta) + "</div>" : "")
         + (b.tomTat ? '<p class="tom-tat">' + thoat(b.tomTat) + "</p>" : '<p class="tom-tat"></p>')

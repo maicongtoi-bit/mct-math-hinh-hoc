@@ -478,6 +478,82 @@
     .cue .stamp{font-size:12px}
   }
   @media print{#sec-video,.watch-cue{display:none!important}}
+
+  /* Khóa mật khẩu Sơ đồ phân tích, Lời giải, Video (Bài 11–14) */
+  .section-card[data-locked="true"] { display: none !important; }
+  .tab-btn .lock-ico, .jump button .lock-ico { font-size: .88em; opacity: .88; }
+  body.is-unlocked .lock-ico { display: none !important; }
+  .lock-reset-btn {
+    border: 1px solid #e3c6c2; background: #fff7f6; color: var(--loi-giai);
+    border-radius: 8px; padding: 7px 11px; font: inherit; font-size: 13.5px;
+    font-weight: 650; cursor: pointer; min-height: 42px;
+  }
+  .lock-reset-btn:hover { background: #fdecea; border-color: var(--loi-giai); }
+  .khoa-box {
+    max-width: 520px; margin: 10px auto; text-align: center;
+    padding: 12px 8px 8px;
+  }
+  .khoa-badge {
+    display: inline-block; background: #eef6f7; color: var(--de);
+    border: 1px solid var(--vien); font-weight: 800; font-size: 12.5px;
+    letter-spacing: .5px; text-transform: uppercase;
+    padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .khoa-box h2 { margin: 0 0 10px; font-size: clamp(1.15rem, 2.5vw, 1.4rem); line-height: 1.35; color: #133b40; }
+  .khoa-box h2 span { color: var(--loi-giai); }
+  .khoa-desc { margin: 0 0 18px; color: var(--chu-mo); font-size: 14.8px; line-height: 1.65; }
+  .khoa-form { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; max-width: 430px; margin: 0 auto; }
+  .khoa-input-wrap {
+    flex: 1 1 220px; display: flex; align-items: center;
+    border: 1.8px solid #b9d8db; border-radius: 10px; background: #f9fdfd;
+    overflow: hidden;
+  }
+  .khoa-input-wrap:focus-within { border-color: var(--de); background: #fff; box-shadow: 0 0 0 3px rgba(28,115,120,.14); }
+  .khoa-input {
+    flex: 1; min-width: 0; border: 0; background: transparent;
+    padding: 10px 13px; font: inherit; font-size: 16px; font-weight: 650;
+    letter-spacing: 1px; color: var(--chu); outline: none; min-height: 44px;
+  }
+  .khoa-input::placeholder { font-weight: 400; letter-spacing: normal; color: #7a8c92; font-size: 14.5px; }
+  .khoa-eye {
+    border: 0; border-left: 1px solid #d5e8ea; background: transparent;
+    color: var(--de); font: inherit; font-size: 13px; font-weight: 700;
+    padding: 0 12px; min-height: 44px; cursor: pointer;
+  }
+  .khoa-submit {
+    border: 0; border-radius: 10px; background: var(--de); color: #fff;
+    font: inherit; font-size: 15px; font-weight: 700; padding: 10px 18px;
+    min-height: 44px; cursor: pointer; white-space: nowrap;
+  }
+  .khoa-submit:hover { filter: brightness(1.08); }
+  .khoa-loi {
+    margin: 12px auto 0; max-width: 430px; color: #9e2215;
+    background: #fdf0ee; border: 1px solid #f3c8c2; border-radius: 8px;
+    padding: 8px 12px; font-size: 14px; font-weight: 600;
+  }
+  .khoa-back { margin-top: 18px; padding-top: 14px; border-top: 1px solid #edf5f6; }
+  .khoa-de-btn {
+    border: 1px solid var(--vien); background: #f3f9f9; color: #13585b;
+    border-radius: 9px; padding: 9px 15px; font: inherit; font-size: 14px;
+    font-weight: 650; cursor: pointer; min-height: 40px;
+  }
+  .khoa-de-btn:hover { background: #e5f3f4; }
+  @keyframes mctShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+  .khoa-shake { animation: mctShake .26s ease-in-out; }
+  @media screen and (max-width:660px){
+    .lock-reset-btn { grid-row: 2; grid-column: 3/4; min-height: 35px; padding: 5px 6px; font-size: 12.5px; }
+    .nav-bar:has(.lock-reset-btn:not([hidden])) .tab-btn[data-tab="tat-ca"] { grid-column: 1/3; }
+    .nav-bar:has(.lock-reset-btn:not([hidden])):has(.print-btn[hidden]) .tab-btn[data-tab="tat-ca"] { grid-column: 1/4; }
+    .nav-bar:has(.lock-reset-btn:not([hidden])):has(.print-btn[hidden]) .lock-reset-btn { grid-column: 4/5; }
+    .khoa-submit { flex: 1 1 100%; }
+  }
+  @media print {
+    .section-card[data-locked="true"], #sec-khoa, .lock-reset-btn { display: none !important; }
+  }
 </style>
 </head>
 <body>
@@ -1911,12 +1987,13 @@
 
 <div class="nav-wrap">
   <div class="khung nav-bar">
-    <button class="tab-btn active" data-tab="tat-ca" type="button">Xem toàn bộ bài</button>
+    <button class="tab-btn active" data-tab="tat-ca" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Xem toàn bộ bài</button>
     <button class="tab-btn" data-tab="de" type="button">Đề bài</button>
-    <button class="tab-btn" data-tab="so-do" type="button">Sơ đồ<span class="detail"> phân tích</span></button>
-    <button class="tab-btn" data-tab="loi-giai" type="button">Lời giải<span class="detail"> chi tiết</span></button>
-    <button class="tab-btn" data-tab="video" type="button">Video<span class="detail"> lời giải</span></button>
+    <button class="tab-btn" data-tab="so-do" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Sơ đồ<span class="detail"> phân tích</span></button>
+    <button class="tab-btn" data-tab="loi-giai" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Lời giải<span class="detail"> chi tiết</span></button>
+    <button class="tab-btn" data-tab="video" type="button"><span class="lock-ico" aria-hidden="true">🔒 </span>Video<span class="detail"> lời giải</span></button>
     <span class="nav-spacer"></span>
+    <button class="lock-reset-btn" id="lock-reset-btn" type="button" hidden title="Khóa lại Sơ đồ, Lời giải và Video">🔒 Khóa<span class="detail"> lại</span></button>
     <button class="print-btn" type="button" onclick="window.print()" aria-label="In hoặc lưu PDF phần đang xem">In<span class="detail"> / Lưu PDF</span></button>
   </div>
 </div>
@@ -2005,11 +2082,32 @@
 <details><summary>Câu c · Đường kính AD, TM ∥ AD và diện tích ΔTOA</summary><p>Vẽ đường kính <span class="gom"><svg class="eq" role="img" aria-label="AD" style="width:1.6406em;height:0.7733em;vertical-align:-0.0em" viewBox="0 0 15.133 7.133"><use href="#fx11"/></svg>,</span> chứng minh <svg class="eq" role="img" aria-label="MF song song với CD" style="width:4.8224em;height:1.0801em;vertical-align:-0.27em" viewBox="0 0 44.482 9.963"><use href="#fx51"/></svg> rồi dùng cặp góc đồng vị <svg class="eq" role="img" aria-label="góc AHF bằng góc TMF" style="width:6.8004em;height:1.1528em;vertical-align:-0.0em" viewBox="0 0 62.727 10.634"><use href="#fx113"/></svg> để có <svg class="eq" role="img" aria-label="TM song song với AD" style="width:4.7394em;height:1.0801em;vertical-align:-0.27em" viewBox="0 0 43.716 9.963"><use href="#fx68"/></svg> và hình bình hành <svg class="eq" role="img" aria-label="TMGI" style="width:3.3069em;height:0.7852em;vertical-align:-0.0238em" viewBox="0 0 30.502 7.243"><use href="#fx70"/></svg> (<span class="gom"><svg class="eq" role="img" aria-label="TI bằng MG" style="width:4.7413em;height:0.7852em;vertical-align:-0.0238em" viewBox="0 0 43.734 7.243"><use href="#fx65"/></svg>)</span>.</p><details><summary>Xem gợi ý thứ hai</summary><p>Giữ nguyên phân số khi tính <span class="gom"><svg class="eq" role="img" aria-label="MK bằng (24) trên (11) cm" style="width:6.6121em;height:2.2028em;vertical-align:-0.7409em" viewBox="0 0 60.99 20.318"><use href="#fx59"/></svg>,</span> <span class="gom"><svg class="eq" role="img" aria-label="AK bằng (169) trên (22) cm" style="width:6.8042em;height:2.1909em;vertical-align:-0.7409em" viewBox="0 0 62.762 20.209"><use href="#fx15"/></svg>,</span> <svg class="eq" role="img" aria-label="DK bằng (căn 2415) trên (22) cm" style="width:8.3531em;height:2.4082em;vertical-align:-0.7409em" viewBox="0 0 77.049 22.213"><use href="#fx28"/></svg> và <svg class="eq" role="img" aria-label="MG bằng (căn 2415) trên (32) cm" style="width:8.4469em;height:2.432em;vertical-align:-0.7646em" viewBox="0 0 77.914 22.433"><use href="#fx56"/></svg> trước khi làm tròn ở bước cuối.</p></details></details>
 </div>
     </div>
-    <div class="jump"><button type="button" class="next" data-jump="so-do">Xem sơ đồ phân tích →</button><button class="solution" type="button" data-jump="loi-giai">Xem lời giải →</button></div>
+    <div class="jump"><button type="button" class="next" data-jump="so-do"><span class="lock-ico" aria-hidden="true">🔒 </span>Xem sơ đồ phân tích →</button><button class="solution" type="button" data-jump="loi-giai"><span class="lock-ico" aria-hidden="true">🔒 </span>Xem lời giải →</button></div>
   </section>
 
   <!-- PHẦN 2: SƠ ĐỒ PHÂN TÍCH ĐI LÊN -->
-  <section class="section-card" id="sec-so-do">
+    <!-- HỘP MỞ KHÓA MẬT KHẨU (BÀI 11) -->
+  <section class="section-card hidden" id="sec-khoa" aria-labelledby="khoa-heading">
+    <div class="khoa-box" id="khoa-box">
+      <span class="khoa-badge">🔒 Bài 11 · Nội dung có mật khẩu</span>
+      <h2 id="khoa-heading">Nhập mật khẩu để mở <span id="khoa-muc">Sơ đồ phân tích</span></h2>
+      <p class="khoa-desc">Bài học này cần mật khẩu từ <strong>Thầy Mai Công Tới</strong> để xem <strong>Sơ đồ phân tích</strong>, <strong>Lời giải chi tiết</strong> và <strong>Video lời giải</strong>. Phần <strong>Đề bài</strong>, hình vẽ tương tác và <strong>Gợi ý từng bước</strong> vẫn mở tự do để em tự làm bài trước.</p>
+      <form class="khoa-form" id="khoa-form" autocomplete="off">
+        <div class="khoa-input-wrap">
+          <input class="khoa-input" id="khoa-input" type="password" inputmode="numeric"
+                 placeholder="Nhập mật khẩu mở bài…" aria-label="Mật khẩu mở bài học"
+                 aria-describedby="khoa-loi" required>
+          <button class="khoa-eye" id="khoa-eye" type="button" aria-pressed="false" aria-label="Hiện mật khẩu">Hiện</button>
+        </div>
+        <button class="khoa-submit" type="submit">Mở khóa</button>
+      </form>
+      <p class="khoa-loi" id="khoa-loi" role="alert" hidden></p>
+      <div class="khoa-back">
+        <button type="button" class="khoa-de-btn" data-jump="de">← Xem Đề bài &amp; Gợi ý từng bước</button>
+      </div>
+    </div>
+  </section>
+  <section class="section-card hidden" id="sec-so-do" data-locked="true">
     <div class="sec-head">
       <span class="sec-badge so-do">PHẦN 2</span>
       <h2>Sơ đồ phân tích đi lên từng câu</h2>
@@ -2033,7 +2131,7 @@
   </section>
 
   <!-- PHẦN 3: LỜI GIẢI CHI TIẾT -->
-  <section class="section-card" id="sec-loi-giai">
+  <section class="section-card hidden" id="sec-loi-giai" data-locked="true">
     <div class="sec-head">
       <span class="sec-badge loi-giai">PHẦN 3</span>
       <h2>Lời giải chi tiết và biểu điểm</h2>
@@ -2044,7 +2142,7 @@
   </section>
 
   <!-- PHẦN 4: VIDEO LỜI GIẢI -->
-  <section class="section-card hidden" id="sec-video" aria-labelledby="video-heading">
+  <section class="section-card hidden" id="sec-video" data-locked="true" aria-labelledby="video-heading">
     <div class="sec-head">
       <span class="sec-badge video">PHẦN 4</span>
       <h2 id="video-heading">Video lời giải</h2>
@@ -2102,6 +2200,88 @@ function mathText(text) {
     "loi-giai": document.getElementById("sec-loi-giai"),
     "video": document.getElementById("sec-video")
   };
+  const LOCK_SALT = "mct-math-lop9-2026:";
+  const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";
+  const LOCK_KEY = "mct_unlock_11_14_v1";
+  const PROTECTED_TABS = new Set(["tat-ca", "so-do", "loi-giai", "video"]);
+  const TAB_LABELS = {"so-do": "Sơ đồ phân tích", "loi-giai": "Lời giải chi tiết", "video": "Video lời giải", "tat-ca": "Toàn bộ bài học"};
+  let memUnlocked = false;
+  let pendingLockedTab = "so-do";
+
+  function sha256Hex(str) {
+    const K = [
+      0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+    ];
+    const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    const bytes = Array.from(new TextEncoder().encode(str));
+    const bitLen = bytes.length * 8;
+    bytes.push(0x80);
+    while ((bytes.length % 64) !== 56) bytes.push(0);
+    const hi = Math.floor(bitLen / 0x100000000);
+    const lo = bitLen >>> 0;
+    bytes.push((hi>>>24)&255,(hi>>>16)&255,(hi>>>8)&255,hi&255,(lo>>>24)&255,(lo>>>16)&255,(lo>>>8)&255,lo&255);
+    const ror = (x, n) => (x >>> n) | (x << (32 - n));
+    for (let off = 0; off < bytes.length; off += 64) {
+      const W = new Int32Array(64);
+      for (let i = 0; i < 16; i++) {
+        const j = off + i * 4;
+        W[i] = (bytes[j]<<24) | (bytes[j+1]<<16) | (bytes[j+2]<<8) | bytes[j+3];
+      }
+      for (let i = 16; i < 64; i++) {
+        const s0 = ror(W[i-15],7) ^ ror(W[i-15],18) ^ (W[i-15]>>>3);
+        const s1 = ror(W[i-2],17) ^ ror(W[i-2],19) ^ (W[i-2]>>>10);
+        W[i] = (W[i-16] + s0 + W[i-7] + s1) | 0;
+      }
+      let [a,b,c,d,e,f,g,h] = H;
+      for (let i = 0; i < 64; i++) {
+        const S1 = ror(e,6) ^ ror(e,11) ^ ror(e,25);
+        const ch = (e & f) ^ ((~e) & g);
+        const t1 = (h + S1 + ch + K[i] + W[i]) | 0;
+        const S0 = ror(a,2) ^ ror(a,13) ^ ror(a,22);
+        const maj = (a & b) ^ (a & c) ^ (b & c);
+        const t2 = (S0 + maj) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      H[0]=(H[0]+a)|0; H[1]=(H[1]+b)|0; H[2]=(H[2]+c)|0; H[3]=(H[3]+d)|0;
+      H[4]=(H[4]+e)|0; H[5]=(H[5]+f)|0; H[6]=(H[6]+g)|0; H[7]=(H[7]+h)|0;
+    }
+    return H.map(x => (x >>> 0).toString(16).padStart(8, "0")).join("");
+  }
+
+  function readStoredUnlock() {
+    try { return sessionStorage.getItem(LOCK_KEY) === LOCK_HASH; }
+    catch { return false; }
+  }
+  function isUnlocked() {
+    return memUnlocked || readStoredUnlock();
+  }
+
+  const gateSec = document.getElementById("sec-khoa");
+  const gateBox = document.getElementById("khoa-box");
+  const gateMuc = document.getElementById("khoa-muc");
+  const gateForm = document.getElementById("khoa-form");
+  const gateInput = document.getElementById("khoa-input");
+  const gateEye = document.getElementById("khoa-eye");
+  const gateErr = document.getElementById("khoa-loi");
+  const lockResetBtn = document.getElementById("lock-reset-btn");
+
+  function syncLockState() {
+    const ok = isUnlocked();
+    document.body.classList.toggle("is-unlocked", ok);
+    ["so-do", "loi-giai", "video"].forEach(k => {
+      if (ok) sections[k].removeAttribute("data-locked");
+      else sections[k].setAttribute("data-locked", "true");
+    });
+    if (lockResetBtn) lockResetBtn.hidden = !ok;
+  }
+
   const tabBtns = Array.from(document.querySelectorAll(".tab-btn"));
 
   const videoMeta = LESSON_DATA.video;
@@ -2114,6 +2294,7 @@ function mathText(text) {
     return [Math.floor(seconds / 60), Math.floor(seconds % 60)].map(n=>String(n).padStart(2,"0")).join(":");
   }
   function startMedia() {
+    if (!isUnlocked()) return;
     if (!player.hasAttribute("src")) player.src = videoMeta.src;
   }
   function markPart(seconds) {
@@ -2171,12 +2352,26 @@ function mathText(text) {
   window.addEventListener("pagehide",()=>player.pause());
   function setTab(tab) {
     const valid = ["tat-ca", "de", "so-do", "loi-giai", "video"].includes(tab) ? tab : "de";
+    syncLockState();
+    tabBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===valid)));
+    tabBtns.forEach(b => b.classList.toggle("active", b.dataset.tab === valid));
+    if (PROTECTED_TABS.has(valid) && !isUnlocked()) {
+      pendingLockedTab = valid;
+      if (!player.paused) player.pause();
+      diagramStates.forEach(s=>s.pause());
+      document.querySelector(".print-btn").hidden = true;
+      Object.keys(sections).forEach(k => sections[k].classList.add("hidden"));
+      gateMuc.textContent = TAB_LABELS[valid] || "nội dung này";
+      gateErr.hidden = true;
+      gateSec.classList.remove("hidden");
+      setTimeout(() => gateInput.focus({preventScroll: true}), 30);
+      return;
+    }
+    gateSec.classList.add("hidden");
     document.querySelector(".print-btn").hidden=valid==="video";
     if (valid==="video" || valid==="tat-ca") startMedia();
     if (valid!=="video" && !player.paused) player.pause();
     if (valid !== "so-do" && valid !== "tat-ca") diagramStates.forEach(s=>s.pause());
-    tabBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===valid)));
-    tabBtns.forEach(b => b.classList.toggle("active", b.dataset.tab === valid));
     Object.keys(sections).forEach(k => {
       sections[k].classList.toggle("hidden", valid !== "tat-ca" && valid !== k);
     });
@@ -2446,6 +2641,50 @@ function mathText(text) {
     }
     solWrap.appendChild(box);
   });
+
+  gateEye.addEventListener("click", () => {
+    const show = gateInput.type === "password";
+    gateInput.type = show ? "text" : "password";
+    gateEye.textContent = show ? "Ẩn" : "Hiện";
+    gateEye.setAttribute("aria-pressed", String(show));
+    gateInput.focus({preventScroll: true});
+  });
+  gateInput.addEventListener("input", () => { if (!gateErr.hidden) gateErr.hidden = true; });
+  gateForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const cleaned = gateInput.value.replace(/\s+/g, "");
+    if (sha256Hex(LOCK_SALT + cleaned) === LOCK_HASH) {
+      memUnlocked = true;
+      try { sessionStorage.setItem(LOCK_KEY, LOCK_HASH); } catch {}
+      gateInput.value = "";
+      gateInput.type = "password";
+      gateEye.textContent = "Hiện";
+      gateEye.setAttribute("aria-pressed", "false");
+      gateErr.hidden = true;
+      syncLockState();
+      setTab(pendingLockedTab || "so-do");
+      setTimeout(window.redrawAllArrows, 80);
+    } else {
+      gateErr.textContent = "Mật khẩu chưa đúng. Em vui lòng kiểm tra và nhập lại.";
+      gateErr.hidden = false;
+      gateBox.classList.remove("khoa-shake");
+      void gateBox.offsetWidth;
+      gateBox.classList.add("khoa-shake");
+      gateInput.select();
+    }
+  });
+  lockResetBtn.addEventListener("click", () => {
+    memUnlocked = false;
+    try { sessionStorage.removeItem(LOCK_KEY); } catch {}
+    if (!player.paused) player.pause();
+    player.removeAttribute("src");
+    player.load();
+    diagramStates.forEach(s => s.pause());
+    syncLockState();
+    selectTab("de");
+  });
+  const directMp4 = document.querySelector(".direct-mp4");
+  if (directMp4) directMp4.addEventListener("click", e => { if (!isUnlocked()) e.preventDefault(); });
 
   syncHash();
   setTimeout(window.redrawAllArrows, 250);

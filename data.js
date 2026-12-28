@@ -213,7 +213,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-11/bai-11.html#loi-giai",
       "video": "bai-11/video/bai_11_hinh_hoc_cinematic_16x9_web.mp4",
       "trangVideo": "bai-11/bai-11.html#video",
-      "thoiLuong": "06:44"
+      "thoiLuong": "06:44",
+      "khoa": true
     },
     {
       "ma": "bai-12",
@@ -231,7 +232,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-12/bai-12.html#loi-giai",
       "video": "bai-12/video/bai_12_hinh_hoc_manim_dark.mp4",
       "trangVideo": "bai-12/bai-12.html#video",
-      "thoiLuong": "04:18"
+      "thoiLuong": "04:18",
+      "khoa": true
     },
     {
       "ma": "bai-13",
@@ -249,7 +251,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-13/bai-13.html#loi-giai",
       "video": "bai-13/video/bai_13_hinh_hoc_manim.mp4",
       "trangVideo": "bai-13/bai-13.html#video",
-      "thoiLuong": "07:15"
+      "thoiLuong": "07:15",
+      "khoa": true
     },
     {
       "ma": "bai-14",
@@ -267,7 +270,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-14/bai-14.html#loi-giai",
       "video": "bai-14/video/bai_14_hinh_hoc.mp4",
       "trangVideo": "bai-14/bai-14.html#video",
-      "thoiLuong": "10:14"
+      "thoiLuong": "10:14",
+      "khoa": true
     },
     {
       "ma": "bai-15",

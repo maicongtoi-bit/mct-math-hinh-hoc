@@ -245,6 +245,17 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14'}
+        if spec['ma'] in locked_ids:
+            ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
+            ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,
+                   f"Thiếu hộp khóa mật khẩu chuẩn ở {spec['ma']}.")
+            for sec_id in ('sec-so-do', 'sec-loi-giai', 'sec-video'):
+                ensure(bool(re.search(rf'id="{sec_id}"[^>]*data-locked="true"', lesson)),
+                       f"Mục {sec_id} chưa đặt data-locked ở {spec['ma']}.")
+        else:
+            ensure('khoa' not in item and 'id="sec-khoa"' not in lesson and 'data-locked="true"' not in lesson,
+                   f"{spec['ma']} không thuộc nhóm khóa mật khẩu nhưng lại có khóa.")
         video = info['video']
         prefix = spec['ma'] + '/'
         ensure(spec['video'] == item['video'] == prefix + video['src'], f"Sai đường dẫn MP4 ở {spec['ma']}.")

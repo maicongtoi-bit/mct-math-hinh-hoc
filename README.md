@@ -4,6 +4,8 @@
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
+Từ **Bài 11 đến Bài 14**, phần **Đề bài** và **Gợi ý** mở tự do; các phần **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải** được bảo vệ bằng mật khẩu của giáo viên.
+
 ## Danh sách bài đã đăng
 
 | Bài | Nội dung chính | Biểu điểm | Video |
