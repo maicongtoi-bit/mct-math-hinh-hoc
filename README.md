@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 14** (26 bài sau ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 15** (25 bài sau ở trạng thái **Sắp có**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Từ **Bài 11 đến Bài 14**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Từ **Bài 11 đến Bài 15**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -24,6 +24,7 @@ Từ **Bài 11 đến Bài 14**, toàn bộ các mục (**Đề bài**, hình v�
 | [Bài 12](bai-12/bai-12.html) | Song song OC ∥ BD, tứ giác CSOH nội tiếp và diện tích hai cung | 3,0 điểm (12 bước) | [04:18 · 12 mốc](bai-12/bai-12.html#video) |
 | [Bài 13](bai-13/bai-13.html) | Hình vuông nội tiếp, tứ giác AICJ nội tiếp và diện tích AJC | 3,0 điểm (12 bước) | [07:15 · 14 mốc](bai-13/bai-13.html#video) |
 | [Bài 14](bai-14/bai-14.html) | Tứ giác MNQC nội tiếp, A-K-N thẳng hàng và tính góc BAC, DK | 3,0 điểm (12 bước) | [10:14 · 13 mốc](bai-14/bai-14.html#video) |
+| [Bài 15](bai-15/bai-15.html) | Tứ giác BCEF nội tiếp, AK ⊥ EF và diện tích hình quạt tròn AOB | 3,0 điểm (12 bước) | [06:17 · 10 mốc](bai-15/bai-15.html#video) |
 
 ## Chạy thử và kiểm tra
 

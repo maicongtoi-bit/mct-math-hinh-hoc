@@ -1,0 +1,653 @@
+{
+  "ma": "bai-15",
+  "soThuTu": 15,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 15 — Tứ giác BCEF nội tiếp, AK ⊥ EF và diện tích hình quạt tròn AOB",
+  "tenNgan": "Bài 15 — BCEF nội tiếp, AK ⊥ EF và hình quạt AOB",
+  "chuDe": "Đường tròn · Tứ giác nội tiếp · Hình quạt tròn",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh tứ giác BCEF nội tiếp, góc AFE = góc AKB, AK ⊥ EF tại I và AF · AB = AI · AK. Khi AB = R√3, tính góc ACB = 60° và diện tích hình quạt tròn AOB = (1/3)πR².",
+  "deBai": {
+    "moDau": "Cho tam giác nhọn $ABC$ ($AB < AC$) nội tiếp đường tròn $(O; R)$, ba đường cao $AD$, $BE$, $CF$ của tam giác $ABC$ cắt nhau tại $H$. Kẻ đường kính $AK$ của $(O)$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $BCEF$ nội tiếp và $\\widehat{AFE} = \\widehat{AKB}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $AK \\perp EF$ tại $I$ và suy ra $AF \\cdot AB = AI \\cdot AK$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AB = R\\sqrt{3}$. Tính $\\widehat{ACB}$ và diện tích hình quạt tròn $AOB$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.4226,
+        0.9063
+      ],
+      "B": [
+        -0.5736,
+        -0.8192
+      ],
+      "C": [
+        0.9063,
+        -0.4226
+      ],
+      "K": [
+        0.4226,
+        -0.9063
+      ],
+      "D": [
+        -0.0014,
+        -0.6658
+      ],
+      "E": [
+        0.3646,
+        0.1191
+      ],
+      "F": [
+        -0.5279,
+        -0.2971
+      ],
+      "H": [
+        -0.0899,
+        -0.3355
+      ],
+      "I": [
+        0.0195,
+        -0.0419
+      ],
+      "M": [
+        0.1664,
+        -0.6209
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $BCEF$ nội tiếp",
+      "moTa": "Hai đỉnh $E$ và $F$ cùng nhìn đoạn $BC$ dưới góc vuông nên cùng thuộc đường tròn đường kính $BC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $BCEF$ nội tiếp đường tròn đường kính $BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$B, C, E$ cùng thuộc đường tròn đường kính $BC$ $(1)$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_s2",
+          "content": "$B, C, F$ cùng thuộc đường tròn đường kính $BC$ $(2)$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\triangle BCE$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$\\triangle BCF$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_s1"
+        ],
+        [
+          "a1_g2",
+          "a1_s2"
+        ],
+        [
+          "a1_s1",
+          "a1_kl"
+        ],
+        [
+          "a1_s2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_s1",
+        "a1_s2",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_s1",
+        "a1_s2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\widehat{AFE} = \\widehat{AKB}$",
+      "moTa": "Dùng góc trung gian $\\widehat{ACB}$: bắc cầu từ góc ngoài tứ giác nội tiếp $BCEF$ sang góc nội tiếp cùng chắn cung $AB$ của $(O)$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\widehat{AFE} = \\widehat{AKB}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$\\widehat{AFE} = \\widehat{ACB}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_s2",
+          "content": "$\\widehat{ACB} = \\widehat{AKB}$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$BCEF$ nội tiếp: $\\widehat{AFE}$ và $\\widehat{BCE}$ cùng bù $\\widehat{BFE}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "Trong $(O)$: hai góc nội tiếp cùng chắn cung nhỏ $AB$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_s1"
+        ],
+        [
+          "a2_g2",
+          "a2_s2"
+        ],
+        [
+          "a2_s1",
+          "a2_kl"
+        ],
+        [
+          "a2_s2",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_s1",
+        "a2_s2",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_s1",
+        "a2_s2",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AK \\perp EF$ tại $I$",
+      "moTa": "Khai thác $\\triangle ABK$ vuông tại $B$ kết hợp với $\\widehat{AFE} = \\widehat{AKB}$ để suy ra $\\widehat{FAI} + \\widehat{AFE} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AK \\perp EF$ tại $I$ ($\\widehat{AIF} = 90^\\circ$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$\\widehat{FAI} + \\widehat{AFE} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{ABK} = 90^\\circ$ (chắn nửa đường tròn) $\\Rightarrow \\widehat{BAK} + \\widehat{AKB} = 90^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{AFE} = \\widehat{AKB}$ (câu a) và $\\widehat{FAI} = \\widehat{BAK}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_s1"
+        ],
+        [
+          "b1_g2",
+          "b1_s1"
+        ],
+        [
+          "b1_s1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_s1",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_s1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Suy ra $AF \\cdot AB = AI \\cdot AK$",
+      "moTa": "Đưa đẳng thức tích về cặp tam giác vuông đồng dạng $\\triangle AFI \\backsim \\triangle AKB$ (g.g).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AF \\cdot AB = AI \\cdot AK$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\triangle AFI \\backsim \\triangle AKB$ (g.g) $\\Rightarrow \\dfrac{AF}{AK} = \\dfrac{AI}{AB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{AIF} = \\widehat{ABK} = 90^\\circ$ (chứng minh trên)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{BAK}$ là góc chung",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_g2",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_s1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_s1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính số đo $\\widehat{ACB}$",
+      "moTa": "Dùng tỉ số lượng giác $\\sin$ trong tam giác vuông $ABK$ để tính $\\widehat{AKB} = 60^\\circ$, từ đó suy ra $\\widehat{ACB}$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\widehat{ACB} = 60^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\widehat{AKB} = 60^\\circ$ và $\\widehat{ACB} = \\widehat{AKB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$\\triangle ABK$ vuông tại $B$, $AK = 2R$: $\\sin \\widehat{AKB} = \\dfrac{AB}{AK} = \\dfrac{R\\sqrt{3}}{2R} = \\dfrac{\\sqrt{3}}{2}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "Trong $(O)$: $\\widehat{ACB} = \\widehat{AKB}$ (cùng chắn cung nhỏ $AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_s1"
+        ],
+        [
+          "c1_g2",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích hình quạt tròn $AOB$",
+      "moTa": "Tìm góc ở tâm $\\widehat{AOB} = 2\\widehat{ACB} = 120^\\circ$ rồi áp dụng công thức diện tích hình quạt tròn.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{q(AOB)} = \\dfrac{\\pi R^2 \\cdot 120}{360} = \\dfrac{1}{3}\\pi R^2$ (đvdt)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\widehat{AOB} = 2\\widehat{ACB} = 120^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g1",
+          "content": "Góc ở tâm và góc nội tiếp của $(O)$ cùng chắn cung nhỏ $AB$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_g2",
+          "content": "Công thức diện tích hình quạt: $S = \\dfrac{\\pi R^2 n}{360}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g1",
+          "c2_s1"
+        ],
+        [
+          "c2_g2",
+          "c2_kl"
+        ],
+        [
+          "c2_s1",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s1",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g1",
+        "c2_s1",
+        "c2_g2",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $BCEF$ nội tiếp và $\\widehat{AFE} = \\widehat{AKB}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BCEF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle BCE$ vuông tại $E$ (do $BE \\perp AC$) $\\Rightarrow \\triangle BCE$ nội tiếp đường tròn đường kính $BC$ (hay $B, C, E$ cùng thuộc đường tròn đường kính $BC$) $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BCF$ vuông tại $F$ (do $CF \\perp AB$) $\\Rightarrow \\triangle BCF$ nội tiếp đường tròn đường kính $BC$ (hay $B, C, F$ cùng thuộc đường tròn đường kính $BC$) $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $B, C, E, F$ cùng thuộc đường tròn đường kính $BC$. Vậy tứ giác $BCEF$ nội tiếp đường tròn đường kính $BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{AFE} = \\widehat{AKB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $BCEF$ nội tiếp nên $\\widehat{BCE} + \\widehat{BFE} = 180^\\circ$ (tổng hai góc đối của tứ giác nội tiếp).<br>Mà $\\widehat{AFE} + \\widehat{BFE} = 180^\\circ$ (hai góc kề bù) $\\Rightarrow \\widehat{AFE} = \\widehat{BCE}$ hay $\\widehat{AFE} = \\widehat{ACB}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, trong đường tròn $(O)$ ta có $\\widehat{ACB} = \\widehat{AKB}$ (hai góc nội tiếp cùng chắn cung nhỏ $AB$).<br>Từ đó suy ra $\\widehat{AFE} = \\widehat{AKB}$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AK \\perp EF$ tại $I$ và suy ra $AF \\cdot AB = AI \\cdot AK$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AK \\perp EF$ tại $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong đường tròn $(O)$, ta có $\\widehat{ABK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $AK$), nên $\\triangle ABK$ vuông tại $B$.<br>Suy ra $\\widehat{BAK} + \\widehat{AKB} = 90^\\circ$ (hai góc nhọn phụ nhau trong tam giác vuông).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $\\widehat{AFE} = \\widehat{AKB}$ (chứng minh ở câu a) và $\\widehat{FAI} = \\widehat{BAK}$ (vì $F \\in AB$, $I \\in AK$).<br>Suy ra $\\widehat{FAI} + \\widehat{AFE} = 90^\\circ$. Trong $\\triangle AFI$ có $\\widehat{AIF} = 180^\\circ - (\\widehat{FAI} + \\widehat{AFE}) = 90^\\circ$. Vậy $AK \\perp EF$ tại $I$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $AF \\cdot AB = AI \\cdot AK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AFI$ và $\\triangle AKB$ có $\\widehat{AIF} = \\widehat{ABK} = 90^\\circ$ và $\\widehat{BAK}$ là góc chung $\\Rightarrow \\triangle AFI \\backsim \\triangle AKB$ (g.g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\dfrac{AF}{AK} = \\dfrac{AI}{AB}$ (tỉ số hai cạnh tương ứng).<br>Nhân chéo hai vế ta được $AF \\cdot AB = AI \\cdot AK$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $\\widehat{ACB}$ và diện tích hình quạt tròn $AOB$ theo $R$ khi $AB = R\\sqrt{3}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính số đo $\\widehat{ACB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABK$ vuông tại $B$, ta có đường kính $AK = 2R$ và cạnh góc vuông $AB = R\\sqrt{3}$.<br>Áp dụng tỉ số lượng giác của góc nhọn: $\\sin \\widehat{AKB} = \\dfrac{AB}{AK} = \\dfrac{R\\sqrt{3}}{2R} = \\dfrac{\\sqrt{3}}{2} \\Rightarrow \\widehat{AKB} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $\\widehat{ACB} = \\widehat{AKB}$ (hai góc nội tiếp của $(O)$ cùng chắn cung nhỏ $AB$) $\\Rightarrow \\widehat{ACB} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích hình quạt tròn $AOB$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $(O)$, ta có $\\widehat{AOB} = 2\\widehat{ACB} = 2 \\cdot 60^\\circ = 120^\\circ$ (góc ở tâm và góc nội tiếp cùng chắn cung nhỏ $AB$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Diện tích hình quạt tròn $AOB$ ứng với cung $120^\\circ$ là: $S_{q(AOB)} = \\dfrac{\\pi R^2 \\cdot 120}{360} = \\dfrac{1}{3}\\pi R^2$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chứng minh $\\triangle BCE$ và $\\triangle BCF$ cùng vuông có chung cạnh huyền $BC$ để suy ra $B, C, E, F$ cùng thuộc đường tròn đường kính $BC$.",
+        "Dùng $\\widehat{BFE}$ làm góc trung gian để có $\\widehat{AFE} = \\widehat{ACB}$, rồi nối với $\\widehat{ACB} = \\widehat{AKB}$ (hai góc nội tiếp cùng chắn cung nhỏ $AB$)."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Xét đường kính $AK$ suy ra $\\widehat{ABK} = 90^\\circ$ nên $\\widehat{BAK} + \\widehat{AKB} = 90^\\circ$, sau đó thay $\\widehat{AKB}$ bằng $\\widehat{AFE}$ (câu a).",
+        "Từ góc vuông $\\widehat{AIF} = \\widehat{ABK} = 90^\\circ$ và góc chung $\\widehat{BAK}$, xếp đúng thứ tự đỉnh để chứng minh $\\triangle AFI \\backsim \\triangle AKB$ (g.g)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Trong tam giác vuông $ABK$ có $AK = 2R$ và $AB = R\\sqrt{3}$, tính $\\sin \\widehat{AKB} = \\dfrac{\\sqrt{3}}{2}$ để suy ra $\\widehat{AKB} = \\widehat{ACB} = 60^\\circ$.",
+        "Tính góc ở tâm $\\widehat{AOB} = 2\\widehat{ACB} = 120^\\circ$ rồi thay vào công thức $S_{q(AOB)} = \\dfrac{\\pi R^2 n}{360}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai15_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 15 · BCEF nội tiếp, AK ⊥ EF và hình quạt AOB",
+    "thoiLuong": "06:17",
+    "thoiLuongGiay": 376.88,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 45,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 63,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 103,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 147,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 189,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 229,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 262,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 302,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 330,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

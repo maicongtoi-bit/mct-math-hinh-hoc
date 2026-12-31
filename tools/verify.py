@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Đối chiếu gói Bài 1–14, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
+"""Đối chiếu gói Bài 1–15, xem thử ở máy cá nhân và kiểm tra sau khi xuất bản. Python 3.8+."""
 import argparse
 import hashlib
 import json
@@ -194,6 +194,19 @@ LESSONS = [
             'c62375e4aa71ecf2e008ab6c3238e0296440194fd62c0e1bbe28f15343f57be9': 'bản MP4 Bài 14 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-15',
+        'html': 'bai-15/bai-15.html',
+        'json': 'bai-15/bai-15-data.json',
+        'hinh': 'assets/bai-15.svg',
+        'video': 'bai-15/video/bai15_hinh_hoc_manim.mp4',
+        'duration': '06:17',
+        'cues': [0, 45, 63, 103, 147, 189, 229, 262, 302, 330],
+        'solutions': {'a': 147, 'b': 229, 'c': 302},
+        'hashes': {
+            'd0c154f5cd23c0ef39c3355837156a4874385822fd44c434bc3fd6b4cf978be6': 'bản MP4 Bài 15 (faststart, 720p manim)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -245,7 +258,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14'}
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,
