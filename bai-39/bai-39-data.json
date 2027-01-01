@@ -1,0 +1,743 @@
+{
+  "ma": "bai-39",
+  "soThuTu": 39,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 39 — Đường tròn, tiếp tuyến và hình thang vuông DICE",
+  "tenNgan": "Bài 39 — Đường tròn, tiếp tuyến và hình thang vuông",
+  "chuDe": "Đường tròn · Tiếp tuyến · Hình thang vuông",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Từ điểm A ngoài (O; R) với OA ≥ 2R kẻ hai tiếp tuyến AB, AC, H = AO ∩ BC, đường kính CD, đường tròn đường kính AO cắt AD tại I, tia BI cắt (O) tại E: chứng minh H là trung điểm BC, ABOC nội tiếp, góc DEI = góc CAH và AH · DI = CH · ED. Khi AO = 2R, tính chu vi DICE bằng (10R√7 + 2R√21)/7 và diện tích bằng 6R²√3/7.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ nằm ngoài đường tròn $(O; R)$ sao cho $OA \\ge 2R$. Kẻ hai tiếp tuyến $AB, AC$ đến $(O)$ ($B, C$ là hai tiếp điểm), gọi $H$ là giao điểm của $AO$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $H$ là trung điểm của $BC$ và tứ giác $ABOC$ nội tiếp một đường tròn."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ đường kính $CD$ của $(O)$, đường tròn đường kính $AO$ cắt $AD$ tại $I$ ($I \\neq A$). Tia $BI$ cắt $(O)$ tại điểm $E$ ($E \\neq B$). Chứng minh: $\\widehat{DEI} = \\widehat{CAH}$ và $AH \\cdot DI = CH \\cdot ED$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AO = 2R$. Tính chu vi và diện tích tứ giác $DICE$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -2.0,
+        0.0
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "B": [
+        -0.5,
+        0.866
+      ],
+      "C": [
+        -0.5,
+        -0.866
+      ],
+      "D": [
+        0.5,
+        0.866
+      ],
+      "I": [
+        -0.2143,
+        0.6186
+      ],
+      "E": [
+        0.9286,
+        -0.3712
+      ],
+      "F": [
+        0.2143,
+        -0.6186
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $H$ là trung điểm của $BC$",
+      "moTa": "Chứng minh $AO$ là đường trung trực của đoạn thẳng $BC$ bằng tính chất hai tiếp tuyến cắt nhau.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$H$ là trung điểm của $BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$AO$ là đường trung trực của $BC$ (và $AO \\cap BC = \\{H\\}$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ab",
+          "content": "$AB = AC$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_ob",
+          "content": "$OB = OC = R$ (bán kính đường tròn $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ab",
+          "a1_tt"
+        ],
+        [
+          "a1_ob",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_ab",
+        "a1_ob"
+      ],
+      "forward": [
+        "a1_ab",
+        "a1_ob",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ABOC$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông $\\triangle ABO$ và $\\triangle ACO$ có chung cạnh huyền $AO$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $ABOC$ nội tiếp đường tròn đường kính $AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, B, O, C$ cùng thuộc đường tròn đường kính $AO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_b",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($AB \\perp OB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_c",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($AC \\perp OC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$AB, AC$ là các tiếp tuyến của $(O)$ (gt)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_b"
+        ],
+        [
+          "a2_gt",
+          "a2_c"
+        ],
+        [
+          "a2_b",
+          "a2_4d"
+        ],
+        [
+          "a2_c",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_b",
+        "a2_c",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_b",
+        "a2_c",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{DEI} = \\widehat{CAH}$",
+      "moTa": "Bắc cầu hai góc qua góc trung gian $\\widehat{DCB}$ (một bên cùng phụ $\\widehat{ACB}$, một bên cùng chắn $\\overset{\\frown}{BD}$).",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{DEI} = \\widehat{CAH}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_l1",
+          "content": "$\\widehat{CAH} = \\widehat{DCB}$ (cùng phụ $\\widehat{ACB}$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_r1",
+          "content": "$\\widehat{DEI} = \\widehat{DCB}$ (cùng chắn $\\overset{\\frown}{BD}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_l2",
+          "content": "$\\widehat{AHC} = 90^\\circ$ và $\\widehat{ACD} = 90^\\circ$ ($AC \\perp CD$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_r2",
+          "content": "$I \\in BE$ nên $\\widehat{DEI} = \\widehat{DEB}$ nội tiếp $(O)$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_l2",
+          "b1_l1"
+        ],
+        [
+          "b1_r2",
+          "b1_r1"
+        ],
+        [
+          "b1_l1",
+          "b1_kl"
+        ],
+        [
+          "b1_r1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_l1",
+        "b1_r1",
+        "b1_l2",
+        "b1_r2"
+      ],
+      "forward": [
+        "b1_l2",
+        "b1_r2",
+        "b1_l1",
+        "b1_r1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AH \\cdot DI = CH \\cdot ED$",
+      "moTa": "Đưa đẳng thức tích về tỉ số cạnh của cặp tam giác đồng dạng $\\triangle AHC \\backsim \\triangle EDI$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AH \\cdot DI = CH \\cdot ED$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{AH}{ED} = \\dfrac{CH}{DI}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle AHC \\backsim \\triangle EDI$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{CAH} = \\widehat{DEI}$ (chứng minh ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{ACH} = \\widehat{EID}$ (cùng bằng $\\widehat{AIB}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_5d",
+          "content": "$A, B, I, O, C$ thuộc đường tròn đường kính $AO$ và $\\widehat{AIB} = \\widehat{EID}$ (đối đỉnh)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_5d",
+          "b2_g2"
+        ],
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2",
+        "b2_5d"
+      ],
+      "forward": [
+        "b2_5d",
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_ti",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $DICE$ là hình thang vuông và $DICF$ là hình bình hành",
+      "moTa": "Xác định giao điểm $F = OI \\cap CE$, chứng minh $DI \\parallel CE$, $DE \\perp CE$ và $DI = CF = \\dfrac{1}{2}CE$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$DICE$ là hình thang vuông tại $E$ và $CE = 2DI$, $IC = DF$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ht",
+          "content": "$DI \\parallel CE$ và $DE \\perp CE$ tại $E$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_hbh",
+          "content": "$DICF$ là hình bình hành ($F = OI \\cap CE$) và $F$ là trung điểm $CE$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_v1",
+          "content": "$OI \\perp AD$ tại $I$ và $OI \\perp CE$ tại $F$ ($OI$ là trung trực $CE$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_v2",
+          "content": "$\\triangle OID = \\triangle OFC$ (g–c–g) $\\Rightarrow OI = OF$ và $DI = CF$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$\\widehat{AIO} = 90^\\circ$, $\\widehat{CED} = 90^\\circ$, $OD = OC = R$, $OB = OC = OE = R$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt",
+          "c1_v1"
+        ],
+        [
+          "c1_gt",
+          "c1_v2"
+        ],
+        [
+          "c1_v1",
+          "c1_ht"
+        ],
+        [
+          "c1_v2",
+          "c1_hbh"
+        ],
+        [
+          "c1_v1",
+          "c1_hbh"
+        ],
+        [
+          "c1_ht",
+          "c1_kl"
+        ],
+        [
+          "c1_hbh",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ht",
+        "c1_hbh",
+        "c1_v1",
+        "c1_v2",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_gt",
+        "c1_v1",
+        "c1_v2",
+        "c1_ht",
+        "c1_hbh",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính chu vi và diện tích tứ giác $DICE$ khi $AO = 2R$",
+      "moTa": "Tính tuần tự $AC, AD \\Rightarrow OI, DI \\Rightarrow CE, DE, IC$ bằng định lí Pythagore và tỉ số lượng giác.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$C_{DICE} = \\dfrac{10R\\sqrt{7} + 2R\\sqrt{21}}{7}$; $S_{DICE} = \\dfrac{6R^2\\sqrt{3}}{7}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_b1",
+          "content": "$DI = \\dfrac{2R\\sqrt{7}}{7}$, $CE = 2DI = \\dfrac{4R\\sqrt{7}}{7}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_b2",
+          "content": "$DE = \\dfrac{2R\\sqrt{21}}{7}$, $IC = DF = \\dfrac{4R\\sqrt{7}}{7}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_oi",
+          "content": "$OI = OD \\cdot \\sin\\widehat{ADC} = \\dfrac{R\\sqrt{21}}{7}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_py",
+          "content": "$DE = \\sqrt{CD^2 - CE^2}$; $DF = \\sqrt{DI^2 + IF^2}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$AO = 2R, OC = R, CD = 2R \\Rightarrow AC = R\\sqrt{3}, AD = R\\sqrt{7}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_oi"
+        ],
+        [
+          "c2_oi",
+          "c2_b1"
+        ],
+        [
+          "c2_b1",
+          "c2_py"
+        ],
+        [
+          "c2_oi",
+          "c2_py"
+        ],
+        [
+          "c2_py",
+          "c2_b2"
+        ],
+        [
+          "c2_b1",
+          "c2_kl"
+        ],
+        [
+          "c2_b2",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_b1",
+        "c2_b2",
+        "c2_oi",
+        "c2_py",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_oi",
+        "c2_b1",
+        "c2_py",
+        "c2_b2",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $H$ là trung điểm của $BC$ và tứ giác $ABOC$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $H$ là trung điểm của $BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O; R)$ có $AB, AC$ là hai tiếp tuyến cắt nhau tại $A$ ($B, C$ là tiếp điểm) nên $AB = AC$ (tính chất hai tiếp tuyến cắt nhau).<br>Lại có $OB = OC = R$ (bán kính đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó, $AO$ là đường trung trực của đoạn thẳng $BC$.<br>Suy ra $AO \\perp BC$ tại trung điểm của $BC$. Mà $H$ là giao điểm của $AO$ và $BC$ nên $H$ là trung điểm của $BC$ (và $\\widehat{AHC} = 90^\\circ$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ABOC$ nội tiếp một đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là các tiếp tuyến của $(O)$ lần lượt tại $B$ và $C$ nên $AB \\perp OB$ tại $B$ và $AC \\perp OC$ tại $C$.<br>Suy ra $\\triangle ABO$ vuông tại $B$ nên ba điểm $A, B, O$ thuộc đường tròn đường kính $AO$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tương tự, $\\triangle ACO$ vuông tại $C$ nên ba điểm $A, C, O$ thuộc đường tròn đường kính $AO$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$. Vậy tứ giác $ABOC$ nội tiếp đường tròn đường kính $AO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{DEI} = \\widehat{CAH}$ và $AH \\cdot DI = CH \\cdot ED$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{DEI} = \\widehat{CAH}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $CD$ là đường kính của $(O)$ và $AC$ là tiếp tuyến của $(O)$ tại $C$ nên $AC \\perp CD$ tại $C$, suy ra $\\widehat{ACD} = 90^\\circ$.<br>Do đó $\\widehat{ACB} + \\widehat{DCB} = 90^\\circ$. Mặt khác, $\\triangle AHC$ vuông tại $H$ nên $\\widehat{ACB} + \\widehat{CAH} = 90^\\circ$. Suy ra $\\widehat{CAH} = \\widehat{DCB}$ (cùng phụ $\\widehat{ACB}$) $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét đường tròn $(O)$, hai góc nội tiếp $\\widehat{DEB}$ và $\\widehat{DCB}$ cùng chắn cung nhỏ $\\overset{\\frown}{BD}$ nên $\\widehat{DEB} = \\widehat{DCB}$.<br>Vì $I$ nằm trên tia $BE$ nên $\\widehat{DEI} = \\widehat{DEB} = \\widehat{DCB}$ $(2)$. Từ $(1)$ và $(2)$ suy ra $\\widehat{DEI} = \\widehat{CAH}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AH \\cdot DI = CH \\cdot ED$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có năm điểm $A, B, I, O, C$ cùng thuộc đường tròn đường kính $AO$ nên $\\widehat{ACH} = \\widehat{ACB} = \\widehat{AIB}$ (hai góc nội tiếp đường tròn đường kính $AO$ cùng chắn cung $\\overset{\\frown}{AB}$).<br>Mà $\\widehat{EID} = \\widehat{AIB}$ (hai góc đối đỉnh) nên $\\widehat{ACH} = \\widehat{EID}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AHC$ và $\\triangle EDI$ có: $\\widehat{CAH} = \\widehat{DEI}$ (cmt) và $\\widehat{ACH} = \\widehat{EID}$ (cmt).<br>Suy ra $\\triangle AHC \\backsim \\triangle EDI$ (g–g) $\\Rightarrow \\dfrac{AH}{ED} = \\dfrac{CH}{DI} \\Rightarrow AH \\cdot DI = CH \\cdot ED$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $AO = 2R$. Tính chu vi và diện tích tứ giác $DICE$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $DICE$ là hình thang vuông tại $E$ và $DICF$ là hình bình hành",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $I$ thuộc đường tròn đường kính $AO$ ($I \\neq A, O$) nên $\\widehat{AIO} = 90^\\circ \\Rightarrow OI \\perp AD$ tại $I$.<br>Vì $CD$ là đường kính của $(O)$ và $E \\in (O)$ nên $\\widehat{CED} = 90^\\circ \\Rightarrow DE \\perp CE$ tại $E$.<br>Trong đường tròn đường kính $AO$, ta có $\\widehat{AIB} = \\widehat{AOB}$ (cùng chắn $\\overset{\\frown}{AB}$).<br>Lại có $\\widehat{AOB} = \\dfrac{1}{2}\\widehat{BOC}$ (tính chất hai tiếp tuyến cắt nhau) và trong $(O)$ có $\\widehat{BEC} = \\dfrac{1}{2}\\widehat{BOC}$ (góc nội tiếp và góc ở tâm cùng chắn $\\overset{\\frown}{BC}$).<br>Suy ra $\\widehat{EID} = \\widehat{AIB} = \\widehat{BEC} = \\widehat{IEC}$ (mà hai góc ở vị trí so le trong) $\\Rightarrow DI \\parallel CE$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $DI \\parallel CE$ và $OI \\perp AD$ tại $I$ nên $OI \\perp CE$ tại $F$ (với $F = OI \\cap CE$).<br>Xét $(O)$ có $OC = OE = R$ và $OF \\perp CE$ tại $F$ nên $OF$ là đường trung trực của $CE$, suy ra $F$ là trung điểm của $CE$ ($CF = FE = \\dfrac{1}{2}CE$).<br>Xét $\\triangle OID$ và $\\triangle OFC$ có: $\\widehat{OID} = \\widehat{OFC} = 90^\\circ$, $OD = OC = R$, $\\widehat{IOD} = \\widehat{FOC}$ (đối đỉnh). Suy ra $\\triangle OID = \\triangle OFC$ (cạnh huyền – góc nhọn) $\\Rightarrow OI = OF$ và $DI = CF$.<br>Tứ giác $DICF$ có $DI \\parallel CF$ và $DI = CF$ nên $DICF$ là hình bình hành, suy ra $IC = DF$ và $CE = 2CF = 2DI$. Hơn nữa $DI \\parallel CE$ và $DE \\perp CE$ tại $E$ nên $DICE$ là hình thang vuông tại $E$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài các cạnh, chu vi và diện tích hình thang vuông $DICE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Với $AO = 2R$ và $OC = R$, xét $\\triangle AOC$ vuông tại $C$: $AC = \\sqrt{AO^2 - OC^2} = \\sqrt{4R^2 - R^2} = R\\sqrt{3}$.<br>Xét $\\triangle ACD$ vuông tại $C$ ($CD = 2R$): $AD = \\sqrt{AC^2 + CD^2} = \\sqrt{3R^2 + 4R^2} = R\\sqrt{7}$.<br>Suy ra $\\sin\\widehat{ADC} = \\dfrac{AC}{AD} = \\dfrac{R\\sqrt{3}}{R\\sqrt{7}} = \\dfrac{\\sqrt{21}}{7}$.<br>Trong $\\triangle OID$ vuông tại $I$ ($OD = R$): $OI = OD \\cdot \\sin\\widehat{ADC} = \\dfrac{R\\sqrt{21}}{7}$, và $DI = \\sqrt{OD^2 - OI^2} = \\sqrt{R^2 - \\dfrac{3R^2}{7}} = \\dfrac{2R\\sqrt{7}}{7}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $CE = 2DI = \\dfrac{4R\\sqrt{7}}{7}$ và $IF = 2OI = \\dfrac{2R\\sqrt{21}}{7}$.<br>Trong $\\triangle CDE$ vuông tại $E$: $DE = \\sqrt{CD^2 - CE^2} = \\sqrt{4R^2 - \\dfrac{16R^2}{7}} = \\dfrac{2R\\sqrt{21}}{7}$.<br>Trong $\\triangle DIF$ vuông tại $I$: $IC = DF = \\sqrt{DI^2 + IF^2} = \\sqrt{\\dfrac{4R^2}{7} + \\dfrac{12R^2}{7}} = \\dfrac{4R\\sqrt{7}}{7}$.<br>Chu vi hình thang vuông $DICE$ là: $C_{DICE} = DI + IC + CE + DE = \\dfrac{2R\\sqrt{7} + 4R\\sqrt{7} + 4R\\sqrt{7} + 2R\\sqrt{21}}{7} = \\dfrac{10R\\sqrt{7} + 2R\\sqrt{21}}{7}$ (đvđd).<br>Diện tích hình thang vuông $DICE$ là: $S_{DICE} = \\dfrac{(DI + CE) \\cdot DE}{2} = \\dfrac{\\dfrac{6R\\sqrt{7}}{7} \\cdot \\dfrac{2R\\sqrt{21}}{7}}{2} = \\dfrac{6R^2\\sqrt{3}}{7}$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "So sánh $AB$ với $AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB$ với $OC$. Từ đó rút ra $AO$ là đường gì của đoạn thẳng $BC$?",
+        "Hai tam giác $\\triangle ABO$ và $\\triangle ACO$ vuông tại đâu và có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Tìm góc trung gian $\\widehat{DCB}$: một phía so sánh với $\\widehat{CAH}$ (cùng phụ $\\widehat{ACB}$), phía kia so sánh với $\\widehat{DEB}$ (cùng chắn $\\overset{\\frown}{BD}$).",
+        "Để có $AH \\cdot DI = CH \\cdot ED$, hãy chứng minh $\\triangle AHC \\backsim \\triangle EDI$. Dùng 5 điểm $A, B, I, O, C$ cùng thuộc đường tròn đường kính $AO$ để suy ra $\\widehat{ACH} = \\widehat{AIB} = \\widehat{EID}$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh $DI \\parallel CE$ bằng cặp góc so le trong $\\widehat{EID} = \\widehat{IEC}$ (cùng bằng $\\widehat{AIB} = \\widehat{AOB} = \\dfrac{1}{2}\\widehat{BOC}$). Gọi $F = OI \\cap CE$ để chỉ ra $DICF$ là hình bình hành.",
+        "Tính tuần tự $AC = R\\sqrt{3}$, $AD = R\\sqrt{7}$, rồi $\\sin\\widehat{ADC} = \\dfrac{\\sqrt{21}}{7}$ để tìm $OI, DI, CE, DE$ và $IC = DF$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_39_cinema_pro_web.mp4",
+    "tieuDe": "Bài 39 · Đường tròn, tiếp tuyến và hình thang vuông DICE",
+    "thoiLuong": "10:10",
+    "thoiLuongGiay": 609.67,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 55,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 105,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 152,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 195,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 241,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 304,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 376,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 442,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 558,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,688 @@
+{
+  "ma": "bai-32",
+  "soThuTu": 32,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 32 — Tiếp tuyến, đường kính, ba điểm thẳng hàng và tích độ dài",
+  "tenNgan": "Bài 32 — Tiếp tuyến, tứ giác nội tiếp và ba điểm thẳng hàng",
+  "chuDe": "Đường tròn · Tiếp tuyến · Thẳng hàng",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Từ điểm A ngoài (O; R) với OA > 2R, kẻ hai tiếp tuyến AB, AC, đường kính CD, DI cắt (O) tại N, tia AN cắt (O) tại E: chứng minh AO ⊥ BC, ABOC nội tiếp tâm I, góc ACN = góc CEN và AC² = AN · AE. Khi AO = R√5 và M là trung điểm AC, chứng minh M, N, B thẳng hàng và tính BN · BM = 8R²/5.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ nằm ngoài đường tròn $(O; R)$ có $OA > 2R$, kẻ hai tiếp tuyến $AB, AC$ đến $(O)$ ($B, C$ là hai tiếp điểm). Gọi $H$ là giao điểm của $AO$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $AO \\perp BC$ và tứ giác $ABOC$ nội tiếp một đường tròn với tâm là $I$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ đường kính $CD$ của $(O)$, gọi $N$ là giao điểm thứ hai của $DI$ và $(O)$ ($N \\neq D$), tia $AN$ cắt $(O)$ tại điểm thứ hai là $E$. Chứng minh: $\\widehat{ACN} = \\widehat{CEN}$ và $AC^2 = AN \\cdot AE$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AO = R\\sqrt{5}$, gọi $M$ là trung điểm của $AC$. Chứng minh: 3 điểm $M, N, B$ thẳng hàng và tính giá trị của $BN \\cdot BM$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.8,
+        0.0
+      ],
+      "A": [
+        -1.928,
+        0.0
+      ],
+      "I": [
+        -0.564,
+        0.0
+      ],
+      "B": [
+        0.2544,
+        1.0912
+      ],
+      "C": [
+        0.2544,
+        -1.0912
+      ],
+      "H": [
+        0.2544,
+        0.0
+      ],
+      "D": [
+        1.3456,
+        1.0912
+      ],
+      "N": [
+        -0.4171,
+        0.0839
+      ],
+      "E": [
+        2.0003,
+        0.2182
+      ],
+      "M": [
+        -0.8368,
+        -0.5456
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "nhanhId": "a1",
+      "cau": "a",
+      "tieuDe": "Câu a · Ý 1: Chứng minh $AO \\perp BC$",
+      "moTa": "Chứng minh $AO$ là đường trung trực của đoạn thẳng $BC$ nhờ tính chất hai tiếp tuyến cắt nhau và bán kính bằng nhau.",
+      "nodes": [
+        {
+          "id": "g",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$AO \\perp BC$"
+        },
+        {
+          "id": "m",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$AO$ là đường trung trực của $BC$"
+        },
+        {
+          "id": "l1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$AB = AC$ (hai tiếp tuyến cắt nhau)"
+        },
+        {
+          "id": "r1",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$OB = OC = R$ (bán kính $(O)$)"
+        }
+      ],
+      "edges": [
+        [
+          "m",
+          "g"
+        ],
+        [
+          "l1",
+          "m"
+        ],
+        [
+          "r1",
+          "m"
+        ]
+      ],
+      "backward": [
+        "g",
+        "m",
+        "l1",
+        "r1"
+      ],
+      "forward": [
+        "l1",
+        "r1",
+        "m",
+        "g"
+      ]
+    },
+    {
+      "nhanhId": "a2",
+      "cau": "a",
+      "tieuDe": "Câu a · Ý 2: Chứng minh tứ giác $ABOC$ nội tiếp đường tròn tâm $I$",
+      "moTa": "Hai tam giác vuông $\\triangle ABO$ và $\\triangle ACO$ có chung cạnh huyền $AO$, suy ra bốn đỉnh cùng thuộc đường tròn đường kính $AO$ tâm $I$.",
+      "nodes": [
+        {
+          "id": "g",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "Tứ giác $ABOC$ nội tiếp $(I)$ ($I$ là trung điểm $AO$)"
+        },
+        {
+          "id": "m",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$A, B, O, C$ cùng thuộc đường tròn đường kính $AO$"
+        },
+        {
+          "id": "l1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($AB \\perp OB$)"
+        },
+        {
+          "id": "r1",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($AC \\perp OC$)"
+        }
+      ],
+      "edges": [
+        [
+          "m",
+          "g"
+        ],
+        [
+          "l1",
+          "m"
+        ],
+        [
+          "r1",
+          "m"
+        ]
+      ],
+      "backward": [
+        "g",
+        "m",
+        "l1",
+        "r1"
+      ],
+      "forward": [
+        "l1",
+        "r1",
+        "m",
+        "g"
+      ]
+    },
+    {
+      "nhanhId": "b1",
+      "cau": "b",
+      "tieuDe": "Câu b · Ý 1: Chứng minh $\\widehat{ACN} = \\widehat{CEN}$",
+      "moTa": "Dùng góc trung gian $\\widehat{CDN}$: so sánh cặp góc cùng phụ $\\widehat{DCN}$ (chuẩn CT GDPT 2018) và hai góc nội tiếp cùng chắn cung $CN$.",
+      "nodes": [
+        {
+          "id": "g",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$\\widehat{ACN} = \\widehat{CEN}$"
+        },
+        {
+          "id": "l1",
+          "level": 1,
+          "col": -1,
+          "kind": "result",
+          "content": "$\\widehat{ACN} = \\widehat{CDN}$ (cùng phụ $\\widehat{DCN}$)"
+        },
+        {
+          "id": "r1",
+          "level": 1,
+          "col": 1,
+          "kind": "result",
+          "content": "$\\widehat{CEN} = \\widehat{CDN}$ (cùng chắn $\\overset{\\frown}{CN}$)"
+        },
+        {
+          "id": "l2",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$AC \\perp CD$ tại $C$ và $\\widehat{CND} = 90^\\circ$"
+        },
+        {
+          "id": "r2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$C, E, D, N \\in (O)$ (góc nội tiếp)"
+        }
+      ],
+      "edges": [
+        [
+          "l1",
+          "g"
+        ],
+        [
+          "r1",
+          "g"
+        ],
+        [
+          "l2",
+          "l1"
+        ],
+        [
+          "r2",
+          "r1"
+        ]
+      ],
+      "backward": [
+        "g",
+        "l1",
+        "l2",
+        "r1",
+        "r2"
+      ],
+      "forward": [
+        "l2",
+        "l1",
+        "r2",
+        "r1",
+        "g"
+      ]
+    },
+    {
+      "nhanhId": "b2",
+      "cau": "b",
+      "tieuDe": "Câu b · Ý 2: Chứng minh $AC^2 = AN \\cdot AE$",
+      "moTa": "Đưa đẳng thức tích về tỉ số cạnh tương ứng của hai tam giác đồng dạng $\\triangle ACN$ và $\\triangle AEC$.",
+      "nodes": [
+        {
+          "id": "g",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$AC^2 = AN \\cdot AE$"
+        },
+        {
+          "id": "m1",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$\\dfrac{AC}{AE} = \\dfrac{AN}{AC}$"
+        },
+        {
+          "id": "m2",
+          "level": 2,
+          "col": 0,
+          "kind": "step",
+          "content": "$\\triangle ACN \\backsim \\triangle AEC$ (g–g)"
+        },
+        {
+          "id": "l1",
+          "level": 3,
+          "col": -1,
+          "kind": "given",
+          "content": "$\\widehat{CAE}$ là góc chung"
+        },
+        {
+          "id": "r1",
+          "level": 3,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\widehat{ACN} = \\widehat{AEC}$ (cmt ở ý 1)"
+        }
+      ],
+      "edges": [
+        [
+          "m1",
+          "g"
+        ],
+        [
+          "m2",
+          "m1"
+        ],
+        [
+          "l1",
+          "m2"
+        ],
+        [
+          "r1",
+          "m2"
+        ]
+      ],
+      "backward": [
+        "g",
+        "m1",
+        "m2",
+        "l1",
+        "r1"
+      ],
+      "forward": [
+        "l1",
+        "r1",
+        "m2",
+        "m1",
+        "g"
+      ]
+    },
+    {
+      "nhanhId": "c1",
+      "cau": "c",
+      "tieuDe": "Câu c · Ý 1: Chứng minh 3 điểm $M, N, B$ thẳng hàng",
+      "moTa": "Chứng minh $\\widehat{MNB} = 180^\\circ$ qua tứ giác nội tiếp $CMIN$ (đường kính $IC$) và điều kiện $OA > 2R$ để $N$ nằm giữa $D, I$.",
+      "nodes": [
+        {
+          "id": "g",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "3 điểm $M, N, B$ thẳng hàng ($\\widehat{MNB} = 180^\\circ$)"
+        },
+        {
+          "id": "m1",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$\\widehat{MNI} + \\widehat{BNI} = 180^\\circ$ ($B, M$ khác phía bờ $DI$)"
+        },
+        {
+          "id": "l1",
+          "level": 2,
+          "col": -1,
+          "kind": "step",
+          "content": "$\\widehat{MNI} = \\widehat{BND}$ (cùng bằng $\\widehat{MCI} = \\widehat{BCD}$)"
+        },
+        {
+          "id": "r1",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\widehat{BND} + \\widehat{BNI} = 180^\\circ$ (kề bù, $N$ giữa $D, I$)"
+        },
+        {
+          "id": "l2",
+          "level": 3,
+          "col": -1,
+          "kind": "given",
+          "content": "$CMIN$ nội tiếp đk $IC$ ($\\widehat{CMI} = \\widehat{CNI} = 90^\\circ$)"
+        },
+        {
+          "id": "r2",
+          "level": 3,
+          "col": 1,
+          "kind": "given",
+          "content": "$OA > 2R \\Rightarrow OI > R \\Rightarrow I$ ngoài $(O)$"
+        }
+      ],
+      "edges": [
+        [
+          "m1",
+          "g"
+        ],
+        [
+          "l1",
+          "m1"
+        ],
+        [
+          "r1",
+          "m1"
+        ],
+        [
+          "l2",
+          "l1"
+        ],
+        [
+          "r2",
+          "r1"
+        ]
+      ],
+      "backward": [
+        "g",
+        "m1",
+        "l1",
+        "l2",
+        "r1",
+        "r2"
+      ],
+      "forward": [
+        "l2",
+        "l1",
+        "r2",
+        "r1",
+        "m1",
+        "g"
+      ]
+    },
+    {
+      "nhanhId": "c2",
+      "cau": "c",
+      "tieuDe": "Câu c · Ý 2: Tính giá trị $BN \\cdot BM$ theo $R$ khi $AO = R\\sqrt{5}$",
+      "moTa": "Chuyển tích $BN \\cdot BM$ về $BH \\cdot BC$ nhờ $\\triangle BNH \\backsim \\triangle BCM$, rồi tính $BH, BC$ qua $\\triangle BHO \\backsim \\triangle ABO$.",
+      "nodes": [
+        {
+          "id": "g",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$BN \\cdot BM = BH \\cdot BC = \\dfrac{8R^2}{5}$"
+        },
+        {
+          "id": "l1",
+          "level": 1,
+          "col": -1,
+          "kind": "result",
+          "content": "$\\triangle BNH \\backsim \\triangle BCM$ (g–g)"
+        },
+        {
+          "id": "r1",
+          "level": 1,
+          "col": 1,
+          "kind": "result",
+          "content": "$BH = \\dfrac{2R\\sqrt{5}}{5},\\; BC = \\dfrac{4R\\sqrt{5}}{5}$"
+        },
+        {
+          "id": "l2",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$\\widehat{CBM}$ chung; $\\widehat{BHN} = \\widehat{BMC}$ ($CNHM$ nội tiếp)"
+        },
+        {
+          "id": "r2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\triangle BHO \\backsim \\triangle ABO$ ($AO = R\\sqrt{5},\\; AB = 2R$)"
+        }
+      ],
+      "edges": [
+        [
+          "l1",
+          "g"
+        ],
+        [
+          "r1",
+          "g"
+        ],
+        [
+          "l2",
+          "l1"
+        ],
+        [
+          "r2",
+          "r1"
+        ]
+      ],
+      "backward": [
+        "g",
+        "l1",
+        "l2",
+        "r1",
+        "r2"
+      ],
+      "forward": [
+        "l2",
+        "l1",
+        "r2",
+        "r1",
+        "g"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AO \\perp BC$ và tứ giác $ABOC$ nội tiếp một đường tròn với tâm là $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1. Chứng minh $AO \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau của $(O)$) và $OB = OC = R$ (bán kính của $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $AO$ là đường trung trực của đoạn thẳng $BC$. Do đó $AO \\perp BC$ tại trung điểm $H$ của $BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2. Chứng minh tứ giác $ABOC$ nội tiếp một đường tròn với tâm là $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $I$ là trung điểm của đoạn thẳng $AO$. Xét $\\triangle ABO$ vuông tại $B$ ($AB \\perp OB$, tính chất tiếp tuyến) nên ba điểm $A, B, O$ cùng thuộc đường tròn đường kính $AO$ tâm $I$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ACO$ vuông tại $C$ ($AC \\perp OC$, tính chất tiếp tuyến) nên ba điểm $A, C, O$ cùng thuộc đường tròn đường kính $AO$ tâm $I$. Suy ra bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$ tâm $I$, tức tứ giác $ABOC$ nội tiếp đường tròn tâm $I$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{ACN} = \\widehat{CEN}$ và $AC^2 = AN \\cdot AE$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1. Chứng minh $\\widehat{ACN} = \\widehat{CEN}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AC$ là tiếp tuyến của $(O)$ tại $C$ và $CD$ là đường kính nên $AC \\perp CD$ tại $C \\Rightarrow \\widehat{ACN} + \\widehat{DCN} = 90^\\circ$. Lại có $\\widehat{CND} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $CD$) nên $\\triangle CND$ vuông tại $N \\Rightarrow \\widehat{CDN} + \\widehat{DCN} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{ACN} = \\widehat{CDN}$ (cùng phụ $\\widehat{DCN}$). Mặt khác, trong $(O)$ ta có $\\widehat{CEN} = \\widehat{CDN}$ (hai góc nội tiếp cùng chắn cung $CN$). Do đó $\\widehat{ACN} = \\widehat{CEN}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2. Chứng minh $AC^2 = AN \\cdot AE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ACN$ và $\\triangle AEC$ có: $\\widehat{CAE}$ là góc chung và $\\widehat{ACN} = \\widehat{AEC}$ (vì $\\widehat{ACN} = \\widehat{CEN}$ theo chứng minh trên và $A, N, E$ thẳng hàng).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle ACN \\backsim \\triangle AEC$ (g–g) $\\Rightarrow \\dfrac{AC}{AE} = \\dfrac{AN}{AC} \\Rightarrow AC^2 = AN \\cdot AE$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh 3 điểm $M, N, B$ thẳng hàng và tính $BN \\cdot BM$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1. Chứng minh 3 điểm $M, N, B$ thẳng hàng",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $I$ là tâm đường tròn ngoại tiếp tứ giác $ABOC$ nên $IA = IC \\Rightarrow \\triangle AIC$ cân tại $I$. Có $M$ là trung điểm $AC$ nên $IM \\perp AC \\Rightarrow \\widehat{CMI} = 90^\\circ$. Lại có $\\widehat{CNI} = 180^\\circ - \\widehat{CND} = 90^\\circ$. Suy ra $C, M, I, N$ cùng thuộc đường tròn đường kính $IC$ (tứ giác $CMIN$ nội tiếp).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $CMIN$ nội tiếp suy ra $\\widehat{MNI} = \\widehat{MCI}$ (cùng chắn cung $MI$). Do $\\triangle AIC$ cân tại $I$ nên $\\widehat{MCI} = \\widehat{CAI}$. Mà $\\widehat{CAI} = \\widehat{BCO} = \\widehat{BCD}$ (cùng phụ $\\widehat{AOC}$) và $\\widehat{BCD} = \\widehat{BND}$ (hai góc nội tiếp cùng chắn cung $BD$ trong $(O)$), suy ra $\\widehat{MNI} = \\widehat{BND}$. Do $OA > 2R \\Rightarrow OI = \\dfrac{OA}{2} > R \\Rightarrow I$ nằm ngoài $(O)$, nên $N$ nằm giữa $D, I$ và $B, M$ khác phía bờ $DI$. Ta có $\\widehat{BND} + \\widehat{BNI} = 180^\\circ$ (kề bù) $\\Rightarrow \\widehat{MNI} + \\widehat{BNI} = 180^\\circ \\Rightarrow \\widehat{MNB} = 180^\\circ$. Vậy 3 điểm $M, N, B$ thẳng hàng.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2. Tính giá trị $BN \\cdot BM$ theo $R$ khi $AO = R\\sqrt{5}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\widehat{CHI} = 90^\\circ$ ($AO \\perp BC$) nên điểm $H$ cũng thuộc đường tròn đường kính $IC$, suy ra tứ giác $CNHM$ nội tiếp $\\Rightarrow \\widehat{BHN} = \\widehat{BMC}$ (cùng bù $\\widehat{CHN}$). Xét $\\triangle BNH$ và $\\triangle BCM$ có $\\widehat{CBM}$ là góc chung và $\\widehat{BHN} = \\widehat{BMC}$ (cmt) $\\Rightarrow \\triangle BNH \\backsim \\triangle BCM$ (g–g) $\\Rightarrow \\dfrac{BN}{BC} = \\dfrac{BH}{BM} \\Rightarrow BN \\cdot BM = BH \\cdot BC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$: $AB = \\sqrt{AO^2 - OB^2} = \\sqrt{5R^2 - R^2} = 2R$. Lại có $\\triangle BHO \\backsim \\triangle ABO$ (g–g, chung $\\widehat{AOB}$ và hai góc vuông) $\\Rightarrow \\dfrac{BH}{AB} = \\dfrac{OB}{AO} \\Rightarrow BH = \\dfrac{AB \\cdot OB}{AO} = \\dfrac{2R \\cdot R}{R\\sqrt{5}} = \\dfrac{2R\\sqrt{5}}{5}$. Vì $H$ là trung điểm $BC$ nên $BC = 2BH = \\dfrac{4R\\sqrt{5}}{5}$. Vậy $BN \\cdot BM = BH \\cdot BC = \\dfrac{2R\\sqrt{5}}{5} \\cdot \\dfrac{4R\\sqrt{5}}{5} = \\dfrac{8R^2}{5}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất hai tiếp tuyến cắt nhau ta có $AB = AC$ và bán kính $OB = OC = R$, suy ra $AO$ là đường trung trực của $BC$.",
+        "Hai tam giác $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$ có chung cạnh huyền $AO$, nên bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$ tâm $I$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Đừng dùng tắt góc tạo bởi tiếp tuyến và dây cung (không còn trong CT GDPT 2018). Hãy so sánh $\\widehat{ACN}$ và $\\widehat{CDN}$ vì cả hai cùng phụ $\\widehat{DCN}$.",
+        "Kết hợp $\\widehat{CEN} = \\widehat{CDN}$ (cùng chắn cung $CN$) để suy ra $\\widehat{ACN} = \\widehat{AEC}$, từ đó chứng minh $\\triangle ACN \\backsim \\triangle AEC$ (g–g)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh 5 điểm $C, M, I, N, H$ cùng thuộc đường tròn đường kính $IC$ (vì $\\widehat{CMI} = \\widehat{CNI} = \\widehat{CHI} = 90^\\circ$).",
+        "Dùng $\\widehat{MNI} = \\widehat{MCI} = \\widehat{CAI} = \\widehat{BCD} = \\widehat{BND}$ kết hợp $OA > 2R$ để suy ra $\\widehat{MNB} = 180^\\circ$. Sau đó xét $\\triangle BNH \\backsim \\triangle BCM$ để đưa $BN \\cdot BM$ về $BH \\cdot BC = \\dfrac{8R^2}{5}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_32_huong_dan_giai.mp4",
+    "tieuDe": "Bài 32 · Tiếp tuyến, tứ giác nội tiếp và ba điểm thẳng hàng",
+    "thoiLuong": "12:59",
+    "thoiLuongGiay": 778.54,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 72,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 141,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 206,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 259,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 324,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 390,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 469,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 553,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 713,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

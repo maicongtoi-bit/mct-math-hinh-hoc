@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 31** (9 bài sau ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng đầy đủ **Bài 1 đến Bài 40** (hoàn tất toàn bộ 40 bài).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Từ **Bài 11 đến Bài 31**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Từ **Bài 11 đến Bài 40**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -41,6 +41,15 @@ Từ **Bài 11 đến Bài 31**, toàn bộ các mục (**Đề bài**, hình v�
 | [Bài 29](bai-29/bai-29.html) | Đường tròn, tứ giác nội tiếp và tiếp tuyến | 3,0 điểm (12 bước) | [09:41 · 10 mốc](bai-29/bai-29.html#video) |
 | [Bài 30](bai-30/bai-30.html) | Đường tròn, tiếp tuyến và tứ giác nội tiếp (O, I, K, E, M) | 3,0 điểm (12 bước) | [10:04 · 10 mốc](bai-30/bai-30.html#video) |
 | [Bài 31](bai-31/bai-31.html) | Đường tròn, tứ giác nội tiếp và hệ thức tích | 3,0 điểm (12 bước) | [07:51 · 12 mốc](bai-31/bai-31.html#video) |
+| [Bài 32](bai-32/bai-32.html) | Tiếp tuyến, đường kính, ba điểm thẳng hàng và tích độ dài | 3,0 điểm (12 bước) | [12:59 · 10 mốc](bai-32/bai-32.html#video) |
+| [Bài 33](bai-33/bai-33.html) | Đường tròn đường kính BC, tiếp tuyến và chu vi tam giác HEF | 3,0 điểm (12 bước) | [08:46 · 10 mốc](bai-33/bai-33.html#video) |
+| [Bài 34](bai-34/bai-34.html) | Tiếp tuyến, tứ giác nội tiếp và chu vi tam giác AMD | 3,0 điểm (12 bước) | [10:11 · 10 mốc](bai-34/bai-34.html#video) |
+| [Bài 35](bai-35/bai-35.html) | Tiếp tuyến, tứ giác nội tiếp, tam giác đồng dạng và chu vi tam giác DEK | 3,0 điểm (12 bước) | [10:04 · 10 mốc](bai-35/bai-35.html#video) |
+| [Bài 36](bai-36/bai-36.html) | Nửa đường tròn, tiếp tuyến và chu vi tứ giác OKMP | 3,0 điểm (12 bước) | [11:07 · 10 mốc](bai-36/bai-36.html#video) |
+| [Bài 37](bai-37/bai-37.html) | Hình chữ nhật, tam giác đều và đường tròn ngoại tiếp tứ giác ABEF | 3,0 điểm (12 bước) | [11:11 · 10 mốc](bai-37/bai-37.html#video) |
+| [Bài 38](bai-38/bai-38.html) | Đường tròn, trực tâm và bán kính đường tròn ngoại tiếp △NHM | 3,0 điểm (12 bước) | [09:58 · 10 mốc](bai-38/bai-38.html#video) |
+| [Bài 39](bai-39/bai-39.html) | Đường tròn, tiếp tuyến và hình thang vuông DICE | 3,0 điểm (12 bước) | [10:10 · 10 mốc](bai-39/bai-39.html#video) |
+| [Bài 40](bai-40/bai-40.html) | Tiếp tuyến, tứ giác nội tiếp và diện tích tam giác HED | 3,0 điểm (12 bước) | [07:51 · 10 mốc](bai-40/bai-40.html#video) |
 
 ## Chạy thử và kiểm tra
 

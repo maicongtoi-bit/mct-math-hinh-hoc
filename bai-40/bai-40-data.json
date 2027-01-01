@@ -1,0 +1,705 @@
+{
+  "ma": "bai-40",
+  "soThuTu": 40,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 40 — Tiếp tuyến, tứ giác nội tiếp và diện tích tam giác HED",
+  "tenNgan": "Bài 40 — Tiếp tuyến, tứ giác nội tiếp và diện tích tam giác HED",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Từ điểm A ngoài (O; R) kẻ hai tiếp tuyến AB, AC, H = AO ∩ BC, đường kính CD, AD cắt (O) tại E, qua tâm I của (ABOC) kẻ IM ⊥ AC: chứng minh AO ⊥ BC, ABOC nội tiếp tâm I, MA = MC và ME là tiếp tuyến của (O). Khi AO = R√5, tính diện tích ΔHED bằng 2R²/5.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ nằm ngoài đường tròn $(O; R)$, vẽ hai tiếp tuyến $AB$ và $AC$ ($B, C$ là hai tiếp điểm). Gọi $H$ là giao điểm của $AO$ và $BC$, kẻ đường kính $CD$ của $(O)$, $AD$ cắt $(O)$ tại $E$ ($E \\neq D$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $AO \\perp BC$ và tứ giác $ABOC$ nội tiếp một đường tròn có tâm là $I$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Qua $I$ kẻ đường thẳng vuông góc với $AC$ tại $M$. Chứng minh: $MA = MC$ và $ME$ là tiếp tuyến của $(O)$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AO = R\\sqrt{5}$. Tính diện tích $\\triangle HED$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "K": [
+        0.3252,
+        0.5313
+      ],
+      "G": [
+        0.7236,
+        0.6641
+      ],
+      "O": [
+        0.945,
+        0.0
+      ],
+      "A": [
+        -1.2687,
+        0.0
+      ],
+      "B": [
+        0.5023,
+        0.8855
+      ],
+      "C": [
+        0.5023,
+        -0.8855
+      ],
+      "D": [
+        1.3877,
+        0.8855
+      ],
+      "E": [
+        0.0595,
+        0.4427
+      ],
+      "H": [
+        0.5023,
+        0.0
+      ],
+      "I": [
+        -0.3832,
+        -0.4427
+      ],
+      "M": [
+        -0.3832,
+        -0.4427
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AO \\perp BC$",
+      "moTa": "Dùng tính chất hai tiếp tuyến cắt nhau và hai bán kính bằng nhau để suy ra đường trung trực.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$AO \\perp BC$ tại trung điểm $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$AO$ là đường trung trực của $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ab",
+          "content": "$AB = AC$ (hai tiếp tuyến cắt nhau tại $A$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_ob",
+          "content": "$OB = OC = R$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ab",
+          "a1_tt"
+        ],
+        [
+          "a1_ob",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_ab",
+        "a1_ob"
+      ],
+      "forward": [
+        "a1_ab",
+        "a1_ob",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ABOC$ nội tiếp tâm $I$",
+      "moTa": "Hai tam giác vuông tại $B$ và $C$ có chung cạnh huyền $AO$ sẽ cùng nội tiếp đường tròn đường kính $AO$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$ABOC$ nội tiếp $(I)$, với $I$ là trung điểm $AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, B, O, C$ cùng thuộc đường tròn đường kính $AO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_abo",
+          "content": "$\\triangle ABO$ nội tiếp đường tròn đường kính $AO$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_aco",
+          "content": "$\\triangle ACO$ nội tiếp đường tròn đường kính $AO$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($AB \\perp OB$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($AC \\perp OC$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_v1",
+          "a2_abo"
+        ],
+        [
+          "a2_v2",
+          "a2_aco"
+        ],
+        [
+          "a2_abo",
+          "a2_4d"
+        ],
+        [
+          "a2_aco",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_abo",
+        "a2_aco",
+        "a2_v1",
+        "a2_v2"
+      ],
+      "forward": [
+        "a2_v1",
+        "a2_v2",
+        "a2_abo",
+        "a2_aco",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $MA = MC$",
+      "moTa": "Trong tam giác cân $\\triangle IAC$ (tại $I$), đường cao $IM$ đồng thời là đường trung trực của cạnh đáy $AC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$MA = MC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$IM$ là đường trung trực của $AC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_can",
+          "content": "$\\triangle IAC$ cân tại $I$ ($IA = IC$, bán kính $(I)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_dc",
+          "content": "$IM$ là đường cao ($IM \\perp AC$, gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_can",
+          "b1_tt"
+        ],
+        [
+          "b1_dc",
+          "b1_tt"
+        ],
+        [
+          "b1_tt",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_tt",
+        "b1_can",
+        "b1_dc"
+      ],
+      "forward": [
+        "b1_can",
+        "b1_dc",
+        "b1_tt",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $ME$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $\\widehat{MEO} = 90^\\circ$ bằng cách xét hai tam giác bằng nhau $\\triangle MEO = \\triangle MCO$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$ME$ là tiếp tuyến của $(O)$ ($ME \\perp OE$ tại $E \\in (O)$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_g90",
+          "content": "$\\widehat{MEO} = \\widehat{MCO} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_tg",
+          "content": "$\\triangle MEO = \\triangle MCO$ (c–c–c)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_me",
+          "content": "$ME = MC = \\dfrac{1}{2}AC$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_mo",
+          "content": "$MO$ chung và $OE = OC = R$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_aec",
+          "content": "$\\triangle AEC$ vuông tại $E$ ($\\widehat{CED} = 90^\\circ$), trung tuyến $EM$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_aec",
+          "b2_me"
+        ],
+        [
+          "b2_me",
+          "b2_tg"
+        ],
+        [
+          "b2_mo",
+          "b2_tg"
+        ],
+        [
+          "b2_tg",
+          "b2_g90"
+        ],
+        [
+          "b2_g90",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_g90",
+        "b2_tg",
+        "b2_me",
+        "b2_mo",
+        "b2_aec"
+      ],
+      "forward": [
+        "b2_aec",
+        "b2_me",
+        "b2_mo",
+        "b2_tg",
+        "b2_g90",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài $AC$, $OG$ và cạnh đáy $DE$",
+      "moTa": "Từ $AO = R\\sqrt{5}$ suy ra $AC = CD = 2R$ nên $\\triangle ACD$ vuông cân tại $C$, từ đó tính $OG$ và $DE$ theo $R$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$OG = \\dfrac{R\\sqrt{2}}{2}$ và $DE = 2DG = R\\sqrt{2}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_odg",
+          "content": "$OG = DG = R\\sin 45^\\circ = \\dfrac{R\\sqrt{2}}{2}$ ($\\triangle ODG$, $\\widehat{ODG} = 45^\\circ$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_tr",
+          "content": "$OG$ là đường trung trực của $DE$ ($G$ là trung điểm $DE$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_acd",
+          "content": "$\\triangle ACD$ vuông cân tại $C$ ($CA = CD = 2R$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_aco",
+          "content": "$\\triangle ACO$ vuông tại $C$, $AO = R\\sqrt{5} \\Rightarrow AC = 2R$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_aco",
+          "c1_acd"
+        ],
+        [
+          "c1_acd",
+          "c1_odg"
+        ],
+        [
+          "c1_odg",
+          "c1_kl"
+        ],
+        [
+          "c1_tr",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_odg",
+        "c1_tr",
+        "c1_acd",
+        "c1_aco"
+      ],
+      "forward": [
+        "c1_aco",
+        "c1_acd",
+        "c1_odg",
+        "c1_tr",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính đường cao $HK$ và diện tích $\\triangle HED$",
+      "moTa": "Tính $AH$ trong $\\triangle AHC$ vuông tại $H$, áp dụng hệ quả Thalès cho $HK \\parallel OG$ để tính $HK$, rồi tính $S_{\\triangle HED}$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle HED} = \\dfrac{1}{2}DE \\cdot HK = \\dfrac{2R^2}{5}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_de",
+          "content": "$DE = R\\sqrt{2}$ (ý 1)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_hk",
+          "content": "$HK = \\dfrac{OG \\cdot AH}{AO} = \\dfrac{2R\\sqrt{2}}{5}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_th",
+          "content": "$\\dfrac{HK}{OG} = \\dfrac{AH}{AO}$ ($HK \\parallel OG$ cùng $\\perp AD$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ah",
+          "content": "$AH = AC\\cos\\widehat{CAH} = 2R \\cdot \\dfrac{2\\sqrt{5}}{5} = \\dfrac{4R\\sqrt{5}}{5}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_th",
+          "c2_hk"
+        ],
+        [
+          "c2_ah",
+          "c2_hk"
+        ],
+        [
+          "c2_de",
+          "c2_kl"
+        ],
+        [
+          "c2_hk",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_de",
+        "c2_hk",
+        "c2_th",
+        "c2_ah"
+      ],
+      "forward": [
+        "c2_th",
+        "c2_ah",
+        "c2_hk",
+        "c2_de",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AO \\perp BC$ và tứ giác $ABOC$ nội tiếp đường tròn tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AO \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$, ta có:<br>$AB = AC$ (tính chất hai tiếp tuyến cắt nhau tại $A$)<br>$OB = OC = R$ (bán kính đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $AO$ là đường trung trực của đoạn thẳng $BC$.<br>Do đó $AO \\perp BC$ tại trung điểm $H$ của $BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ABOC$ nội tiếp đường tròn tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle ABO$ vuông tại $B$ ($AB \\perp OB$), nên $\\triangle ABO$ nội tiếp đường tròn đường kính $AO$ $(1)$.<br>Ta có $\\triangle ACO$ vuông tại $C$ ($AC \\perp OC$), nên $\\triangle ACO$ nội tiếp đường tròn đường kính $AO$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$.<br>Vậy tứ giác $ABOC$ nội tiếp đường tròn đường kính $AO$ có tâm $I$ là trung điểm của $AO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MA = MC$ và $ME$ là tiếp tuyến của $(O)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $MA = MC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $ABOC$ nội tiếp đường tròn tâm $I$ nên $IA = IC$ (cùng là bán kính của $(I)$), suy ra $\\triangle IAC$ cân tại $I$.<br>Mà $IM$ là đường cao ($IM \\perp AC$ tại $M$), nên $IM$ đồng thời là đường trung trực của $AC$. Suy ra $MA = MC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $ME$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{CED} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $CD$), nên $CE \\perp AD$.<br>Xét $\\triangle AEC$ vuông tại $E$, có $EM$ là đường trung tuyến ứng với cạnh huyền $AC$ (vì $MA = MC$), nên $ME = MC = \\dfrac{1}{2}AC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MEO$ và $\\triangle MCO$ có: $ME = MC$ (cmt), $MO$ chung, $OE = OC = R$.<br>Suy ra $\\triangle MEO = \\triangle MCO$ (c–c–c).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{MEO} = \\widehat{MCO} = 90^\\circ$ (hai góc tương ứng).<br>Do đó $ME \\perp OE$ tại $E \\in (O)$. Vậy $ME$ là tiếp tuyến của $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $AO = R\\sqrt{5}$. Tính diện tích $\\triangle HED$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài cạnh đáy $DE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Kẻ $HK \\perp ED$ ($K \\in ED$) và $OG \\perp ED$ ($G \\in ED$).<br>Vì $\\triangle ODE$ cân tại $O$ ($OE = OD = R$) có đường cao $OG$ nên $OG$ là đường trung trực của $DE$, suy ra $GD = GE = \\dfrac{1}{2}DE$.<br>Xét $\\triangle ACO$ vuông tại $C$, theo định lí Pythagore: $AC^2 = AO^2 - OC^2 = (R\\sqrt{5})^2 - R^2 = 4R^2 \\Rightarrow AC = 2R$, và $\\cos\\widehat{CAO} = \\dfrac{AC}{AO} = \\dfrac{2R}{R\\sqrt{5}} = \\dfrac{2\\sqrt{5}}{5}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ACD$ vuông tại $C$ có $CA = CD = 2R$, nên $\\triangle ACD$ vuông cân tại $C$, suy ra $\\widehat{CDA} = 45^\\circ$.<br>Xét $\\triangle ODG$ vuông tại $G$, ta có $OG = OD \\cdot \\sin\\widehat{ODG} = R\\sin 45^\\circ = \\dfrac{R\\sqrt{2}}{2}$ và $DG = OD \\cdot \\cos\\widehat{ODG} = R\\cos 45^\\circ = \\dfrac{R\\sqrt{2}}{2}$.<br>Suy ra $DE = 2DG = 2 \\cdot \\dfrac{R\\sqrt{2}}{2} = R\\sqrt{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính đường cao $HK$ và diện tích $\\triangle HED$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AHC$ vuông tại $H$, ta có $AH = AC \\cdot \\cos\\widehat{CAH} = 2R \\cdot \\dfrac{2\\sqrt{5}}{5} = \\dfrac{4R\\sqrt{5}}{5}$.<br>Xét $\\triangle AOG$ có $HK \\parallel OG$ (cùng vuông góc với $AD$), theo hệ quả định lí Thalès: $\\dfrac{HK}{OG} = \\dfrac{AH}{AO}$.<br>Suy ra $HK = \\dfrac{OG \\cdot AH}{AO} = \\dfrac{\\dfrac{R\\sqrt{2}}{2} \\cdot \\dfrac{4R\\sqrt{5}}{5}}{R\\sqrt{5}} = \\dfrac{2R\\sqrt{2}}{5}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vậy diện tích $\\triangle HED$ là: $S_{\\triangle HED} = \\dfrac{1}{2} \\cdot DE \\cdot HK = \\dfrac{1}{2} \\cdot R\\sqrt{2} \\cdot \\dfrac{2R\\sqrt{2}}{5} = \\dfrac{2R^2}{5}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất hai tiếp tuyến cắt nhau tại $A$ và hai bán kính của $(O)$, em hãy chứng minh $AO$ là đường trung trực của $BC$.",
+        "Xét hai tam giác $\\triangle ABO$ (vuông tại $B$) và $\\triangle ACO$ (vuông tại $C$). Chúng có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Vì $I$ là tâm đường tròn ngoại tiếp tứ giác $ABOC$ nên $IA = IC$. Tam giác $\\triangle IAC$ là tam giác gì, và đường cao $IM$ có tính chất gì?",
+        "Chứng minh $\\triangle AEC$ vuông tại $E$ (nhờ đường kính $CD$) để suy ra $ME = MC$, rồi xét cặp tam giác bằng nhau $\\triangle MEO$ và $\\triangle MCO$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Kẻ $HK \\perp ED$ và $OG \\perp ED$. Dùng định lí Pythagore trong $\\triangle ACO$ để tính $AC$, từ đó nhận ra $\\triangle ACD$ vuông cân tại $C$ để tính $DE$ và $OG$.",
+        "Tính $AH$ trong $\\triangle AHC$ vuông tại $H$, sau đó áp dụng hệ quả định lí Thalès cho $\\triangle AOG$ với $HK \\parallel OG$ để tìm $HK$ và $S_{\\triangle HED}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_40_manim.mp4",
+    "tieuDe": "Bài 40 · Tiếp tuyến, tứ giác nội tiếp và diện tích tam giác HED",
+    "thoiLuong": "07:51",
+    "thoiLuongGiay": 471.19,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 44,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 78,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 111,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 147,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 189,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 233,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 295,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 344,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 429,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

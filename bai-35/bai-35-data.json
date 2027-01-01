@@ -1,0 +1,752 @@
+{
+  "ma": "bai-35",
+  "soThuTu": 35,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 35 — Tiếp tuyến, tứ giác nội tiếp, tam giác đồng dạng và chu vi tam giác DEK",
+  "tenNgan": "Bài 35 — Tiếp tuyến, tứ giác nội tiếp và chu vi tam giác DEK",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho (O; R), tiếp tuyến AB, BH ⊥ OA, cát tuyến ADE có trung điểm I, S = OI ∩ HB: chứng minh OI ⊥ DE, ABIO nội tiếp, OI · OS = OH · OA và SD là tiếp tuyến của (O). Khi R = 12 cm, OI = 6 cm và điểm K trên (O) thỏa góc DEK = 75°, tính chu vi ΔDEK bằng 6(2√3 + 3√2 + √6) cm (xấp xỉ 60,94 cm).",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và điểm $A$ nằm ngoài $(O)$. Kẻ tiếp tuyến $AB$ với $(O)$ ($B$ là tiếp điểm). Kẻ $BH \\perp OA$ ($H \\in OA$). Kẻ cát tuyến $ADE$ không đi qua tâm $O$ ($D$ nằm giữa $A$ và $E$; $D$ thuộc miền trong $\\triangle ABO$). Gọi $I$ là trung điểm của dây $DE$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $OI \\perp DE$ và tứ giác $ABIO$ nội tiếp đường tròn."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $S$ là giao điểm của hai đường thẳng $OI$ và $HB$. Chứng minh $OI \\cdot OS = OH \\cdot OA$ và $SD$ là tiếp tuyến của đường tròn $(O)$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Cho $R = 12\\text{ cm}$, $OI = 6\\text{ cm}$. Lấy điểm $K$ trên $(O)$ sao cho $\\widehat{DEK} = 75^\\circ$. Tính chu vi $\\triangle DEK$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -23.1822,
+        0.0
+      ],
+      "B": [
+        -6.2117,
+        10.2672
+      ],
+      "D": [
+        -11.5911,
+        3.1058
+      ],
+      "E": [
+        8.4853,
+        8.4853
+      ],
+      "I": [
+        -1.5529,
+        5.7956
+      ],
+      "H": [
+        -6.2117,
+        0.0
+      ],
+      "S": [
+        -6.2117,
+        23.1822
+      ],
+      "K": [
+        8.4853,
+        -8.4853
+      ],
+      "N": [
+        1.1368,
+        -4.2426
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OI \\perp DE$",
+      "moTa": "Khai thác tam giác cân $\\triangle ODE$ có trung tuyến $OI$ ứng với cạnh đáy $DE$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OI \\perp DE$ tại $I$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_dc",
+          "content": "$OI$ là đường cao của $\\triangle ODE$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_can",
+          "content": "$\\triangle ODE$ cân tại $O$ ($OD = OE = R$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$OI$ là đường trung tuyến ($I$ là trung điểm $DE$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_can",
+          "a1_dc"
+        ],
+        [
+          "a1_tt",
+          "a1_dc"
+        ],
+        [
+          "a1_dc",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_dc",
+        "a1_can",
+        "a1_tt"
+      ],
+      "forward": [
+        "a1_can",
+        "a1_tt",
+        "a1_dc",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ABIO$ nội tiếp",
+      "moTa": "Chứng minh hai tam giác vuông $\\triangle ABO$ và $\\triangle AIO$ có chung cạnh huyền $AO$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $ABIO$ nội tiếp đường tròn đường kính $AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, B, I, O$ cùng thuộc đường tròn đường kính $AO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($\\widehat{ABO} = 90^\\circ$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle AIO$ vuông tại $I$ ($\\widehat{AIO} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$AB$ là tiếp tuyến của $(O)$ tại $B$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$OI \\perp DE$ tại $I$ (ý 1) và $I \\in AE$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_v1"
+        ],
+        [
+          "a2_g2",
+          "a2_v2"
+        ],
+        [
+          "a2_v1",
+          "a2_4d"
+        ],
+        [
+          "a2_v2",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_v1",
+        "a2_v2",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_v1",
+        "a2_g2",
+        "a2_v2",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $OI \\cdot OS = OH \\cdot OA$",
+      "moTa": "Đưa đẳng thức tích về tỉ số cạnh tương ứng của hai tam giác vuông có chung góc nhọn.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$OI \\cdot OS = OH \\cdot OA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ts",
+          "content": "$\\dfrac{OI}{OH} = \\dfrac{OA}{OS}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle OIA \\backsim \\triangle OHS$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{OIA} = \\widehat{OHS} = 90^\\circ$ ($OI \\perp DE, BH \\perp OA$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{AOS}$ chung (do $H \\in OA, I \\in OS$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_dd"
+        ],
+        [
+          "b1_g2",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ts"
+        ],
+        [
+          "b1_ts",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ts",
+        "b1_dd",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_dd",
+        "b1_ts",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $SD$ là tiếp tuyến của $(O)$",
+      "moTa": "Bắc cầu $OD^2 = OB^2 = OH \\cdot OA = OI \\cdot OS$ để chứng minh $\\triangle ODI \\backsim \\triangle OSD$ (c–g–c).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$SD$ là tiếp tuyến của $(O)$ tại $D$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_vg",
+          "content": "$SD \\perp OD$ ($\\widehat{ODS} = 90^\\circ$) và $D \\in (O)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle ODI \\backsim \\triangle OSD$ (c–g–c)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ts",
+          "content": "$\\dfrac{OD}{OS} = \\dfrac{OI}{OD} \\Leftrightarrow OD^2 = OI \\cdot OS$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gc",
+          "content": "$\\widehat{SOD}$ chung ($I \\in OS$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_ob",
+          "content": "$OD = OB = R$ và $OB^2 = OH \\cdot OA$ ($\\triangle OBA \\backsim \\triangle OHB$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_b1",
+          "content": "$OI \\cdot OS = OH \\cdot OA$ (ý 1)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_ob",
+          "b2_ts"
+        ],
+        [
+          "b2_b1",
+          "b2_ts"
+        ],
+        [
+          "b2_ts",
+          "b2_dd"
+        ],
+        [
+          "b2_gc",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_vg"
+        ],
+        [
+          "b2_vg",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_vg",
+        "b2_dd",
+        "b2_ts",
+        "b2_gc",
+        "b2_ob",
+        "b2_b1"
+      ],
+      "forward": [
+        "b2_ob",
+        "b2_b1",
+        "b2_ts",
+        "b2_gc",
+        "b2_dd",
+        "b2_vg",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $DE$ và ba góc của $\\triangle DEK$",
+      "moTa": "Giải tam giác vuông $\\triangle OIE$ để tính $DE$ và góc ở tâm $\\widehat{DOE}$, từ đó suy ra $\\widehat{DKE} = 60^\\circ$ và $\\widehat{EDK} = 45^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$DE = 12\\sqrt{3}\\text{ cm}$, $\\widehat{DKE} = 60^\\circ$, $\\widehat{EDK} = 45^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_de",
+          "content": "$DE = 2EI = 12\\sqrt{3}\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_g",
+          "content": "$\\widehat{DKE} = \\dfrac{1}{2}\\widehat{DOE} = 60^\\circ \\Rightarrow \\widehat{EDK} = 45^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_py",
+          "content": "$EI = \\sqrt{OE^2 - OI^2} = 6\\sqrt{3}\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_cos",
+          "content": "$\\cos\\widehat{EOI} = \\dfrac{OI}{OE} = \\dfrac{1}{2} \\Rightarrow \\widehat{EOI} = 60^\\circ \\Rightarrow \\widehat{DOE} = 120^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$\\triangle OIE$ vuông tại $I$: $OI = 6\\text{ cm}, OE = R = 12\\text{ cm}, \\widehat{DEK} = 75^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt",
+          "c1_py"
+        ],
+        [
+          "c1_gt",
+          "c1_cos"
+        ],
+        [
+          "c1_py",
+          "c1_de"
+        ],
+        [
+          "c1_cos",
+          "c1_g"
+        ],
+        [
+          "c1_de",
+          "c1_kl"
+        ],
+        [
+          "c1_g",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_de",
+        "c1_g",
+        "c1_py",
+        "c1_cos",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_gt",
+        "c1_py",
+        "c1_de",
+        "c1_cos",
+        "c1_g",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Kẻ đường cao $EN \\perp DK$ và tính chu vi $\\triangle DEK$",
+      "moTa": "Kẻ đường cao xuất phát từ đỉnh $E$ (góc $75^\\circ$) để tách thành hai tam giác vuông có góc đặc biệt $45^\\circ$ và $60^\\circ$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$C_{\\triangle DEK} = 6(2\\sqrt{3} + 3\\sqrt{2} + \\sqrt{6})\\text{ cm} \\approx 60{,}94\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_sum",
+          "content": "$C_{\\triangle DEK} = DE + EK + (DN + NK)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_end",
+          "content": "$\\triangle END$ vuông cân tại $N$: $EN = DN = 6\\sqrt{6}\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_enk",
+          "content": "$\\triangle ENK$ vuông tại $N$: $NK = 6\\sqrt{2}\\text{ cm}$, $EK = 12\\sqrt{2}\\text{ cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "Kẻ $EN \\perp DK$ ($N \\in DK$); $DE = 12\\sqrt{3}\\text{ cm}, \\widehat{EDN} = 45^\\circ, \\widehat{EKN} = 60^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_end"
+        ],
+        [
+          "c2_end",
+          "c2_enk"
+        ],
+        [
+          "c2_gt",
+          "c2_enk"
+        ],
+        [
+          "c2_end",
+          "c2_sum"
+        ],
+        [
+          "c2_enk",
+          "c2_sum"
+        ],
+        [
+          "c2_sum",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_sum",
+        "c2_end",
+        "c2_enk",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_end",
+        "c2_enk",
+        "c2_sum",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OI \\perp DE$ và tứ giác $ABIO$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OI \\perp DE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ODE$ có $OD = OE = R$ nên $\\triangle ODE$ cân tại $O$.<br>Vì $I$ là trung điểm của dây $DE$ (gt) nên $OI$ là đường trung tuyến ứng với cạnh đáy $DE$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong tam giác cân $\\triangle ODE$, đường trung tuyến $OI$ đồng thời là đường cao và đường phân giác.<br>Suy ra $OI \\perp DE$ tại $I$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ABIO$ nội tiếp đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB$ là tiếp tuyến của đường tròn $(O)$ tại $B$ nên $AB \\perp OB \\Rightarrow \\widehat{ABO} = 90^\\circ$.<br>Do đó $\\triangle ABO$ vuông tại $B$, nội tiếp đường tròn đường kính $AO$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $OI \\perp DE$ tại $I$ và $I \\in DE \\subset AE$ nên $\\widehat{AIO} = 90^\\circ$. Do đó $\\triangle AIO$ vuông tại $I$, nội tiếp đường tròn đường kính $AO$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, B, I, O$ cùng thuộc đường tròn đường kính $AO$. Vậy tứ giác $ABIO$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $OI \\cdot OS = OH \\cdot OA$ và $SD$ là tiếp tuyến của $(O)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OI \\cdot OS = OH \\cdot OA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OIA$ và $\\triangle OHS$ có:<br>• $\\widehat{OIA} = \\widehat{OHS} = 90^\\circ$ (do $OI \\perp DE$ và $BH \\perp OA$);<br>• $\\widehat{AOS}$ là góc chung (do $H \\in OA$ và $I \\in OS$).<br>Suy ra $\\triangle OIA \\backsim \\triangle OHS$ (g–g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle OIA \\backsim \\triangle OHS$ suy ra $\\dfrac{OI}{OH} = \\dfrac{OA}{OS} \\Rightarrow OI \\cdot OS = OH \\cdot OA$ $(3)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $SD$ là tiếp tuyến của đường tròn $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OBA$ và $\\triangle OHB$ có $\\widehat{OBA} = \\widehat{OHB} = 90^\\circ$ và $\\widehat{AOB}$ chung $\\Rightarrow \\triangle OBA \\backsim \\triangle OHB$ (g–g).<br>Suy ra $\\dfrac{OB}{OH} = \\dfrac{OA}{OB} \\Rightarrow OB^2 = OH \\cdot OA$ $(4)$.<br>Từ $(3)$, $(4)$ và $OD = OB = R$ suy ra $OD^2 = OI \\cdot OS \\Rightarrow \\dfrac{OD}{OS} = \\dfrac{OI}{OD}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ODI$ và $\\triangle OSD$ có $\\dfrac{OD}{OS} = \\dfrac{OI}{OD}$ và $\\widehat{SOD}$ chung ($I \\in OS$) $\\Rightarrow \\triangle ODI \\backsim \\triangle OSD$ (c–g–c).<br>Suy ra $\\widehat{ODS} = \\widehat{OID} = 90^\\circ \\Rightarrow SD \\perp OD$ tại $D$. Mà $D \\in (O)$ nên $SD$ là tiếp tuyến của đường tròn $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi $\\triangle DEK$ khi $R = 12\\text{ cm}$, $OI = 6\\text{ cm}$, $\\widehat{DEK} = 75^\\circ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài $DE$ và các góc của $\\triangle DEK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OIE$ vuông tại $I$ có $OI = 6\\text{ cm}$ và $OE = R = 12\\text{ cm}$:<br>• Theo định lí Pythagore: $EI = \\sqrt{OE^2 - OI^2} = \\sqrt{12^2 - 6^2} = 6\\sqrt{3}\\text{ cm}$.<br>• Vì $I$ là trung điểm $DE$ nên $DE = 2EI = 12\\sqrt{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle OIE$ vuông tại $I$: $\\cos\\widehat{EOI} = \\dfrac{OI}{OE} = \\dfrac{6}{12} = \\dfrac{1}{2} \\Rightarrow \\widehat{EOI} = 60^\\circ$.<br>Vì $OI$ là phân giác của $\\widehat{DOE}$ nên $\\widehat{DOE} = 2\\widehat{EOI} = 120^\\circ$.<br>Xét đường tròn $(O)$ có $\\widehat{DKE}$ là góc nội tiếp và $\\widehat{DOE}$ là góc ở tâm cùng chắn cung nhỏ $DE$ nên $\\widehat{DKE} = \\dfrac{1}{2}\\widehat{DOE} = 60^\\circ$.<br>Trong $\\triangle DEK$: $\\widehat{EDK} = 180^\\circ - (\\widehat{DKE} + \\widehat{DEK}) = 180^\\circ - (60^\\circ + 75^\\circ) = 45^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Kẻ đường cao $EN \\perp DK$ và tính chu vi $\\triangle DEK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Kẻ $EN \\perp DK$ ($N \\in DK$, vì $\\widehat{EDK} = 45^\\circ$ và $\\widehat{EKD} = 60^\\circ$ đều là góc nhọn).<br>• Trong $\\triangle END$ vuông tại $N$ có $\\widehat{EDN} = 45^\\circ$ ($\\triangle END$ vuông cân tại $N$): $EN = DN = DE \\cdot \\sin 45^\\circ = 12\\sqrt{3} \\cdot \\dfrac{\\sqrt{2}}{2} = 6\\sqrt{6}\\text{ cm}$.<br>• Trong $\\triangle ENK$ vuông tại $N$ có $\\widehat{EKN} = 60^\\circ$: $NK = \\dfrac{EN}{\\tan 60^\\circ} = \\dfrac{6\\sqrt{6}}{\\sqrt{3}} = 6\\sqrt{2}\\text{ cm}$ và $EK = \\dfrac{EN}{\\sin 60^\\circ} = \\dfrac{6\\sqrt{6}}{\\sqrt{3}/2} = 12\\sqrt{2}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $N$ nằm giữa $D$ và $K$ nên $DK = DN + NK = 6\\sqrt{6} + 6\\sqrt{2}\\text{ cm}$.<br>Vậy chu vi tam giác $DEK$ là:<br>$C_{\\triangle DEK} = DE + EK + DK = 12\\sqrt{3} + 12\\sqrt{2} + (6\\sqrt{6} + 6\\sqrt{2}) = 12\\sqrt{3} + 18\\sqrt{2} + 6\\sqrt{6} = 6(2\\sqrt{3} + 3\\sqrt{2} + \\sqrt{6})\\text{ cm} \\approx 60{,}94\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Tam giác $ODE$ có $OD = OE = R$ là tam giác gì? Đường trung tuyến $OI$ ứng với cạnh đáy có tính chất gì?",
+        "Hai tam giác $\\triangle ABO$ và $\\triangle AIO$ cùng vuông tại đâu và có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Đưa đẳng thức $OI \\cdot OS = OH \\cdot OA$ về tỉ lệ thức $\\dfrac{OI}{OH} = \\dfrac{OA}{OS}$ rồi chọn cặp tam giác vuông đồng dạng.",
+        "Chứng minh $OB^2 = OH \\cdot OA$ qua $\\triangle OBA \\backsim \\triangle OHB$ (chuẩn GDPT 2018), thay $OB = OD$ để chứng minh $\\triangle ODI \\backsim \\triangle OSD$ (c–g–c)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ $\\triangle OIE$ vuông tại $I$ có $OI = 6, OE = 12$, tính được $EI$, $DE$ và góc ở tâm $\\widehat{DOE}$. Từ đó suy ra $\\widehat{DKE}$ và $\\widehat{EDK}$.",
+        "Đừng kẻ đường cao từ $D$ vì sẽ dính $\\cos 75^\\circ$! Hãy kẻ đường cao $EN \\perp DK$ từ đỉnh góc $75^\\circ$ để chia thành hai tam giác vuông có góc đặc biệt $45^\\circ$ và $60^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_35_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 35 · Tiếp tuyến, tứ giác nội tiếp và chu vi tam giác DEK",
+    "thoiLuong": "10:04",
+    "thoiLuongGiay": 603.53,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 58,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 114,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 163,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 203,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 260,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 313,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 400,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 451,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 556,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

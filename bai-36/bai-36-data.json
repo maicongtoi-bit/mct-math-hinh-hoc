@@ -1,0 +1,746 @@
+{
+  "ma": "bai-36",
+  "soThuTu": 36,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 36 — Nửa đường tròn, tiếp tuyến và chu vi tứ giác OKMP",
+  "tenNgan": "Bài 36 — Nửa đường tròn, tiếp tuyến và chu vi tứ giác OKMP",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Trên nửa đường tròn (O) đường kính AB lấy M sao cho AM = R, tiếp tuyến tại A cắt tia BM tại C, H là trung điểm BM, qua A kẻ AP ⊥ CO cắt tia OH tại K: chứng minh OH ⊥ BM, ACMP nội tiếp, OH · OK = OP · OC và KM là tiếp tuyến của (O). Khi R = 5√3 cm, tính chu vi tứ giác OKMP bằng 15 + 10√3 + (15√7 + 5√21)/7 cm (xấp xỉ 41,26 cm).",
+  "deBai": {
+    "moDau": "Trên nửa đường tròn $(O)$ đường kính $AB$, lấy điểm $M$ sao cho $AM = R$. Tiếp tuyến tại $A$ của $(O)$ cắt tia $BM$ tại $C$. Gọi $H$ là trung điểm của $BM$, qua $A$ kẻ đường thẳng vuông góc với $CO$ tại $P$ và cắt tia $OH$ tại $K$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $OH \\perp BM$ và tứ giác $ACMP$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh: $OH \\cdot OK = OP \\cdot OC$ và suy ra $KM$ là tiếp tuyến của $(O)$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $R = 5\\sqrt{3}\\text{ cm}$. Tính chu vi của tứ giác $OKMP$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -1.0,
+        0.0
+      ],
+      "B": [
+        1.0,
+        0.0
+      ],
+      "M": [
+        -0.5,
+        0.866
+      ],
+      "C": [
+        -1.0,
+        1.1547
+      ],
+      "H": [
+        0.25,
+        0.433
+      ],
+      "P": [
+        -0.4286,
+        0.4949
+      ],
+      "K": [
+        1.0,
+        1.7321
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OH \\perp BM$",
+      "moTa": "Khai thác tam giác $OBM$ cân tại $O$ có $H$ là trung điểm cạnh đáy $BM$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OH \\perp BM$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_dc",
+          "content": "$OH$ là đường cao của $\\triangle OBM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_can",
+          "content": "$\\triangle OBM$ cân tại $O$ ($OB = OM = R$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$OH$ là đường trung tuyến ($HB = HM$, gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_can",
+          "a1_dc"
+        ],
+        [
+          "a1_tt",
+          "a1_dc"
+        ],
+        [
+          "a1_dc",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_dc",
+        "a1_can",
+        "a1_tt"
+      ],
+      "forward": [
+        "a1_can",
+        "a1_tt",
+        "a1_dc",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ACMP$ nội tiếp",
+      "moTa": "Chỉ ra hai đỉnh $M$ và $P$ cùng nhìn cạnh $AC$ dưới góc vuông để kết luận $A, C, M, P$ thuộc đường tròn đường kính $AC$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $ACMP$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, C, M, P$ cùng thuộc đường tròn đường kính $AC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_m",
+          "content": "$\\triangle AMC$ vuông tại $M$ ($M$ thuộc đ.tròn đ.kính $AC$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_p",
+          "content": "$\\triangle APC$ vuông tại $P$ ($P$ thuộc đ.tròn đ.kính $AC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{AMB} = 90^\\circ$ (chắn nửa $(O)$) $\\Rightarrow AM \\perp BC$ tại $M$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$AP \\perp CO$ tại $P$ (gt) $\\Rightarrow \\widehat{APC} = 90^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_m"
+        ],
+        [
+          "a2_g2",
+          "a2_p"
+        ],
+        [
+          "a2_m",
+          "a2_4d"
+        ],
+        [
+          "a2_p",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_m",
+        "a2_p",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_m",
+        "a2_p",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $OH \\cdot OK = OP \\cdot OC$",
+      "moTa": "Đưa đẳng thức tích về tỉ số hai cạnh của hai tam giác vuông có chung góc nhọn tại $O$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$OH \\cdot OK = OP \\cdot OC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ti",
+          "content": "$\\dfrac{OH}{OP} = \\dfrac{OC}{OK}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle OHC \\backsim \\triangle OPK$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{COK}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{OHC} = \\widehat{OPK} = 90^\\circ$ ($OH \\perp BM$, $AP \\perp CO$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_dd"
+        ],
+        [
+          "b1_g2",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ti"
+        ],
+        [
+          "b1_ti",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ti",
+        "b1_dd",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_dd",
+        "b1_ti",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $KM$ là tiếp tuyến của $(O)$",
+      "moTa": "Kết nối $OH \\cdot OK = OP \\cdot OC = OA^2 = OM^2$ (chuẩn GDPT 2018 qua $\\triangle OAP \\backsim \\triangle OCA$) để suy ra $\\triangle OHM \\backsim \\triangle OMK$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$KM$ là tiếp tuyến của $(O)$ tại $M$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_vg",
+          "content": "$\\widehat{OMK} = \\widehat{OHM} = 90^\\circ$ và $M \\in (O)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle OHM \\backsim \\triangle OMK$ (c–g–c)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{OH}{OM} = \\dfrac{OM}{OK}$ (tức $OH \\cdot OK = OM^2$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gc",
+          "content": "$\\widehat{MOK}$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$OH \\cdot OK = OP \\cdot OC$ (ý 1) và $OA = OM = R$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_t2",
+          "content": "$OA^2 = OP \\cdot OC$ ($\\triangle OAP \\backsim \\triangle OCA$, g–g)",
+          "level": 4,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "b2_t1",
+          "b2_ti"
+        ],
+        [
+          "b2_t2",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_dd"
+        ],
+        [
+          "b2_gc",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_vg"
+        ],
+        [
+          "b2_vg",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_vg",
+        "b2_dd",
+        "b2_ti",
+        "b2_gc",
+        "b2_t1",
+        "b2_t2"
+      ],
+      "forward": [
+        "b2_t1",
+        "b2_t2",
+        "b2_ti",
+        "b2_gc",
+        "b2_dd",
+        "b2_vg",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $OK$, $KM$, $OP$ và $MP$ theo $R$",
+      "moTa": "Khai thác $\\triangle OAM$ đều ($\\widehat{MOK} = 60^\\circ$) để tính $OK, KM$, và dùng $\\triangle CMP \\backsim \\triangle COB$ để tính $OP, MP$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$OK = 2R$, $KM = R\\sqrt{3}$, $OP = \\dfrac{R\\sqrt{21}}{7}$, $MP = \\dfrac{R\\sqrt{7}}{7}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_l",
+          "content": "$OK = 2R$, $KM = R\\sqrt{3}$ ($\\triangle OMK$ vuông, $\\widehat{MOK} = 60^\\circ$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_r",
+          "content": "$OP = \\dfrac{OA^2}{OC} = \\dfrac{R\\sqrt{21}}{7}$ và $MP = \\dfrac{OB \\cdot CM}{OC} = \\dfrac{R\\sqrt{7}}{7}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_60",
+          "content": "$\\triangle OAM$ đều $\\Rightarrow \\widehat{BAM} = \\widehat{BOH} = \\widehat{MOK} = 60^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_oc",
+          "content": "$AC = \\dfrac{2R\\sqrt{3}}{3}$, $OC = \\dfrac{R\\sqrt{21}}{3}$, $CM = \\dfrac{R\\sqrt{3}}{3}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\triangle CMP \\backsim \\triangle COB$ (g–g, $\\widehat{CMP} = \\widehat{COB}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c1_60",
+          "c1_l"
+        ],
+        [
+          "c1_oc",
+          "c1_r"
+        ],
+        [
+          "c1_dd",
+          "c1_r"
+        ],
+        [
+          "c1_l",
+          "c1_kl"
+        ],
+        [
+          "c1_r",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_l",
+        "c1_r",
+        "c1_60",
+        "c1_oc",
+        "c1_dd"
+      ],
+      "forward": [
+        "c1_60",
+        "c1_l",
+        "c1_oc",
+        "c1_dd",
+        "c1_r",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Thay $R = 5\\sqrt{3}\\text{ cm}$ và tính chu vi tứ giác $OKMP$",
+      "moTa": "Thay $R = 5\\sqrt{3}\\text{ cm}$ vào 4 cạnh $OK, KM, OP, MP$ rồi cộng lại để được chu vi chính xác và giá trị xấp xỉ.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$P_{OKMP} = 15 + 10\\sqrt{3} + \\dfrac{15\\sqrt{7}}{7} + \\dfrac{5\\sqrt{21}}{7} \\approx 41{,}26\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_sum",
+          "content": "$P_{OKMP} = OK + KM + OP + MP$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_c1",
+          "content": "$OK = 10\\sqrt{3}\\text{ cm}$ và $KM = 15\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_c2",
+          "content": "$OP = \\dfrac{15\\sqrt{7}}{7}\\text{ cm}$ và $MP = \\dfrac{5\\sqrt{21}}{7}\\text{ cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "Thay $R = 5\\sqrt{3}\\text{ cm}$ vào biểu thức ở ý 1",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_c1"
+        ],
+        [
+          "c2_gt",
+          "c2_c2"
+        ],
+        [
+          "c2_c1",
+          "c2_sum"
+        ],
+        [
+          "c2_c2",
+          "c2_sum"
+        ],
+        [
+          "c2_sum",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_sum",
+        "c2_c1",
+        "c2_c2",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_c1",
+        "c2_c2",
+        "c2_sum",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OH \\perp BM$ và tứ giác $ACMP$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OH \\perp BM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OBM$ có $OB = OM = R$ nên $\\triangle OBM$ cân tại $O$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $H$ là trung điểm của $BM$ (gt) nên $OH$ là đường trung tuyến, đồng thời là đường cao (và là đường trung trực của $BM$, đường phân giác của $\\widehat{BOM}$) của $\\triangle OBM$.<br>Suy ra $OH \\perp BM$ tại $H$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ACMP$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{AMB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$), suy ra $AM \\perp BC$ tại $M$, do đó $\\widehat{AMC} = 90^\\circ$.<br>Nên $\\triangle AMC$ vuông tại $M$, suy ra $M$ thuộc đường tròn đường kính $AC \\quad (1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Lại có $AP \\perp CO$ tại $P$ (gt) nên $\\widehat{APC} = 90^\\circ$, do đó $\\triangle APC$ vuông tại $P$, suy ra $P$ thuộc đường tròn đường kính $AC \\quad (2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, C, M, P$ cùng thuộc đường tròn đường kính $AC$. Vậy tứ giác $ACMP$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $OH \\cdot OK = OP \\cdot OC$ và $KM$ là tiếp tuyến của $(O)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OH \\cdot OK = OP \\cdot OC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OHC$ và $\\triangle OPK$, ta có $\\widehat{COK}$ là góc chung và $\\widehat{OHC} = \\widehat{OPK} = 90^\\circ$ (do $OH \\perp BM$ và $AP \\perp CO$).<br>Suy ra $\\triangle OHC \\backsim \\triangle OPK$ (góc – góc).<br>Do đó $\\dfrac{OH}{OP} = \\dfrac{OC}{OK}$, suy ra $OH \\cdot OK = OP \\cdot OC \\quad (3)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $KM$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OAP$ và $\\triangle OCA$, ta có $\\widehat{AOC}$ là góc chung và $\\widehat{OPA} = \\widehat{OAC} = 90^\\circ$ (do $AP \\perp CO$ và $AC$ là tiếp tuyến của $(O)$ tại $A$).<br>Suy ra $\\triangle OAP \\backsim \\triangle OCA$ (góc – góc), nên $\\dfrac{OA}{OC} = \\dfrac{OP}{OA}$, hay $OA^2 = OP \\cdot OC \\quad (4)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(3)$ và $(4)$ suy ra $OH \\cdot OK = OA^2$. Mà $OA = OM = R$ nên $OH \\cdot OK = OM^2$, suy ra $\\dfrac{OH}{OM} = \\dfrac{OM}{OK}$.<br>Xét $\\triangle OHM$ và $\\triangle OMK$ có $\\widehat{MOK}$ chung và $\\dfrac{OH}{OM} = \\dfrac{OM}{OK}$.<br>Suy ra $\\triangle OHM \\backsim \\triangle OMK$ (cạnh – góc – cạnh).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle OHM \\backsim \\triangle OMK$ suy ra $\\widehat{OMK} = \\widehat{OHM} = 90^\\circ$, hay $KM \\perp OM$ tại $M$.<br>Mà $M \\in (O)$ nên $KM$ là tiếp tuyến của đường tròn $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi tứ giác $OKMP$ khi $R = 5\\sqrt{3}\\text{ cm}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Xác định góc $60^\\circ$, tính $OK$ và $KM$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OAM$ có $OA = OM = AM = R$ nên $\\triangle OAM$ đều, suy ra $\\widehat{BAM} = 60^\\circ$.<br>Vì $OH \\perp BC$ và $AM \\perp BC$ nên $OH \\parallel AM$, suy ra $\\widehat{BOH} = \\widehat{BAM} = 60^\\circ$ (hai góc đồng vị).<br>Trong $\\triangle OBM$ cân tại $O$, đường cao $OH$ đồng thời là phân giác nên $\\widehat{MOK} = \\widehat{BOH} = 60^\\circ$.<br>Xét $\\triangle OMK$ vuông tại $M$: $OK = \\dfrac{OM}{\\cos 60^\\circ} = 2R$ và $KM = OM \\cdot \\tan 60^\\circ = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $AC$, $OC$ và $OP$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle ABC$ vuông tại $A$ có $AM \\perp BC$, suy ra $\\widehat{ACB} = \\widehat{BAM} = 60^\\circ$ (cùng phụ với $\\widehat{ABC}$).<br>Suy ra $AC = \\dfrac{AB}{\\tan 60^\\circ} = \\dfrac{2R}{\\sqrt{3}} = \\dfrac{2R\\sqrt{3}}{3}$.<br>Áp dụng định lý Pythagore trong $\\triangle OAC$ vuông tại $A$: $OC = \\sqrt{OA^2 + AC^2} = \\sqrt{R^2 + \\dfrac{4R^2}{3}} = \\dfrac{R\\sqrt{21}}{3}$.<br>Từ $(4)$: $OP \\cdot OC = OA^2 \\Rightarrow OP = \\dfrac{R^2}{\\frac{R\\sqrt{21}}{3}} = \\dfrac{R\\sqrt{21}}{7}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "3. Tính $CM$ và $MP$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle ACM$ vuông tại $M$: $CM = AC \\cdot \\cos 60^\\circ = \\dfrac{2R\\sqrt{3}}{3} \\cdot \\dfrac{1}{2} = \\dfrac{R\\sqrt{3}}{3}$.<br>Vì tứ giác $ACMP$ nội tiếp nên $\\widehat{CMP} = \\widehat{CAP}$ (cùng chắn cung $CP$). Lại có $\\widehat{CAP} = \\widehat{COA} = \\widehat{COB}$ (cùng phụ với $\\widehat{ACO}$), suy ra $\\widehat{CMP} = \\widehat{COB}$.<br>Xét $\\triangle CMP$ và $\\triangle COB$ có $\\widehat{C}$ chung và $\\widehat{CMP} = \\widehat{COB}$ nên $\\triangle CMP \\backsim \\triangle COB$ (góc – góc).<br>Suy ra $\\dfrac{MP}{OB} = \\dfrac{CM}{OC} \\Rightarrow MP = \\dfrac{R \\cdot \\frac{R\\sqrt{3}}{3}}{\\frac{R\\sqrt{21}}{3}} = \\dfrac{R\\sqrt{7}}{7}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "4. Thay $R = 5\\sqrt{3}\\text{ cm}$ và kết luận chu vi tứ giác $OKMP$",
+          "cacBuoc": [
+            {
+              "noiDung": "Với $R = 5\\sqrt{3}\\text{ cm}$, ta có:<br>$OK = 10\\sqrt{3}\\text{ cm}$; $KM = 15\\text{ cm}$; $OP = \\dfrac{15\\sqrt{7}}{7}\\text{ cm}$; $MP = \\dfrac{5\\sqrt{21}}{7}\\text{ cm}$.<br>Vậy chu vi tứ giác $OKMP$ là:<br>$P_{OKMP} = OK + KM + OP + MP = 15 + 10\\sqrt{3} + \\dfrac{15\\sqrt{7}}{7} + \\dfrac{5\\sqrt{21}}{7} \\approx 41{,}26\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Trong $\\triangle OBM$, so sánh $OB$ và $OM$ rồi kết hợp $H$ là trung điểm $BM$ để suy ra $OH \\perp BM$.",
+        "Góc $\\widehat{AMB}$ chắn nửa đường tròn $(O)$ bằng bao nhiêu độ? Kết hợp với $\\widehat{APC} = 90^\\circ$ để xác định đường kính của đường tròn ngoại tiếp $ACMP$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Đổi $OH \\cdot OK = OP \\cdot OC$ thành tỉ số $\\dfrac{OH}{OP} = \\dfrac{OC}{OK}$ rồi tìm hai tam giác vuông đồng dạng có chung góc tại $O$.",
+        "Chứng minh thêm $OA^2 = OP \\cdot OC$ (qua $\\triangle OAP \\backsim \\triangle OCA$) để có $OH \\cdot OK = OM^2$, từ đó chứng minh $\\triangle OHM \\backsim \\triangle OMK$ (c–g–c)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Vì $AM = OA = OM = R$ nên $\\triangle OAM$ đều ($\\widehat{BAM} = 60^\\circ$). Từ $OH \\parallel AM$, suy ra $\\widehat{BOH} = \\widehat{MOK} = 60^\\circ$ để tính ngay $OK$ và $KM$.",
+        "Tính $AC = \\dfrac{2R\\sqrt{3}}{3}$, $OC = \\dfrac{R\\sqrt{21}}{3}$, rồi lấy $OP = \\dfrac{OA^2}{OC}$. Dùng $\\triangle CMP \\backsim \\triangle COB$ (g–g) để tìm $MP = \\dfrac{R\\sqrt{7}}{7}$ và thay $R = 5\\sqrt{3}\\text{ cm}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_36_manim.mp4",
+    "tieuDe": "Bài 36 · Nửa đường tròn, tiếp tuyến và chu vi tứ giác OKMP",
+    "thoiLuong": "11:07",
+    "thoiLuongGiay": 666.82,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 99,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 141,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 185,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 237,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 293,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 363,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 424,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 619,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

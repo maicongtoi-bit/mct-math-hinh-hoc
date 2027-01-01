@@ -1,0 +1,713 @@
+{
+  "ma": "bai-34",
+  "soThuTu": 34,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 34 — Tiếp tuyến, tứ giác nội tiếp và chu vi tam giác AMD",
+  "tenNgan": "Bài 34 — Tiếp tuyến, tứ giác nội tiếp và chu vi tam giác",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC nội tiếp (O; R), tiếp tuyến tại A cắt tia CB tại M, đường kính AK, trung điểm I của BC, tia KI cắt (O) tại N, tia AN cắt BM tại E, dây AD ⊥ OM: chứng minh góc MAB = góc ACB, MA² = MB · MC, tứ giác MAOI nội tiếp và ΔKOI đồng dạng ΔAME. Khi góc ACD = 75°, tính chu vi ΔAMD theo R bằng ((8 + 4√3 + √6 + √2)/2)R.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ có ba góc nhọn nội tiếp đường tròn $(O; R)$. Tiếp tuyến tại $A$ của $(O)$ cắt tia $CB$ tại $M$. Kẻ đường kính $AK$ của $(O)$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $\\widehat{MAB} = \\widehat{ACB}$ và suy ra $MA^2 = MB \\cdot MC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $I$ là trung điểm của $BC$, tia $KI$ cắt $(O)$ tại điểm $N$, tia $AN$ cắt $BM$ tại $E$. Chứng minh tứ giác $MAOI$ nội tiếp và $\\triangle KOI \\backsim \\triangle AME$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Kẻ dây cung $AD$ của $(O)$ vuông góc với $OM$. Giả sử $\\widehat{ACD} = 75^\\circ$. Tính chu vi $\\triangle AMD$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.5299,
+        0.848
+      ],
+      "B": [
+        -0.9075,
+        -0.42
+      ],
+      "C": [
+        0.9075,
+        -0.42
+      ],
+      "K": [
+        0.5299,
+        -0.848
+      ],
+      "M": [
+        -2.5592,
+        -0.42
+      ],
+      "I": [
+        0.0,
+        -0.42
+      ],
+      "N": [
+        -0.9405,
+        0.3397
+      ],
+      "E": [
+        -1.5542,
+        -0.42
+      ],
+      "H": [
+        -0.3805,
+        -0.0624
+      ],
+      "D": [
+        -0.2311,
+        -0.9729
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $\\widehat{MAB} = \\widehat{ACB}$",
+      "moTa": "Dùng góc nội tiếp $\\widehat{AKB}$ làm góc trung gian để tránh dùng tắt định lí góc tạo bởi tiếp tuyến và dây cung.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\widehat{MAB} = \\widehat{ACB}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_trai",
+          "content": "$\\widehat{MAB} = \\widehat{AKB}$ (cùng phụ $\\widehat{BAK}$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_phai",
+          "content": "$\\widehat{ACB} = \\widehat{AKB}$ (cùng chắn $\\wideparen{AB}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$MA \\perp AK$ ($MA$ là tiếp tuyến tại $A$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "$\\widehat{KBA} = 90^\\circ$ (chắn nửa $(O)$ đường kính $AK$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_trai"
+        ],
+        [
+          "a1_gt2",
+          "a1_trai"
+        ],
+        [
+          "a1_trai",
+          "a1_kl"
+        ],
+        [
+          "a1_phai",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_trai",
+        "a1_phai",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_gt2",
+        "a1_trai",
+        "a1_phai",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Suy ra $MA^2 = MB \\cdot MC$",
+      "moTa": "Đưa hệ thức tích về tỉ số cạnh tương ứng của hai tam giác đồng dạng.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$MA^2 = MB \\cdot MC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_ti",
+          "content": "$\\dfrac{MA}{MC} = \\dfrac{MB}{MA}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_dd",
+          "content": "$\\triangle MAB \\backsim \\triangle MCA$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{AMC}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{MAB} = \\widehat{MCA}$ (ý 1)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_dd"
+        ],
+        [
+          "a2_g2",
+          "a2_dd"
+        ],
+        [
+          "a2_dd",
+          "a2_ti"
+        ],
+        [
+          "a2_ti",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_ti",
+        "a2_dd",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_dd",
+        "a2_ti",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh tứ giác $MAOI$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông cùng nhận $MO$ làm cạnh huyền.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "Tứ giác $MAOI$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_4d",
+          "content": "$M, A, O, I$ cùng thuộc đường tròn đường kính $MO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_v1",
+          "content": "$\\triangle MAO$ vuông tại $A$ ($MA \\perp OA$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v2",
+          "content": "$\\triangle MIO$ vuông tại $I$ ($OI \\perp BC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_can",
+          "content": "$\\triangle OBC$ cân tại $O$ có trung tuyến $OI$ là đường cao",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_can",
+          "b1_v2"
+        ],
+        [
+          "b1_v1",
+          "b1_4d"
+        ],
+        [
+          "b1_v2",
+          "b1_4d"
+        ],
+        [
+          "b1_4d",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_4d",
+        "b1_v1",
+        "b1_v2",
+        "b1_can"
+      ],
+      "forward": [
+        "b1_v1",
+        "b1_can",
+        "b1_v2",
+        "b1_4d",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\triangle KOI \\backsim \\triangle AME$",
+      "moTa": "Tìm hai cặp góc bằng nhau nhờ hai góc cùng bù $\\widehat{AOI}$ và hai góc cùng phụ $\\widehat{KAN}$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\triangle KOI \\backsim \\triangle AME$ (g–g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{KOI} = \\widehat{AME}$ (cùng bù $\\widehat{AOI}$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{OKI} = \\widehat{MAE}$ (cùng phụ $\\widehat{KAN}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_nt",
+          "content": "$\\widehat{AMI} + \\widehat{AOI} = 180^\\circ$ ($MAOI$ nội tiếp) và kề bù",
+          "level": 2,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "b2_vuong",
+          "content": "$MA \\perp AK$ và $\\widehat{KNA} = 90^\\circ$ (chắn nửa $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_nt",
+          "b2_g1"
+        ],
+        [
+          "b2_vuong",
+          "b2_g2"
+        ],
+        [
+          "b2_g1",
+          "b2_kl"
+        ],
+        [
+          "b2_g2",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_g1",
+        "b2_g2",
+        "b2_nt",
+        "b2_vuong"
+      ],
+      "forward": [
+        "b2_nt",
+        "b2_g1",
+        "b2_vuong",
+        "b2_g2",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Xác định góc $\\widehat{AOM} = 75^\\circ$ và tính chất trung trực",
+      "moTa": "Chứng minh $OM$ là đường trung trực của $AD$ và tia phân giác của $\\widehat{AOD}$ để suy ra $MA = MD$ và $\\widehat{AOM} = \\widehat{ACD} = 75^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$MA = MD$, $AD = 2AH$ và $\\widehat{AOM} = 75^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_goc",
+          "content": "$\\widehat{AOM} = \\dfrac{1}{2}\\widehat{AOD} = \\widehat{ACD} = 75^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$OM$ là đường trung trực của $AD$ và phân giác $\\widehat{AOD}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_gt1",
+          "content": "$\\widehat{ACD} = \\dfrac{1}{2}\\widehat{AOD}$ (góc nội tiếp và ở tâm chắn cung $AD$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_gt2",
+          "content": "$\\triangle OAD$ cân tại $O$ ($OA = OD = R$) có $OM \\perp AD$ tại $H$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt2",
+          "c1_tt"
+        ],
+        [
+          "c1_gt1",
+          "c1_goc"
+        ],
+        [
+          "c1_tt",
+          "c1_goc"
+        ],
+        [
+          "c1_goc",
+          "c1_kl"
+        ],
+        [
+          "c1_tt",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_goc",
+        "c1_tt",
+        "c1_gt1",
+        "c1_gt2"
+      ],
+      "forward": [
+        "c1_gt2",
+        "c1_tt",
+        "c1_gt1",
+        "c1_goc",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $MA$, $MD$, $AD$ và chu vi $\\triangle AMD$ theo $R$",
+      "moTa": "Áp dụng tỉ số lượng giác $\\tan 75^\\circ = 2 + \\sqrt{3}$ và $\\sin 75^\\circ = \\dfrac{\\sqrt{6} + \\sqrt{2}}{4}$ trong hai tam giác vuông $\\triangle MAO$, $\\triangle AOH$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$C_{\\triangle AMD} = \\dfrac{8 + 4\\sqrt{3} + \\sqrt{6} + \\sqrt{2}}{2}R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_sum",
+          "content": "$C_{\\triangle AMD} = MA + MD + AD = 2MA + 2AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ma",
+          "content": "$MA = MD = R\\tan 75^\\circ = R(2 + \\sqrt{3})$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ad",
+          "content": "$AD = 2AH = 2R\\sin 75^\\circ = R\\dfrac{\\sqrt{6} + \\sqrt{2}}{2}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$\\triangle MAO$ vuông tại $A$, $\\triangle AOH$ vuông tại $H$, $\\widehat{AOM} = 75^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_ma"
+        ],
+        [
+          "c2_gt",
+          "c2_ad"
+        ],
+        [
+          "c2_ma",
+          "c2_sum"
+        ],
+        [
+          "c2_ad",
+          "c2_sum"
+        ],
+        [
+          "c2_sum",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_sum",
+        "c2_ma",
+        "c2_ad",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_ma",
+        "c2_ad",
+        "c2_sum",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $\\widehat{MAB} = \\widehat{ACB}$ và suy ra $MA^2 = MB \\cdot MC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{MAB} = \\widehat{ACB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{KBA} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$), nên $KB \\perp AB$. Suy ra $\\triangle ABK$ vuông tại $B$, do đó $\\widehat{AKB} + \\widehat{BAK} = 90^\\circ$.<br>Mặt khác, $MA$ là tiếp tuyến tại $A$ của $(O)$ nên $MA \\perp OA$, hay $MA \\perp AK$, suy ra $\\widehat{MAB} + \\widehat{BAK} = 90^\\circ$.<br>Do đó $\\widehat{MAB} = \\widehat{AKB}$ (cùng phụ với $\\widehat{BAK}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trên đường tròn $(O)$, ta có $\\widehat{ACB} = \\widehat{AKB}$ (hai góc nội tiếp cùng chắn cung nhỏ $AB$).<br>Suy ra $\\widehat{MAB} = \\widehat{ACB}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $MA^2 = MB \\cdot MC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MAB$ và $\\triangle MCA$ có: $\\widehat{AMC}$ chung và $\\widehat{MAB} = \\widehat{MCA}$ (chứng minh trên).<br>Nên $\\triangle MAB \\backsim \\triangle MCA$ (góc – góc).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\dfrac{MA}{MC} = \\dfrac{MB}{MA}$ (tỉ số đồng dạng).<br>Vậy $MA^2 = MB \\cdot MC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh tứ giác $MAOI$ nội tiếp và $\\triangle KOI \\backsim \\triangle AME$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $MAOI$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OBC$ cân tại $O$ ($OB = OC = R$), có $OI$ là đường trung tuyến ($I$ là trung điểm $BC$) nên $OI$ cũng là đường cao của $\\triangle OBC$. Suy ra $OI \\perp BC$ tại $I$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle MAO$ vuông tại $A$ ($MA \\perp OA$) nên nội tiếp đường tròn đường kính $MO$ $(1)$.<br>Và $\\triangle MIO$ vuông tại $I$ ($OI \\perp BC$) nên nội tiếp đường tròn đường kính $MO$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $M, A, O, I$ cùng thuộc đường tròn đường kính $MO$. Vậy tứ giác $MAOI$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\triangle KOI \\backsim \\triangle AME$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $MAOI$ nội tiếp nên $\\widehat{AMI} + \\widehat{AOI} = 180^\\circ$. Lại có $\\widehat{KOI} + \\widehat{AOI} = 180^\\circ$ (hai góc kề bù).<br>Suy ra $\\widehat{AMI} = \\widehat{KOI}$, hay $\\widehat{AME} = \\widehat{KOI}$ (vì $E$ thuộc đoạn $BM$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{KNA} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$), nên $KN \\perp AE$. Trong $\\triangle KNA$ vuông tại $N$, ta có $\\widehat{OKI} + \\widehat{KAN} = 90^\\circ$.<br>Mà $MA \\perp AK$ nên $\\widehat{MAE} + \\widehat{KAN} = 90^\\circ$. Suy ra $\\widehat{OKI} = \\widehat{MAE}$ (cùng phụ $\\widehat{KAN}$).<br>Xét $\\triangle KOI$ và $\\triangle AME$ có $\\widehat{KOI} = \\widehat{AME}$ và $\\widehat{OKI} = \\widehat{MAE}$, suy ra $\\triangle KOI \\backsim \\triangle AME$ (góc – góc).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi $\\triangle AMD$ theo $R$ khi $\\widehat{ACD} = 75^\\circ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Xác định góc $\\widehat{AOM}$ và tính chất trung trực",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $H$ là giao điểm của $OM$ và $AD$.<br>Xét $\\triangle OAD$ cân tại $O$ ($OA = OD = R$) có $OM$ là đường cao ($OM \\perp AD$) nên $OM$ đồng thời là đường trung trực của $AD$ và là tia phân giác của $\\widehat{AOD}$.<br>Suy ra $MA = MD$ và $AD = 2AH$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{ACD} = \\dfrac{1}{2}\\widehat{AOD}$ (góc nội tiếp và góc ở tâm $(O)$ cùng chắn cung nhỏ $AD$) và $\\widehat{AOM} = \\dfrac{1}{2}\\widehat{AOD}$ ($OM$ là tia phân giác $\\widehat{AOD}$).<br>Suy ra $\\widehat{AOM} = \\widehat{ACD} = 75^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $MA$, $MD$, $AD$ và chu vi $\\triangle AMD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MAO$ vuông tại $A$, ta có $MA = AO \\cdot \\tan\\widehat{AOM} = R \\cdot \\tan 75^\\circ = R(2 + \\sqrt{3})$.<br>Suy ra $MD = MA = R(2 + \\sqrt{3})$.<br>Xét $\\triangle AOH$ vuông tại $H$, ta có $AH = AO \\cdot \\sin\\widehat{AOM} = R \\cdot \\sin 75^\\circ = R \\cdot \\dfrac{\\sqrt{6} + \\sqrt{2}}{4}$.<br>Suy ra $AD = 2AH = R \\cdot \\dfrac{\\sqrt{6} + \\sqrt{2}}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Chu vi $\\triangle AMD$ là:<br>$C_{\\triangle AMD} = MA + MD + AD = 2R(2 + \\sqrt{3}) + R \\cdot \\dfrac{\\sqrt{6} + \\sqrt{2}}{2} = \\dfrac{8 + 4\\sqrt{3} + \\sqrt{6} + \\sqrt{2}}{2}R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Vì $AK$ là đường kính nên $\\widehat{KBA} = 90^\\circ$. Kết hợp với $MA \\perp AK$, hãy so sánh $\\widehat{MAB}$ và $\\widehat{AKB}$ qua góc $\\widehat{BAK}$.",
+        "Sau khi có $\\widehat{MAB} = \\widehat{ACB}$, hãy xét hai tam giác $\\triangle MAB$ và $\\triangle MCA$ để suy ra tỉ số cạnh tương ứng."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Từ $\\triangle OBC$ cân tại $O$ có $I$ là trung điểm $BC$, ta suy ra góc $\\widehat{MIO}$ bằng bao nhiêu độ? So sánh với $\\widehat{MAO}$.",
+        "Để chứng minh $\\triangle KOI \\backsim \\triangle AME$, hãy tìm hai góc cùng bù $\\widehat{AOI}$ và hai góc cùng phụ $\\widehat{KAN}$ (nhờ $\\widehat{KNA} = 90^\\circ$)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Gọi $H = OM \\cap AD$. Vì $\\triangle OAD$ cân tại $O$ có $OM \\perp AD$, hãy chỉ ra mối liên hệ giữa $MA$ và $MD$, giữa $\\widehat{AOM}$ và $\\widehat{ACD}$.",
+        "Tính $MA$ trong $\\triangle MAO$ vuông tại $A$ bằng $\\tan 75^\\circ = 2 + \\sqrt{3}$ (tránh nhầm thành $2 + \\sqrt{2}$) và tính $AH$ trong $\\triangle AOH$ vuông tại $H$ bằng $\\sin 75^\\circ = \\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_34_manim_voiceover.mp4",
+    "tieuDe": "Bài 34 · Tiếp tuyến, tứ giác nội tiếp và chu vi tam giác AMD",
+    "thoiLuong": "10:11",
+    "thoiLuongGiay": 610.76,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 50,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 98,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 140,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 192,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 260,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 325,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 417,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 480,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 570,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

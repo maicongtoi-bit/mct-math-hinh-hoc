@@ -415,6 +415,123 @@ LESSONS = [
             '70dc4f7028a1c57bca322b41b8bf89d39dacd5ecff2abb2b1721e594c9df194f': 'bản MP4 Bài 31 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-32',
+        'html': 'bai-32/bai-32.html',
+        'json': 'bai-32/bai-32-data.json',
+        'hinh': 'assets/bai-32.svg',
+        'video': 'bai-32/video/bai_32_huong_dan_giai.mp4',
+        'duration': '12:59',
+        'cues': [0, 72, 141, 206, 259, 324, 390, 469, 553, 713],
+        'solutions': {'a': 259, 'b': 390, 'c': 553},
+        'hashes': {
+            'f753c2518807a511e64589958a4d80b8b491192080a7ebff7f82a80009b92952': 'bản MP4 Bài 32 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-33',
+        'html': 'bai-33/bai-33.html',
+        'json': 'bai-33/bai-33-data.json',
+        'hinh': 'assets/bai-33.svg',
+        'video': 'bai-33/video/bai_33_hinh_hoc_mct.mp4',
+        'duration': '08:46',
+        'cues': [0, 49, 92, 135, 173, 221, 274, 348, 399, 480],
+        'solutions': {'a': 173, 'b': 274, 'c': 399},
+        'hashes': {
+            '733c9b80bca2926ff89f10f863b014fd5ae3fde94f7043484fef733d1915d8f7': 'bản MP4 Bài 33 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-34',
+        'html': 'bai-34/bai-34.html',
+        'json': 'bai-34/bai-34-data.json',
+        'hinh': 'assets/bai-34.svg',
+        'video': 'bai-34/video/bai_34_manim_voiceover.mp4',
+        'duration': '10:11',
+        'cues': [0, 50, 98, 140, 192, 260, 325, 417, 480, 570],
+        'solutions': {'a': 192, 'b': 325, 'c': 480},
+        'hashes': {
+            'be67f0f698af1c020d3d3011a2c0ae751ca3766396207b28b9b8cea3dc81e5a2': 'bản MP4 Bài 34 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-35',
+        'html': 'bai-35/bai-35.html',
+        'json': 'bai-35/bai-35-data.json',
+        'hinh': 'assets/bai-35.svg',
+        'video': 'bai-35/video/bai_35_hinh_hoc_manim.mp4',
+        'duration': '10:04',
+        'cues': [0, 58, 114, 163, 203, 260, 313, 400, 451, 556],
+        'solutions': {'a': 203, 'b': 313, 'c': 451},
+        'hashes': {
+            '657baad51218e0ecc98b2270057bda66eb8e4fa7839b3b052369abff7c33d508': 'bản MP4 Bài 35 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-36',
+        'html': 'bai-36/bai-36.html',
+        'json': 'bai-36/bai-36-data.json',
+        'hinh': 'assets/bai-36.svg',
+        'video': 'bai-36/video/bai_36_manim.mp4',
+        'duration': '11:07',
+        'cues': [0, 53, 99, 141, 185, 237, 293, 363, 424, 619],
+        'solutions': {'a': 185, 'b': 293, 'c': 424},
+        'hashes': {
+            'fdb6478b6b6e75d074a3edce1164683ee4af640a9707dd9dd1873ad229ac22f7': 'bản MP4 Bài 36 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-37',
+        'html': 'bai-37/bai-37.html',
+        'json': 'bai-37/bai-37-data.json',
+        'hinh': 'assets/bai-37.svg',
+        'video': 'bai-37/video/bai_37_manim.mp4',
+        'duration': '11:11',
+        'cues': [0, 50, 94, 142, 208, 281, 343, 435, 507, 608],
+        'solutions': {'a': 208, 'b': 343, 'c': 507},
+        'hashes': {
+            'a2cd2f00dc4ae59385a9fa877d5806dd0a343c0fdd0f9f21f31cb4d722ad3b39': 'bản MP4 Bài 37 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-38',
+        'html': 'bai-38/bai-38.html',
+        'json': 'bai-38/bai-38-data.json',
+        'hinh': 'assets/bai-38.svg',
+        'video': 'bai-38/video/bai_38_manim.mp4',
+        'duration': '09:58',
+        'cues': [0, 60, 117, 173, 230, 294, 344, 402, 455, 549],
+        'solutions': {'a': 230, 'b': 344, 'c': 455},
+        'hashes': {
+            'b1efdeed50cad96595da9df6568fbaa63ad414e643649e272569d22ca585cbee': 'bản MP4 Bài 38 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-39',
+        'html': 'bai-39/bai-39.html',
+        'json': 'bai-39/bai-39-data.json',
+        'hinh': 'assets/bai-39.svg',
+        'video': 'bai-39/video/bai_39_cinema_pro_web.mp4',
+        'duration': '10:10',
+        'cues': [0, 55, 105, 152, 195, 241, 304, 376, 442, 558],
+        'solutions': {'a': 195, 'b': 304, 'c': 442},
+        'hashes': {
+            'fc34046b287f1022b5bd725425dea54430f34e78675f977f0bd29d94ae11ebbc': 'bản MP4 Bài 39 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-40',
+        'html': 'bai-40/bai-40.html',
+        'json': 'bai-40/bai-40-data.json',
+        'hinh': 'assets/bai-40.svg',
+        'video': 'bai-40/video/bai_40_manim.mp4',
+        'duration': '07:51',
+        'cues': [0, 44, 78, 111, 147, 189, 233, 295, 344, 429],
+        'solutions': {'a': 147, 'b': 233, 'c': 344},
+        'hashes': {
+            'd88357e52a1ae42011540d3415d83bc852b3e4fed85ec7c7f97213bdabe0ffa4': 'bản MP4 Bài 40 (faststart, 720p)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -466,7 +583,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31'}
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

@@ -1,0 +1,756 @@
+{
+  "ma": "bai-33",
+  "soThuTu": 33,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 33 — Đường tròn đường kính BC, tiếp tuyến và chu vi tam giác HEF",
+  "tenNgan": "Bài 33 — Đường tròn đường kính BC, tiếp tuyến và chu vi tam giác HEF",
+  "chuDe": "Đường tròn · Tiếp tuyến · Hệ thức lượng",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC (AB < AC), đường tròn (O; R) đường kính BC cắt AB, AC tại D, E, H = BE ∩ CD, F = AH ∩ BC, I là trung điểm AH: chứng minh ADHE nội tiếp, AF ⊥ BC, IE là tiếp tuyến của (O) và EH · EB = EA · EC. Khi BC = 20 cm, góc BHC = 120°, góc ABC = 75°, tính chu vi ΔHEF bằng 10 + (10√3 + 10√6)/3 cm (xấp xỉ 23,94 cm).",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$. Dựng đường tròn $(O; R)$ đường kính $BC$ lần lượt cắt $AB, AC$ tại $D$ và $E$, gọi $H$ là giao điểm của $BE$ và $CD$, gọi $F$ là giao điểm của $AH$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $ADHE$ nội tiếp và $AF \\perp BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $I$ là trung điểm của $AH$. Chứng minh: $IE$ là tiếp tuyến của $(O)$ và $EH \\cdot EB = EA \\cdot EC$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $BC = 20\\text{ cm}$, $\\widehat{BHC} = 120^\\circ$, $\\widehat{ABC} = 75^\\circ$. Tính chu vi $\\triangle HEF$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "B": [
+        -10.0,
+        0.0
+      ],
+      "C": [
+        10.0,
+        0.0
+      ],
+      "A": [
+        -5.7735,
+        15.7735
+      ],
+      "D": [
+        -8.6603,
+        5.0
+      ],
+      "E": [
+        0.0,
+        10.0
+      ],
+      "H": [
+        -5.7735,
+        4.2265
+      ],
+      "F": [
+        -5.7735,
+        0.0
+      ],
+      "I": [
+        -5.7735,
+        10.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $ADHE$ nội tiếp",
+      "moTa": "Khai thác hai góc nội tiếp chắn nửa đường tròn $(O)$ để tìm hai tam giác vuông chung cạnh huyền $AH$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $ADHE$ nội tiếp đường tròn đường kính $AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$A, D, H, E$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_adh",
+          "content": "$\\triangle ADH$ vuông tại $D$ (nội tiếp đt đường kính $AH$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_aeh",
+          "content": "$\\triangle AEH$ vuông tại $E$ (nội tiếp đt đường kính $AH$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$\\widehat{BDC} = \\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_adh"
+        ],
+        [
+          "a1_gt",
+          "a1_aeh"
+        ],
+        [
+          "a1_adh",
+          "a1_4d"
+        ],
+        [
+          "a1_aeh",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_adh",
+        "a1_aeh",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_adh",
+        "a1_aeh",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $AF \\perp BC$",
+      "moTa": "Xác định trực tâm $H$ của $\\triangle ABC$ từ hai đường cao $BE$ và $CD$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$AF \\perp BC$ tại $F$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_dc",
+          "content": "$AH$ là đường cao thứ ba của $\\triangle ABC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ht",
+          "content": "$H$ là trực tâm của $\\triangle ABC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_f",
+          "content": "$AH$ cắt $BC$ tại $F$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$BE \\perp AC$, $CD \\perp AB$ và $BE \\cap CD = \\{H\\}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_ht"
+        ],
+        [
+          "a2_ht",
+          "a2_dc"
+        ],
+        [
+          "a2_f",
+          "a2_dc"
+        ],
+        [
+          "a2_dc",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_dc",
+        "a2_ht",
+        "a2_f",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_ht",
+        "a2_f",
+        "a2_dc",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $IE$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $\\widehat{IEO} = 90^\\circ$ thông qua tổng hai góc $\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$ bằng các tam giác cân.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$IE$ là tiếp tuyến của $(O)$ tại $E$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_vuong",
+          "content": "$IE \\perp OE$ tại $E \\in (O)$ (tức $\\widehat{IEO} = 90^\\circ$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_tong",
+          "content": "$\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$ (vì $\\widehat{AEC} = 180^\\circ$)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_can",
+          "content": "$\\widehat{IEA} = \\widehat{IAE}$ và $\\widehat{OEC} = \\widehat{OCE}$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_phu",
+          "content": "$\\widehat{IAE} + \\widehat{OCE} = 90^\\circ$ ($\\triangle AFC$ vuông tại $F$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$\\triangle IAE$ cân tại $I$ ($IA = IE = \\dfrac{AH}{2}$) và $\\triangle OCE$ cân tại $O$ ($OE = OC = R$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_can"
+        ],
+        [
+          "b1_can",
+          "b1_tong"
+        ],
+        [
+          "b1_phu",
+          "b1_tong"
+        ],
+        [
+          "b1_tong",
+          "b1_vuong"
+        ],
+        [
+          "b1_vuong",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_vuong",
+        "b1_tong",
+        "b1_can",
+        "b1_phu",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_can",
+        "b1_phu",
+        "b1_tong",
+        "b1_vuong",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $EH \\cdot EB = EA \\cdot EC$",
+      "moTa": "Đưa đẳng thức tích về tỉ số cạnh của hai tam giác vuông đồng dạng $\\triangle EHA$ và $\\triangle ECB$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$EH \\cdot EB = EA \\cdot EC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{EH}{EC} = \\dfrac{EA}{EB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle EHA \\backsim \\triangle ECB$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_v",
+          "content": "$\\widehat{AEH} = \\widehat{BEC} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g",
+          "content": "$\\widehat{EAH} = \\widehat{EBC}$ (cùng phụ với $\\widehat{ACB}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_v",
+          "b2_dd"
+        ],
+        [
+          "b2_g",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_dd",
+        "b2_v",
+        "b2_g"
+      ],
+      "forward": [
+        "b2_v",
+        "b2_g",
+        "b2_dd",
+        "b2_ti",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính góc và hai cạnh $EH, FH$",
+      "moTa": "Tìm số đo các góc đặc biệt $60^\\circ, 45^\\circ, 30^\\circ$, sau đó dùng tỉ số lượng giác và kết quả câu b để tính $EH, FH$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$EH = \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$ và $FH = 10 - \\dfrac{10\\sqrt{3}}{3}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_eh",
+          "content": "$EH = \\dfrac{EA \\cdot EC}{EB} = EA = \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_fh",
+          "content": "$FH = BH \\cdot \\sin\\widehat{CBE} = (BE - EH)\\sin 45^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_ae",
+          "content": "$AE = BE \\cdot \\tan 30^\\circ = \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$ ($\\triangle ABE$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_be",
+          "content": "$BE = CE = BC \\cdot \\sin 45^\\circ = 10\\sqrt{2}\\text{ cm}$ ($\\triangle BEC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_goc",
+          "content": "$\\widehat{BAC} = 60^\\circ$, $\\widehat{ACB} = 45^\\circ$, $\\widehat{ABE} = 30^\\circ$, $\\widehat{CBE} = 45^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_goc",
+          "c1_ae"
+        ],
+        [
+          "c1_goc",
+          "c1_be"
+        ],
+        [
+          "c1_be",
+          "c1_ae"
+        ],
+        [
+          "c1_ae",
+          "c1_eh"
+        ],
+        [
+          "c1_be",
+          "c1_eh"
+        ],
+        [
+          "c1_eh",
+          "c1_fh"
+        ],
+        [
+          "c1_be",
+          "c1_fh"
+        ],
+        [
+          "c1_eh",
+          "c1_kl"
+        ],
+        [
+          "c1_fh",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_eh",
+        "c1_fh",
+        "c1_ae",
+        "c1_be",
+        "c1_goc"
+      ],
+      "forward": [
+        "c1_goc",
+        "c1_be",
+        "c1_ae",
+        "c1_eh",
+        "c1_fh",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính cạnh $EF$ và chu vi $\\triangle HEF$",
+      "moTa": "Chứng minh $\\triangle CEF \\backsim \\triangle CBA$ (c–g–c) để tính $EF$, rồi cộng đủ ba cạnh $EH + FH + EF$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$P_{\\triangle HEF} = 10 + \\dfrac{10\\sqrt{3} + 10\\sqrt{6}}{3}\\text{ cm} \\approx 23{,}94\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ef",
+          "content": "$EF = \\dfrac{CE \\cdot AB}{CB} = \\dfrac{20\\sqrt{3}}{3}\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ehfh",
+          "content": "$EH = \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$, $FH = 10 - \\dfrac{10\\sqrt{3}}{3}\\text{ cm}$ (ý 1)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_dd2",
+          "content": "$\\triangle CEF \\backsim \\triangle CBA$ (c–g–c) và $AB = \\dfrac{BE}{\\cos 30^\\circ} = \\dfrac{20\\sqrt{6}}{3}\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ti",
+          "content": "$\\dfrac{CE}{CB} = \\dfrac{CF}{CA}$ và $\\widehat{ACB}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_dd1",
+          "content": "$\\triangle CEB \\backsim \\triangle CFA$ (g–g) vì $\\widehat{CEB} = \\widehat{CFA} = 90^\\circ$, $\\widehat{ACB}$ chung",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_dd1",
+          "c2_ti"
+        ],
+        [
+          "c2_ti",
+          "c2_dd2"
+        ],
+        [
+          "c2_dd2",
+          "c2_ef"
+        ],
+        [
+          "c2_ef",
+          "c2_kl"
+        ],
+        [
+          "c2_ehfh",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ef",
+        "c2_ehfh",
+        "c2_dd2",
+        "c2_ti",
+        "c2_dd1"
+      ],
+      "forward": [
+        "c2_dd1",
+        "c2_ti",
+        "c2_dd2",
+        "c2_ef",
+        "c2_ehfh",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $ADHE$ nội tiếp và $AF \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $ADHE$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ đường kính $BC$ có $D, E \\in (O)$ nên $\\widehat{BDC} = \\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Suy ra $CD \\perp AB$ tại $D$ và $BE \\perp AC$ tại $E$, do đó $\\widehat{ADH} = 90^\\circ$ và $\\widehat{AEH} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\triangle ADH$ vuông tại $D$ nên $A, D, H$ cùng thuộc đường tròn đường kính $AH$ $(1)$.<br>Vì $\\triangle AEH$ vuông tại $E$ nên $A, E, H$ cùng thuộc đường tròn đường kính $AH$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, D, H, E$ cùng thuộc đường tròn đường kính $AH$. Vậy tứ giác $ADHE$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AF \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$ có $BE \\perp AC$ và $CD \\perp AB$ nên $BE, CD$ là hai đường cao của $\\triangle ABC$.<br>Mà $BE$ và $CD$ cắt nhau tại $H$ nên $H$ là trực tâm của $\\triangle ABC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $AH$ là đường cao thứ ba của $\\triangle ABC$. Vì $AH$ cắt $BC$ tại $F$ nên $AF \\perp BC$ tại $F$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $IE$ là tiếp tuyến của $(O)$ và $EH \\cdot EB = EA \\cdot EC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $IE$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AEH$ vuông tại $E$ có $I$ là trung điểm cạnh huyền $AH$ nên $IE = IA = IH = \\dfrac{AH}{2}$.<br>Suy ra $\\triangle IAE$ cân tại $I$, do đó $\\widehat{IEA} = \\widehat{IAE}$.<br>Tương tự, $\\triangle OCE$ có $OE = OC = R$ nên $\\triangle OCE$ cân tại $O$, suy ra $\\widehat{OEC} = \\widehat{OCE}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AFC$ vuông tại $F$ có $\\widehat{FAC} + \\widehat{FCA} = 90^\\circ$, hay $\\widehat{IAE} + \\widehat{OCE} = 90^\\circ$.<br>Suy ra $\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$.<br>Vì $E$ nằm giữa $A$ và $C$ nên hai tia $EA, EC$ đối nhau, ta có $\\widehat{IEA} + \\widehat{IEO} + \\widehat{OEC} = \\widehat{AEC} = 180^\\circ$.<br>Do đó $\\widehat{IEO} = 180^\\circ - 90^\\circ = 90^\\circ$, hay $IE \\perp OE$ tại $E \\in (O)$. Vậy $IE$ là tiếp tuyến của $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $EH \\cdot EB = EA \\cdot EC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle EHA$ và $\\triangle ECB$ có:<br>• $\\widehat{AEH} = \\widehat{BEC} = 90^\\circ$;<br>• $\\widehat{EAH} = \\widehat{EBC}$ (vì cùng phụ với $\\widehat{ACB}$ trong hai tam giác vuông $\\triangle AFC$ và $\\triangle BEC$).<br>Suy ra $\\triangle EHA \\backsim \\triangle ECB$ (góc – góc).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle EHA \\backsim \\triangle ECB$ suy ra tỉ số đồng dạng $\\dfrac{EH}{EC} = \\dfrac{EA}{EB}$.<br>Nhân chéo hai vế ta được $EH \\cdot EB = EA \\cdot EC$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi $\\triangle HEF$ khi $BC = 20\\text{ cm}$, $\\widehat{BHC} = 120^\\circ$, $\\widehat{ABC} = 75^\\circ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính các góc đặc biệt và hai cạnh $EH, FH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{DHE} = \\widehat{BHC} = 120^\\circ$ (hai góc đối đỉnh).<br>Vì tứ giác $ADHE$ nội tiếp nên $\\widehat{DAE} + \\widehat{DHE} = 180^\\circ \\Rightarrow \\widehat{BAC} = 180^\\circ - 120^\\circ = 60^\\circ$.<br>Xét $\\triangle ABC$ có $\\widehat{ACB} = 180^\\circ - \\widehat{BAC} - \\widehat{ABC} = 180^\\circ - 60^\\circ - 75^\\circ = 45^\\circ$.<br>Trong $\\triangle BEC$ vuông tại $E$: $\\widehat{CBE} = 90^\\circ - \\widehat{ACB} = 45^\\circ$, suy ra $\\widehat{ABE} = \\widehat{ABC} - \\widehat{CBE} = 75^\\circ - 45^\\circ = 30^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle BEC$ vuông cân tại $E$ ($\\widehat{ACB} = 45^\\circ$): $BE = CE = BC \\cdot \\sin 45^\\circ = 20 \\cdot \\dfrac{\\sqrt{2}}{2} = 10\\sqrt{2}\\text{ cm}$.<br>Trong $\\triangle ABE$ vuông tại $E$ ($\\widehat{ABE} = 30^\\circ$): $AE = BE \\cdot \\tan 30^\\circ = 10\\sqrt{2} \\cdot \\dfrac{\\sqrt{3}}{3} = \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$ và $AB = \\dfrac{BE}{\\cos 30^\\circ} = \\dfrac{20\\sqrt{6}}{3}\\text{ cm}$.<br>Theo câu b, $EH \\cdot EB = EA \\cdot EC$. Vì $EB = EC$ nên $EH = EA = \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$.<br>Suy ra $BH = BE - EH = 10\\sqrt{2} - \\dfrac{10\\sqrt{6}}{3}\\text{ cm}$. Trong $\\triangle BFH$ vuông tại $F$: $FH = BH \\cdot \\sin\\widehat{CBE} = \\left(10\\sqrt{2} - \\dfrac{10\\sqrt{6}}{3}\\right)\\cdot\\dfrac{\\sqrt{2}}{2} = 10 - \\dfrac{10\\sqrt{3}}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính cạnh $EF$ và chu vi $\\triangle HEF$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle CEB$ và $\\triangle CFA$ có $\\widehat{CEB} = \\widehat{CFA} = 90^\\circ$ và $\\widehat{ACB}$ chung nên $\\triangle CEB \\backsim \\triangle CFA$ (góc – góc).<br>Suy ra $\\dfrac{CE}{CF} = \\dfrac{CB}{CA} \\Rightarrow \\dfrac{CE}{CB} = \\dfrac{CF}{CA}$.<br>Xét $\\triangle CEF$ và $\\triangle CBA$ có $\\dfrac{CE}{CB} = \\dfrac{CF}{CA}$ và $\\widehat{ACB}$ chung nên $\\triangle CEF \\backsim \\triangle CBA$ (cạnh – góc – cạnh).<br>Do đó $\\dfrac{EF}{BA} = \\dfrac{CE}{CB} \\Rightarrow EF = \\dfrac{CE \\cdot AB}{CB} = \\dfrac{10\\sqrt{2} \\cdot \\dfrac{20\\sqrt{6}}{3}}{20} = \\dfrac{20\\sqrt{3}}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Chu vi $\\triangle HEF$ là:<br>$P_{\\triangle HEF} = EH + FH + EF = \\dfrac{10\\sqrt{6}}{3} + \\left(10 - \\dfrac{10\\sqrt{3}}{3}\\right) + \\dfrac{20\\sqrt{3}}{3} = 10 + \\dfrac{10\\sqrt{3} + 10\\sqrt{6}}{3}\\text{ cm} \\approx 23{,}94\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Vì $BC$ là đường kính của $(O)$ nên hai góc nội tiếp $\\widehat{BDC}$ và $\\widehat{BEC}$ có số đo bằng bao nhiêu? Từ đó xét hai tam giác vuông $\\triangle ADH$ và $\\triangle AEH$.",
+        "Trong $\\triangle ABC$, $BE$ và $CD$ đóng vai trò gì? Giao điểm $H$ của chúng là điểm đặc biệt nào của $\\triangle ABC$?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Để chứng minh $IE \\perp OE$, hãy tính tổng $\\widehat{IEA} + \\widehat{OEC}$ nhờ hai tam giác cân $\\triangle IAE$ và $\\triangle OCE$ cùng tam giác vuông $\\triangle AFC$.",
+        "Muốn có $EH \\cdot EB = EA \\cdot EC$, hãy lập tỉ số $\\dfrac{EH}{EC} = \\dfrac{EA}{EB}$ và tìm cặp tam giác vuông đồng dạng chứa các cạnh này."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ $\\widehat{BHC} = 120^\\circ$ suy ra $\\widehat{DHE} = 120^\\circ$, rồi dùng tứ giác nội tiếp $ADHE$ để tính $\\widehat{BAC} = 60^\\circ$, $\\widehat{ACB} = 45^\\circ$, $\\widehat{ABE} = 30^\\circ$. Chú ý dùng đúng $\\tan 30^\\circ$ cho $AE$ và $\\sin 45^\\circ$ cho $FH$.",
+        "Chứng minh $\\triangle CEB \\backsim \\triangle CFA$ (g–g) rồi suy ra $\\triangle CEF \\backsim \\triangle CBA$ (c–g–c) để tính $EF$, cuối cùng cộng đủ $EH + FH + EF$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_33_hinh_hoc_mct.mp4",
+    "tieuDe": "Bài 33 · Đường tròn đường kính BC, tiếp tuyến và chu vi tam giác HEF",
+    "thoiLuong": "08:46",
+    "thoiLuongGiay": 526.21,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 49,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 92,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 135,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 173,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 221,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 274,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 348,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 399,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 480,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

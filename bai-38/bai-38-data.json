@@ -1,0 +1,748 @@
+{
+  "ma": "bai-38",
+  "soThuTu": 38,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 38 — Đường tròn, trực tâm và bán kính đường tròn ngoại tiếp △NHM",
+  "tenNgan": "Bài 38 — Đường tròn, trực tâm và tam giác NHM",
+  "chuDe": "Đường tròn · Trực tâm · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC (AB < AC) nội tiếp (O; R), ba đường cao AD, BE, CF cắt nhau tại H, tia BE cắt (O) tại N, tia AD cắt (O) tại M, đường kính AK: chứng minh AEHF nội tiếp, góc CHE = góc CNH, ΔABD đồng dạng ΔAKC và S(ΔABC) = AB·AC·BC/(4R). Khi góc HBM = 60°, chứng minh bán kính đường tròn ngoại tiếp ΔNHM bằng R.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$ nội tiếp trong đường tròn $(O; R)$. Ba đường cao $AD, BE, CF$ của $\\triangle ABC$ cắt nhau tại $H$, tia $BE$ cắt $(O)$ tại $N$ ($N \\neq B$), tia $AD$ cắt $(O)$ tại $M$ ($M \\neq A$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $AEHF$ nội tiếp và suy ra $\\widehat{CHE} = \\widehat{CNH}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ đường kính $AK$ của $(O)$. Chứng minh $\\triangle ABD \\backsim \\triangle AKC$ và suy ra $S_{\\triangle ABC} = \\dfrac{AB \\cdot AC \\cdot BC}{4R}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $\\widehat{HBM} = 60^\\circ$. Tính bán kính đường tròn ngoại tiếp $\\triangle NHM$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.2588,
+        0.9659
+      ],
+      "B": [
+        -0.7071,
+        -0.7071
+      ],
+      "C": [
+        0.7071,
+        -0.7071
+      ],
+      "D": [
+        -0.2588,
+        -0.7071
+      ],
+      "E": [
+        0.3536,
+        -0.0947
+      ],
+      "F": [
+        -0.6124,
+        -0.3536
+      ],
+      "H": [
+        -0.2588,
+        -0.4483
+      ],
+      "M": [
+        -0.2588,
+        -0.9659
+      ],
+      "N": [
+        0.9659,
+        0.2588
+      ],
+      "K": [
+        0.2588,
+        -0.9659
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $AEHF$ nội tiếp",
+      "moTa": "Hai tam giác vuông có chung cạnh huyền $AH$ cùng nội tiếp đường tròn đường kính $AH$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "Bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_afh",
+          "content": "$\\triangle AFH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_aeh",
+          "content": "$\\triangle AEH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle AFH$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_afh"
+        ],
+        [
+          "a1_v2",
+          "a1_aeh"
+        ],
+        [
+          "a1_afh",
+          "a1_4d"
+        ],
+        [
+          "a1_aeh",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_afh",
+        "a1_aeh",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_afh",
+        "a1_aeh",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\widehat{CHE} = \\widehat{CNH}$",
+      "moTa": "Dùng góc trung gian $\\widehat{EAF}$ (chính là $\\widehat{BAC}$) nối từ tứ giác nội tiếp $AEHF$ sang đường tròn $(O)$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\widehat{CHE} = \\widehat{CNH}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_trai",
+          "content": "$\\widehat{CHE} = \\widehat{EAF}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_phai",
+          "content": "$\\widehat{EAF} = \\widehat{CNH}$ (cùng chắn $\\overset{\\frown}{BC}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_nt",
+          "content": "$\\widehat{EAF} + \\widehat{EHF} = 180^\\circ$ ($AEHF$ nội tiếp)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_kb",
+          "content": "$\\widehat{CHE} + \\widehat{EHF} = 180^\\circ$ (kề bù)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_nt",
+          "a2_trai"
+        ],
+        [
+          "a2_kb",
+          "a2_trai"
+        ],
+        [
+          "a2_trai",
+          "a2_kl"
+        ],
+        [
+          "a2_phai",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_trai",
+        "a2_phai",
+        "a2_nt",
+        "a2_kb"
+      ],
+      "forward": [
+        "a2_nt",
+        "a2_kb",
+        "a2_trai",
+        "a2_phai",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\triangle ABD \\backsim \\triangle AKC$",
+      "moTa": "Tìm hai cặp góc bằng nhau gồm một cặp góc vuông và một cặp góc nội tiếp cùng chắn cung $AC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle ABD \\backsim \\triangle AKC$ (g–g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_v",
+          "content": "$\\widehat{ADB} = \\widehat{ACK} = 90^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g",
+          "content": "$\\widehat{ABD} = \\widehat{AKC}$ (cùng chắn $\\overset{\\frown}{AC}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_d",
+          "content": "$AD \\perp BC$ (gt) và $\\widehat{ACK} = 90^\\circ$ (chắn nửa $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_d",
+          "b1_v"
+        ],
+        [
+          "b1_v",
+          "b1_kl"
+        ],
+        [
+          "b1_g",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_v",
+        "b1_g",
+        "b1_d"
+      ],
+      "forward": [
+        "b1_d",
+        "b1_v",
+        "b1_g",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Suy ra $S_{\\triangle ABC} = \\dfrac{AB \\cdot AC \\cdot BC}{4R}$",
+      "moTa": "Biểu diễn đường cao $AD$ theo $AB, AC$ và đường kính $AK = 2R$, rồi thay vào công thức diện tích.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$S_{\\triangle ABC} = \\dfrac{AB \\cdot AC \\cdot BC}{4R}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ad",
+          "content": "$AD = \\dfrac{AB \\cdot AC}{AK} = \\dfrac{AB \\cdot AC}{2R}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_s",
+          "content": "$S_{\\triangle ABC} = \\dfrac{1}{2} \\cdot AD \\cdot BC$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_ts",
+          "content": "$\\dfrac{AB}{AK} = \\dfrac{AD}{AC}$ và $AK = 2R$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle ABD \\backsim \\triangle AKC$ (ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_dd",
+          "b2_ts"
+        ],
+        [
+          "b2_ts",
+          "b2_ad"
+        ],
+        [
+          "b2_ad",
+          "b2_kl"
+        ],
+        [
+          "b2_s",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ad",
+        "b2_s",
+        "b2_ts",
+        "b2_dd"
+      ],
+      "forward": [
+        "b2_dd",
+        "b2_ts",
+        "b2_ad",
+        "b2_s",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $C$ là tâm đường tròn ngoại tiếp $\\triangle NHM$",
+      "moTa": "Chứng minh ba đoạn thẳng $CN, CH, CM$ bằng nhau nhờ hai tam giác cân $CNH$ và $BHM$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$C$ là tâm đường tròn ngoại tiếp $\\triangle NHM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_eq",
+          "content": "$CN = CH = CM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_trai",
+          "content": "$CN = CH$ ($\\triangle CNH$ cân tại $C$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_phai",
+          "content": "$CH = CM$ ($BD$ là trung trực của $MH$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$\\widehat{CNH} = \\widehat{CHN}$ (từ câu a)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_bhm",
+          "content": "$\\triangle BHM$ đều ($\\widehat{BMH} = \\widehat{BHM}$ và $\\widehat{HBM} = 60^\\circ$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$\\widehat{BMH} = \\widehat{BCA}$ (cùng chắn $\\overset{\\frown}{AB}$) và $\\widehat{BHM} = \\widehat{BCA}$ (cùng phụ $\\widehat{CBH}$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_trai"
+        ],
+        [
+          "c1_g2",
+          "c1_bhm"
+        ],
+        [
+          "c1_bhm",
+          "c1_phai"
+        ],
+        [
+          "c1_trai",
+          "c1_eq"
+        ],
+        [
+          "c1_phai",
+          "c1_eq"
+        ],
+        [
+          "c1_eq",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_eq",
+        "c1_trai",
+        "c1_phai",
+        "c1_g1",
+        "c1_bhm",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_trai",
+        "c1_g2",
+        "c1_bhm",
+        "c1_phai",
+        "c1_eq",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính bán kính $R_{NHM} = CH$ theo $R$",
+      "moTa": "Đưa đoạn $CH$ về cạnh $BK$ qua hình bình hành $BHCK$, rồi tính $BK$ trong tam giác vuông $ABK$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "Bán kính đường tròn ngoại tiếp $\\triangle NHM$ là $CH = R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_chbk",
+          "content": "$CH = BK$ ($BHCK$ là hình bình hành)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_bkr",
+          "content": "$BK = AK \\cdot \\cos 60^\\circ = 2R \\cdot \\dfrac{1}{2} = R$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ss",
+          "content": "$BH \\parallel CK$ (cùng $\\perp AC$) và $CH \\parallel BK$ (cùng $\\perp AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_abk",
+          "content": "$\\triangle ABK$ vuông tại $B$ và $\\widehat{BKA} = \\widehat{BMH} = 60^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_vg",
+          "content": "$\\widehat{ACK} = \\widehat{ABK} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_vg",
+          "c2_ss"
+        ],
+        [
+          "c2_vg",
+          "c2_abk"
+        ],
+        [
+          "c2_ss",
+          "c2_chbk"
+        ],
+        [
+          "c2_abk",
+          "c2_bkr"
+        ],
+        [
+          "c2_chbk",
+          "c2_kl"
+        ],
+        [
+          "c2_bkr",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_chbk",
+        "c2_bkr",
+        "c2_ss",
+        "c2_abk",
+        "c2_vg"
+      ],
+      "forward": [
+        "c2_vg",
+        "c2_ss",
+        "c2_chbk",
+        "c2_abk",
+        "c2_bkr",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $AEHF$ nội tiếp và suy ra $\\widehat{CHE} = \\widehat{CNH}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AEHF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle AFH$ vuông tại $F$ (vì $CF \\perp AB$), nên $\\triangle AFH$ nội tiếp đường tròn đường kính $AH$ $(1)$.<br>Ta có $\\triangle AEH$ vuông tại $E$ (vì $BE \\perp AC$), nên $\\triangle AEH$ nội tiếp đường tròn đường kính $AH$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$.<br>Vậy tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $\\widehat{CHE} = \\widehat{CNH}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $AEHF$ nội tiếp nên $\\widehat{EAF} + \\widehat{EHF} = 180^\\circ$.<br>Mà $\\widehat{CHE} + \\widehat{EHF} = 180^\\circ$ (hai góc kề bù, do $C, H, F$ thẳng hàng).<br>Suy ra $\\widehat{CHE} = \\widehat{EAF}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trên đường tròn $(O)$, hai góc nội tiếp $\\widehat{BAC}$ và $\\widehat{BNC}$ cùng chắn cung nhỏ $BC$ nên $\\widehat{BAC} = \\widehat{BNC}$, hay $\\widehat{EAF} = \\widehat{CNH}$ (vì $E \\in AC, F \\in AB, H \\in BN$).<br>Từ đó suy ra $\\widehat{CHE} = \\widehat{CNH}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\triangle ABD \\backsim \\triangle AKC$ và suy ra $S_{\\triangle ABC} = \\dfrac{AB \\cdot AC \\cdot BC}{4R}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle ABD \\backsim \\triangle AKC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$), nên $KC \\perp AC$ tại $C$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABD$ và $\\triangle AKC$ có:<br>$\\widehat{ADB} = \\widehat{ACK} = 90^\\circ$ (vì $AD \\perp BC$ và $KC \\perp AC$);<br>$\\widehat{ABD} = \\widehat{AKC}$ (hai góc nội tiếp đường tròn $(O)$ cùng chắn $\\overset{\\frown}{AC}$, do $D \\in BC$).<br>Vậy $\\triangle ABD \\backsim \\triangle AKC$ (góc – góc).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $S_{\\triangle ABC} = \\dfrac{AB \\cdot AC \\cdot BC}{4R}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $\\triangle ABD \\backsim \\triangle AKC$ suy ra $\\dfrac{AB}{AK} = \\dfrac{AD}{AC}$ (tỉ số đồng dạng).<br>Do đó $AD = \\dfrac{AB \\cdot AC}{AK} = \\dfrac{AB \\cdot AC}{2R}$ (vì $AK = 2R$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta lại có $S_{\\triangle ABC} = \\dfrac{1}{2} \\cdot AD \\cdot BC = \\dfrac{1}{2} \\cdot \\dfrac{AB \\cdot AC}{2R} \\cdot BC = \\dfrac{AB \\cdot AC \\cdot BC}{4R}$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính bán kính đường tròn ngoại tiếp $\\triangle NHM$ theo $R$ khi $\\widehat{HBM} = 60^\\circ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $C$ là tâm đường tròn ngoại tiếp $\\triangle NHM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BMH} = \\widehat{BCA}$ (hai góc nội tiếp $(O)$ cùng chắn $\\overset{\\frown}{AB}$, do $H \\in AM$).<br>Mà $\\widehat{BHM} = \\widehat{BCA}$ (cùng phụ với $\\widehat{CBH}$ trong các tam giác vuông $BDH$ và $BCE$).<br>Suy ra $\\widehat{BMH} = \\widehat{BHM}$, nên $\\triangle BHM$ cân tại $B$. Kết hợp $\\widehat{HBM} = 60^\\circ$ suy ra $\\triangle BHM$ đều, do đó $\\widehat{BMH} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle CNH$ có $\\widehat{CNH} = \\widehat{CHN}$ (theo câu a, do $E$ nằm giữa $H$ và $N$) nên $\\triangle CNH$ cân tại $C$, suy ra $CN = CH$ $(3)$.<br>Mặt khác, $\\triangle BHM$ đều có $BD$ là đường cao nên $BD$ đồng thời là đường trung trực của $MH$. Vì $C \\in BD$ suy ra $CH = CM$ $(4)$.<br>Từ $(3)$ và $(4)$ suy ra $CN = CH = CM$, do đó $C$ là tâm đường tròn ngoại tiếp $\\triangle NHM$ (bán kính là $CH$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính bán kính $CH$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ABK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$), nên $BK \\perp AB$ tại $B$.<br>Xét tứ giác $BHCK$ có:<br>$BH \\parallel CK$ (vì cùng vuông góc với $AC$);<br>$CH \\parallel BK$ (vì cùng vuông góc với $AB$).<br>Suy ra tứ giác $BHCK$ là hình bình hành, do đó $CH = BK$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, $\\widehat{BKA} = \\widehat{BMH} = 60^\\circ$ (hai góc nội tiếp $(O)$ cùng chắn $\\overset{\\frown}{AB}$).<br>Xét $\\triangle ABK$ vuông tại $B$, ta có $BK = AK \\cdot \\cos\\widehat{BKA} = 2R \\cdot \\cos 60^\\circ = R$.<br>Suy ra $CH = BK = R$. Vậy bán kính đường tròn ngoại tiếp $\\triangle NHM$ bằng $R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác vuông $\\triangle AFH$ và $\\triangle AEH$. Chúng có chung cạnh huyền nào?",
+        "Dùng góc trung gian $\\widehat{EAF}$: so sánh với $\\widehat{CHE}$ nhờ hai góc cùng bù với $\\widehat{EHF}$, rồi so sánh với $\\widehat{CNH}$ trên đường tròn $(O)$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Đường kính $AK$ tạo ra góc nội tiếp $\\widehat{ACK}$ có số đo bằng bao nhiêu? Tìm thêm một cặp góc nội tiếp cùng chắn cung $AC$.",
+        "Từ tỉ số đồng dạng rút $AD$ theo $AB, AC$ và $AK = 2R$, rồi thay vào công thức $S_{\\triangle ABC} = \\dfrac{1}{2} \\cdot AD \\cdot BC$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh $\\triangle CNH$ cân tại $C$ và $\\triangle BHM$ đều (suy ra $BD$ là trung trực của $MH$) để tìm tâm đường tròn ngoại tiếp $\\triangle NHM$.",
+        "Chứng minh tứ giác $BHCK$ là hình bình hành để đưa $CH$ về $BK$, rồi tính $BK$ trong $\\triangle ABK$ vuông tại $B$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_38_manim.mp4",
+    "tieuDe": "Bài 38 · Đường tròn, trực tâm và bán kính đường tròn ngoại tiếp ΔNHM",
+    "thoiLuong": "09:58",
+    "thoiLuongGiay": 597.63,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 60,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 117,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 173,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 230,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 294,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 344,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 402,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 455,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 549,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,798 @@
+{
+  "ma": "bai-37",
+  "soThuTu": 37,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 37 — Hình chữ nhật, tam giác đều và đường tròn ngoại tiếp tứ giác ABEF",
+  "tenNgan": "Bài 37 — Đường tròn, hình chữ nhật và đường tròn ngoại tiếp ABEF",
+  "chuDe": "Đường tròn · Hình chữ nhật · Diện tích",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho đường tròn (O) đường kính AB = 2R, H là trung điểm AO, dây CD ⊥ AB tại H, đường tròn (I) đường kính CH cắt CA, CB tại F, E: chứng minh CEHF là hình chữ nhật, OC ⊥ EF, ΔBCD đều (diện tích 3R²√3/4), CINO là hình bình hành và diện tích đường tròn ngoại tiếp ABEF bằng 19πR²/16.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O)$ đường kính $AB = 2R$. Gọi $H$ là trung điểm của $AO$, qua $H$ kẻ dây cung $CD$ vuông góc với $AB$. Dựng đường tròn tâm $I$ đường kính $CH$, đường tròn $(I)$ lần lượt cắt $CA$, $CB$ tại $F$ và $E$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $CEHF$ là hình chữ nhật và $OC \\perp EF$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh: $\\triangle BCD$ là tam giác đều và tính diện tích tam giác $BCD$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Kẻ đường thẳng $a$ vuông góc với $EF$ tại $I$ và đường thẳng $b$ vuông góc với $AB$ tại $O$. Gọi $N$ là giao điểm của $a$ và $b$. Chứng minh: tứ giác $CINO$ là hình bình hành và tính diện tích đường tròn ngoại tiếp tứ giác $ABEF$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        255,
+        212
+      ],
+      "A": [
+        113,
+        212
+      ],
+      "B": [
+        397,
+        212
+      ],
+      "H": [
+        184,
+        212
+      ],
+      "C": [
+        184,
+        89.02
+      ],
+      "D": [
+        184,
+        334.98
+      ],
+      "I": [
+        184,
+        150.51
+      ],
+      "E": [
+        237.25,
+        119.77
+      ],
+      "F": [
+        130.75,
+        181.26
+      ],
+      "K": [
+        210.63,
+        135.14
+      ],
+      "N": [
+        255,
+        273.49
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $CEHF$ là hình chữ nhật",
+      "moTa": "Tìm ba góc vuông của tứ giác $CEHF$ dựa vào các góc nội tiếp chắn nửa đường tròn $(O)$ và $(I)$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $CEHF$ là hình chữ nhật",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_ecf",
+          "content": "$\\widehat{ECF} = 90^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ceh",
+          "content": "$\\widehat{CEH} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_cfh",
+          "content": "$\\widehat{CFH} = 90^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_gto",
+          "content": "$\\widehat{ACB}$ nội tiếp chắn nửa $(O)$ đk $AB$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gti",
+          "content": "$E, F \\in (I)$ đường kính $CH$ (gt)",
+          "level": 2,
+          "col": 0.5,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gto",
+          "a1_ecf"
+        ],
+        [
+          "a1_gti",
+          "a1_ceh"
+        ],
+        [
+          "a1_gti",
+          "a1_cfh"
+        ],
+        [
+          "a1_ecf",
+          "a1_kl"
+        ],
+        [
+          "a1_ceh",
+          "a1_kl"
+        ],
+        [
+          "a1_cfh",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_ecf",
+        "a1_ceh",
+        "a1_cfh",
+        "a1_gto",
+        "a1_gti"
+      ],
+      "forward": [
+        "a1_gto",
+        "a1_gti",
+        "a1_ecf",
+        "a1_ceh",
+        "a1_cfh",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $OC \\perp EF$",
+      "moTa": "Cộng hai góc nhọn $\\widehat{OCB} + \\widehat{FEC} = 90^\\circ$ nhờ các tam giác cân tại $I$ và tại $O$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$OC \\perp EF$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_sum",
+          "content": "$\\widehat{OCB} + \\widehat{FEC} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_90",
+          "content": "$\\widehat{IEH} + \\widehat{IEC} = \\widehat{CEH} = 90^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_eq",
+          "content": "$\\widehat{IEH} = \\widehat{OCB}$ và $E, I, F$ thẳng hàng",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_hcn",
+          "content": "$CEHF$ là hcn, $I$ là trung điểm $CH \\Rightarrow I$ là trung điểm $EF$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_can",
+          "content": "$\\widehat{IEH} = \\widehat{IHE} = \\widehat{OBC} = \\widehat{OCB}$ ($\\triangle IEH, \\triangle OBC$ cân)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_hcn",
+          "a2_90"
+        ],
+        [
+          "a2_hcn",
+          "a2_eq"
+        ],
+        [
+          "a2_can",
+          "a2_eq"
+        ],
+        [
+          "a2_90",
+          "a2_sum"
+        ],
+        [
+          "a2_eq",
+          "a2_sum"
+        ],
+        [
+          "a2_sum",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_sum",
+        "a2_90",
+        "a2_eq",
+        "a2_hcn",
+        "a2_can"
+      ],
+      "forward": [
+        "a2_hcn",
+        "a2_can",
+        "a2_90",
+        "a2_eq",
+        "a2_sum",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\triangle BCD$ là tam giác đều",
+      "moTa": "Chứng minh $\\triangle BCD$ cân tại $B$ rồi chỉ ra góc ở đỉnh $\\widehat{CBD} = 60^\\circ$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle BCD$ là tam giác đều",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_can",
+          "content": "$\\triangle BCD$ cân tại $B$ ($BC = BD$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_60",
+          "content": "$\\widehat{CBD} = 60^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$AB$ là đường trung trực của $CD$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_30",
+          "content": "$\\widehat{CBH} = 30^\\circ$ và $BH$ là phân giác $\\widehat{CBD}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_oac",
+          "content": "$\\triangle OAC$ đều $\\Rightarrow \\widehat{CAB} = 60^\\circ$ ($OA = OC = CA = R$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$CD \\perp AB$ tại $H$, $H$ trung điểm $AO$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_tt"
+        ],
+        [
+          "b1_gt",
+          "b1_oac"
+        ],
+        [
+          "b1_tt",
+          "b1_can"
+        ],
+        [
+          "b1_tt",
+          "b1_30"
+        ],
+        [
+          "b1_oac",
+          "b1_30"
+        ],
+        [
+          "b1_30",
+          "b1_60"
+        ],
+        [
+          "b1_can",
+          "b1_kl"
+        ],
+        [
+          "b1_60",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_can",
+        "b1_60",
+        "b1_tt",
+        "b1_30",
+        "b1_gt",
+        "b1_oac"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_tt",
+        "b1_oac",
+        "b1_can",
+        "b1_30",
+        "b1_60",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Tính diện tích $\\triangle BCD$ theo $R$",
+      "moTa": "Tính đường cao $BH$ và cạnh đáy $CD = 2CH$ theo $R$, rồi áp dụng công thức diện tích tam giác.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$S_{\\triangle BCD} = \\dfrac{3R^2\\sqrt{3}}{4}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ct",
+          "content": "$S_{\\triangle BCD} = \\dfrac{1}{2}\\, BH \\cdot CD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_bh",
+          "content": "$BH = BO + OH = R + \\dfrac{R}{2} = \\dfrac{3R}{2}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_cd",
+          "content": "$CD = 2CH = 2 \\cdot \\dfrac{R\\sqrt{3}}{2} = R\\sqrt{3}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gt",
+          "content": "$BH \\perp CD$, $H$ trung điểm $AO$ và $CD$; $\\widehat{COH} = 60^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt",
+          "b2_bh"
+        ],
+        [
+          "b2_gt",
+          "b2_cd"
+        ],
+        [
+          "b2_bh",
+          "b2_ct"
+        ],
+        [
+          "b2_cd",
+          "b2_ct"
+        ],
+        [
+          "b2_ct",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ct",
+        "b2_bh",
+        "b2_cd",
+        "b2_gt"
+      ],
+      "forward": [
+        "b2_gt",
+        "b2_bh",
+        "b2_cd",
+        "b2_ct",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh tứ giác $CINO$ là hình bình hành",
+      "moTa": "Chứng minh hai cặp cạnh đối song song dựa vào quan hệ cùng vuông góc với một đường thẳng.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Tứ giác $CINO$ là hình bình hành",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ci",
+          "content": "$CI \\parallel NO$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_co",
+          "content": "$CO \\parallel IN$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_gt1",
+          "content": "$CI \\perp AB$ ($H \\in AB$) và $NO \\perp AB$ (gt)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_gt2",
+          "content": "$CO \\perp EF$ (câu a) và $IN \\perp EF$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt1",
+          "c1_ci"
+        ],
+        [
+          "c1_gt2",
+          "c1_co"
+        ],
+        [
+          "c1_ci",
+          "c1_kl"
+        ],
+        [
+          "c1_co",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ci",
+        "c1_co",
+        "c1_gt1",
+        "c1_gt2"
+      ],
+      "forward": [
+        "c1_gt1",
+        "c1_gt2",
+        "c1_ci",
+        "c1_co",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích đường tròn ngoại tiếp tứ giác $ABEF$",
+      "moTa": "Chứng minh $N$ là tâm đường tròn ngoại tiếp $ABEF$ qua $\\triangle NOB = \\triangle FIN$ (c.g.c), rồi tính $NF^2$ bằng định lí Pythagore.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{(N)} = \\pi \\cdot NF^2 = \\dfrac{19\\pi R^2}{16}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_tam",
+          "content": "$NA = NB = NE = NF$ ($N$ là tâm đt ngoại tiếp $ABEF$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_r",
+          "content": "$NF^2 = NI^2 + IF^2 = R^2 + \\dfrac{3R^2}{16} = \\dfrac{19R^2}{16}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_bn",
+          "content": "$\\triangle NOB = \\triangle FIN$ (c.g.c) $\\Rightarrow NB = NF$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_tt",
+          "content": "$NO$ trung trực $AB \\Rightarrow NA = NB$; $NI$ trung trực $EF \\Rightarrow NE = NF$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$CINO$ hbh $\\Rightarrow NO = CI = IF = \\dfrac{R\\sqrt{3}}{4}$, $NI = OC = R = OB$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_bn"
+        ],
+        [
+          "c2_gt",
+          "c2_tt"
+        ],
+        [
+          "c2_gt",
+          "c2_r"
+        ],
+        [
+          "c2_bn",
+          "c2_tam"
+        ],
+        [
+          "c2_tt",
+          "c2_tam"
+        ],
+        [
+          "c2_tam",
+          "c2_kl"
+        ],
+        [
+          "c2_r",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_tam",
+        "c2_r",
+        "c2_bn",
+        "c2_tt",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_bn",
+        "c2_tt",
+        "c2_tam",
+        "c2_r",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $CEHF$ là hình chữ nhật và $OC \\perp EF$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $CEHF$ là hình chữ nhật",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ đường kính $AB$ có $C \\in (O)$ nên $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn), hay $\\widehat{ECF} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét đường tròn $(I)$ đường kính $CH$ có $E, F \\in (I)$ nên $\\widehat{CEH} = 90^\\circ$ và $\\widehat{CFH} = 90^\\circ$ (các góc nội tiếp chắn nửa đường tròn).<br>Tứ giác $CEHF$ có $\\widehat{ECF} = \\widehat{CEH} = \\widehat{CFH} = 90^\\circ$ nên $CEHF$ là hình chữ nhật.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $OC \\perp EF$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $CEHF$ là hình chữ nhật và $I$ là trung điểm đường chéo $CH$ nên $I$ cũng là trung điểm đường chéo $EF$; do đó $E, I, F$ thẳng hàng và $IE = IH = IC = IF$.<br>Suy ra $\\triangle IEH$ cân tại $I$, nên $\\widehat{IEH} = \\widehat{IHE}$. Mặt khác, trong $\\triangle CBH$ vuông tại $H$ và $\\triangle CEH$ vuông tại $E$, ta có $\\widehat{IHE} = \\widehat{OBC}$ (cùng phụ với $\\widehat{ECH}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\triangle OBC$ cân tại $O$ ($OB = OC = R$) nên $\\widehat{OBC} = \\widehat{OCB}$. Suy ra $\\widehat{IEH} = \\widehat{OCB}$.<br>Ta có $\\widehat{IEH} + \\widehat{IEC} = \\widehat{CEH} = 90^\\circ \\Rightarrow \\widehat{OCB} + \\widehat{FEC} = 90^\\circ$ (do $E, I, F$ thẳng hàng).<br>Gọi $K$ là giao điểm của $OC$ và $EF$, trong $\\triangle KEC$ có $\\widehat{KCE} + \\widehat{KEC} = 90^\\circ \\Rightarrow \\widehat{EKC} = 90^\\circ$. Vậy $OC \\perp EF$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\triangle BCD$ là tam giác đều và tính diện tích $\\triangle BCD$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle BCD$ là tam giác đều",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ có đường kính $AB \\perp CD$ tại $H$ nên $H$ là trung điểm của dây $CD$. Do đó $AB$ là đường trung trực của $CD$.<br>Vì $B \\in AB$ nên $BC = BD$, suy ra $\\triangle BCD$ cân tại $B$ và $BH$ là tia phân giác của $\\widehat{CBD}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, $CD \\perp AO$ tại trung điểm $H$ của $AO$ nên $CD$ là đường trung trực của $AO$, suy ra $CA = CO$. Kết hợp $OA = OC = R$ nên $OA = OC = CA = R$, do đó $\\triangle OAC$ đều và $\\widehat{CAB} = 60^\\circ$.<br>Trong $\\triangle ABC$ vuông tại $C$: $\\widehat{CBH} = 90^\\circ - \\widehat{CAB} = 30^\\circ \\Rightarrow \\widehat{CBD} = 2\\widehat{CBH} = 60^\\circ$.<br>Tam giác $BCD$ cân tại $B$ có $\\widehat{CBD} = 60^\\circ$ nên $\\triangle BCD$ là tam giác đều.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích tam giác $BCD$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle OAC$ đều nên $\\widehat{COH} = 60^\\circ$. Xét $\\triangle COH$ vuông tại $H$: $CH = CO \\cdot \\sin 60^\\circ = \\dfrac{R\\sqrt{3}}{2}$.<br>Vì $H$ là trung điểm $CD$ nên $CD = 2CH = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $BH = BO + OH = R + \\dfrac{R}{2} = \\dfrac{3R}{2}$ (vì $H$ là trung điểm $AO$ và $O$ nằm giữa $H, B$).<br>Diện tích $\\triangle BCD$ là: $S_{\\triangle BCD} = \\dfrac{1}{2}\\, BH \\cdot CD = \\dfrac{1}{2} \\cdot \\dfrac{3R}{2} \\cdot R\\sqrt{3} = \\dfrac{3R^2\\sqrt{3}}{4}$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $CINO$ là hình bình hành và tính diện tích đường tròn ngoại tiếp $ABEF$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $CINO$ là hình bình hành",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $CI \\perp AB$ (do $CD \\perp AB$ tại $H$ và $I \\in CH$) và $NO \\perp AB$ (do đường thẳng $b \\perp AB$ tại $O$), suy ra $CI \\parallel NO$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Lại có $CO \\perp EF$ (chứng minh ở câu a) và $IN \\perp EF$ (do đường thẳng $a \\perp EF$ tại $I$), suy ra $CO \\parallel IN$.<br>Tứ giác $CINO$ có $CI \\parallel NO$ và $CO \\parallel IN$ nên $CINO$ là hình bình hành.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích đường tròn ngoại tiếp tứ giác $ABEF$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $CINO$ là hình bình hành nên $NO = CI$ và $IN = CO = R$. Mà $CI = IF$ (bán kính đường tròn $(I)$) và $CO = OB = R$ nên $NO = FI$ và $OB = IN$.<br>Xét $\\triangle NOB$ và $\\triangle FIN$ có: $NO = FI$, $\\widehat{NOB} = \\widehat{FIN} = 90^\\circ$, $OB = IN$.<br>Suy ra $\\triangle NOB = \\triangle FIN$ (c.g.c) $\\Rightarrow NB = NF$.<br>Vì $NO$ là đường trung trực của $AB$ nên $NA = NB$; vì $NI$ là đường trung trực của $EF$ ($NI \\perp EF$ tại trung điểm $I$) nên $NE = NF$.<br>Do đó $NA = NB = NE = NF$, suy ra $N$ là tâm đường tròn ngoại tiếp tứ giác $ABEF$ với bán kính $NF$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $NI = R$ và $IF = \\dfrac{CH}{2} = \\dfrac{R\\sqrt{3}}{4}$.<br>Xét $\\triangle NIF$ vuông tại $I$, theo định lí Pythagore: $NF^2 = NI^2 + IF^2 = R^2 + \\left(\\dfrac{R\\sqrt{3}}{4}\\right)^2 = R^2 + \\dfrac{3R^2}{16} = \\dfrac{19R^2}{16}$.<br>Diện tích đường tròn ngoại tiếp tứ giác $ABEF$ là: $S = \\pi \\cdot NF^2 = \\dfrac{19\\pi R^2}{16}$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Kiểm tra 3 góc vuông tại $C, E, F$: $\\widehat{ACB}$ chắn nửa đường tròn $(O)$, còn $\\widehat{CEH}$ và $\\widehat{CFH}$ chắn nửa đường tròn $(I)$.",
+        "Vì $CEHF$ là hình chữ nhật, hai đường chéo $CH$ và $EF$ cắt nhau tại trung điểm $I$, nên $E, I, F$ thẳng hàng và $\\triangle IEH$ cân tại $I$. Hãy chuyển $\\widehat{IEH}$ sang $\\widehat{OCB}$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Vì $H$ là trung điểm của cả $AO$ lẫn $CD$ và $CD \\perp AO$, hãy chứng minh $\\triangle OAC$ đều trước để suy ra $\\widehat{CAB} = 60^\\circ$ và $\\widehat{CBH} = 30^\\circ$.",
+        "Tính $CH = R\\sin 60^\\circ$, $CD = 2CH$ và $BH = R + \\dfrac{R}{2}$ rồi thay vào $S_{\\triangle BCD} = \\dfrac{1}{2}\\, BH \\cdot CD$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng quan hệ cùng vuông góc với $AB$ và cùng vuông góc với $EF$ để chứng minh hai cặp cạnh đối của $CINO$ song song.",
+        "Chứng minh $\\triangle NOB = \\triangle FIN$ (c.g.c) để suy ra $NB = NF$, kết hợp hai đường trung trực $NO$ của $AB$ và $NI$ của $EF$ để thấy $NA = NB = NE = NF$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_37_manim.mp4",
+    "tieuDe": "Bài 37 · Đường tròn, hình chữ nhật và đường tròn ngoại tiếp ABEF",
+    "thoiLuong": "11:11",
+    "thoiLuongGiay": 671.23,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 50,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 94,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 142,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 208,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 281,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 343,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 435,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 507,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 608,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
