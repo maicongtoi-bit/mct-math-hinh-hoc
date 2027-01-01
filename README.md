@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1–40 và Bài 42–55** (**54/55 bài**; tạm hoãn **Bài 41** chờ thay tệp MP4 gốc không lỗi).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1–40 và Bài 42–60** (**59/60 bài**; tạm hoãn **Bài 41** chờ thay tệp MP4 gốc không lỗi).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 52 bài đã đăng còn lại (**Bài 1, Bài 2, Bài 5–40 và Bài 42–55**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 57 bài đã đăng còn lại (**Bài 1, Bài 2, Bài 5–40 và Bài 42–60**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -65,6 +65,11 @@ Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 52 bài đã đăng 
 | [Bài 53](bai-53/bai-53.html) | Hai tiếp tuyến cắt nhau, 5 điểm cùng thuộc đường tròn và diện tích hình viên phân | 3,0 điểm (12 bước) | [11:02 · 10 mốc](bai-53/bai-53.html#video) |
 | [Bài 54](bai-54/bai-54.html) | Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và diện tích tam giác ABD | 3,0 điểm (12 bước) | [06:39 · 10 mốc](bai-54/bai-54.html#video) |
 | [Bài 55](bai-55/bai-55.html) | Tiếp tuyến, tứ giác nội tiếp và tam giác vuông HEI | 3,0 điểm (12 bước) | [08:31 · 10 mốc](bai-55/bai-55.html#video) |
+| [Bài 56](bai-56/bai-56.html) | Hai tiếp tuyến cắt nhau, trực tâm và định lí Thalès | 3,0 điểm (12 bước) | [11:13 · 10 mốc](bai-56/bai-56.html#video) |
+| [Bài 57](bai-57/bai-57.html) | Tiếp tuyến, tứ giác nội tiếp EFHN và diện tích tam giác đều BND | 3,0 điểm (12 bước) | [09:00 · 10 mốc](bai-57/bai-57.html#video) |
+| [Bài 58](bai-58/bai-58.html) | Đường tròn, tiếp tuyến và hệ thức đồng dạng | 3,0 điểm (12 bước) | [09:10 · 10 mốc](bai-58/bai-58.html#video) |
+| [Bài 59](bai-59/bai-59.html) | Tiếp tuyến đường tròn, phân giác, hàng điểm điều hòa và trung điểm K | 3,0 điểm (12 bước) | [10:29 · 10 mốc](bai-59/bai-59.html#video) |
+| [Bài 60](bai-60/bai-60.html) | Tiếp tuyến, cát tuyến, hệ thức SB² = SM·SN và diện tích tam giác | 3,0 điểm (12 bước) | [12:46 · 10 mốc](bai-60/bai-60.html#video) |
 
 ## Chạy thử và kiểm tra
 

@@ -1,0 +1,694 @@
+{
+  "ma": "bai-57",
+  "soThuTu": 57,
+  "tongSoBaiDuAn": 60,
+  "ten": "Bài 57 — Tiếp tuyến, tứ giác nội tiếp EFHN và diện tích tam giác đều BND",
+  "tenNgan": "Bài 57 — Tiếp tuyến, tứ giác nội tiếp EFHN và tam giác đều BND",
+  "chuDe": "Tiếp tuyến & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh đường trung trực, tứ giác nội tiếp đường kính NF, trực tâm, cặp tam giác đồng dạng và tính diện tích tam giác đều BND theo R.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và điểm $M$ sao cho $OM = 2R$. Từ điểm $M$, vẽ hai tiếp tuyến $MA, MB$ của $(O)$ ($A, B$ là các tiếp điểm). Vẽ đường kính $AC$ của đường tròn $(O)$. Gọi $E$ và $F$ lần lượt là giao điểm của $MC$ với $(O)$ và $AB$ ($E \\neq C$). Đoạn thẳng $OM$ lần lượt cắt $AB, AE$ tại $H$ và $N$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $OM$ là đường trung trực của $AB$ và tứ giác $EFHN$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $K$ là giao điểm của $AE$ và $CB$. Chứng minh $FN \\perp MA$ và $\\dfrac{KF \\cdot HB}{KB} = R$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $D$ là giao điểm của $KF$ và $AC$. Chứng minh $F$ là trung điểm của $KD$ và tính diện tích tam giác $BND$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OM$ là đường trung trực của $AB$",
+      "moTa": "Chỉ ra hai điểm phân biệt $O$ và $M$ cùng cách đều hai đầu mút $A, B$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OM$ là đường trung trực của $AB$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_o",
+          "content": "$OA = OB = R$ (bán kính $(O)$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_m",
+          "content": "$MA = MB$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_o",
+          "a1_kl"
+        ],
+        [
+          "a1_m",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_o",
+        "a1_m"
+      ],
+      "forward": [
+        "a1_o",
+        "a1_m",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $EFHN$ nội tiếp",
+      "moTa": "Tìm hai tam giác vuông có chung cạnh huyền $NF$ để chỉ ra đường tròn đường kính $NF$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $EFHN$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$E, F, H, N$ cùng thuộc đường tròn đường kính $NF$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_nhf",
+          "content": "$\\triangle NHF$ vuông tại $H$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_nef",
+          "content": "$\\triangle NEF$ vuông tại $E$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$OM \\perp AB$ tại $H$ (cmt)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{AEC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_nhf"
+        ],
+        [
+          "a2_g2",
+          "a2_nef"
+        ],
+        [
+          "a2_nhf",
+          "a2_4d"
+        ],
+        [
+          "a2_nef",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_nhf",
+        "a2_nef",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_nhf",
+        "a2_nef",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $FN \\perp MA$",
+      "moTa": "Xác định trực tâm $N$ của $\\triangle FMA$ từ hai đường cao đã biết.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$FN \\perp MA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ht",
+          "content": "$N$ là trực tâm của $\\triangle FMA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dc1",
+          "content": "$MH \\perp FA$ ($OM \\perp AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_dc2",
+          "content": "$AE \\perp FM$ ($\\widehat{AEC} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$MH$ cắt $AE$ tại $N$ (gt)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_dc1"
+        ],
+        [
+          "b1_gt",
+          "b1_dc2"
+        ],
+        [
+          "b1_dc1",
+          "b1_ht"
+        ],
+        [
+          "b1_dc2",
+          "b1_ht"
+        ],
+        [
+          "b1_ht",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ht",
+        "b1_dc1",
+        "b1_dc2",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_dc1",
+        "b1_dc2",
+        "b1_ht",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\dfrac{KF \\cdot HB}{KB} = R$",
+      "moTa": "Thay $2R = AC$, $2HB = AB$ để đưa về tỉ số cạnh của cặp tam giác đồng dạng $\\triangle KFB$ và $\\triangle ACB$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\dfrac{KF \\cdot HB}{KB} = R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{KF}{AC} = \\dfrac{KB}{AB}$ (với $AC = 2R$, $AB = 2HB$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle KFB \\backsim \\triangle ACB$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{KBF} = \\widehat{ABC} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{KFB} = \\widehat{ACB}$ (cùng bằng $\\widehat{MAB}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ss",
+          "content": "$KF \\parallel MA$ (cùng $\\perp AC$, vì $F$ là trực tâm $\\triangle AKC$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_ss",
+          "b2_g2"
+        ],
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2",
+        "b2_ss"
+      ],
+      "forward": [
+        "b2_ss",
+        "b2_g2",
+        "b2_g1",
+        "b2_dd",
+        "b2_ti",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $F$ là trung điểm của $KD$",
+      "moTa": "Áp dụng hai lần định lí đường trung bình: trước hết tìm trung điểm $N$ của $AK$, sau đó chuyển sang trung điểm $F$ của $KD$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$F$ là trung điểm của $KD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_n",
+          "content": "$N$ là trung điểm của $AK$ (trong $\\triangle ABK$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_ss2",
+          "content": "$FN \\parallel DA$ (cùng $\\perp MA$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_h",
+          "content": "$H$ là trung điểm $AB$ (câu a)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_ss1",
+          "content": "$OM \\parallel BK$ (cùng $\\perp AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_h",
+          "c1_n"
+        ],
+        [
+          "c1_ss1",
+          "c1_n"
+        ],
+        [
+          "c1_n",
+          "c1_kl"
+        ],
+        [
+          "c1_ss2",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_n",
+        "c1_ss2",
+        "c1_h",
+        "c1_ss1"
+      ],
+      "forward": [
+        "c1_h",
+        "c1_ss1",
+        "c1_n",
+        "c1_ss2",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle BND$ theo $R$",
+      "moTa": "Chứng minh $\\triangle BND$ là tam giác đều cạnh $\\dfrac{AK}{2}$, rồi tính $KF, KB, AK$ theo $R$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle BND} = \\dfrac{DN^2\\sqrt{3}}{4} = \\dfrac{21\\sqrt{3}}{100}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_deu",
+          "content": "$\\triangle BND$ đều cạnh $DN = \\dfrac{AK}{2}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ak",
+          "content": "$AK = \\sqrt{AB^2 + KB^2} = \\dfrac{2\\sqrt{21}}{5}R$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_g",
+          "content": "$NB = ND = NA = NK$ và $\\widehat{BND} = 2\\widehat{BAD} = 60^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_kf",
+          "content": "$KF = \\dfrac{2\\sqrt{3}}{5}R$, $KB = \\dfrac{3}{5}R$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt1",
+          "content": "$OM = 2R \\Rightarrow \\widehat{BAD} = 30^\\circ$, $AB = R\\sqrt{3}$, $BC = R$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_gt2",
+          "content": "$\\triangle KFB \\backsim \\triangle KCD \\Rightarrow KF \\cdot KD = KB \\cdot KC$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt1",
+          "c2_g"
+        ],
+        [
+          "c2_gt2",
+          "c2_kf"
+        ],
+        [
+          "c2_gt1",
+          "c2_kf"
+        ],
+        [
+          "c2_g",
+          "c2_deu"
+        ],
+        [
+          "c2_kf",
+          "c2_ak"
+        ],
+        [
+          "c2_deu",
+          "c2_kl"
+        ],
+        [
+          "c2_ak",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_deu",
+        "c2_ak",
+        "c2_g",
+        "c2_kf",
+        "c2_gt1",
+        "c2_gt2"
+      ],
+      "forward": [
+        "c2_gt1",
+        "c2_g",
+        "c2_deu",
+        "c2_gt2",
+        "c2_kf",
+        "c2_ak",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OM$ là đường trung trực của $AB$ và tứ giác $EFHN$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1: Chứng minh $OM$ là đường trung trực của $AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OA = OB = R$ (bán kính $(O)$) và $MA = MB$ (tính chất hai tiếp tuyến cắt nhau tại $M$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $OM$ là đường trung trực của đoạn thẳng $AB$. Khi đó $OM \\perp AB$ tại trung điểm $H$ của $AB$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2: Chứng minh tứ giác $EFHN$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $OM \\perp AB$ tại $H$ nên $\\triangle NHF$ vuông tại $H$, suy ra $\\triangle NHF$ nội tiếp đường tròn đường kính $NF$. (1) Lại có $\\widehat{AEC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$) hay $AE \\perp MC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó $\\triangle NEF$ vuông tại $E$, suy ra $\\triangle NEF$ nội tiếp đường tròn đường kính $NF$. (2) Từ (1) và (2) suy ra bốn điểm $E, F, H, N$ cùng thuộc đường tròn đường kính $NF$. Vậy tứ giác $EFHN$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $FN \\perp MA$ và $\\dfrac{KF \\cdot HB}{KB} = R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1: Chứng minh $FN \\perp MA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle FMA$ có hai đường cao $MH$ (vì $OM \\perp AB$) và $AE$ (vì $AE \\perp MC$) cắt nhau tại $N$, nên $N$ là trực tâm của $\\triangle FMA$. Suy ra $FN$ là đường cao thứ ba, vậy $FN \\perp MA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2: Chứng minh $\\dfrac{KF \\cdot HB}{KB} = R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ABC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$) hay $AB \\perp KC$. Xét $\\triangle AKC$ có hai đường cao $AB$ và $CE$ cắt nhau tại $F$ nên $F$ là trực tâm $\\triangle AKC \\Rightarrow KF \\perp AC$. Mà $MA \\perp AC$ (do $MA$ là tiếp tuyến của $(O)$) nên $KF \\parallel MA$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{KFB} = \\widehat{MAB}$ (đồng vị). Mà $\\widehat{ACB} = \\widehat{MAB}$ (cùng phụ với $\\widehat{BAC}$), vì vậy $\\widehat{KFB} = \\widehat{ACB}$. Xét $\\triangle KFB$ và $\\triangle ACB$ có $\\widehat{KFB} = \\widehat{ACB}$ và $\\widehat{KBF} = \\widehat{ABC} = 90^\\circ$, suy ra $\\triangle KFB \\backsim \\triangle ACB$ (g–g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ hai tam giác đồng dạng suy ra $\\dfrac{KF}{AC} = \\dfrac{KB}{AB}$. Thay $AC = 2R$ và $AB = 2HB$ ta được $\\dfrac{KF}{2R} = \\dfrac{KB}{2HB}$ hay $\\dfrac{KF}{R} = \\dfrac{KB}{HB}$. Suy ra $\\dfrac{KF \\cdot HB}{KB} = R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $F$ là trung điểm của $KD$ và tính diện tích $\\triangle BND$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1: Chứng minh $F$ là trung điểm của $KD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABK$ có $OM$ đi qua trung điểm $H$ của $AB$, $OM \\parallel BK$ (cùng vuông góc với $AB$) và $OM$ cắt $AK$ tại $N$, nên $N$ là trung điểm của $AK$. Lại có $FN \\perp MA$ và $CA \\perp MA$ nên $FN \\parallel DA$. Trong $\\triangle AKD$, $FN$ đi qua trung điểm $N$ của $AK$, $FN \\parallel DA$ và cắt $KD$ tại $F$, suy ra $F$ là trung điểm của $KD$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2: Chứng minh $\\triangle BND$ đều và tính $S_{\\triangle BND}$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OAM$ vuông tại $A$: $\\sin \\widehat{OMA} = \\dfrac{OA}{OM} = \\dfrac{R}{2R} = \\dfrac{1}{2} \\Rightarrow \\widehat{OMA} = 30^\\circ$, $\\widehat{AOM} = 60^\\circ$. Trong $\\triangle AHO$ vuông tại $H$: $\\widehat{HAO} = 90^\\circ - 60^\\circ = 30^\\circ$, tức $\\widehat{BAC} = \\widehat{BAD} = 30^\\circ$. Trong $\\triangle ABC$ vuông tại $B$: $AB = AC \\cdot \\cos 30^\\circ = R\\sqrt{3}$, $BC = AC \\cdot \\sin 30^\\circ = R$, $HB = \\dfrac{R\\sqrt{3}}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Hai tam giác vuông $\\triangle ABK$ (tại $B$) và $\\triangle ADK$ (tại $D$) có trung tuyến $BN, DN$ ứng với cạnh huyền $AK$ nên $BN = DN = NA = NK = \\dfrac{AK}{2} = R'$. Suy ra $\\triangle BND$ cân tại $N$ và bốn điểm $B, D, A, K$ thuộc $(N; R')$. Trong $(N; R')$: $\\widehat{BND} = 2\\widehat{BAD} = 60^\\circ$ (góc ở tâm và góc nội tiếp cùng chắn cung nhỏ $\\wideparen{BD}$), nên $\\triangle BND$ đều.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\dfrac{KF \\cdot HB}{KB} = R$ với $HB = \\dfrac{R\\sqrt{3}}{2}$ suy ra $KB = \\dfrac{\\sqrt{3}}{2}KF$. Lại có $\\triangle KFB \\backsim \\triangle KCD$ (g–g) $\\Rightarrow KF \\cdot KD = KB \\cdot KC$. Thay $KD = 2KF$ và $KC = KB + BC = \\dfrac{\\sqrt{3}}{2}KF + R$ (do $B$ nằm giữa $K, C$): $2KF^2 = \\dfrac{\\sqrt{3}}{2}KF\\left(\\dfrac{\\sqrt{3}}{2}KF + R\\right)$. Chia hai vế cho $KF > 0$ được $\\dfrac{5}{4}KF = \\dfrac{\\sqrt{3}}{2}R \\Rightarrow KF = \\dfrac{2\\sqrt{3}}{5}R$, $KB = \\dfrac{3}{5}R$. Trong $\\triangle ABK$ vuông tại $B$: $AK = \\sqrt{AB^2 + KB^2} = \\sqrt{3R^2 + \\dfrac{9}{25}R^2} = \\dfrac{2\\sqrt{21}}{5}R \\Rightarrow DN = \\dfrac{\\sqrt{21}}{5}R$. Vậy $S_{\\triangle BND} = \\dfrac{DN^2\\sqrt{3}}{4} = \\dfrac{21\\sqrt{3}}{100}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "So sánh $OA$ với $OB$ và $MA$ với $MB$ để chứng minh $OM$ là đường trung trực của $AB$.",
+        "Xét hai tam giác vuông $\\triangle NHF$ và $\\triangle NEF$. Chúng có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Trong $\\triangle FMA$, hãy chỉ ra hai đường cao cắt nhau tại $N$.",
+        "Chứng minh $F$ là trực tâm $\\triangle AKC$ để suy ra $KF \\parallel MA$, từ đó tìm cặp tam giác đồng dạng $\\triangle KFB \\backsim \\triangle ACB$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Áp dụng tính chất đường trung bình lần lượt trong $\\triangle ABK$ (tìm trung điểm $N$) và $\\triangle AKD$ (tìm trung điểm $F$).",
+        "Chứng minh $B, D, A, K$ cùng thuộc đường tròn tâm $N$ bán kính $\\dfrac{AK}{2}$ để suy ra $\\triangle BND$ đều, rồi tính $KF, KB$ qua $\\triangle KFB \\backsim \\triangle KCD$ và dùng Pythagore trong $\\triangle ABK$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_57_manim.mp4",
+    "tieuDe": "Bài 57 · Tiếp tuyến, tứ giác nội tiếp EFHN và diện tích tam giác đều BND",
+    "thoiLuong": "09:00",
+    "thoiLuongGiay": 539.61,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 47,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 85,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 130,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 172,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 219,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 262,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 337,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 388,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 500,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

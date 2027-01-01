@@ -1,0 +1,724 @@
+{
+  "ma": "bai-59",
+  "soThuTu": 59,
+  "tongSoBaiDuAn": 60,
+  "ten": "Bài 59 — Tiếp tuyến đường tròn, phân giác, hàng điểm điều hòa và trung điểm K",
+  "tenNgan": "Bài 59 — Tiếp tuyến đường tròn, phân giác và trung điểm",
+  "chuDe": "Đường tròn, Tiếp tuyến & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính AO, tam giác đồng dạng, tia phân giác, hệ thức hàng điểm điều hòa AF·HE = AE·HF, trung điểm bằng định lí Thales và tính diện tích tam giác BOC.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và một điểm $A$ nằm ngoài đường tròn. Các tiếp tuyến với đường tròn kẻ từ $A$ tiếp xúc với đường tròn tại $B$ và $C$. Gọi $H$ là giao điểm của $AO$ và $BC$, kẻ đường kính $BD$ của đường tròn $(O)$, hạ $CM \\perp BD$ tại $M$. Tia $AO$ cắt $(O)$ tại $E, F$ ($E$ nằm giữa $A$ và $O$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $ABOC$ nội tiếp và $\\triangle CMD \\backsim \\triangle ACO$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh: $BE$ là tia phân giác của $\\widehat{ABH}$ và $AF \\cdot HE = AE \\cdot HF$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $AD$ cắt $CM$ tại $K$. Chứng minh: $K$ là trung điểm của $CM$ và cho $\\widehat{DCM} = 30^\\circ$, $AH = 4\\text{ cm}$. Tính $S_{BOC}$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $ABOC$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông cùng nhận đoạn $AO$ làm cạnh huyền.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $ABOC$ nội tiếp đường tròn đường kính $AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$B, C$ cùng thuộc đường tròn đường kính $AO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($\\widehat{ABO} = 90^\\circ$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($\\widehat{ACO} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$AB, AC$ là hai tiếp tuyến của $(O)$ tại $B, C$ (gt)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_v1"
+        ],
+        [
+          "a1_gt",
+          "a1_v2"
+        ],
+        [
+          "a1_v1",
+          "a1_4d"
+        ],
+        [
+          "a1_v2",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_v1",
+        "a1_v2",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_v1",
+        "a1_v2",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\triangle CMD \\backsim \\triangle ACO$",
+      "moTa": "Hai tam giác vuông chỉ cần thêm một cặp góc nhọn bằng nhau cùng bằng nửa góc ở tâm $\\widehat{BOC}$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\triangle CMD \\backsim \\triangle ACO$ (g–g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_gv",
+          "content": "$\\widehat{CMD} = \\widehat{ACO} = 90^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gn",
+          "content": "$\\widehat{CDM} = \\widehat{AOC}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_gt1",
+          "content": "$CM \\perp BD$ và $AC \\perp OC$ (gt)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt2",
+          "content": "$\\widehat{CDM} = \\widehat{CDB} = \\dfrac{1}{2}\\widehat{BOC}$ ($M \\in BD$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt3",
+          "content": "$\\widehat{AOC} = \\dfrac{1}{2}\\widehat{BOC}$ ($OA$ phân giác $\\widehat{BOC}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt1",
+          "a2_gv"
+        ],
+        [
+          "a2_gt2",
+          "a2_gn"
+        ],
+        [
+          "a2_gt3",
+          "a2_gn"
+        ],
+        [
+          "a2_gv",
+          "a2_kl"
+        ],
+        [
+          "a2_gn",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_gv",
+        "a2_gn",
+        "a2_gt1",
+        "a2_gt2",
+        "a2_gt3"
+      ],
+      "forward": [
+        "a2_gt1",
+        "a2_gv",
+        "a2_gt2",
+        "a2_gt3",
+        "a2_gn",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $BE$ là tia phân giác của $\\widehat{ABH}$",
+      "moTa": "Chứng minh $\\widehat{ABE} = \\widehat{HBE}$ qua hai góc phụ tương ứng trong tam giác cân $OBE$ (không dùng góc tạo bởi tia tiếp tuyến và dây cung).",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$BE$ là tia phân giác của $\\widehat{ABH}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_eq",
+          "content": "$\\widehat{ABE} = \\widehat{HBE}$ và $E$ nằm giữa $A, H$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_p1",
+          "content": "$\\widehat{ABE} + \\widehat{OBE} = 90^\\circ$ ($AB \\perp OB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_p2",
+          "content": "$\\widehat{HBE} + \\widehat{HEB} = 90^\\circ$ ($OA \\perp BC$ tại $H$)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_can",
+          "content": "$\\widehat{OBE} = \\widehat{OEB}$ ($\\triangle OBE$ cân tại $O$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$OB = OE = R$ và $OA$ là trung trực của $BC$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_p2"
+        ],
+        [
+          "b1_gt",
+          "b1_can"
+        ],
+        [
+          "b1_p1",
+          "b1_eq"
+        ],
+        [
+          "b1_p2",
+          "b1_eq"
+        ],
+        [
+          "b1_can",
+          "b1_eq"
+        ],
+        [
+          "b1_eq",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_eq",
+        "b1_p1",
+        "b1_p2",
+        "b1_can",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_p1",
+        "b1_p2",
+        "b1_can",
+        "b1_eq",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AF \\cdot HE = AE \\cdot HF$",
+      "moTa": "Biểu diễn $HE, HF, AF$ theo $R, OH, AE$ và dùng cặp tam giác đồng dạng $\\triangle ABO \\backsim \\triangle BHO$ để thay $R^2 = OH \\cdot OA$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AF \\cdot HE = AE \\cdot HF$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_bd",
+          "content": "$(AE + 2R)(R - OH) = AE(R + OH)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ht",
+          "content": "$R^2 = OH \\cdot OA = OH \\cdot AE + OH \\cdot R$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_vt",
+          "content": "$H$ giữa $O, E$ ($OH < R$) $\\Rightarrow HE = R - OH, HF = R + OH$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle ABO \\backsim \\triangle BHO$ (g–g) $\\Rightarrow OB^2 = OH \\cdot OA$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_dd",
+          "b2_ht"
+        ],
+        [
+          "b2_ht",
+          "b2_bd"
+        ],
+        [
+          "b2_vt",
+          "b2_bd"
+        ],
+        [
+          "b2_bd",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_bd",
+        "b2_ht",
+        "b2_vt",
+        "b2_dd"
+      ],
+      "forward": [
+        "b2_dd",
+        "b2_ht",
+        "b2_vt",
+        "b2_bd",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $K$ là trung điểm của $CM$",
+      "moTa": "Kết hợp hệ quả định lí Thales ($KM \\parallel AB$) với tỉ số đồng dạng từ câu a và $DB = 2OD$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$K$ là trung điểm của $CM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_eq",
+          "content": "$KM = \\dfrac{1}{2}MC$ và $K$ nằm trên đoạn $CM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_tl",
+          "content": "$\\dfrac{KM}{AB} = \\dfrac{DM}{DB} = \\dfrac{DM}{2OD}$ (Thales: $KM \\parallel AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\dfrac{MC}{AC} = \\dfrac{DM}{OC} = \\dfrac{DM}{OD}$ ($\\triangle CMD \\backsim \\triangle ACO$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt1",
+          "content": "$CM \\perp BD, AB \\perp BD \\Rightarrow KM \\parallel AB$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_gt2",
+          "content": "$AB = AC$ và $OC = OD = R, DB = 2OD$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt1",
+          "c1_tl"
+        ],
+        [
+          "c1_gt2",
+          "c1_dd"
+        ],
+        [
+          "c1_tl",
+          "c1_eq"
+        ],
+        [
+          "c1_dd",
+          "c1_eq"
+        ],
+        [
+          "c1_eq",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_eq",
+        "c1_tl",
+        "c1_dd",
+        "c1_gt1",
+        "c1_gt2"
+      ],
+      "forward": [
+        "c1_gt1",
+        "c1_tl",
+        "c1_gt2",
+        "c1_dd",
+        "c1_eq",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $S_{BOC}$ khi $\\widehat{DCM} = 30^\\circ, AH = 4\\text{ cm}$",
+      "moTa": "Chuyển góc $30^\\circ$ sang $\\triangle AHC$ để tính $CH, BC$, rồi dùng $\\triangle AHC \\backsim \\triangle CHO$ tính $OH$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{BOC} = \\dfrac{1}{2} OH \\cdot BC = \\dfrac{16\\sqrt{3}}{9}\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_bc",
+          "content": "$BC = 2CH = \\dfrac{8\\sqrt{3}}{3}\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_oh",
+          "content": "$OH = \\dfrac{CH^2}{AH} = \\dfrac{4}{3}\\text{ cm}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ch",
+          "content": "$CH = AH \\cdot \\tan 30^\\circ = \\dfrac{4\\sqrt{3}}{3}\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\triangle AHC \\backsim \\triangle CHO$ (g–g) $\\Rightarrow CH^2 = AH \\cdot OH$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$\\widehat{OAC} = \\widehat{DCM} = 30^\\circ$ (từ câu a) và $AH = 4\\text{ cm}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_ch"
+        ],
+        [
+          "c2_ch",
+          "c2_bc"
+        ],
+        [
+          "c2_ch",
+          "c2_oh"
+        ],
+        [
+          "c2_dd",
+          "c2_oh"
+        ],
+        [
+          "c2_bc",
+          "c2_kl"
+        ],
+        [
+          "c2_oh",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_bc",
+        "c2_oh",
+        "c2_ch",
+        "c2_dd",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_ch",
+        "c2_bc",
+        "c2_dd",
+        "c2_oh",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a (1,0 điểm)",
+      "cacY": [
+        {
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là hai tiếp tuyến của đường tròn $(O)$ tại $B$ và $C$ nên $AB \\perp OB$ tại $B$ và $AC \\perp OC$ tại $C$.<br>Suy ra $\\widehat{ABO} = 90^\\circ$ (tức $\\triangle ABO$ vuông tại $B$) và $\\widehat{ACO} = 90^\\circ$ (tức $\\triangle ACO$ vuông tại $C$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó hai điểm $B$ và $C$ cùng thuộc đường tròn đường kính $AO$.<br>Vậy bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$, hay tứ giác $ABOC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ],
+          "tieuDeY": "Ý 1: Chứng minh tứ giác $ABOC$ nội tiếp (0,50 điểm)"
+        },
+        {
+          "cacBuoc": [
+            {
+              "noiDung": "Trong đường tròn $(O)$, góc nội tiếp $\\widehat{CDB}$ và góc ở tâm $\\widehat{BOC}$ cùng chắn cung nhỏ $BC$ nên $\\widehat{CDB} = \\dfrac{1}{2}\\widehat{BOC}$. Vì $M$ thuộc đoạn $BD$ nên $\\widehat{CDM} = \\widehat{CDB} = \\dfrac{1}{2}\\widehat{BOC}$.<br>Mặt khác, theo tính chất hai tiếp tuyến cắt nhau, $OA$ là tia phân giác của $\\widehat{BOC}$ nên $\\widehat{AOC} = \\dfrac{1}{2}\\widehat{BOC}$. Suy ra $\\widehat{CDM} = \\widehat{AOC}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle CMD$ và $\\triangle ACO$ có:<br>$\\widehat{CMD} = \\widehat{ACO} = 90^\\circ$ (do $CM \\perp BD$ và $AC \\perp OC$);<br>$\\widehat{CDM} = \\widehat{AOC}$ (chứng minh trên).<br>Vậy $\\triangle CMD \\backsim \\triangle ACO$ (g–g).",
+              "diem": "0,25 điểm"
+            }
+          ],
+          "tieuDeY": "Ý 2: Chứng minh $\\triangle CMD \\backsim \\triangle ACO$ (0,50 điểm)"
+        }
+      ],
+      "tongDiem": "1,0 điểm"
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b (1,0 điểm)",
+      "cacY": [
+        {
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$ nên $OA$ là đường trung trực của $BC$, suy ra $OA \\perp BC$ tại $H$.<br>Trong $\\triangle BHE$ vuông tại $H$ có $\\widehat{HBE} + \\widehat{HEB} = 90^\\circ \\quad (1)$.<br>Vì $AB \\perp OB$ tại $B$ nên $\\widehat{ABE} + \\widehat{OBE} = 90^\\circ \\quad (2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Lại có $OB = OE = R$ nên $\\triangle OBE$ cân tại $O$, suy ra $\\widehat{OBE} = \\widehat{OEB}$ hay $\\widehat{OBE} = \\widehat{HEB} \\quad (3)$.<br>Từ $(1), (2), (3)$ suy ra $\\widehat{ABE} = \\widehat{HBE}$ <em>(đã đính chính lỗi gõ ở bản gốc)</em>.<br>Hơn nữa, trong $\\triangle BHO$ vuông tại $H$ có $OH < OB = R = OE$ nên $H$ nằm giữa $O, E$ và $E$ nằm giữa $A, H$, suy ra tia $BE$ nằm giữa hai tia $BA, BH$. Vậy $BE$ là tia phân giác của $\\widehat{ABH}$.",
+              "diem": "0,25 điểm"
+            }
+          ],
+          "tieuDeY": "Ý 1: Chứng minh $BE$ là tia phân giác của $\\widehat{ABH}$ (0,50 điểm)"
+        },
+        {
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ và $\\triangle BHO$ có $\\widehat{ABO} = \\widehat{BHO} = 90^\\circ$ và $\\widehat{AOB}$ chung, suy ra $\\triangle ABO \\backsim \\triangle BHO$ (g–g).<br>Do đó $\\dfrac{OB}{OH} = \\dfrac{OA}{OB} \\Rightarrow OB^2 = OH \\cdot OA$.<br>Thay $OB = R$ và $OA = AE + OE = AE + R$, ta được $R^2 = OH \\cdot (AE + R) = OH \\cdot AE + OH \\cdot R \\quad (4)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $H$ nằm giữa $O$ và $E$ nên $HE = OE - OH = R - OH$, $HF = OF + OH = R + OH$ và $AF = AE + EF = AE + 2R$.<br>Ta có $AF \\cdot HE = (AE + 2R)(R - OH) = AE \\cdot R - AE \\cdot OH + 2R^2 - 2R \\cdot OH$.<br>Thay $(4)$ vào: $AF \\cdot HE = AE \\cdot R - AE \\cdot OH + 2(OH \\cdot AE + OH \\cdot R) - 2R \\cdot OH = AE \\cdot R + AE \\cdot OH = AE(R + OH) = AE \\cdot HF$.",
+              "diem": "0,25 điểm"
+            }
+          ],
+          "tieuDeY": "Ý 2: Chứng minh $AF \\cdot HE = AE \\cdot HF$ (0,50 điểm)"
+        }
+      ],
+      "tongDiem": "1,0 điểm"
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c (1,0 điểm)",
+      "cacY": [
+        {
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB \\perp BD$ (vì $AB \\perp OB$) và $CM \\perp BD$ (gt) nên $CM \\parallel AB$, suy ra $KM \\parallel AB$.<br>Xét $\\triangle ABD$ có $KM \\parallel AB$, theo hệ quả định lí Thales ta có $\\dfrac{KM}{AB} = \\dfrac{DM}{DB}$.<br>Vì $BD$ là đường kính của $(O)$ nên $DB = 2OD$, do đó $\\dfrac{KM}{AB} = \\dfrac{DM}{2OD} \\quad (5)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Theo câu a, $\\triangle CMD \\backsim \\triangle ACO$ nên $\\dfrac{MC}{AC} = \\dfrac{DM}{OC} = \\dfrac{DM}{OD}$ (vì $OC = OD = R$).<br>Mà $AB = AC$ (tính chất hai tiếp tuyến cắt nhau), kết hợp với $(5)$ suy ra $\\dfrac{KM}{AC} = \\dfrac{1}{2} \\cdot \\dfrac{DM}{OD} = \\dfrac{1}{2} \\cdot \\dfrac{MC}{AC} \\Rightarrow KM = \\dfrac{1}{2}MC$.<br>Vì $K$ nằm trên đoạn thẳng $CM$ nên $K$ là trung điểm của $CM$.",
+              "diem": "0,25 điểm"
+            }
+          ],
+          "tieuDeY": "Ý 1: Chứng minh $K$ là trung điểm của $CM$ (0,50 điểm)"
+        },
+        {
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle CMD \\backsim \\triangle ACO$ nên $\\widehat{OAC} = \\widehat{DCM} = 30^\\circ$.<br>Trong $\\triangle AHC$ vuông tại $H$, ta có $CH = AH \\cdot \\tan \\widehat{HAC} = 4 \\cdot \\tan 30^\\circ = \\dfrac{4\\sqrt{3}}{3}\\text{ cm}$.<br>Vì $H$ là trung điểm của $BC$ nên $BC = 2CH = \\dfrac{8\\sqrt{3}}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AHC$ và $\\triangle CHO$ có $\\widehat{AHC} = \\widehat{CHO} = 90^\\circ$ và $\\widehat{HAC} = \\widehat{HCO}$ (cùng phụ $\\widehat{ACH}$), nên $\\triangle AHC \\backsim \\triangle CHO$ (g–g).<br>Suy ra $\\dfrac{CH}{OH} = \\dfrac{AH}{CH} \\Rightarrow OH = \\dfrac{CH^2}{AH} = \\dfrac{(4\\sqrt{3}/3)^2}{4} = \\dfrac{4}{3}\\text{ cm}$.<br>Vậy $S_{BOC} = \\dfrac{1}{2} OH \\cdot BC = \\dfrac{1}{2} \\cdot \\dfrac{4}{3} \\cdot \\dfrac{8\\sqrt{3}}{3} = \\dfrac{16\\sqrt{3}}{9}\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            }
+          ],
+          "tieuDeY": "Ý 2: Tính $S_{BOC}$ khi $\\widehat{DCM} = 30^\\circ$, $AH = 4\\text{ cm}$ (0,50 điểm)"
+        }
+      ],
+      "tongDiem": "1,0 điểm"
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Hai tiếp tuyến $AB, AC$ tạo với bán kính hai góc vuông tại $B$ và $C$. Hai tam giác vuông $ABO$ và $ACO$ có chung cạnh huyền nào?",
+        "Để chứng minh $\\triangle CMD \\backsim \\triangle ACO$, em đã có cặp góc vuông tại $M$ và $C$. Hãy so sánh $\\widehat{CDB}$ và $\\widehat{AOC}$ với góc ở tâm $\\widehat{BOC}$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $OA \\perp BC$ tại $H$, sau đó dùng hai cặp góc phụ nhau với $\\widehat{OBE}$ và $\\widehat{OEB}$ trong tam giác cân $OBE$.",
+        "Chứng minh $\\triangle ABO \\backsim \\triangle BHO$ để rút ra $R^2 = OH \\cdot OA$, rồi thay $HE = R - OH$, $HF = R + OH$, $AF = AE + 2R$ vào vế trái $AF \\cdot HE$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Vì $CM$ và $AB$ cùng vuông góc với $BD$ nên $KM \\parallel AB$. Dùng hệ quả định lí Thales trong $\\triangle ABD$ rồi ghép với tỉ số từ $\\triangle CMD \\backsim \\triangle ACO$.",
+        "Từ $\\widehat{OAC} = \\widehat{DCM} = 30^\\circ$ và $AH = 4\\text{ cm}$, tính $CH$ trong $\\triangle AHC$ vuông, sau đó dùng $\\triangle AHC \\backsim \\triangle CHO$ tính $OH$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_59_manim.mp4",
+    "tieuDe": "Bài 59 · Tiếp tuyến đường tròn, phân giác và trung điểm K",
+    "thoiLuong": "10:29",
+    "thoiLuongGiay": 629.38,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài & Định hướng"
+      },
+      {
+        "giay": 55,
+        "ten": "Giả thiết – Kết luận"
+      },
+      {
+        "giay": 105,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 149,
+        "ten": "Câu a · Sơ đồ phân tích"
+      },
+      {
+        "giay": 203,
+        "ten": "Câu a · Lời giải chi tiết",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 268,
+        "ten": "Câu b · Sơ đồ phân tích"
+      },
+      {
+        "giay": 336,
+        "ten": "Câu b · Lời giải chi tiết",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 429,
+        "ten": "Câu c · Sơ đồ phân tích"
+      },
+      {
+        "giay": 507,
+        "ten": "Câu c · Lời giải chi tiết",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 587,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

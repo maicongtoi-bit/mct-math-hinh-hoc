@@ -191,7 +191,7 @@ LESSONS = [
         'cues': [0, 53, 86, 140, 186, 229, 283, 342, 361, 415, 467, 510, 562],
         'solutions': {'a': 186, 'b': 342, 'c': 467},
         'hashes': {
-            'c62375e4aa71ecf2e008ab6c3238e0296440194fd62c0e1bbe28f15343f57be9': 'bản MP4 Bài 14 (faststart, 720p)',
+            'd5461d4c104ca2c3b6544db99c5c66101e20844f0442d700ecbf09ebacbec100': 'bản MP4 Bài 14 (faststart, 720p)',
         },
     },
     {
@@ -282,7 +282,7 @@ LESSONS = [
         'cues': [0, 71, 137, 194, 262, 332, 404, 476, 561, 703],
         'solutions': {'a': 262, 'b': 404, 'c': 561},
         'hashes': {
-            '37a47e66bcd4857983a5ec2c6824f5000899d1e173c03ce2e67df1d6a969a1d9': 'bản MP4 Bài 21 (faststart, 720p)',
+            '3a207c0b4fe320addb77dc853c30450390bbf591db1e03607776dab473bff45f': 'bản MP4 Bài 21 (faststart, 720p)',
         },
     },
     {
@@ -334,7 +334,7 @@ LESSONS = [
         'cues': [0, 56, 101, 148, 196, 257, 306, 361, 415, 493],
         'solutions': {'a': 196, 'b': 306, 'c': 415},
         'hashes': {
-            '3cf3ceff20a616a1d2a46de49733d7ab4b13e66e6bce136544f27c9c90818ab6': 'bản MP4 Bài 25 (faststart, 720p)',
+            'f4993e056c1e40029670bda1192fd7b8bb197badd4ee761716034be658ca6e80': 'bản MP4 Bài 25 (faststart, 720p)',
         },
     },
     {
@@ -373,7 +373,7 @@ LESSONS = [
         'cues': [0, 56, 106, 151, 216, 277, 336, 405, 478, 564],
         'solutions': {'a': 216, 'b': 336, 'c': 478},
         'hashes': {
-            '72da46f29f21f1afb9924ab4f841f2f478a7d79c7f33d101f551c81c1d659166': 'bản MP4 Bài 28 (faststart, 720p)',
+            '358062e66277a918f2648b56d72a7b5dffd837f820a89dbf4344b5abbcd602c1': 'bản MP4 Bài 28 (faststart, 720p)',
         },
     },
     {
@@ -399,7 +399,7 @@ LESSONS = [
         'cues': [0, 46, 89, 140, 183, 236, 286, 360, 418, 561],
         'solutions': {'a': 183, 'b': 286, 'c': 418},
         'hashes': {
-            '4978af08efe7f88b6cddaca5c626a1f16064d67ead85d7a7e58db58bb87597a0': 'bản MP4 Bài 30 (faststart, 720p)',
+            '16bbbe536eee586f714681cbd9fe2b19ed3e9652b86818199c4818b36f427f7a': 'bản MP4 Bài 30 (faststart, 720p)',
         },
     },
     {
@@ -425,7 +425,7 @@ LESSONS = [
         'cues': [0, 72, 141, 206, 259, 324, 390, 469, 553, 713],
         'solutions': {'a': 259, 'b': 390, 'c': 553},
         'hashes': {
-            'f753c2518807a511e64589958a4d80b8b491192080a7ebff7f82a80009b92952': 'bản MP4 Bài 32 (faststart, 720p)',
+            '38878b8a655047f2a95e3bd635efef5ffe4149c217703e3130638a60c2eb96cb': 'bản MP4 Bài 32 (faststart, 720p)',
         },
     },
     {
@@ -451,7 +451,7 @@ LESSONS = [
         'cues': [0, 50, 98, 140, 192, 260, 325, 417, 480, 570],
         'solutions': {'a': 192, 'b': 325, 'c': 480},
         'hashes': {
-            'be67f0f698af1c020d3d3011a2c0ae751ca3766396207b28b9b8cea3dc81e5a2': 'bản MP4 Bài 34 (faststart, 720p)',
+            '09f49b33063d1e2bb29fa564d4ae71e56e6f1717b2fb6466ea2bf6370db21879': 'bản MP4 Bài 34 (faststart, 720p)',
         },
     },
     {
@@ -464,7 +464,7 @@ LESSONS = [
         'cues': [0, 58, 114, 163, 203, 260, 313, 400, 451, 556],
         'solutions': {'a': 203, 'b': 313, 'c': 451},
         'hashes': {
-            '657baad51218e0ecc98b2270057bda66eb8e4fa7839b3b052369abff7c33d508': 'bản MP4 Bài 35 (faststart, 720p)',
+            'd35d91f097f657e40709796b03c145baeb55fdbdc1c692f8d5b0c48b75a08082': 'bản MP4 Bài 35 (faststart, 720p)',
         },
     },
     {
@@ -477,7 +477,7 @@ LESSONS = [
         'cues': [0, 53, 99, 141, 185, 237, 293, 363, 424, 619],
         'solutions': {'a': 185, 'b': 293, 'c': 424},
         'hashes': {
-            'fdb6478b6b6e75d074a3edce1164683ee4af640a9707dd9dd1873ad229ac22f7': 'bản MP4 Bài 36 (faststart, 720p)',
+            '04b9060100f53c7e3b010f7e5ff6cdea05efd2873fd68b7402b7006beca1a942': 'bản MP4 Bài 36 (faststart, 720p)',
         },
     },
     {
@@ -490,7 +490,7 @@ LESSONS = [
         'cues': [0, 50, 94, 142, 208, 281, 343, 435, 507, 608],
         'solutions': {'a': 208, 'b': 343, 'c': 507},
         'hashes': {
-            'a2cd2f00dc4ae59385a9fa877d5806dd0a343c0fdd0f9f21f31cb4d722ad3b39': 'bản MP4 Bài 37 (faststart, 720p)',
+            '691ced49ac58ed3f0fecd8bd2f00349d1de28af8a6d891be05e03b21e63c8aee': 'bản MP4 Bài 37 (faststart, 720p)',
         },
     },
     {
@@ -503,7 +503,7 @@ LESSONS = [
         'cues': [0, 60, 117, 173, 230, 294, 344, 402, 455, 549],
         'solutions': {'a': 230, 'b': 344, 'c': 455},
         'hashes': {
-            'b1efdeed50cad96595da9df6568fbaa63ad414e643649e272569d22ca585cbee': 'bản MP4 Bài 38 (faststart, 720p)',
+            'da4c0babea173acd0fd47adfaf274dff6fb8d6e03240ccc292746eead4902cc1': 'bản MP4 Bài 38 (faststart, 720p)',
         },
     },
     {
@@ -516,7 +516,7 @@ LESSONS = [
         'cues': [0, 55, 105, 152, 195, 241, 304, 376, 442, 558],
         'solutions': {'a': 195, 'b': 304, 'c': 442},
         'hashes': {
-            'fc34046b287f1022b5bd725425dea54430f34e78675f977f0bd29d94ae11ebbc': 'bản MP4 Bài 39 (faststart, 720p)',
+            '5a5eb07274517c19053e290cd76c2d5bac532c8c079d08c30d047c3f32405c35': 'bản MP4 Bài 39 (faststart, 720p)',
         },
     },
     {
@@ -714,6 +714,71 @@ LESSONS = [
             'fa8cd41fd6006d1633c8dee0076151901354b0d8cbadf9eaf81adbfcc48e49e9': 'bản MP4 Bài 55 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-56',
+        'html': 'bai-56/bai-56.html',
+        'json': 'bai-56/bai-56-data.json',
+        'hinh': 'assets/bai-56.svg',
+        'video': 'bai-56/video/bai_56_hinh_hoc_mct.mp4',
+        'duration': '11:13',
+        'cues': [0, 62, 112, 156, 203, 255, 325, 416, 495, 616],
+        'solutions': {'a': 203, 'b': 325, 'c': 495},
+        'hashes': {
+            '7d5a28cddcb309e5a6b8dab206a07813cb6e02a4791c70ed5451ab0fc23eca77': 'bản MP4 Bài 56 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-57',
+        'html': 'bai-57/bai-57.html',
+        'json': 'bai-57/bai-57-data.json',
+        'hinh': 'assets/bai-57.svg',
+        'video': 'bai-57/video/bai_57_manim.mp4',
+        'duration': '09:00',
+        'cues': [0, 47, 85, 130, 172, 219, 262, 337, 388, 500],
+        'solutions': {'a': 172, 'b': 262, 'c': 388},
+        'hashes': {
+            '58b40fbbc17ebe8d8badad8122ced78662d8f3d21097463003f7f4596f362001': 'bản MP4 Bài 57 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-58',
+        'html': 'bai-58/bai-58.html',
+        'json': 'bai-58/bai-58-data.json',
+        'hinh': 'assets/bai-58.svg',
+        'video': 'bai-58/video/bai_58_hinh_hoc_manim.mp4',
+        'duration': '09:10',
+        'cues': [0, 53, 97, 148, 193, 252, 299, 390, 436, 507],
+        'solutions': {'a': 193, 'b': 299, 'c': 436},
+        'hashes': {
+            '32e24ab9bddfe40eaa7e2e7d57c5043baf3c5e9edfeb00ccc178dd58ba5a9d88': 'bản MP4 Bài 58 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-59',
+        'html': 'bai-59/bai-59.html',
+        'json': 'bai-59/bai-59-data.json',
+        'hinh': 'assets/bai-59.svg',
+        'video': 'bai-59/video/bai_59_manim.mp4',
+        'duration': '10:29',
+        'cues': [0, 55, 105, 149, 203, 268, 336, 429, 507, 587],
+        'solutions': {'a': 203, 'b': 336, 'c': 507},
+        'hashes': {
+            'e7b4cfc87a34d0b8332f14e1faa9f8f85d463eb122fe1a4d019589011443f5ce': 'bản MP4 Bài 59 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-60',
+        'html': 'bai-60/bai-60.html',
+        'json': 'bai-60/bai-60-data.json',
+        'hinh': 'assets/bai-60.svg',
+        'video': 'bai-60/video/bai_60_manim.mp4',
+        'duration': '12:46',
+        'cues': [0, 72, 126, 177, 218, 257, 343, 425, 536, 675],
+        'solutions': {'a': 218, 'b': 343, 'c': 425},
+        'hashes': {
+            '1bbf770f09490d1450b0baf98aa4a784e232393ee729d46e1bb5e12093ac4b7f': 'bản MP4 Bài 60 (faststart, 720p)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -739,7 +804,7 @@ def check_local():
     entry = 'window.WEB_HINH_HOC = '
     ensure(entry in source and 'src="data.js"' in home, 'Không tìm thấy dữ liệu trang chủ.')
     items = json.loads(source.split(entry, 1)[1].strip().rstrip(';'))['baiHoc']
-    ensure(len(items) == len({b['ma'] for b in items}) == 55, 'Kiểm tra lại 55 mã bài.')
+    ensure(len(items) == len({b['ma'] for b in items}) == 60, 'Kiểm tra lại 60 mã bài.')
     published_ids = {item['ma'] for item in items if item['trangThai'] == 'da-dang'}
     expected_ids = {spec['ma'] for spec in LESSONS}
     ensure(published_ids == expected_ids, f'Trạng thái da-dang khác dự kiến: {published_ids} != {expected_ids}')
@@ -765,7 +830,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55'}
+        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

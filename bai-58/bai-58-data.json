@@ -1,0 +1,634 @@
+{
+  "ma": "bai-58",
+  "soThuTu": 58,
+  "tongSoBaiDuAn": 60,
+  "ten": "Bài 58 — Đường tròn, tiếp tuyến và hệ thức đồng dạng",
+  "tenNgan": "Bài 58 — Đường tròn, tiếp tuyến và hệ thức đồng dạng",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tam giác đồng dạng",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Cho (O; R) và điểm A ngoài (O) với OA > 2R, hai tiếp tuyến AB, AC, H = OA ∩ BC, đường kính CD, E = AD ∩ (O): chứng minh A, B, O, C đồng viên, BD ∥ OA, AH · AO = AE · AD và góc AHE = góc ADO. Khi OA = 3R, tính BC = (4R√2)/3 và diện tích tứ giác ABOC = 2R²√2.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và điểm $A$ nằm ngoài đường tròn sao cho $OA > 2R$. Kẻ hai tiếp tuyến $AB, AC$ với đường tròn ($B, C$ là các tiếp điểm). Đoạn thẳng $OA$ cắt dây cung $BC$ tại $H$. Vẽ đường kính $CD$ của đường tròn $(O)$. Đường thẳng $AD$ cắt đường tròn $(O)$ tại điểm thứ hai là $E$ ($E \\neq D$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh bốn điểm $A, B, O, C$ cùng thuộc một đường tròn và $BD \\parallel OA$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh hệ thức $AH \\cdot AO = AE \\cdot AD$ và chứng minh $\\widehat{AHE} = \\widehat{ADO}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Cho $OA = 3R$. Tính theo $R$ độ dài đoạn thẳng $BC$ và diện tích của tứ giác $ABOC$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "nhanhId": "a1",
+      "cau": "a",
+      "tieuDe": "Câu a (ý 1) — Chứng minh bốn điểm $A, B, O, C$ cùng thuộc một đường tròn",
+      "moTa": "Đọc từ trên xuống để hiểu tư duy ngược; đọc theo chiều mũi tên đi lên để viết lời giải.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "Bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$"
+        },
+        {
+          "id": "a1_m1",
+          "level": 1,
+          "col": -1,
+          "kind": "step",
+          "content": "$\\triangle ABO$ vuông tại $B$ nội tiếp đường tròn đường kính $AO$"
+        },
+        {
+          "id": "a1_m2",
+          "level": 1,
+          "col": 1,
+          "kind": "step",
+          "content": "$\\triangle ACO$ vuông tại $C$ nội tiếp đường tròn đường kính $AO$"
+        },
+        {
+          "id": "a1_g1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$AB$ là tiếp tuyến của $(O)$ tại $B \\Rightarrow AB \\perp OB \\Rightarrow \\widehat{ABO} = 90^\\circ$"
+        },
+        {
+          "id": "a1_g2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$AC$ là tiếp tuyến của $(O)$ tại $C \\Rightarrow AC \\perp OC \\Rightarrow \\widehat{ACO} = 90^\\circ$"
+        }
+      ],
+      "edges": [
+        [
+          "a1_m1",
+          "a1_kl"
+        ],
+        [
+          "a1_m2",
+          "a1_kl"
+        ],
+        [
+          "a1_g1",
+          "a1_m1"
+        ],
+        [
+          "a1_g2",
+          "a1_m2"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_m1",
+        "a1_m2",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_m1",
+        "a1_m2",
+        "a1_kl"
+      ]
+    },
+    {
+      "nhanhId": "a2",
+      "cau": "a",
+      "tieuDe": "Câu a (ý 2) — Chứng minh $BD \\parallel OA$",
+      "moTa": "Chứng minh cả hai đường thẳng $BD$ và $OA$ cùng vuông góc với dây cung $BC$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$BD \\parallel OA$"
+        },
+        {
+          "id": "a2_m1",
+          "level": 1,
+          "col": -1,
+          "kind": "step",
+          "content": "$OA \\perp BC$ tại $H$ (và $H$ là trung điểm $BC$)"
+        },
+        {
+          "id": "a2_m2",
+          "level": 1,
+          "col": 1,
+          "kind": "step",
+          "content": "$BD \\perp BC$"
+        },
+        {
+          "id": "a2_g1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$AB = AC$ (t/c 2 tiếp tuyến cắt nhau) và $OB = OC = R \\Rightarrow OA$ là trung trực $BC$"
+        },
+        {
+          "id": "a2_g2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\widehat{DBC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $CD$)"
+        }
+      ],
+      "edges": [
+        [
+          "a2_m1",
+          "a2_kl"
+        ],
+        [
+          "a2_m2",
+          "a2_kl"
+        ],
+        [
+          "a2_g1",
+          "a2_m1"
+        ],
+        [
+          "a2_g2",
+          "a2_m2"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_m1",
+        "a2_m2",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_m1",
+        "a2_g2",
+        "a2_m2",
+        "a2_kl"
+      ]
+    },
+    {
+      "nhanhId": "b1",
+      "cau": "b",
+      "tieuDe": "Câu b (ý 1) — Chứng minh $AH \\cdot AO = AE \\cdot AD$",
+      "moTa": "Dùng cầu nối $AB^2 = AC^2$, chứng minh từng hệ thức qua hai cặp tam giác vuông đồng dạng (chuẩn GDPT 2018).",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$AH \\cdot AO = AE \\cdot AD$"
+        },
+        {
+          "id": "b1_m1",
+          "level": 1,
+          "col": -1,
+          "kind": "step",
+          "content": "$AB^2 = AH \\cdot AO$ (và $AB = AC$)"
+        },
+        {
+          "id": "b1_m2",
+          "level": 1,
+          "col": 1,
+          "kind": "step",
+          "content": "$AC^2 = AE \\cdot AD$"
+        },
+        {
+          "id": "b1_s1",
+          "level": 2,
+          "col": -1,
+          "kind": "reason",
+          "content": "$\\triangle ABH \\backsim \\triangle AOB$ (g.g): $\\widehat{BAH}$ chung, $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$"
+        },
+        {
+          "id": "b1_s2",
+          "level": 2,
+          "col": 1,
+          "kind": "reason",
+          "content": "$\\triangle ACE \\backsim \\triangle ADC$ (g.g): $\\widehat{CAE}$ chung, $\\widehat{AEC} = \\widehat{ACD} = 90^\\circ$"
+        },
+        {
+          "id": "b1_g2",
+          "level": 3,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\widehat{CED} = 90^\\circ$ (chắn nửa đ.tròn) $\\Rightarrow \\widehat{AEC} = 90^\\circ$ (kề bù); $AC \\perp CD$"
+        }
+      ],
+      "edges": [
+        [
+          "b1_m1",
+          "b1_kl"
+        ],
+        [
+          "b1_m2",
+          "b1_kl"
+        ],
+        [
+          "b1_s1",
+          "b1_m1"
+        ],
+        [
+          "b1_s2",
+          "b1_m2"
+        ],
+        [
+          "b1_g2",
+          "b1_s2"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_m1",
+        "b1_s1",
+        "b1_m2",
+        "b1_s2",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_s1",
+        "b1_m1",
+        "b1_g2",
+        "b1_s2",
+        "b1_m2",
+        "b1_kl"
+      ]
+    },
+    {
+      "nhanhId": "b2",
+      "cau": "b",
+      "tieuDe": "Câu b (ý 2) — Chứng minh $\\widehat{AHE} = \\widehat{ADO}$",
+      "moTa": "Đưa hệ thức tích từ ý 1 về tỉ lệ thức cạnh để chứng minh $\\triangle AHE \\backsim \\triangle ADO$ theo trường hợp (c.g.c).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$\\widehat{AHE} = \\widehat{ADO}$ (hai góc tương ứng)"
+        },
+        {
+          "id": "b2_m1",
+          "level": 1,
+          "col": 0,
+          "kind": "step",
+          "content": "$\\triangle AHE \\backsim \\triangle ADO$ (c.g.c)"
+        },
+        {
+          "id": "b2_g1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$\\widehat{HAE}$ là góc chung ($H \\in OA,\\ E \\in AD$)"
+        },
+        {
+          "id": "b2_g2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\dfrac{AH}{AD} = \\dfrac{AE}{AO}$ (suy từ $AH \\cdot AO = AE \\cdot AD$)"
+        }
+      ],
+      "edges": [
+        [
+          "b2_m1",
+          "b2_kl"
+        ],
+        [
+          "b2_g1",
+          "b2_m1"
+        ],
+        [
+          "b2_g2",
+          "b2_m1"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_m1",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_m1",
+        "b2_kl"
+      ]
+    },
+    {
+      "nhanhId": "c1",
+      "cau": "c",
+      "tieuDe": "Câu c (ý 1) — Tính độ dài đoạn thẳng $BC$ theo $R$ khi $OA = 3R$",
+      "moTa": "Tính $AB$ bằng Pythagore, sau đó tính đường cao $HB$ của $\\triangle ABO$ vuông tại $B$ bằng công thức diện tích.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$BC = 2HB = \\dfrac{4R\\sqrt{2}}{3}$"
+        },
+        {
+          "id": "c1_m1",
+          "level": 1,
+          "col": 0,
+          "kind": "step",
+          "content": "$HB = \\dfrac{AB \\cdot OB}{OA} = \\dfrac{2R\\sqrt{2}}{3}$ (từ $2S_{ABO} = AB \\cdot OB = HB \\cdot OA$)"
+        },
+        {
+          "id": "c1_g1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "Pythagore $\\triangle ABO$ vuông tại $B$: $AB = \\sqrt{OA^2 - OB^2} = 2R\\sqrt{2}$"
+        },
+        {
+          "id": "c1_g2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$H$ là trung điểm $BC$ và $HB \\perp OA$ (chứng minh câu a)"
+        }
+      ],
+      "edges": [
+        [
+          "c1_m1",
+          "c1_kl"
+        ],
+        [
+          "c1_g1",
+          "c1_m1"
+        ],
+        [
+          "c1_g2",
+          "c1_m1"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_m1",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_m1",
+        "c1_kl"
+      ]
+    },
+    {
+      "nhanhId": "c2",
+      "cau": "c",
+      "tieuDe": "Câu c (ý 2) — Tính diện tích tứ giác $ABOC$ theo $R$",
+      "moTa": "Tách tứ giác $ABOC$ theo đường chéo $OA$ (hoặc dùng công thức tứ giác có hai đường chéo vuông góc $OA \\perp BC$).",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$S_{ABOC} = \\dfrac{1}{2} \\cdot \\dfrac{4R\\sqrt{2}}{3} \\cdot 3R = 2\\sqrt{2}\\,R^2$"
+        },
+        {
+          "id": "c2_m1",
+          "level": 1,
+          "col": 0,
+          "kind": "step",
+          "content": "$S_{ABOC} = S_{ABO} + S_{ACO} = \\dfrac{1}{2}BH \\cdot OA + \\dfrac{1}{2}CH \\cdot OA = \\dfrac{1}{2}BC \\cdot OA$"
+        },
+        {
+          "id": "c2_g1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$BC = \\dfrac{4R\\sqrt{2}}{3}$ và $OA = 3R$"
+        },
+        {
+          "id": "c2_g2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$OA \\perp BC$ tại $H$ ($BH + CH = BC$)"
+        }
+      ],
+      "edges": [
+        [
+          "c2_m1",
+          "c2_kl"
+        ],
+        [
+          "c2_g1",
+          "c2_m1"
+        ],
+        [
+          "c2_g2",
+          "c2_m1"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_m1",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g2",
+        "c2_g1",
+        "c2_m1",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh bốn điểm $A, B, O, C$ cùng thuộc một đường tròn và $BD \\parallel OA$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1 · Chứng minh bốn điểm $A, B, O, C$ cùng thuộc một đường tròn (0,50 điểm)",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là hai tiếp tuyến của đường tròn $(O)$ lần lượt tại $B, C$ nên $AB \\perp OB$ và $AC \\perp OC$, suy ra $\\widehat{ABO} = 90^\\circ$ và $\\widehat{ACO} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$ cùng có cạnh huyền $AO$, nên hai tam giác này cùng nội tiếp đường tròn đường kính $AO$. Vậy bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $AO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2 · Chứng minh $BD \\parallel OA$ (0,50 điểm)",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$ (bán kính đường tròn $(O)$). Suy ra $OA$ là đường trung trực của đoạn thẳng $BC$, do đó $OA \\perp BC$ tại $H$ và $H$ là trung điểm của $BC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, $\\widehat{DBC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $CD$) $\\Rightarrow BD \\perp BC$. Vì $BD \\perp BC$ và $OA \\perp BC$ nên $BD \\parallel OA$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AH \\cdot AO = AE \\cdot AD$ và $\\widehat{AHE} = \\widehat{ADO}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1 · Chứng minh $AH \\cdot AO = AE \\cdot AD$ (0,50 điểm)",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABH$ và $\\triangle AOB$ có: $\\widehat{BAH}$ là góc chung và $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$. Suy ra $\\triangle ABH \\backsim \\triangle AOB$ (g.g) $\\Rightarrow \\dfrac{AB}{AO} = \\dfrac{AH}{AB} \\Rightarrow AB^2 = AH \\cdot AO$ (1).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{CED} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $CD$). Vì $E \\in AD$ nên $\\widehat{AEC} = 180^\\circ - \\widehat{CED} = 90^\\circ$ (hai góc kề bù); lại có $\\widehat{ACD} = 90^\\circ$ (vì $AC \\perp OC$ mà $O \\in CD$). Xét $\\triangle ACE$ và $\\triangle ADC$ có: $\\widehat{CAE}$ chung và $\\widehat{AEC} = \\widehat{ACD} = 90^\\circ \\Rightarrow \\triangle ACE \\backsim \\triangle ADC$ (g.g) $\\Rightarrow \\dfrac{AC}{AD} = \\dfrac{AE}{AC} \\Rightarrow AC^2 = AE \\cdot AD$ (2). Vì $AB = AC$ nên từ (1) và (2) suy ra $AH \\cdot AO = AE \\cdot AD$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2 · Chứng minh $\\widehat{AHE} = \\widehat{ADO}$ (0,50 điểm)",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ hệ thức $AH \\cdot AO = AE \\cdot AD$, ta suy ra tỉ lệ thức $\\dfrac{AH}{AD} = \\dfrac{AE}{AO}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AHE$ và $\\triangle ADO$ có: $\\widehat{HAE}$ là góc chung (do $H \\in OA,\\ E \\in AD$) và $\\dfrac{AH}{AD} = \\dfrac{AE}{AO}$. Suy ra $\\triangle AHE \\backsim \\triangle ADO$ (c.g.c), do đó $\\widehat{AHE} = \\widehat{ADO}$ (hai góc tương ứng, đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Cho $OA = 3R$. Tính theo $R$ độ dài đoạn thẳng $BC$ và diện tích tứ giác $ABOC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1 · Tính độ dài đoạn thẳng $BC$ theo $R$ (0,50 điểm)",
+          "cacBuoc": [
+            {
+              "noiDung": "Áp dụng định lí Pythagore cho $\\triangle ABO$ vuông tại $B$, ta có: $AB = \\sqrt{OA^2 - OB^2} = \\sqrt{(3R)^2 - R^2} = \\sqrt{8R^2} = 2R\\sqrt{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét diện tích $\\triangle ABO$ vuông tại $B$ có đường cao $HB$: $S_{ABO} = \\dfrac{1}{2}AB \\cdot OB = \\dfrac{1}{2}HB \\cdot OA \\Rightarrow HB = \\dfrac{AB \\cdot OB}{OA} = \\dfrac{2R\\sqrt{2} \\cdot R}{3R} = \\dfrac{2R\\sqrt{2}}{3}$. Vì $H$ là trung điểm của $BC$ (câu a) nên $BC = 2HB = \\dfrac{4R\\sqrt{2}}{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2 · Tính diện tích tứ giác $ABOC$ theo $R$ (0,50 điểm)",
+          "cacBuoc": [
+            {
+              "noiDung": "Chia tứ giác $ABOC$ theo đường chéo $OA$ thành hai tam giác $\\triangle ABO$ và $\\triangle ACO$ (với $OA \\perp BC$ tại $H$): $S_{ABOC} = S_{ABO} + S_{ACO} = \\dfrac{1}{2}BH \\cdot OA + \\dfrac{1}{2}CH \\cdot OA = \\dfrac{1}{2}(BH + CH) \\cdot OA = \\dfrac{1}{2}BC \\cdot OA$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Thay $BC = \\dfrac{4R\\sqrt{2}}{3}$ và $OA = 3R$, ta được: $S_{ABOC} = \\dfrac{1}{2} \\cdot \\dfrac{4R\\sqrt{2}}{3} \\cdot 3R = 2\\sqrt{2}\\,R^2$. (Kiểm chứng: $S_{ABOC} = 2S_{ABO} = AB \\cdot OB = 2R\\sqrt{2} \\cdot R = 2\\sqrt{2}\\,R^2$.)",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Hai tiếp tuyến $AB, AC$ cho $\\widehat{ABO} = \\widehat{ACO} = 90^\\circ$, nên hai tam giác vuông $\\triangle ABO, \\triangle ACO$ cùng nội tiếp đường tròn đường kính $AO$.",
+        "Để chứng minh $BD \\parallel OA$, chỉ ra cả hai đường thẳng cùng vuông góc với dây cung $BC$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $AB^2 = AH \\cdot AO$ qua $\\triangle ABH \\backsim \\triangle AOB$ (g.g) và $AC^2 = AE \\cdot AD$ qua $\\triangle ACE \\backsim \\triangle ADC$ (g.g), nhớ nêu rõ $\\widehat{AEC} = 90^\\circ$ (kề bù $\\widehat{CED}$) và $\\widehat{ACD} = 90^\\circ$.",
+        "Từ đó lập tỉ lệ $\\dfrac{AH}{AD} = \\dfrac{AE}{AO}$ kết hợp góc chung $\\widehat{HAE}$ để có $\\triangle AHE \\backsim \\triangle ADO$ (c.g.c)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng Pythagore trong $\\triangle ABO$ vuông tại $B$ tìm $AB = 2R\\sqrt{2}$, dùng công thức diện tích tìm $HB = \\dfrac{AB \\cdot OB}{OA} = \\dfrac{2R\\sqrt{2}}{3}$, rồi nhân đôi được $BC = 2HB$.",
+        "Cuối cùng dùng $S_{ABOC} = \\dfrac{1}{2}BC \\cdot OA$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_58_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 58 · Đường tròn, tiếp tuyến và hệ thức đồng dạng",
+    "thoiLuong": "09:10",
+    "thoiLuongGiay": 550.13,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Chặng 1: Đọc và phân tích đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Chặng 2: Tóm tắt Giả thiết – Kết luận"
+      },
+      {
+        "giay": 97,
+        "ten": "Chặng 3: Vẽ hình từng bước"
+      },
+      {
+        "giay": 148,
+        "ten": "Câu a — Sơ đồ phân tích đi lên"
+      },
+      {
+        "giay": 193,
+        "ten": "Câu a — Lời giải chi tiết",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 252,
+        "ten": "Câu b — Sơ đồ phân tích đi lên"
+      },
+      {
+        "giay": 299,
+        "ten": "Câu b — Lời giải chi tiết",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 390,
+        "ten": "Câu c — Sơ đồ phân tích đi lên"
+      },
+      {
+        "giay": 436,
+        "ten": "Câu c — Lời giải chi tiết",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 507,
+        "ten": "Chặng 5: Một số sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Hình vẽ Bài 57: Đường tròn (O; R), tiếp tuyến MA, MB, đường kính AC và các điểm E, F, H, N, K, D">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7fcfc" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </radialGradient>
+  </defs>
+  <rect x="6.00" y="76.91" width="468.00" height="326.18" rx="14" fill="url(#bgGlow)" />
+
+  
+  <circle cx="308.55" cy="232.91" r="134.25" fill="none" stroke="#1E1A1B" stroke-width="1.9" />
+
+  
+  <path d="M 241.42 116.64 L 233.64 121.13 L 238.13 128.91 L 245.91 124.42 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1" />
+  <path d="M 241.42 232.91 L 250.40 232.91 L 250.40 223.93 L 241.42 223.93 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1" />
+
+  
+  <line class="seg" x1="40.04" y1="232.91" x2="241.42" y2="116.64" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round" />
+  <line class="seg" x1="40.04" y1="232.91" x2="241.42" y2="349.18" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round" />
+  <line class="seg" x1="40.04" y1="232.91" x2="308.55" y2="232.91" stroke="#1E1A1B" stroke-width="1.6" stroke-linecap="round" />
+  <line class="seg" x1="241.42" y1="116.64" x2="375.67" y2="349.18" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round" />
+  <line class="seg" x1="241.42" y1="116.64" x2="241.42" y2="349.18" stroke="#1E1A1B" stroke-width="1.7" stroke-linecap="round" />
+  <line class="seg" x1="40.04" y1="232.91" x2="375.67" y2="349.18" stroke="#1E1A1B" stroke-width="1.5" stroke-linecap="round" />
+  <line class="seg" x1="241.42" y1="116.64" x2="160.87" y2="349.18" stroke="#1E1A1B" stroke-width="1.5" stroke-linecap="round" />
+  <line class="seg" x1="160.87" y1="349.18" x2="375.67" y2="349.18" stroke="#1E1A1B" stroke-width="1.5" stroke-linecap="round" />
+  <line class="seg" x1="160.87" y1="349.18" x2="321.97" y2="256.17" stroke="#1C7378" stroke-width="1.6" stroke-linecap="round" />
+  <line class="seg" x1="201.14" y1="232.91" x2="241.42" y2="302.67" stroke="#2C5D96" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3" />
+
+  
+  <line class="seg" x1="241.42" y1="349.18" x2="201.14" y2="232.91" stroke="#C62828" stroke-width="1.9" stroke-linecap="round" />
+  <line class="seg" x1="201.14" y1="232.91" x2="321.97" y2="256.17" stroke="#C62828" stroke-width="1.9" stroke-linecap="round" />
+  <line class="seg" x1="241.42" y1="349.18" x2="321.97" y2="256.17" stroke="#C62828" stroke-width="1.9" stroke-linecap="round" />
+
+  
+  <circle cx="308.55" cy="232.91" r="3.2" fill="#1E1A1B" /><text x="321.78" y="226.29" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">O</text><circle cx="40.04" cy="232.91" r="3.2" fill="#1E1A1B" /><text x="24.91" y="238.58" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">M</text><circle cx="241.42" cy="116.64" r="3.2" fill="#1E1A1B" /><text x="235.75" y="104.33" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">A</text><circle cx="241.42" cy="349.18" r="3.2" fill="#1E1A1B" /><text x="247.09" y="368.11" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">B</text><circle cx="375.67" cy="349.18" r="3.2" fill="#1E1A1B" /><text x="389.85" y="364.33" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">C</text><circle cx="241.42" cy="232.91" r="3.2" fill="#1E1A1B" /><text x="252.76" y="225.35" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">H</text><circle cx="201.14" cy="232.91" r="3.2" fill="#1E1A1B" /><text x="195.47" y="220.62" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">N</text><circle cx="183.88" cy="282.73" r="3.2" fill="#1E1A1B" /><text x="168.71" y="288.41" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">E</text><circle cx="241.42" cy="302.67" r="3.2" fill="#1E1A1B" /><text x="227.24" y="298.90" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">F</text><circle cx="160.87" cy="349.18" r="3.2" fill="#1E1A1B" /><text x="146.68" y="364.33" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">K</text><circle cx="321.97" cy="256.17" r="3.2" fill="#1E1A1B" /><text x="337.10" y="263.73" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.2" paint-order="stroke">D</text>
+</svg>

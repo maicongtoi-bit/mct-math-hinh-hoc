@@ -1,0 +1,731 @@
+{
+  "ma": "bai-56",
+  "soThuTu": 56,
+  "tongSoBaiDuAn": 60,
+  "ten": "Bài 56 — Hai tiếp tuyến cắt nhau, trực tâm và định lí Thalès",
+  "tenNgan": "Bài 56 — Hai tiếp tuyến, trực tâm và tính độ dài",
+  "chuDe": "Đường tròn & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Ôn luyện tứ giác nội tiếp từ hai tiếp tuyến cắt nhau, đồng dạng c.g.c qua tích bằng nhau, trực tâm chứng minh song song và tính độ dài theo R nhờ hệ quả định lí Thalès.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và điểm $A$ sao cho $OA = 2R$. Từ điểm $A$, vẽ hai tiếp tuyến $AB, AC$ của $(O)$ ($B, C$ là các tiếp điểm). Đoạn thẳng $OA$ cắt $BC$ tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $ABOC$ nội tiếp và $OA \\perp BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Vẽ đường kính $BD$ của đường tròn $(O)$. Gọi $E$ và $F$ lần lượt là giao điểm của $AD$ với $(O)$ và $BC$ ($E \\neq D$). Chứng minh $AB^2 = AH \\cdot AO$ và $\\widehat{AHE} = \\widehat{ADB}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $I$ là giao điểm của $BE$ và $CD$. Chứng minh $IF \\parallel AB$ và tính độ dài $IF$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -2.0,
+        0.0
+      ],
+      "B": [
+        -0.5,
+        0.866
+      ],
+      "C": [
+        -0.5,
+        -0.866
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "D": [
+        0.5,
+        -0.866
+      ],
+      "E": [
+        -0.9286,
+        -0.3712
+      ],
+      "F": [
+        -0.5,
+        -0.5196
+      ],
+      "I": [
+        -1.1,
+        -0.866
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $ABOC$ nội tiếp",
+      "moTa": "Hai tam giác vuông có chung cạnh huyền $OA$ cùng nội tiếp đường tròn đường kính $OA$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $ABOC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$A, B, O, C$ cùng thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_b",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($\\widehat{ABO} = 90^\\circ$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_c",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($\\widehat{ACO} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$AB, AC$ là hai tiếp tuyến của $(O)$ tại $B, C$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_b"
+        ],
+        [
+          "a1_gt",
+          "a1_c"
+        ],
+        [
+          "a1_b",
+          "a1_4d"
+        ],
+        [
+          "a1_c",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_b",
+        "a1_c",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_b",
+        "a1_c",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $OA \\perp BC$",
+      "moTa": "Chứng minh $OA$ là đường trung trực của đoạn thẳng $BC$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$OA \\perp BC$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_tt",
+          "content": "$OA$ là đường trung trực của đoạn thẳng $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ab",
+          "content": "$AB = AC$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_ob",
+          "content": "$OB = OC = R$ (cùng là bán kính của $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_ab",
+          "a2_tt"
+        ],
+        [
+          "a2_ob",
+          "a2_tt"
+        ],
+        [
+          "a2_tt",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_tt",
+        "a2_ab",
+        "a2_ob"
+      ],
+      "forward": [
+        "a2_ab",
+        "a2_ob",
+        "a2_tt",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AB^2 = AH \\cdot AO$",
+      "moTa": "Đưa đẳng thức tích về tỉ số hai cạnh của cặp tam giác đồng dạng (theo GDPT 2018).",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AB^2 = AH \\cdot AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ts",
+          "content": "$\\dfrac{AB}{AO} = \\dfrac{AH}{AB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle AHB \\backsim \\triangle ABO$ (g.g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{BAH}$ là góc chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$ (cmt)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_dd"
+        ],
+        [
+          "b1_g2",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ts"
+        ],
+        [
+          "b1_ts",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ts",
+        "b1_dd",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_dd",
+        "b1_ts",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{AHE} = \\widehat{ADB}$",
+      "moTa": "Tạo cầu nối $AB^2 = AE \\cdot AD$ để chứng minh $\\triangle AHE \\backsim \\triangle ADO$ (c.g.c).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{AHE} = \\widehat{ADB}$ (do $\\widehat{ADO} = \\widehat{ADB}$, $O \\in BD$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle AHE \\backsim \\triangle ADO$ (c.g.c)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_gc",
+          "content": "$\\widehat{HAE}$ là góc chung",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_ts",
+          "content": "$\\dfrac{AH}{AD} = \\dfrac{AE}{AO} \\Leftrightarrow AH \\cdot AO = AE \\cdot AD$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_c1",
+          "content": "$AB^2 = AH \\cdot AO$ (ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_c2",
+          "content": "$AB^2 = AE \\cdot AD$ ($\\triangle AEB \\backsim \\triangle ABD$, g.g)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_v",
+          "content": "$\\widehat{BED} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_v",
+          "b2_c2"
+        ],
+        [
+          "b2_c1",
+          "b2_ts"
+        ],
+        [
+          "b2_c2",
+          "b2_ts"
+        ],
+        [
+          "b2_gc",
+          "b2_dd"
+        ],
+        [
+          "b2_ts",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_dd",
+        "b2_gc",
+        "b2_ts",
+        "b2_c1",
+        "b2_c2",
+        "b2_v"
+      ],
+      "forward": [
+        "b2_v",
+        "b2_c2",
+        "b2_c1",
+        "b2_ts",
+        "b2_gc",
+        "b2_dd",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $IF \\parallel AB$",
+      "moTa": "Chứng minh $IF$ và $AB$ cùng vuông góc với đường kính $BD$ nhờ trực tâm $F$ của $\\triangle IBD$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$IF \\parallel AB$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ab",
+          "content": "$AB \\perp BD$ ($AB$ là tiếp tuyến của $(O)$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_if",
+          "content": "$IF \\perp BD$ ($IF$ là đường cao thứ ba của $\\triangle IBD$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$F$ là trực tâm của $\\triangle IBD$ ($F = DE \\cap BC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_d1",
+          "content": "$DE \\perp IB$ ($\\widehat{BED} = 90^\\circ$)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        },
+        {
+          "id": "c1_d2",
+          "content": "$BC \\perp ID$ ($\\widehat{BCD} = 90^\\circ$)",
+          "level": 3,
+          "col": 2,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_d1",
+          "c1_tt"
+        ],
+        [
+          "c1_d2",
+          "c1_tt"
+        ],
+        [
+          "c1_tt",
+          "c1_if"
+        ],
+        [
+          "c1_ab",
+          "c1_kl"
+        ],
+        [
+          "c1_if",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ab",
+        "c1_if",
+        "c1_tt",
+        "c1_d1",
+        "c1_d2"
+      ],
+      "forward": [
+        "c1_d1",
+        "c1_d2",
+        "c1_tt",
+        "c1_if",
+        "c1_ab",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính độ dài $IF$ theo $R$",
+      "moTa": "Khai thác $OA = 2R$ tính $AH, HC, CD$, dùng hệ quả định lí Thalès tìm $CF$ rồi dùng $\\cos 60^\\circ$ tính $IF$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$IF = \\dfrac{CF}{\\cos 60^\\circ} = \\dfrac{2\\sqrt{3}}{5}R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_g",
+          "content": "$\\widehat{IFC} = \\widehat{ABC} = 60^\\circ$ ($IF \\parallel AB$, $\\triangle ABC$ đều)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_cf",
+          "content": "$CF = \\dfrac{\\sqrt{3}}{5}R$ (từ $FH + CF = HC = \\dfrac{R\\sqrt{3}}{2}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_th",
+          "content": "Hệ quả Thalès ($AH \\parallel CD$): $\\dfrac{FH}{CF} = \\dfrac{AH}{CD} = \\dfrac{3}{2}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$OA = 2R \\Rightarrow AB = BC = R\\sqrt{3},\\; AH = \\dfrac{3R}{2},\\; CD = R$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_g"
+        ],
+        [
+          "c2_gt",
+          "c2_th"
+        ],
+        [
+          "c2_th",
+          "c2_cf"
+        ],
+        [
+          "c2_g",
+          "c2_kl"
+        ],
+        [
+          "c2_cf",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_g",
+        "c2_cf",
+        "c2_th",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_th",
+        "c2_cf",
+        "c2_g",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $ABOC$ nội tiếp và $OA \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $ABOC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là các tiếp tuyến của đường tròn $(O)$ tại $B, C$ nên $AB \\perp OB$ và $AC \\perp OC$.<br>Suy ra $\\widehat{ABO} = 90^\\circ$ và $\\widehat{ACO} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tam giác $ABO$ vuông tại $B$ nên $B$ thuộc đường tròn đường kính $OA$.<br>Tam giác $ACO$ vuông tại $C$ nên $C$ thuộc đường tròn đường kính $OA$.<br>Do đó bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $OA$. Vậy tứ giác $ABOC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $OA \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau tại $A$) và $OB = OC = R$ (bán kính đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $OA$ là đường trung trực của đoạn thẳng $BC$. Vậy $OA \\perp BC$ (tại trung điểm $H$ của $BC$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AB^2 = AH \\cdot AO$ và $\\widehat{AHE} = \\widehat{ADB}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AB^2 = AH \\cdot AO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AHB$ và $\\triangle ABO$ có: $\\widehat{BAH}$ là góc chung; $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$ (chứng minh ở câu a).<br>Do đó $\\triangle AHB \\backsim \\triangle ABO$ (g.g) $\\Rightarrow \\dfrac{AB}{AO} = \\dfrac{AH}{AB} \\Rightarrow AB^2 = AH \\cdot AO$ $(1)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{AHE} = \\widehat{ADB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BD$ là đường kính của $(O)$ và $E \\in (O)$ nên $\\widehat{BED} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn), suy ra $BE \\perp AD$ hay $\\widehat{AEB} = 90^\\circ$.<br>Xét $\\triangle AEB$ và $\\triangle ABD$ có $\\widehat{BAD}$ là góc chung và $\\widehat{AEB} = \\widehat{ABD} = 90^\\circ$.<br>Do đó $\\triangle AEB \\backsim \\triangle ABD$ (g.g) $\\Rightarrow \\dfrac{AE}{AB} = \\dfrac{AB}{AD} \\Rightarrow AB^2 = AE \\cdot AD$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra $AH \\cdot AO = AE \\cdot AD \\Rightarrow \\dfrac{AH}{AD} = \\dfrac{AE}{AO}$.<br>Xét $\\triangle AHE$ và $\\triangle ADO$ có $\\widehat{HAE}$ là góc chung và $\\dfrac{AH}{AD} = \\dfrac{AE}{AO}$. Do đó $\\triangle AHE \\backsim \\triangle ADO$ (c.g.c).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{AHE} = \\widehat{ADO}$ (hai góc tương ứng). Vì $O$ thuộc đoạn thẳng $BD$ nên $\\widehat{ADO} = \\widehat{ADB}$.<br>Vậy $\\widehat{AHE} = \\widehat{ADB}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $IF \\parallel AB$ và tính độ dài $IF$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $IF \\parallel AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BD$ là đường kính của $(O)$ và $C \\in (O)$ nên $\\widehat{BCD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn), suy ra $BC \\perp ID$.<br>Lại có $DE \\perp IB$ (vì $\\widehat{BED} = 90^\\circ$). Xét $\\triangle IBD$ có hai đường cao $BC$ và $DE$ cắt nhau tại $F$ nên $F$ là trực tâm của $\\triangle IBD$.<br>Do đó $IF$ là đường cao thứ ba của $\\triangle IBD$, suy ra $IF \\perp BD$. Mà $AB \\perp BD$ (tính chất tiếp tuyến) nên $IF \\parallel AB$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài $IF$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$ ($OA = 2R, OB = R$):<br>$AB = \\sqrt{OA^2 - OB^2} = \\sqrt{(2R)^2 - R^2} = R\\sqrt{3}$; $\\sin\\widehat{BAO} = \\dfrac{OB}{OA} = \\dfrac{1}{2} \\Rightarrow \\widehat{BAO} = 30^\\circ$.<br>Vì $AO$ là tia phân giác của $\\widehat{BAC}$ nên $\\widehat{BAC} = 60^\\circ$. Kết hợp $AB = AC$ suy ra $\\triangle ABC$ đều, nên $BC = AB = R\\sqrt{3}$ và $\\widehat{ABC} = 60^\\circ$.<br>Ta có $AH = \\dfrac{AB^2}{AO} = \\dfrac{3R}{2}$, $HC = \\dfrac{BC}{2} = \\dfrac{R\\sqrt{3}}{2}$; trong $\\triangle BCD$ vuông tại $C$: $CD = \\sqrt{BD^2 - BC^2} = \\sqrt{4R^2 - 3R^2} = R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $OA \\perp BC$ (câu a) và $CD \\perp BC$ (vì $\\widehat{BCD} = 90^\\circ$) nên $AH \\parallel CD$.<br>Áp dụng hệ quả định lí Thalès cho $AH \\parallel CD$ ($F = AD \\cap HC$): $\\dfrac{FH}{CF} = \\dfrac{AH}{CD} = \\dfrac{3}{2} \\Rightarrow FH = \\dfrac{3}{2}CF$.<br>Vì $F$ nằm giữa $H$ và $C$ nên $FH + CF = HC \\Rightarrow \\dfrac{5}{2}CF = \\dfrac{R\\sqrt{3}}{2} \\Rightarrow CF = \\dfrac{\\sqrt{3}}{5}R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $IF \\parallel AB$ nên $\\widehat{IFC} = \\widehat{ABC} = 60^\\circ$ (hai góc đồng vị).<br>Xét $\\triangle ICF$ vuông tại $C$ ($\\widehat{ICF} = 90^\\circ$): $IF = \\dfrac{CF}{\\cos\\widehat{IFC}} = \\dfrac{CF}{\\cos 60^\\circ} = 2CF = \\dfrac{2\\sqrt{3}}{5}R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất tiếp tuyến $AB, AC$, hãy xác định hai tam giác vuông cùng có chung cạnh huyền $OA$.",
+        "Để chứng minh $OA \\perp BC$, hãy kiểm tra khoảng cách từ $A$ và $O$ đến hai đầu mút $B, C$ của đoạn $BC$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Với $AB^2 = AH \\cdot AO$, hãy lập tỉ số $\\dfrac{AB}{AO} = \\dfrac{AH}{AB}$ rồi xét hai tam giác vuông $\\triangle AHB$ và $\\triangle ABO$.",
+        "Để chứng minh $\\widehat{AHE} = \\widehat{ADB}$, hãy chứng minh thêm $AB^2 = AE \\cdot AD$ (nhờ $\\widehat{BED} = 90^\\circ$) rồi suy ra $\\triangle AHE \\backsim \\triangle ADO$ (c.g.c)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Xét $\\triangle IBD$ có hai đường cao nào cắt nhau tại $F$? Từ trực tâm $F$, đường cao thứ ba $IF$ vuông góc với cạnh nào?",
+        "Khai thác $OA = 2R$ để tính $AH, HC, CD$ và chứng minh $\\triangle ABC$ đều. Dùng hệ quả định lí Thalès cho $AH \\parallel CD$ để tính $CF$, rồi dùng $\\cos 60^\\circ$ trong $\\triangle ICF$ vuông tại $C$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_56_hinh_hoc_mct.mp4",
+    "tieuDe": "Bài 56 · Hai tiếp tuyến cắt nhau, trực tâm và định lí Thalès",
+    "thoiLuong": "11:13",
+    "thoiLuongGiay": 673.23,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 62,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 112,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 156,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 203,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 255,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 325,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 416,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 495,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 616,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

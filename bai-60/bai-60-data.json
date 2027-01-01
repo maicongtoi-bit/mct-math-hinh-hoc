@@ -1,0 +1,659 @@
+{
+  "ma": "bai-60",
+  "soThuTu": 60,
+  "tongSoBaiDuAn": 60,
+  "ten": "Bài 60 — Tiếp tuyến, cát tuyến, hệ thức SB² = SM·SN và diện tích tam giác",
+  "tenNgan": "Bài 60 — Tiếp tuyến, cát tuyến và tính toán theo R",
+  "chuDe": "Tiếp tuyến · Cát tuyến · Diện tích tam giác",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Cho (O; R) và điểm S ngoài (O), hai tiếp tuyến SA, SB, đường kính BF, cát tuyến SMN (M giữa S, N): chứng minh góc BMF = 90°, SAOB nội tiếp và SB² = SM · SN. Khi SO = R√5, MN = R√2 và OE ⊥ MN, tính OE = (R√2)/2 và diện tích ΔSOM theo R.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và một điểm $S$ nằm ngoài đường tròn. Từ $S$ kẻ các tiếp tuyến $SA, SB$ với đường tròn ($A, B$ là các tiếp điểm). Kẻ đường kính $BF$ của đường tròn $(O; R)$. Một đường thẳng qua $S$ (không đi qua tâm $O$) cắt đường tròn $(O; R)$ tại hai điểm $M$ và $N$ (với $M$ nằm giữa $S$ và $N$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $\\widehat{BMF} = 90^\\circ$ và tứ giác $SAOB$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh: $SB^2 = SM \\cdot SN$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Cho biết $SO = R\\sqrt{5}$ và $MN = R\\sqrt{2}$. Vẽ $OE$ vuông góc với $MN$ ($E$ thuộc $MN$). Tính độ dài đoạn thẳng $OE$ và diện tích tam giác $SOM$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a (Ý 1) · Chứng minh $\\widehat{BMF} = 90^\\circ$",
+      "moTa": "Nhận diện góc nội tiếp chắn nửa đường tròn khi có sẵn đường kính $BF$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$\\widehat{BMF} = 90^\\circ$"
+        },
+        {
+          "id": "a1_1",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$\\widehat{BMF}$ là góc nội tiếp chắn nửa đường tròn $(O; R)$"
+        },
+        {
+          "id": "a1_gt",
+          "level": 2,
+          "col": 0,
+          "kind": "given",
+          "content": "$BF$ là đường kính của $(O; R)$ và $M \\in (O; R)$"
+        }
+      ],
+      "edges": [
+        [
+          "a1_1",
+          "a1_kl"
+        ],
+        [
+          "a1_gt",
+          "a1_1"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_1",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_1",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a (Ý 2) · Chứng minh tứ giác $SAOB$ nội tiếp",
+      "moTa": "Hai tam giác vuông $\\triangle SAO$ và $\\triangle SBO$ có chung cạnh huyền $SO$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "Tứ giác $SAOB$ nội tiếp"
+        },
+        {
+          "id": "a2_1",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "Bốn điểm $S, A, O, B$ cùng thuộc đường tròn đường kính $SO$"
+        },
+        {
+          "id": "a2_2a",
+          "level": 2,
+          "col": -1,
+          "kind": "step",
+          "content": "$\\triangle SAO$ vuông tại $A$ ($\\widehat{SAO} = 90^\\circ$)"
+        },
+        {
+          "id": "a2_2b",
+          "level": 2,
+          "col": 1,
+          "kind": "step",
+          "content": "$\\triangle SBO$ vuông tại $B$ ($\\widehat{SBO} = 90^\\circ$)"
+        },
+        {
+          "id": "a2_gt",
+          "level": 3,
+          "col": 0,
+          "kind": "given",
+          "content": "$SA, SB$ là các tiếp tuyến của $(O; R)$ tại $A, B$ nên $SA \\perp OA$, $SB \\perp OB$"
+        }
+      ],
+      "edges": [
+        [
+          "a2_1",
+          "a2_kl"
+        ],
+        [
+          "a2_2a",
+          "a2_1"
+        ],
+        [
+          "a2_2b",
+          "a2_1"
+        ],
+        [
+          "a2_gt",
+          "a2_2a"
+        ],
+        [
+          "a2_gt",
+          "a2_2b"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_1",
+        "a2_2a",
+        "a2_2b",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_2a",
+        "a2_2b",
+        "a2_1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b (Ý 1) — Chứng minh $\\widehat{SBM} = \\widehat{SNB}$ qua góc trung gian $\\widehat{MFB}$",
+      "moTa": "Không dùng góc tạo bởi tia tiếp tuyến và dây cung: so sánh cả hai góc $\\widehat{SBM}$ và $\\widehat{SNB}$ với $\\widehat{MFB}$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$\\widehat{SBM} = \\widehat{SNB}$"
+        },
+        {
+          "id": "b1_r1",
+          "level": 1,
+          "col": -1,
+          "kind": "result",
+          "content": "$\\widehat{SBM} = \\widehat{MFB}$ (cùng phụ $\\widehat{MBF}$)"
+        },
+        {
+          "id": "b1_r2",
+          "level": 1,
+          "col": 1,
+          "kind": "result",
+          "content": "$\\widehat{MFB} = \\widehat{MNB} = \\widehat{SNB}$ (cùng chắn cung $MB$)"
+        },
+        {
+          "id": "b1_g1",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$SB \\perp BF$ (tiếp tuyến) và $\\triangle BMF$ vuông tại $M$"
+        },
+        {
+          "id": "b1_g2",
+          "level": 2,
+          "col": 1,
+          "kind": "given",
+          "content": "$M, N, B, F$ cùng thuộc $(O; R)$"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_r1"
+        ],
+        [
+          "b1_g2",
+          "b1_r2"
+        ],
+        [
+          "b1_r1",
+          "b1_kl"
+        ],
+        [
+          "b1_r2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_r1",
+        "b1_r2",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_r1",
+        "b1_r2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b (Ý 2) — Chứng minh $\\triangle SBM \\backsim \\triangle SNB$ và suy ra $SB^2 = SM \\cdot SN$",
+      "moTa": "Kết hợp góc chung $\\widehat{NSB}$ với Ý 1 để chứng minh hai tam giác đồng dạng rồi nhân chéo.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$SB^2 = SM \\cdot SN$"
+        },
+        {
+          "id": "b2_tl",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$\\dfrac{SB}{SN} = \\dfrac{SM}{SB}$"
+        },
+        {
+          "id": "b2_dd",
+          "level": 2,
+          "col": 0,
+          "kind": "step",
+          "content": "$\\triangle SBM \\backsim \\triangle SNB$ (g–g)"
+        },
+        {
+          "id": "b2_g1",
+          "level": 3,
+          "col": -1,
+          "kind": "given",
+          "content": "$\\widehat{NSB}$ là góc chung"
+        },
+        {
+          "id": "b2_g2",
+          "level": 3,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\widehat{SBM} = \\widehat{SNB}$ (Ý 1)"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_tl"
+        ],
+        [
+          "b2_tl",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_tl",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_tl",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c (Ý 1) · Tính độ dài đoạn thẳng $OE$ theo $R$",
+      "moTa": "Chứng minh $E$ là trung điểm của dây $MN$ nhờ tam giác cân $\\triangle OMN$, rồi áp dụng định lí Pythagore trong $\\triangle OEM$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$OE = \\dfrac{R\\sqrt{2}}{2}$"
+        },
+        {
+          "id": "c1_pyt",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$OE^2 = OM^2 - ME^2 = R^2 - \\dfrac{R^2}{2} = \\dfrac{R^2}{2}$ (định lí Pythagore trong $\\triangle OEM$ vuông tại $E$)"
+        },
+        {
+          "id": "c1_om",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$OM = R$ ($M \\in (O; R)$)"
+        },
+        {
+          "id": "c1_me",
+          "level": 2,
+          "col": 1,
+          "kind": "step",
+          "content": "$ME = \\dfrac{MN}{2} = \\dfrac{R\\sqrt{2}}{2}$ ($E$ là trung điểm $MN$)"
+        },
+        {
+          "id": "c1_can",
+          "level": 3,
+          "col": 1,
+          "kind": "given",
+          "content": "$\\triangle OMN$ cân tại $O$ ($OM = ON = R$) có đường cao $OE \\perp MN$ đồng thời là trung tuyến"
+        }
+      ],
+      "edges": [
+        [
+          "c1_pyt",
+          "c1_kl"
+        ],
+        [
+          "c1_om",
+          "c1_pyt"
+        ],
+        [
+          "c1_me",
+          "c1_pyt"
+        ],
+        [
+          "c1_can",
+          "c1_me"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_pyt",
+        "c1_om",
+        "c1_me",
+        "c1_can"
+      ],
+      "forward": [
+        "c1_can",
+        "c1_me",
+        "c1_om",
+        "c1_pyt",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c (Ý 2) · Tính diện tích tam giác $SOM$ theo $R$",
+      "moTa": "Khai thác $SB^2 = SM \\cdot SN$ từ câu b để lập phương trình bậc hai tìm $SM$, rồi tính $S_{\\triangle SOM} = \\dfrac{1}{2} OE \\cdot SM$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$S_{\\triangle SOM} = \\dfrac{R^2}{2}$"
+        },
+        {
+          "id": "c2_ct",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$S_{\\triangle SOM} = \\dfrac{1}{2} OE \\cdot SM$ (vì $OE \\perp MN$ và $S, M, E$ thẳng hàng)"
+        },
+        {
+          "id": "c2_oe",
+          "level": 2,
+          "col": -1,
+          "kind": "given",
+          "content": "$OE = \\dfrac{R\\sqrt{2}}{2}$ (kết quả ý 1)"
+        },
+        {
+          "id": "c2_sm",
+          "level": 2,
+          "col": 1,
+          "kind": "step",
+          "content": "$SM = R\\sqrt{2}$ (giải phương trình bậc hai và nhận nghiệm $SM > 0$)"
+        },
+        {
+          "id": "c2_pt",
+          "level": 3,
+          "col": 1,
+          "kind": "step",
+          "content": "$SM^2 + R\\sqrt{2}\\,SM - 4R^2 = 0$ (thay vào $SB^2 = SM \\cdot SN$)"
+        },
+        {
+          "id": "c2_sb",
+          "level": 4,
+          "col": -1,
+          "kind": "given",
+          "content": "$SB^2 = SO^2 - OB^2 = (R\\sqrt{5})^2 - R^2 = 4R^2$ (Pythagore trong $\\triangle SBO$ vuông tại $B$)"
+        },
+        {
+          "id": "c2_sn",
+          "level": 4,
+          "col": 1,
+          "kind": "given",
+          "content": "$SN = SM + MN = SM + R\\sqrt{2}$ (vì $M$ nằm giữa $S$ và $N$)"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ct",
+          "c2_kl"
+        ],
+        [
+          "c2_oe",
+          "c2_ct"
+        ],
+        [
+          "c2_sm",
+          "c2_ct"
+        ],
+        [
+          "c2_pt",
+          "c2_sm"
+        ],
+        [
+          "c2_sb",
+          "c2_pt"
+        ],
+        [
+          "c2_sn",
+          "c2_pt"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ct",
+        "c2_oe",
+        "c2_sm",
+        "c2_pt",
+        "c2_sb",
+        "c2_sn"
+      ],
+      "forward": [
+        "c2_sb",
+        "c2_sn",
+        "c2_pt",
+        "c2_sm",
+        "c2_oe",
+        "c2_ct",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a · Chứng minh $\\widehat{BMF} = 90^\\circ$ và tứ giác $SAOB$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{BMF} = 90^\\circ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O; R)$ có $BF$ là đường kính và $M \\in (O; R)$ nên $\\widehat{BMF}$ là góc nội tiếp chắn nửa đường tròn. Suy ra $\\widehat{BMF} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $SAOB$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $SA, SB$ là các tiếp tuyến của $(O; R)$ tại $A, B$ nên $SA \\perp OA$ và $SB \\perp OB$, suy ra $\\widehat{SAO} = 90^\\circ$ và $\\widehat{SBO} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle SAO$ vuông tại $A$ nên điểm $A$ thuộc đường tròn đường kính $SO$ $(1)$. Tương tự, $\\triangle SBO$ vuông tại $B$ nên điểm $B$ thuộc đường tròn đường kính $SO$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $S, A, O, B$ cùng thuộc đường tròn đường kính $SO$. Vậy tứ giác $SAOB$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b · Chứng minh $SB^2 = SM \\cdot SN$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $\\triangle SBM \\backsim \\triangle SNB$ (g–g)",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $SB$ là tiếp tuyến của $(O; R)$ tại $B$ và $BF$ là đường kính nên $SB \\perp BF$, suy ra $\\widehat{SBF} = 90^\\circ$, hay $\\widehat{SBM} + \\widehat{MBF} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\triangle BMF$ vuông tại $M$ (do $\\widehat{BMF} = 90^\\circ$ ở câu a) nên $\\widehat{MFB} + \\widehat{MBF} = 90^\\circ$. Từ đó suy ra $\\widehat{SBM} = \\widehat{MFB}$ (cùng phụ với $\\widehat{MBF}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét đường tròn $(O; R)$ có $\\widehat{MFB} = \\widehat{MNB}$ (hai góc nội tiếp cùng chắn cung nhỏ $MB$). Vì $M$ nằm giữa $S$ và $N$ nên $\\widehat{MNB} = \\widehat{SNB}$. Suy ra $\\widehat{SBM} = \\widehat{SNB}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle SBM$ và $\\triangle SNB$ có $\\widehat{NSB}$ chung và $\\widehat{SBM} = \\widehat{SNB}$ (chứng minh trên). Suy ra $\\triangle SBM \\backsim \\triangle SNB$ (g–g), do đó $\\dfrac{SB}{SN} = \\dfrac{SM}{SB} \\Rightarrow SB^2 = SM \\cdot SN$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c · Tính độ dài $OE$ và diện tích tam giác $SOM$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài đoạn thẳng $OE$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OMN$ có $OM = ON = R$ nên $\\triangle OMN$ cân tại $O$. Vì $OE \\perp MN$ tại $E$ nên $OE$ là đường cao đồng thời là đường trung tuyến của $\\triangle OMN$. Suy ra $E$ là trung điểm của $MN$, do đó $ME = \\dfrac{MN}{2} = \\dfrac{R\\sqrt{2}}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OEM$ vuông tại $E$, áp dụng định lí Pythagore ta có $OE^2 + ME^2 = OM^2 \\Rightarrow OE^2 = OM^2 - ME^2 = R^2 - \\left(\\dfrac{R\\sqrt{2}}{2}\\right)^2 = R^2 - \\dfrac{R^2}{2} = \\dfrac{R^2}{2}$. Vì $OE > 0$ nên $OE = \\dfrac{R\\sqrt{2}}{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích tam giác $SOM$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle SBO$ vuông tại $B$, theo định lí Pythagore ta có $SB^2 = SO^2 - OB^2 = (R\\sqrt{5})^2 - R^2 = 4R^2$. Vì $M$ nằm giữa $S$ và $N$ nên $SN = SM + MN = SM + R\\sqrt{2}$. Theo câu b: $SM \\cdot SN = SB^2 \\Leftrightarrow SM(SM + R\\sqrt{2}) = 4R^2 \\Leftrightarrow SM^2 + R\\sqrt{2}\\,SM - 4R^2 = 0$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tính $\\Delta = (R\\sqrt{2})^2 - 4 \\cdot 1 \\cdot (-4R^2) = 18R^2 = (3R\\sqrt{2})^2 > 0$. Phương trình có hai nghiệm $SM = \\dfrac{-R\\sqrt{2} + 3R\\sqrt{2}}{2} = R\\sqrt{2}$ (nhận vì $SM > 0$) và $SM = \\dfrac{-R\\sqrt{2} - 3R\\sqrt{2}}{2} = -2R\\sqrt{2} < 0$ (loại). Vì $OE \\perp MN$ và $S, M, E$ thẳng hàng nên $OE$ là đường cao ứng với cạnh đáy $SM$ của $\\triangle SOM$. Vậy $S_{\\triangle SOM} = \\dfrac{1}{2} OE \\cdot SM = \\dfrac{1}{2} \\cdot \\dfrac{R\\sqrt{2}}{2} \\cdot R\\sqrt{2} = \\dfrac{R^2}{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Đề bài đã cho sẵn $BF$ là đường kính của $(O; R)$ và $M \\in (O; R)$ — vậy góc $\\widehat{BMF}$ chắn cung nào?",
+        "Với tứ giác $SAOB$, tính chất tiếp tuyến cho ta hai tam giác vuông $\\triangle SAO$ và $\\triangle SBO$. Chúng vuông ở đỉnh nào và có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Viết lại $SB^2 = SM \\cdot SN$ thành tỉ lệ thức $\\dfrac{SB}{SN} = \\dfrac{SM}{SB}$ để chọn cặp tam giác đồng dạng $\\triangle SBM$ và $\\triangle SNB$. Hai tam giác này đã có sẵn góc chung nào?",
+        "Để chứng minh $\\widehat{SBM} = \\widehat{SNB}$ mà không dùng góc tạo bởi tia tiếp tuyến và dây cung, hãy so sánh cả hai góc với góc trung gian $\\widehat{MFB}$: một cặp cùng phụ $\\widehat{MBF}$ (nhờ $SB \\perp BF$ và $\\triangle BMF$ vuông tại $M$), một cặp cùng chắn cung nhỏ $MB$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Để tính $OE$: xét tam giác cân $\\triangle OMN$ ($OM = ON = R$) có đường cao $OE \\perp MN$ nên $E$ là trung điểm $MN$, từ đó tính $ME$ rồi áp dụng định lí Pythagore cho $\\triangle OEM$.",
+        "Để tính $S_{\\triangle SOM}$: chú ý $OE \\perp MN$ và $S, M, E$ thẳng hàng nên $OE$ chính là đường cao ứng với cạnh $SM$. Hãy tính $SB^2$ từ $\\triangle SBO$, đặt $SN = SM + R\\sqrt{2}$ vào $SB^2 = SM \\cdot SN$ để lập phương trình bậc hai tìm $SM > 0$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_60_manim.mp4",
+    "tieuDe": "Bài 60 · Tiếp tuyến, cát tuyến, hệ thức SB² = SM·SN và diện tích tam giác",
+    "thoiLuong": "12:46",
+    "thoiLuongGiay": 766.09,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 72,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 126,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 177,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 218,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 257,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 343,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 425,
+        "ten": "Câu c (Ý 1) · Tính OE",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 536,
+        "ten": "Câu c (Ý 2) · Tính S(SOM)"
+      },
+      {
+        "giay": 675,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
