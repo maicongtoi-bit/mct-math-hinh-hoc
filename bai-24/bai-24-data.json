@@ -1,0 +1,745 @@
+{
+  "ma": "bai-24",
+  "soThuTu": 24,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 24 — Tiếp tuyến, tứ giác nội tiếp AHMC và tam giác CON",
+  "tenNgan": "Bài 24 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho đường tròn (O; R) đường kính AB, trên tiếp tuyến Ax lấy C sao cho AC = 2R, kẻ dây cung AD ⊥ OC tại H, CB cắt (O) tại M, tia CD cắt tia AB tại N: chứng minh H là trung điểm AD, CD là tiếp tuyến của (O), tứ giác AHMC nội tiếp, góc CHM = 45°, chu vi ΔCON bằng R√5 + 5R và diện tích ΔCON bằng 5R²/3.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ đường kính $AB$, trên tiếp tuyến $Ax$ của $(O)$, lấy điểm $C$ sao cho $AC = 2R$. Kẻ dây cung $AD$ vuông góc với $OC$ tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $H$ là trung điểm của $AD$ và suy ra $CD$ là tiếp tuyến của $(O)$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $M$ là giao điểm của $CB$ và $(O)$ ($M \\neq B$). Chứng minh tứ giác $AHMC$ nội tiếp và tính số đo góc $\\widehat{CHM}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tia $CD$ cắt tia $AB$ tại $N$. Tính chu vi và diện tích $\\triangle CON$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -1.0,
+        0.0
+      ],
+      "B": [
+        1.0,
+        0.0
+      ],
+      "C": [
+        -1.0,
+        2.0
+      ],
+      "H": [
+        -0.2,
+        0.4
+      ],
+      "D": [
+        0.6,
+        0.8
+      ],
+      "M": [
+        0.0,
+        1.0
+      ],
+      "N": [
+        1.6667,
+        0.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $H$ là trung điểm của $AD$",
+      "moTa": "Khai thác tam giác cân $\\triangle OAD$ cùng đường cao $OH$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$H$ là trung điểm của $AD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$OH$ là đường trung trực của $AD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_can",
+          "content": "$\\triangle OAD$ cân tại $O$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_dc",
+          "content": "$OH$ là đường cao của $\\triangle OAD$ ($AD \\perp OC$ tại $H$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_r",
+          "content": "$OA = OD = R$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_r",
+          "a1_can"
+        ],
+        [
+          "a1_can",
+          "a1_tt"
+        ],
+        [
+          "a1_dc",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_can",
+        "a1_dc",
+        "a1_r"
+      ],
+      "forward": [
+        "a1_r",
+        "a1_can",
+        "a1_dc",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $CD$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $CD \\perp OD$ tại $D \\in (O)$ thông qua hai tam giác bằng nhau.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$CD$ là tiếp tuyến của $(O)$ tại $D$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_vg",
+          "content": "$CD \\perp OD$ tại $D \\in (O)$ hay $\\widehat{CDO} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_tg",
+          "content": "$\\triangle CDO = \\triangle CAO$ (c–c–c)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_cao",
+          "content": "$\\widehat{CAO} = 90^\\circ$ ($Ax$ là tiếp tuyến tại $A$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_c1",
+          "content": "$OD = OA = R$ và $OC$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_c2",
+          "content": "$CD = CA$ ($C$ thuộc đường trung trực $OH$ của $AD$)",
+          "level": 3,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "a2_c1",
+          "a2_tg"
+        ],
+        [
+          "a2_c2",
+          "a2_tg"
+        ],
+        [
+          "a2_tg",
+          "a2_vg"
+        ],
+        [
+          "a2_cao",
+          "a2_vg"
+        ],
+        [
+          "a2_vg",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_vg",
+        "a2_tg",
+        "a2_cao",
+        "a2_c1",
+        "a2_c2"
+      ],
+      "forward": [
+        "a2_c1",
+        "a2_c2",
+        "a2_tg",
+        "a2_cao",
+        "a2_vg",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh tứ giác $AHMC$ nội tiếp",
+      "moTa": "Tìm hai tam giác vuông có chung cạnh huyền $OC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "Tứ giác $AHMC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_4d",
+          "content": "$A, H, M, C$ cùng thuộc đường tròn đường kính $OC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ahc",
+          "content": "$\\triangle AHC$ nội tiếp đường tròn đường kính $OC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_amc",
+          "content": "$\\triangle AMC$ nội tiếp đường tròn đường kính $OC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_v1",
+          "content": "$\\triangle AHC$ vuông tại $H$ ($AD \\perp OC$ tại $H$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v2",
+          "content": "$\\triangle AMC$ vuông tại $M$ ($\\widehat{AMB} = 90^\\circ$ chắn nửa $(O)$)",
+          "level": 3,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "b1_v1",
+          "b1_ahc"
+        ],
+        [
+          "b1_v2",
+          "b1_amc"
+        ],
+        [
+          "b1_ahc",
+          "b1_4d"
+        ],
+        [
+          "b1_amc",
+          "b1_4d"
+        ],
+        [
+          "b1_4d",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_4d",
+        "b1_ahc",
+        "b1_amc",
+        "b1_v1",
+        "b1_v2"
+      ],
+      "forward": [
+        "b1_v1",
+        "b1_v2",
+        "b1_ahc",
+        "b1_amc",
+        "b1_4d",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Tính số đo góc $\\widehat{CHM}$",
+      "moTa": "Chuyển $\\widehat{CHM}$ về $\\widehat{CAM}$ nhờ tứ giác nội tiếp $AHMC$, rồi dùng tam giác vuông cân $ABC$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{CHM} = 45^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_eq",
+          "content": "$\\widehat{CHM} = \\widehat{CAM}$ (cùng chắn $\\wideparen{CM}$ của $(AHMC)$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_45",
+          "content": "$\\widehat{CAM} = 45^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_nt",
+          "content": "Tứ giác $AHMC$ nội tiếp (ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_vc",
+          "content": "$\\triangle ABC$ vuông cân tại $A$ có đường cao $AM$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gt",
+          "content": "$\\widehat{BAC} = 90^\\circ$, $AB = AC = 2R$ và $AM \\perp BC$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_nt",
+          "b2_eq"
+        ],
+        [
+          "b2_gt",
+          "b2_vc"
+        ],
+        [
+          "b2_vc",
+          "b2_45"
+        ],
+        [
+          "b2_eq",
+          "b2_kl"
+        ],
+        [
+          "b2_45",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_eq",
+        "b2_45",
+        "b2_nt",
+        "b2_vc",
+        "b2_gt"
+      ],
+      "forward": [
+        "b2_nt",
+        "b2_eq",
+        "b2_gt",
+        "b2_vc",
+        "b2_45",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính chu vi $\\triangle CON$",
+      "moTa": "Tính $CO$ bằng Pythagore, dùng $\\triangle NDO \\backsim \\triangle NAC$ để lập phương trình tìm $NO$ và $NC$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Chu vi $\\triangle CON$ là $CO + NC + NO = R\\sqrt{5} + 5R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_co",
+          "content": "$CO = R\\sqrt{5}$ (Pythagore trong $\\triangle ACO$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_no",
+          "content": "$NO = \\dfrac{5R}{3}$ (vì $NO > R$) và $NC = 2NO = \\dfrac{10R}{3}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_pt",
+          "content": "$NO^2 = (2NO - 2R)^2 + R^2 \\Rightarrow 3NO^2 - 8R \\cdot NO + 5R^2 = 0$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_pyt",
+          "content": "$\\triangle NOD$ vuông tại $D$: $NO^2 = ND^2 + OD^2$",
+          "level": 3,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "c1_nd",
+          "content": "$NC = 2NO$ và $CD = 2R \\Rightarrow ND = 2NO - 2R$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\triangle NDO \\backsim \\triangle NAC$ (g–g) $\\Rightarrow \\dfrac{NO}{NC} = \\dfrac{OD}{AC} = \\dfrac{1}{2}$",
+          "level": 4,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "c1_dd",
+          "c1_nd"
+        ],
+        [
+          "c1_pyt",
+          "c1_pt"
+        ],
+        [
+          "c1_nd",
+          "c1_pt"
+        ],
+        [
+          "c1_pt",
+          "c1_no"
+        ],
+        [
+          "c1_co",
+          "c1_kl"
+        ],
+        [
+          "c1_no",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_co",
+        "c1_no",
+        "c1_pt",
+        "c1_pyt",
+        "c1_nd",
+        "c1_dd"
+      ],
+      "forward": [
+        "c1_co",
+        "c1_dd",
+        "c1_nd",
+        "c1_pyt",
+        "c1_pt",
+        "c1_no",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle CON$",
+      "moTa": "Nhận ra $CA$ chính là đường cao ứng với cạnh đáy $NO$ của $\\triangle CON$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle CON} = \\dfrac{5R^2}{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ct",
+          "content": "$S_{\\triangle CON} = \\dfrac{1}{2} \\cdot CA \\cdot NO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ca",
+          "content": "$CA \\perp ON$ tại $A$ và $CA = 2R$ (gt)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_no",
+          "content": "$NO = \\dfrac{5R}{3}$ (kết quả ý 1)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ca",
+          "c2_ct"
+        ],
+        [
+          "c2_no",
+          "c2_ct"
+        ],
+        [
+          "c2_ct",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ct",
+        "c2_ca",
+        "c2_no"
+      ],
+      "forward": [
+        "c2_ca",
+        "c2_no",
+        "c2_ct",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $H$ là trung điểm của $AD$ và $CD$ là tiếp tuyến của $(O)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $H$ là trung điểm của $AD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OA = OD = R$ nên $\\triangle OAD$ cân tại $O$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mà $OH$ là đường cao của $\\triangle OAD$ (vì $AD \\perp OC$ tại $H$) nên $OH$ đồng thời là đường trung trực của $AD$.<br>Suy ra $H$ là trung điểm của $AD$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $CD$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle CDO$ và $\\triangle CAO$, ta có:<br>$OD = OA = R$; $OC$ chung; $CD = CA$ (vì $C$ thuộc đường trung trực $OH$ của $AD$).<br>Nên $\\triangle CDO = \\triangle CAO$ (c–c–c).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{CDO} = \\widehat{CAO} = 90^\\circ$ (hai góc tương ứng, vì $Ax$ là tiếp tuyến tại $A$).<br>Do đó $CD \\perp OD$ tại $D \\in (O)$. Vậy $CD$ là tiếp tuyến của $(O)$ tại $D$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh tứ giác $AHMC$ nội tiếp và tính số đo góc $\\widehat{CHM}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AHMC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{AMB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$), nên $AM \\perp BC$ tại $M$.<br>Xét $\\triangle AHC$ vuông tại $H$ ($AD \\perp OC$ tại $H$) nên $\\triangle AHC$ nội tiếp đường tròn đường kính $OC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AMC$ vuông tại $M$ ($AM \\perp BC$ tại $M$) nên $\\triangle AMC$ nội tiếp đường tròn đường kính $OC$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, H, M, C$ cùng thuộc đường tròn đường kính $OC$. Vậy tứ giác $AHMC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính số đo góc $\\widehat{CHM}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $AHMC$ nội tiếp nên $\\widehat{CHM} = \\widehat{CAM}$ (hai góc nội tiếp cùng chắn cung $CM$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABC$ vuông tại $A$, ta có $AB = 2R$ (đường kính $(O)$) và $AC = 2R$ (giả thiết), suy ra $AB = AC$ nên $\\triangle ABC$ vuông cân tại $A$.<br>Mà $AM$ là đường cao ứng với cạnh huyền $BC$ nên $AM$ cũng là đường phân giác của $\\widehat{BAC}$, suy ra $\\widehat{CAM} = 45^\\circ$. Vậy $\\widehat{CHM} = 45^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi và diện tích $\\triangle CON$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính các cạnh của $\\triangle CON$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $CD = CA = 2R$. Xét $\\triangle ACO$ vuông tại $A$, theo định lí Pythagore:<br>$CO^2 = AC^2 + AO^2 = (2R)^2 + R^2 = 5R^2 \\Rightarrow CO = R\\sqrt{5}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle NDO$ và $\\triangle NAC$ có $\\widehat{NDO} = \\widehat{NAC} = 90^\\circ$ và $\\widehat{ANC}$ chung, nên $\\triangle NDO \\backsim \\triangle NAC$ (g–g).<br>Suy ra $\\dfrac{NO}{NC} = \\dfrac{OD}{AC} = \\dfrac{R}{2R} = \\dfrac{1}{2}$, hay $NC = 2NO$. Vì $D$ nằm giữa $C$ và $N$ nên $ND = NC - CD = 2NO - 2R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle NOD$ vuông tại $D$, theo định lí Pythagore: $NO^2 = ND^2 + OD^2 = (2NO - 2R)^2 + R^2$.<br>Thu gọn được $3NO^2 - 8R \\cdot NO + 5R^2 = 0 \\Leftrightarrow (NO - R)(3NO - 5R) = 0$, suy ra $NO = R$ hoặc $NO = \\dfrac{5R}{3}$.<br>Vì $N$ nằm ngoài đường tròn $(O; R)$ nên $NO > R$, do đó nhận $NO = \\dfrac{5R}{3}$, suy ra $NC = 2NO = \\dfrac{10R}{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính chu vi và diện tích $\\triangle CON$",
+          "cacBuoc": [
+            {
+              "noiDung": "Chu vi $\\triangle CON$: $CO + NC + NO = R\\sqrt{5} + \\dfrac{10R}{3} + \\dfrac{5R}{3} = R\\sqrt{5} + 5R$ (đvđd).<br>Vì $CA \\perp ON$ tại $A$ nên diện tích $\\triangle CON$: $S_{\\triangle CON} = \\dfrac{1}{2} \\cdot CA \\cdot NO = \\dfrac{1}{2} \\cdot 2R \\cdot \\dfrac{5R}{3} = \\dfrac{5R^2}{3}$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét $\\triangle OAD$: hai cạnh $OA$ và $OD$ có quan hệ gì? Khi biết $OH \\perp AD$, ta suy ra tính chất nào của $OH$?",
+        "Để chứng minh $CD$ là tiếp tuyến của $(O)$, cần chỉ ra $\\widehat{CDO} = 90^\\circ$. Hãy so sánh $\\triangle CDO$ và $\\triangle CAO$ theo trường hợp cạnh – cạnh – cạnh."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Góc $\\widehat{AMB}$ chắn nửa đường tròn đường kính $AB$ nên bằng bao nhiêu độ? Hãy tìm hai tam giác vuông có chung cạnh huyền $OC$.",
+        "Khi $AHMC$ nội tiếp, $\\widehat{CHM}$ bằng góc nào? So sánh $AB$ và $AC$ để nhận ra dạng đặc biệt của $\\triangle ABC$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng định lí Pythagore trong $\\triangle ACO$ để tính $CO$. Tiếp theo, chứng minh $\\triangle NDO \\backsim \\triangle NAC$ để biểu diễn $NC$ và $ND$ theo $NO$.",
+        "Áp dụng Pythagore trong $\\triangle NOD$ để lập phương trình tìm $NO$ (chú ý điều kiện $NO > R$). Với diện tích $\\triangle CON$, chú ý $CA$ là đường cao ứng với đáy $NO$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_24_manim_full.mp4",
+    "tieuDe": "Bài 24 · Đường tròn, tiếp tuyến và tứ giác nội tiếp AHMC",
+    "thoiLuong": "08:45",
+    "thoiLuongGiay": 525.3,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 45,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 85,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 132,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 171,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 219,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 272,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 337,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 394,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 475,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "ma": "bai-28",
+  "soThuTu": 28,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 28 — Tiếp tuyến, tứ giác nội tiếp và tính chu vi tứ giác AMHG",
+  "tenNgan": "Bài 28 — Tiếp tuyến, tứ giác nội tiếp và chu vi",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho đường tròn (O; 9 cm), điểm A ngoài (O) với OA = 18 cm, tiếp tuyến AM, đường kính MK, AK cắt (O) tại G, kẻ MH ⊥ AO tại H cắt AK tại E: chứng minh tứ giác AMHG nội tiếp, góc EGH = góc AMH, AH · AO = AG · AK = 243 cm² không đổi và tính chu vi tứ giác AMHG bằng 27√3/2 + 81√7/14 cm (xấp xỉ 38,69 cm).",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O;\\, 9\\text{ cm})$, lấy điểm $A$ nằm ngoài đường tròn $(O)$ sao cho $OA = 18\\text{ cm}$. Kẻ tiếp tuyến $AM$ đến $(O)$ ($M$ là tiếp điểm), kẻ đường kính $MK$ của $(O)$, gọi $G$ là giao điểm của $AK$ và $(O)$ ($G \\ne K$). Kẻ $MH$ vuông góc với $AO$ tại $H$, tia $MH$ cắt $AK$ tại $E$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $AMHG$ nội tiếp và suy ra $\\widehat{EGH} = \\widehat{AMH}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $AH \\cdot AO = AG \\cdot AK$ và suy ra tích $AG \\cdot AK$ không đổi."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tính chu vi của tứ giác $AMHG$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.6599,
+        0.0
+      ],
+      "A": [
+        -1.9796,
+        0.0
+      ],
+      "M": [
+        0.0,
+        1.1429
+      ],
+      "K": [
+        1.3198,
+        -1.1429
+      ],
+      "H": [
+        0.0,
+        0.0
+      ],
+      "G": [
+        -0.5656,
+        -0.4898
+      ],
+      "E": [
+        0.0,
+        -0.6857
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $AMHG$ nội tiếp",
+      "moTa": "Hai tam giác vuông $\\triangle AHM$ và $\\triangle AGM$ có chung cạnh huyền $AM$ nên bốn đỉnh cùng thuộc một đường tròn.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $AMHG$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$A, M, H, G$ cùng thuộc đường tròn đường kính $AM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_h",
+          "content": "$\\triangle AHM$ vuông tại $H$ nên $H$ thuộc đường tròn đường kính $AM$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_g",
+          "content": "$\\triangle AGM$ vuông tại $G$ nên $G$ thuộc đường tròn đường kính $AM$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$MH \\perp AO$ tại $H$ $\\Rightarrow \\widehat{AHM} = 90^\\circ$ (gt)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "$MK$ là đường kính $\\Rightarrow \\widehat{MGK} = 90^\\circ \\Rightarrow \\widehat{AGM} = 90^\\circ$ (kề bù)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_h"
+        ],
+        [
+          "a1_gt2",
+          "a1_g"
+        ],
+        [
+          "a1_h",
+          "a1_4d"
+        ],
+        [
+          "a1_g",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_h",
+        "a1_g",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_h",
+        "a1_gt2",
+        "a1_g",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Suy ra $\\widehat{EGH} = \\widehat{AMH}$",
+      "moTa": "Chứng minh hai góc cùng bù với góc trung gian $\\widehat{AGH}$ (lưu ý: góc đối của $\\widehat{AMH}$ là $\\widehat{AGH}$, không phải $\\widehat{MGH}$).",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\widehat{EGH} = \\widehat{AMH}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_bu",
+          "content": "Hai góc $\\widehat{EGH}$ và $\\widehat{AMH}$ cùng bù với $\\widehat{AGH}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_nt",
+          "content": "$\\widehat{AMH} + \\widehat{AGH} = 180^\\circ$ ($AMHG$ nội tiếp)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_kb",
+          "content": "$\\widehat{EGH} + \\widehat{AGH} = 180^\\circ$ (kề bù, $G$ nằm giữa $A$ và $E$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_nt",
+          "a2_bu"
+        ],
+        [
+          "a2_kb",
+          "a2_bu"
+        ],
+        [
+          "a2_bu",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_bu",
+        "a2_nt",
+        "a2_kb"
+      ],
+      "forward": [
+        "a2_nt",
+        "a2_kb",
+        "a2_bu",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AH \\cdot AO = AG \\cdot AK$",
+      "moTa": "Chứng minh cả hai tích cùng bằng $AM^2$ bằng hai cặp tam giác đồng dạng (g–g) chuẩn GDPT 2018.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AH \\cdot AO = AG \\cdot AK$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_l1",
+          "content": "$AH \\cdot AO = AM^2$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_r1",
+          "content": "$AG \\cdot AK = AM^2$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_l2",
+          "content": "$\\triangle AHM \\backsim \\triangle AMO$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_r2",
+          "content": "$\\triangle AGM \\backsim \\triangle AMK$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_l3",
+          "content": "$\\widehat{MAH}$ chung và $\\widehat{AHM} = \\widehat{AMO} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_r3",
+          "content": "$\\widehat{MAK}$ chung và $\\widehat{AGM} = \\widehat{AMK} = 90^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_l3",
+          "b1_l2"
+        ],
+        [
+          "b1_l2",
+          "b1_l1"
+        ],
+        [
+          "b1_r3",
+          "b1_r2"
+        ],
+        [
+          "b1_r2",
+          "b1_r1"
+        ],
+        [
+          "b1_l1",
+          "b1_kl"
+        ],
+        [
+          "b1_r1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_l1",
+        "b1_l2",
+        "b1_l3",
+        "b1_r1",
+        "b1_r2",
+        "b1_r3"
+      ],
+      "forward": [
+        "b1_l3",
+        "b1_l2",
+        "b1_l1",
+        "b1_r3",
+        "b1_r2",
+        "b1_r1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Suy ra tích $AG \\cdot AK$ không đổi",
+      "moTa": "Tính giá trị cố định của $AM^2$ bằng định lí Pythagore trong $\\triangle AMO$ vuông tại $M$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AG \\cdot AK = 243\\text{ cm}^2$ (không đổi)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_am2",
+          "content": "$AG \\cdot AK = AM^2$ và $AM^2 = 18^2 - 9^2 = 243$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_pyt",
+          "content": "$\\triangle AMO$ vuông tại $M$ ($AM$ là tiếp tuyến)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gt",
+          "content": "$OA = 18\\text{ cm}$ và $OM = R = 9\\text{ cm}$ cố định",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_pyt",
+          "b2_am2"
+        ],
+        [
+          "b2_gt",
+          "b2_am2"
+        ],
+        [
+          "b2_am2",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_am2",
+        "b2_pyt",
+        "b2_gt"
+      ],
+      "forward": [
+        "b2_pyt",
+        "b2_gt",
+        "b2_am2",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính ba cạnh $AM$, $MH$ và $AG$",
+      "moTa": "Tính $AM$ từ $AM^2 = 243$, tính $MH$ bằng diện tích $\\triangle AMO$, tính $AK$ bằng Pythagore rồi suy ra $AG$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$AM = 9\\sqrt{3}\\text{ cm},\\; MH = \\dfrac{9\\sqrt{3}}{2}\\text{ cm},\\; AG = \\dfrac{27\\sqrt{7}}{7}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_mh",
+          "content": "$MH = \\dfrac{AM \\cdot OM}{OA} = \\dfrac{9\\sqrt{3}}{2}\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_ag",
+          "content": "$AG = \\dfrac{AM^2}{AK} = \\dfrac{243}{9\\sqrt{7}} = \\dfrac{27\\sqrt{7}}{7}\\text{ cm}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s",
+          "content": "$S_{\\triangle AMO} = \\dfrac{1}{2} MH \\cdot OA = \\dfrac{1}{2} AM \\cdot OM$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_ak",
+          "content": "$AK = \\sqrt{AM^2 + MK^2} = \\sqrt{243 + 324} = 9\\sqrt{7}\\text{ cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$AM = 9\\sqrt{3}\\text{ cm},\\; MK = 2R = 18\\text{ cm},\\; AG \\cdot AK = 243$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt",
+          "c1_s"
+        ],
+        [
+          "c1_gt",
+          "c1_ak"
+        ],
+        [
+          "c1_s",
+          "c1_mh"
+        ],
+        [
+          "c1_ak",
+          "c1_ag"
+        ],
+        [
+          "c1_mh",
+          "c1_kl"
+        ],
+        [
+          "c1_ag",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_mh",
+        "c1_ag",
+        "c1_s",
+        "c1_ak",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_gt",
+        "c1_s",
+        "c1_mh",
+        "c1_ak",
+        "c1_ag",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $GH$ và chu vi tứ giác $AMHG$",
+      "moTa": "Khai thác trực tiếp hệ thức $AH \\cdot AO = AG \\cdot AK$ để suy ra $\\triangle AGH \\backsim \\triangle AOK$ (c–g–c), tính $GH$ cực ngắn gọn và chính xác.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$P_{AMHG} = \\dfrac{27\\sqrt{3}}{2} + \\dfrac{81\\sqrt{7}}{14}\\text{ (cm)} \\approx 38{,}69\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_gh",
+          "content": "$GH = \\dfrac{OK}{AO} \\cdot AG = \\dfrac{9}{18} AG = \\dfrac{27\\sqrt{7}}{14}\\text{ cm}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\triangle AGH \\backsim \\triangle AOK$ (c–g–c) $\\Rightarrow \\dfrac{GH}{OK} = \\dfrac{AG}{AO}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ti",
+          "content": "$\\dfrac{AG}{AO} = \\dfrac{AH}{AK}$ (từ $AH \\cdot AO = AG \\cdot AK$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g",
+          "content": "$\\widehat{HAK}$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ti",
+          "c2_dd"
+        ],
+        [
+          "c2_g",
+          "c2_dd"
+        ],
+        [
+          "c2_dd",
+          "c2_gh"
+        ],
+        [
+          "c2_gh",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_gh",
+        "c2_dd",
+        "c2_ti",
+        "c2_g"
+      ],
+      "forward": [
+        "c2_ti",
+        "c2_g",
+        "c2_dd",
+        "c2_gh",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $AMHG$ nội tiếp và suy ra $\\widehat{EGH} = \\widehat{AMH}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AMHG$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $MH \\perp AO$ tại $H$ nên $\\widehat{AHM} = 90^\\circ$.<br>Suy ra $\\triangle AHM$ vuông tại $H$, do đó $H$ thuộc đường tròn đường kính $AM$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét đường tròn $(O)$ có $MK$ là đường kính và $G \\in (O)$ ($G \\ne M, K$) nên $\\widehat{MGK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Vì $G$ thuộc đoạn $AK$ nên $\\widehat{AGM} = 180^\\circ - \\widehat{MGK} = 90^\\circ$ (hai góc kề bù).<br>Suy ra $\\triangle AGM$ vuông tại $G$, do đó $G$ thuộc đường tròn đường kính $AM$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $A, M, H, G$ cùng thuộc đường tròn đường kính $AM$.<br>Vậy tứ giác $AMHG$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $\\widehat{EGH} = \\widehat{AMH}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $AMHG$ nội tiếp nên tổng hai góc đối bằng $180^\\circ$: $\\widehat{AMH} + \\widehat{AGH} = 180^\\circ$.<br>Mặt khác, $G$ nằm giữa $A$ và $E$ (vì $AG < AE$) nên $\\widehat{EGH} + \\widehat{AGH} = 180^\\circ$ (hai góc kề bù).<br>Suy ra $\\widehat{EGH} = \\widehat{AMH}$ (cùng bù với $\\widehat{AGH}$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AH \\cdot AO = AG \\cdot AK$ và tích $AG \\cdot AK$ không đổi",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AH \\cdot AO = AM^2$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AM$ là tiếp tuyến của $(O)$ tại $M$ nên $AM \\perp OM$, suy ra $\\widehat{AMO} = 90^\\circ$.<br>Xét $\\triangle AHM$ và $\\triangle AMO$ có $\\widehat{MAH}$ chung và $\\widehat{AHM} = \\widehat{AMO} = 90^\\circ$.<br>Suy ra $\\triangle AHM \\backsim \\triangle AMO$ (g–g), nên $\\dfrac{AH}{AM} = \\dfrac{AM}{AO} \\Rightarrow AH \\cdot AO = AM^2 \\quad (3)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AG \\cdot AK = AM^2$ và suy ra $AH \\cdot AO = AG \\cdot AK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $MK$ là đường kính của $(O)$ và $AM \\perp OM$ nên $\\widehat{AMK} = 90^\\circ$.<br>Xét $\\triangle AGM$ và $\\triangle AMK$ có $\\widehat{MAK}$ chung và $\\widehat{AGM} = \\widehat{AMK} = 90^\\circ$.<br>Suy ra $\\triangle AGM \\backsim \\triangle AMK$ (g–g), nên $\\dfrac{AG}{AM} = \\dfrac{AM}{AK} \\Rightarrow AG \\cdot AK = AM^2 \\quad (4)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(3)$ và $(4)$ suy ra $AH \\cdot AO = AG \\cdot AK$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "3. Chứng minh tích $AG \\cdot AK$ không đổi",
+          "cacBuoc": [
+            {
+              "noiDung": "Áp dụng định lí Pythagore trong $\\triangle AMO$ vuông tại $M$:<br>$AM^2 = OA^2 - OM^2 = 18^2 - 9^2 = 324 - 81 = 243\\text{ (cm}^2\\text{)}$.<br>Vậy $AG \\cdot AK = AM^2 = 243\\text{ cm}^2$ là một hằng số không đổi.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi của tứ giác $AMHG$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài hai cạnh $AM$ và $MH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ câu b, ta có $AM^2 = 243 \\Rightarrow AM = \\sqrt{243} = 9\\sqrt{3}\\text{ (cm)}$.<br>Tính diện tích $\\triangle AMO$ theo hai cách: $S_{\\triangle AMO} = \\dfrac{1}{2} MH \\cdot OA = \\dfrac{1}{2} AM \\cdot OM$.<br>Suy ra $MH = \\dfrac{AM \\cdot OM}{OA} = \\dfrac{9\\sqrt{3} \\cdot 9}{18} = \\dfrac{9\\sqrt{3}}{2}\\text{ (cm)}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài $AK$ và $AG$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có đường kính $MK = 2R = 2 \\cdot 9 = 18\\text{ cm}$.<br>Áp dụng định lí Pythagore trong $\\triangle AMK$ vuông tại $M$:<br>$AK = \\sqrt{AM^2 + MK^2} = \\sqrt{243 + 18^2} = \\sqrt{567} = 9\\sqrt{7}\\text{ (cm)}$.<br>Từ $AG \\cdot AK = 243 \\Rightarrow AG = \\dfrac{243}{9\\sqrt{7}} = \\dfrac{27}{\\sqrt{7}} = \\dfrac{27\\sqrt{7}}{7}\\text{ (cm)}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "3. Tính độ dài cạnh $GH$ bằng tam giác đồng dạng",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $AH \\cdot AO = AG \\cdot AK$ (câu b), ta có $\\dfrac{AG}{AO} = \\dfrac{AH}{AK}$.<br>Xét $\\triangle AGH$ và $\\triangle AOK$ có $\\widehat{HAK}$ chung và $\\dfrac{AG}{AO} = \\dfrac{AH}{AK}$, suy ra $\\triangle AGH \\backsim \\triangle AOK$ (c–g–c).<br>Do đó $\\dfrac{GH}{OK} = \\dfrac{AG}{AO} \\Rightarrow GH = \\dfrac{OK}{AO} \\cdot AG = \\dfrac{9}{18} \\cdot \\dfrac{27\\sqrt{7}}{7} = \\dfrac{27\\sqrt{7}}{14}\\text{ (cm)}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "4. Tính chu vi tứ giác $AMHG$",
+          "cacBuoc": [
+            {
+              "noiDung": "Chu vi của tứ giác $AMHG$ là:<br>$P_{AMHG} = AM + MH + GH + AG = 9\\sqrt{3} + \\dfrac{9\\sqrt{3}}{2} + \\dfrac{27\\sqrt{7}}{14} + \\dfrac{27\\sqrt{7}}{7} = \\dfrac{27\\sqrt{3}}{2} + \\dfrac{81\\sqrt{7}}{14}\\text{ (cm)} \\approx 38{,}69\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Kiểm tra số đo của $\\widehat{AHM}$ (do $MH \\perp AO$) và $\\widehat{AGM}$ (kề bù với góc nội tiếp chắn nửa đường tròn $\\widehat{MGK}$). Hai tam giác vuông này có chung cạnh huyền nào?",
+        "Để suy ra $\\widehat{EGH} = \\widehat{AMH}$, hãy kiểm tra cả hai góc cùng bù với góc nào tại đỉnh $G$ (chú ý góc đối của $\\widehat{AMH}$ trong tứ giác nội tiếp $AMHG$ là $\\widehat{AGH}$)."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Hãy dùng hai cặp tam giác đồng dạng (g–g) là $\\triangle AHM \\backsim \\triangle AMO$ và $\\triangle AGM \\backsim \\triangle AMK$ để đưa cả hai tích $AH \\cdot AO$ và $AG \\cdot AK$ về cùng một đại lượng $AM^2$.",
+        "Tính $AM^2$ bằng định lí Pythagore trong $\\triangle AMO$ vuông tại $M$ với $OA = 18\\text{ cm}$ và $OM = 9\\text{ cm}$. Nhớ bình phương $AM$ khi kết luận giá trị tích $AG \\cdot AK$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tính lần lượt $AM = 9\\sqrt{3}\\text{ cm}$, tính $MH$ qua diện tích $\\triangle AMO$, tính $AK = \\sqrt{AM^2 + MK^2} = 9\\sqrt{7}\\text{ cm}$ rồi suy ra $AG = \\dfrac{243}{AK}$.",
+        "Để tính $GH$ thật nhanh mà không cần lượng giác, từ $AH \\cdot AO = AG \\cdot AK$ hãy chứng minh $\\triangle AGH \\backsim \\triangle AOK$ (c–g–c) rồi suy ra $GH = \\dfrac{OK}{AO} \\cdot AG = \\dfrac{AG}{2}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_28_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 28 · Tiếp tuyến, tứ giác nội tiếp và chu vi tứ giác AMHG",
+    "thoiLuong": "10:17",
+    "thoiLuongGiay": 617.37,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 56,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 106,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 151,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 216,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 277,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 336,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 405,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 478,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 564,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

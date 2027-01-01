@@ -1,0 +1,740 @@
+{
+  "ma": "bai-23",
+  "soThuTu": 23,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 23 — Tứ giác ADHE nội tiếp, tiếp tuyến IE và tính AH, OI",
+  "tenNgan": "Bài 23 — Đường tròn đường kính BC, tứ giác nội tiếp và tiếp tuyến",
+  "chuDe": "Đường tròn · Trực tâm · Tiếp tuyến",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC (AB < AC), đường tròn (O; R) đường kính BC cắt AB, AC tại D, E, BE cắt CD tại H, tia AH cắt BC tại F: chứng minh ADHE nội tiếp đường tròn tâm I (trung điểm AH), AH ⊥ BC tại F và IE là tiếp tuyến của (O). Khi AC = 2AD, BC = 24 cm, tính AH = 8√3 cm và OI = 8√3 cm.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$. Dựng đường tròn $(O; R)$ đường kính $BC$ lần lượt cắt $AB, AC$ tại $D$ và $E$. $BE$ cắt $CD$ tại $H$, tia $AH$ cắt $BC$ tại $F$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $ADHE$ nội tiếp và xác định tâm $I$ của đường tròn này."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $AH \\perp BC$ tại $F$ và suy ra $IE$ là tiếp tuyến của $(O)$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AC = 2AD$, $BC = 24\\text{ cm}$. Tính độ dài các đoạn thẳng $AH, OI$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -4.7392,
+        19.949
+      ],
+      "B": [
+        -12.0,
+        0.0
+      ],
+      "C": [
+        12.0,
+        0.0
+      ],
+      "D": [
+        -9.1925,
+        7.7135
+      ],
+      "E": [
+        2.0838,
+        11.8177
+      ],
+      "F": [
+        -4.7392,
+        0.0
+      ],
+      "H": [
+        -4.7392,
+        6.0926
+      ],
+      "I": [
+        -4.7392,
+        13.0208
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $CD \\perp AB$ và $BE \\perp AC$",
+      "moTa": "Khai thác hai góc nội tiếp cùng chắn nửa đường tròn $(O)$ đường kính $BC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$CD \\perp AB$ tại $D$ và $BE \\perp AC$ tại $E$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\widehat{BDC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$\\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$D \\in (O)$ đường kính $BC$, $D \\in AB$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "$E \\in (O)$ đường kính $BC$, $E \\in AC$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_g1"
+        ],
+        [
+          "a1_gt2",
+          "a1_g2"
+        ],
+        [
+          "a1_g1",
+          "a1_kl"
+        ],
+        [
+          "a1_g2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g1",
+        "a1_g2",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_gt2",
+        "a1_g1",
+        "a1_g2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ADHE$ nội tiếp và xác định tâm $I$",
+      "moTa": "Hai tam giác vuông $\\triangle ADH$ và $\\triangle AEH$ có chung cạnh huyền $AH$ nên cùng nội tiếp đường tròn đường kính $AH$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $ADHE$ nội tiếp, tâm $I$ là trung điểm $AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "Bốn điểm $A, D, H, E$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_adh",
+          "content": "$\\triangle ADH$ vuông tại $D \\Rightarrow$ nội tiếp đường tròn đk $AH$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_aeh",
+          "content": "$\\triangle AEH$ vuông tại $E \\Rightarrow$ nội tiếp đường tròn đk $AH$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$CD \\perp AB$ tại $D$, $BE \\perp AC$ tại $E$ và $BE \\cap CD = \\{H\\}$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_adh"
+        ],
+        [
+          "a2_gt",
+          "a2_aeh"
+        ],
+        [
+          "a2_adh",
+          "a2_4d"
+        ],
+        [
+          "a2_aeh",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_adh",
+        "a2_aeh",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_adh",
+        "a2_aeh",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AH \\perp BC$ tại $F$",
+      "moTa": "Từ hai đường cao $BE$ và $CD$ cắt nhau tại $H$, suy ra $H$ là trực tâm của tam giác $ABC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AH \\perp BC$ tại $F$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_dc",
+          "content": "$AH$ là đường cao thứ ba của $\\triangle ABC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ht",
+          "content": "$H$ là trực tâm của $\\triangle ABC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_f",
+          "content": "Tia $AH$ cắt $BC$ tại $F$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$BE \\perp AC$, $CD \\perp AB$ và $BE \\cap CD = \\{H\\}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_ht"
+        ],
+        [
+          "b1_ht",
+          "b1_dc"
+        ],
+        [
+          "b1_f",
+          "b1_dc"
+        ],
+        [
+          "b1_dc",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_dc",
+        "b1_ht",
+        "b1_f",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_ht",
+        "b1_f",
+        "b1_dc",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $IE$ là tiếp tuyến của $(O)$",
+      "moTa": "Dùng hai tam giác cân $IAE, OCE$ kết hợp góc bẹt $\\widehat{AEC} = 180^\\circ$ để chứng minh $\\widehat{IEO} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$IE$ là tiếp tuyến của $(O)$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_vg",
+          "content": "$\\widehat{IEO} = 90^\\circ$ (tức $IE \\perp OE$ tại $E \\in (O)$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_sum",
+          "content": "$\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_bet",
+          "content": "$\\widehat{IEA} + \\widehat{IEO} + \\widehat{OEC} = 180^\\circ$ ($A, E, C$ thẳng hàng)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_can",
+          "content": "$\\widehat{IEA} = \\widehat{IAE}$ và $\\widehat{OEC} = \\widehat{OCE}$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_afc",
+          "content": "$\\widehat{IAE} + \\widehat{OCE} = 90^\\circ$ ($\\triangle AFC$ vuông tại $F$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_bk",
+          "content": "$\\triangle IAE$ cân tại $I$ ($IA=IE$) và $\\triangle OCE$ cân tại $O$ ($OC=OE$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_bk",
+          "b2_can"
+        ],
+        [
+          "b2_can",
+          "b2_sum"
+        ],
+        [
+          "b2_afc",
+          "b2_sum"
+        ],
+        [
+          "b2_sum",
+          "b2_vg"
+        ],
+        [
+          "b2_bet",
+          "b2_vg"
+        ],
+        [
+          "b2_vg",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_vg",
+        "b2_sum",
+        "b2_bet",
+        "b2_can",
+        "b2_afc",
+        "b2_bk"
+      ],
+      "forward": [
+        "b2_bk",
+        "b2_can",
+        "b2_afc",
+        "b2_sum",
+        "b2_bet",
+        "b2_vg",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài đoạn thẳng $AH$",
+      "moTa": "Kết hợp cặp tam giác đồng dạng $\\triangle ADH \\backsim \\triangle CDB$ với tỉ số lượng giác trong $\\triangle ADC$ vuông tại $D$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$AH = 24 \\cdot \\dfrac{\\sqrt{3}}{3} = 8\\sqrt{3}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ct",
+          "content": "$AH = BC \\cdot \\cot 60^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_ti",
+          "content": "$\\dfrac{AH}{CB} = \\dfrac{AD}{CD}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_cot",
+          "content": "$\\dfrac{AD}{CD} = \\cot \\widehat{CAD} = \\cot 60^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\triangle ADH \\backsim \\triangle CDB$ (g–g)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_60",
+          "content": "$\\cos \\widehat{CAD} = \\dfrac{AD}{AC} = \\dfrac{1}{2} \\Rightarrow \\widehat{CAD} = 60^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_gg",
+          "content": "$\\widehat{ADH} = \\widehat{CDB} = 90^\\circ$ và $\\widehat{DAH} = \\widehat{DCB}$ (cùng phụ $\\widehat{ABC}$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gg",
+          "c1_dd"
+        ],
+        [
+          "c1_dd",
+          "c1_ti"
+        ],
+        [
+          "c1_60",
+          "c1_cot"
+        ],
+        [
+          "c1_ti",
+          "c1_ct"
+        ],
+        [
+          "c1_cot",
+          "c1_ct"
+        ],
+        [
+          "c1_ct",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ct",
+        "c1_ti",
+        "c1_cot",
+        "c1_dd",
+        "c1_60",
+        "c1_gg"
+      ],
+      "forward": [
+        "c1_gg",
+        "c1_dd",
+        "c1_ti",
+        "c1_60",
+        "c1_cot",
+        "c1_ct",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính độ dài đoạn thẳng $OI$",
+      "moTa": "Áp dụng định lí Pythagore trong tam giác $OEI$ vuông tại $E$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$OI = \\sqrt{192} = 8\\sqrt{3}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_pyt",
+          "content": "$OI^2 = OE^2 + EI^2 = 12^2 + (4\\sqrt{3})^2 = 192$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_oei",
+          "content": "$\\triangle OEI$ vuông tại $E$ ($IE \\perp OE$, câu b)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_canh",
+          "content": "$OE = \\dfrac{BC}{2} = 12\\text{ cm}$ và $IE = \\dfrac{AH}{2} = 4\\sqrt{3}\\text{ cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_oei",
+          "c2_pyt"
+        ],
+        [
+          "c2_canh",
+          "c2_pyt"
+        ],
+        [
+          "c2_pyt",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_pyt",
+        "c2_oei",
+        "c2_canh"
+      ],
+      "forward": [
+        "c2_oei",
+        "c2_canh",
+        "c2_pyt",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $ADHE$ nội tiếp và xác định tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $CD \\perp AB$ và $BE \\perp AC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BDC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $BC$) nên $CD \\perp AB$ tại $D$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tương tự, $\\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $BC$) nên $BE \\perp AC$ tại $E$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ADHE$ nội tiếp và xác định tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle ADH$ vuông tại $D$ ($CD \\perp AB$) nên $\\triangle ADH$ nội tiếp đường tròn đường kính $AH$ $(1)$.<br>Vì $\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$) nên $\\triangle AEH$ nội tiếp đường tròn đường kính $AH$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $A, D, H, E$ cùng thuộc đường tròn đường kính $AH$.<br>Vậy tứ giác $ADHE$ nội tiếp đường tròn đường kính $AH$, có tâm $I$ là trung điểm của đoạn thẳng $AH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AH \\perp BC$ tại $F$ và suy ra $IE$ là tiếp tuyến của $(O)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AH \\perp BC$ tại $F$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$ có $BE \\perp AC$ ($E \\in AC$) và $CD \\perp AB$ ($D \\in AB$) nên $BE, CD$ là hai đường cao của $\\triangle ABC$.<br>Mà $BE$ cắt $CD$ tại $H$ nên $H$ là trực tâm của $\\triangle ABC$. Suy ra $AH$ là đường cao thứ ba, do đó $AH \\perp BC$ tại $F$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $IE$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $IA = IE$ (cùng là bán kính đường tròn $(I)$) nên $\\triangle IAE$ cân tại $I$, suy ra $\\widehat{IEA} = \\widehat{IAE}$.<br>Ta có $OC = OE$ (cùng là bán kính đường tròn $(O)$) nên $\\triangle OCE$ cân tại $O$, suy ra $\\widehat{OEC} = \\widehat{OCE}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AFC$ vuông tại $F$ ($AF \\perp BC$), ta có $\\widehat{FCA} + \\widehat{FAC} = 90^\\circ$, hay $\\widehat{OCE} + \\widehat{IAE} = 90^\\circ$.<br>Suy ra $\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì ba điểm $A, E, C$ thẳng hàng ($E$ nằm giữa $A$ và $C$) nên $\\widehat{AEC} = 180^\\circ$, tức $\\widehat{IEA} + \\widehat{IEO} + \\widehat{OEC} = 180^\\circ$.<br>Suy ra $\\widehat{IEO} = 180^\\circ - 90^\\circ = 90^\\circ$, hay $IE \\perp OE$ tại $E \\in (O)$. Vậy $IE$ là tiếp tuyến của $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính độ dài các đoạn thẳng $AH$ và $OI$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài đoạn thẳng $AH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ADC$ vuông tại $D$, ta có $\\cos \\widehat{CAD} = \\dfrac{AD}{AC} = \\dfrac{AD}{2AD} = \\dfrac{1}{2}$, suy ra $\\widehat{CAD} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ADH$ và $\\triangle CDB$ có $\\widehat{ADH} = \\widehat{CDB} = 90^\\circ$ và $\\widehat{DAH} = \\widehat{DCB}$ (cùng phụ với $\\widehat{ABC}$).<br>Suy ra $\\triangle ADH \\backsim \\triangle CDB$ (góc – góc), do đó $\\dfrac{AH}{CB} = \\dfrac{AD}{CD}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle ADC$ vuông tại $D$, ta có $\\dfrac{AD}{CD} = \\cot \\widehat{CAD} = \\cot 60^\\circ = \\dfrac{\\sqrt{3}}{3}$.<br>Vậy $AH = BC \\cdot \\cot 60^\\circ = 24 \\cdot \\dfrac{\\sqrt{3}}{3} = 8\\sqrt{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài đoạn thẳng $OI$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $IE = \\dfrac{1}{2}AH = \\dfrac{1}{2} \\cdot 8\\sqrt{3} = 4\\sqrt{3}\\text{ cm}$ và $OE = \\dfrac{1}{2}BC = \\dfrac{1}{2} \\cdot 24 = 12\\text{ cm}$.<br>Áp dụng định lí Pythagore cho $\\triangle OEI$ vuông tại $E$ ($IE \\perp OE$), ta có:<br>$OI^2 = OE^2 + EI^2 = 12^2 + (4\\sqrt{3})^2 = 144 + 48 = 192$.<br>Vì $OI > 0$ nên $OI = \\sqrt{192} = 8\\sqrt{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Hai điểm $D, E$ cùng nằm trên đường tròn $(O)$ đường kính $BC$. Em suy ra được hai góc vuông nào?",
+        "Hai tam giác vuông $\\triangle ADH$ và $\\triangle AEH$ có chung cạnh huyền nào? Tâm đường tròn ngoại tiếp nằm ở đâu trên cạnh huyền đó?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Từ hai đường cao $BE$ và $CD$ cắt nhau tại $H$, hãy xác định vai trò của $H$ trong $\\triangle ABC$ để suy ra $AH \\perp BC$.",
+        "Muốn chứng minh $\\widehat{IEO} = 90^\\circ$, hãy tính tổng $\\widehat{IEA} + \\widehat{OEC}$ dựa vào hai tam giác cân $\\triangle IAE$, $\\triangle OCE$ và $\\triangle AFC$ vuông tại $F$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ $AC = 2AD$ trong $\\triangle ADC$ vuông tại $D$, hãy tính $\\widehat{CAD}$. Sau đó ghép $AH$ và $BC$ vào cặp tam giác đồng dạng $\\triangle ADH$ và $\\triangle CDB$.",
+        "Đã biết $AH$ và $BC$, em tính ngay được hai bán kính $IE$ và $OE$. Áp dụng định lí Pythagore trong tam giác vuông nào để tính $OI$?"
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_23_huong_dan_giai.mp4",
+    "tieuDe": "Bài 23 · Tứ giác ADHE nội tiếp, tiếp tuyến IE và tính AH, OI",
+    "thoiLuong": "08:06",
+    "thoiLuongGiay": 485.57,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 45,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 86,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 128,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 169,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 207,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 261,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 329,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 377,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 446,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "ma": "bai-25",
+  "soThuTu": 25,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 25 — Đường tròn, tiếp tuyến, tứ giác nội tiếp và diện tích hình viên phân",
+  "tenNgan": "Bài 25 — Tiếp tuyến, tứ giác nội tiếp và hình viên phân",
+  "chuDe": "Đường tròn · Tiếp tuyến · Hình viên phân",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC (AB < AC) nội tiếp (O; R), đường cao AD, phân giác AN cắt BC tại I, tiếp tuyến tại C cắt tia ON tại M: chứng minh BN = CN, IB · IC = IA · IN, MB là tiếp tuyến của (O) và OBMC nội tiếp. Khi K = CN ∩ AD, KF ⊥ AC, KE ⊥ AB và góc KEF = 45°, tính AB = R√2 và diện tích hình viên phân AB bằng ((π − 2)/4)R².",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$ nội tiếp đường tròn $(O; R)$. Kẻ đường cao $AD$ của $\\triangle ABC$ và dây cung $AN$ là phân giác của $\\widehat{BAC}$ ($N \\in (O)$). Gọi $I$ là giao điểm của $BC$ và $AN$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $BN = CN$ và $IB \\cdot IC = IA \\cdot IN$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Qua $C$ kẻ tiếp tuyến của $(O)$, tiếp tuyến này cắt tia $ON$ tại $M$. Chứng minh: $MB$ là tiếp tuyến của $(O)$ và tứ giác $OBMC$ nội tiếp."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $K$ là giao điểm của $CN$ và $AD$. Lần lượt kẻ $KF \\perp AC$ tại $F$ và $KE \\perp AB$ tại $E$. Giả sử $\\widehat{KEF} = 45^\\circ$. Tính độ dài $AB$ và diện tích hình viên phân giới hạn bởi cung nhỏ $AB$ và dây cung $AB$ của $(O)$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.5,
+        0.866
+      ],
+      "B": [
+        -0.866,
+        -0.5
+      ],
+      "C": [
+        0.866,
+        -0.5
+      ],
+      "N": [
+        0.0,
+        -1.0
+      ],
+      "D": [
+        -0.5,
+        -0.5
+      ],
+      "I": [
+        -0.134,
+        -0.5
+      ],
+      "M": [
+        0.0,
+        -2.0
+      ],
+      "K": [
+        -0.5,
+        -1.2887
+      ],
+      "F": [
+        0.5774,
+        -0.2113
+      ],
+      "E": [
+        -1.0387,
+        -1.1443
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $BN = CN$",
+      "moTa": "Từ tia phân giác góc nội tiếp suy ra hai cung nhỏ bằng nhau, từ đó hai dây căng cung bằng nhau.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$BN = CN$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_cung",
+          "content": "$\\cung{BN} = \\cung{CN}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_goc",
+          "content": "$\\widehat{BAN} = \\widehat{CAN}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$AN$ là phân giác của $\\widehat{BAC}$ (gt)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_goc"
+        ],
+        [
+          "a1_goc",
+          "a1_cung"
+        ],
+        [
+          "a1_cung",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_cung",
+        "a1_goc",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_goc",
+        "a1_cung",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $IB \\cdot IC = IA \\cdot IN$",
+      "moTa": "Đưa hệ thức tích về tỉ lệ thức cạnh tương ứng của hai tam giác đồng dạng (g–g).",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$IB \\cdot IC = IA \\cdot IN$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_tl",
+          "content": "$\\dfrac{IA}{IC} = \\dfrac{IB}{IN}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_dd",
+          "content": "$\\triangle IAB \\backsim \\triangle ICN$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{AIB} = \\widehat{CIN}$ (đối đỉnh)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{IAB} = \\widehat{ICN}$ (cùng chắn $\\cung{BN}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_dd"
+        ],
+        [
+          "a2_g2",
+          "a2_dd"
+        ],
+        [
+          "a2_dd",
+          "a2_tl"
+        ],
+        [
+          "a2_tl",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_tl",
+        "a2_dd",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_dd",
+        "a2_tl",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $MB$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $ON$ là đường trung trực của $BC$ để lập hai tam giác bằng nhau theo trường hợp c–g–c.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$MB$ là tiếp tuyến của $(O)$ tại $B$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_vg",
+          "content": "$\\widehat{OBM} = 90^\\circ$ và $B \\in (O)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_tg",
+          "content": "$\\triangle OBM = \\triangle OCM$ (c–g–c)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_mc",
+          "content": "$\\widehat{OCM} = 90^\\circ$ ($MC$ là tiếp tuyến)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$OM$ là trung trực của $BC$ ($OB = OC$, $NB = NC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_tt",
+          "b1_tg"
+        ],
+        [
+          "b1_tg",
+          "b1_vg"
+        ],
+        [
+          "b1_mc",
+          "b1_vg"
+        ],
+        [
+          "b1_vg",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_vg",
+        "b1_tg",
+        "b1_mc",
+        "b1_tt"
+      ],
+      "forward": [
+        "b1_tt",
+        "b1_tg",
+        "b1_mc",
+        "b1_vg",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh tứ giác $OBMC$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông cùng nhận $OM$ làm cạnh huyền nên 4 đỉnh cùng thuộc đường tròn đường kính $OM$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "Tứ giác $OBMC$ nội tiếp đường tròn đường kính $OM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_4d",
+          "content": "4 điểm $O, B, M, C$ cùng thuộc đường tròn đường kính $OM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_v1",
+          "content": "$\\triangle OBM$ vuông tại $B$ ($MB \\perp OB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_v2",
+          "content": "$\\triangle OCM$ vuông tại $C$ ($MC \\perp OC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_v1",
+          "b2_4d"
+        ],
+        [
+          "b2_v2",
+          "b2_4d"
+        ],
+        [
+          "b2_4d",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_4d",
+        "b2_v1",
+        "b2_v2"
+      ],
+      "forward": [
+        "b2_v1",
+        "b2_v2",
+        "b2_4d",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài $AB$ theo $R$",
+      "moTa": "Chuyển góc $\\widehat{KEF} = 45^\\circ$ qua tứ giác nội tiếp $AEKF$ để tìm $\\widehat{ACB}$, từ đó tính $\\widehat{AOB} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$AB = R\\sqrt{2}$ (Pythagore trong $\\triangle AOB$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_aob",
+          "content": "$\\widehat{AOB} = 2\\widehat{ACB} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_acb",
+          "content": "$\\widehat{ACB} = 90^\\circ - \\widehat{DAC} = 45^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_kaf",
+          "content": "$\\widehat{KAF} = \\widehat{KEF} = 45^\\circ$ (tứ giác $AEKF$ nội tiếp)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_kaf",
+          "c1_acb"
+        ],
+        [
+          "c1_acb",
+          "c1_aob"
+        ],
+        [
+          "c1_aob",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_aob",
+        "c1_acb",
+        "c1_kaf"
+      ],
+      "forward": [
+        "c1_kaf",
+        "c1_acb",
+        "c1_aob",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích hình viên phân $AB$",
+      "moTa": "Lấy diện tích hình quạt tròn $AOB$ trừ đi diện tích tam giác vuông cân $AOB$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\text{viên phân}} = S_{q(AOB)} - S_{\\triangle AOB} = \\dfrac{\\pi - 2}{4}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_q",
+          "content": "$S_{q(AOB)} = \\dfrac{\\pi R^2 \\cdot 90}{360} = \\dfrac{\\pi R^2}{4}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_t",
+          "content": "$S_{\\triangle AOB} = \\dfrac{1}{2}OA \\cdot OB = \\dfrac{R^2}{2}$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$\\widehat{AOB} = 90^\\circ$ và $OA = OB = R$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_q"
+        ],
+        [
+          "c2_gt",
+          "c2_t"
+        ],
+        [
+          "c2_q",
+          "c2_kl"
+        ],
+        [
+          "c2_t",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_q",
+        "c2_t",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_q",
+        "c2_t",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $BN = CN$ và $IB \\cdot IC = IA \\cdot IN$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $BN = CN$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AN$ là tia phân giác của $\\widehat{BAC}$ (gt) nên $\\widehat{BAN} = \\widehat{CAN}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét đường tròn $(O)$, hai góc nội tiếp $\\widehat{BAN}$ và $\\widehat{CAN}$ bằng nhau lần lượt chắn $\\cung{BN}$ và $\\cung{CN}$, suy ra $\\cung{BN} = \\cung{CN}$.<br>Do đó $BN = CN$ (hai cung bằng nhau căng hai dây bằng nhau).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $IB \\cdot IC = IA \\cdot IN$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle IAB$ và $\\triangle ICN$ có:<br>• $\\widehat{AIB} = \\widehat{CIN}$ (hai góc đối đỉnh);<br>• $\\widehat{IAB} = \\widehat{ICN}$ (hai góc nội tiếp của $(O)$ cùng chắn $\\cung{BN}$).<br>Suy ra $\\triangle IAB \\backsim \\triangle ICN$ (g–g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle IAB \\backsim \\triangle ICN$ suy ra $\\dfrac{IA}{IC} = \\dfrac{IB}{IN}$ (tỉ số hai cặp cạnh tương ứng).<br>Do đó $IB \\cdot IC = IA \\cdot IN$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MB$ là tiếp tuyến của $(O)$ và tứ giác $OBMC$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $MB$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OB = OC = R$ và $NB = NC$ (chứng minh câu a) nên $ON$ là đường trung trực của đoạn thẳng $BC$.<br>Vì $M$ thuộc tia $ON$ nên $OM$ là đường trung trực của $BC$, suy ra $MB = MC$ và $OM$ là tia phân giác của $\\widehat{BOC}$ (tức $\\widehat{BOM} = \\widehat{COM}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OBM$ và $\\triangle OCM$ có: $OB = OC = R$, $\\widehat{BOM} = \\widehat{COM}$, $OM$ là cạnh chung.<br>Suy ra $\\triangle OBM = \\triangle OCM$ (c–g–c), do đó $\\widehat{OBM} = \\widehat{OCM}$.<br>Mà $MC$ là tiếp tuyến của $(O)$ tại $C$ nên $\\widehat{OCM} = 90^\\circ$, suy ra $\\widehat{OBM} = 90^\\circ$, hay $MB \\perp OB$ tại $B \\in (O)$. Vậy $MB$ là tiếp tuyến của $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $OBMC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle OBM$ vuông tại $B$ (vì $MB \\perp OB$) nên $\\triangle OBM$ nội tiếp đường tròn đường kính $OM$ (1).<br>Tương tự, $\\triangle OCM$ vuông tại $C$ (vì $MC \\perp OC$) nên $\\triangle OCM$ nội tiếp đường tròn đường kính $OM$ (2).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ (1) và (2) suy ra 4 điểm $O, B, M, C$ cùng thuộc đường tròn đường kính $OM$.<br>Vậy tứ giác $OBMC$ nội tiếp đường tròn đường kính $OM$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính độ dài $AB$ và diện tích hình viên phân giới hạn bởi cung nhỏ $AB$ và dây $AB$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AEKF$ nội tiếp và tính $\\widehat{ACB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $KE \\perp AB$ tại $E$ nên $\\triangle AEK$ vuông tại $E$, suy ra $\\triangle AEK$ nội tiếp đường tròn đường kính $AK$.<br>Tương tự, $KF \\perp AC$ tại $F$ nên $\\triangle AFK$ vuông tại $F$, suy ra $\\triangle AFK$ nội tiếp đường tròn đường kính $AK$.<br>Do đó 4 điểm $A, E, K, F$ cùng thuộc đường tròn đường kính $AK$, nên tứ giác $AEKF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong đường tròn đường kính $AK$, ta có $\\widehat{KAF} = \\widehat{KEF} = 45^\\circ$ (hai góc nội tiếp cùng chắn $\\cung{KF}$).<br>Vì $K \\in \\text{tia } AD$ và $F \\in \\text{tia } AC$ nên $\\widehat{DAC} = \\widehat{KAF} = 45^\\circ$.<br>Xét $\\triangle ADC$ vuông tại $D$ ($AD \\perp BC$): $\\widehat{ACB} = 90^\\circ - \\widehat{DAC} = 90^\\circ - 45^\\circ = 45^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài $AB$ và diện tích hình viên phân $AB$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$, ta có $\\widehat{AOB} = 2\\widehat{ACB} = 2 \\cdot 45^\\circ = 90^\\circ$ (góc ở tâm và góc nội tiếp cùng chắn $\\cung{AB}$).<br>Suy ra $\\triangle AOB$ vuông tại $O$. Áp dụng định lí Pythagore:<br>$AB^2 = OA^2 + OB^2 = R^2 + R^2 = 2R^2 \\Rightarrow AB = R\\sqrt{2}$ (vì $AB > 0, R > 0$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Diện tích hình viên phân giới hạn bởi cung nhỏ $AB$ và dây cung $AB$ của $(O)$ là:<br>$S_{\\text{viên phân}} = S_{q(AOB)} - S_{\\triangle AOB} = \\dfrac{\\pi R^2 \\cdot 90}{360} - \\dfrac{1}{2}OA \\cdot OB = \\dfrac{1}{4}\\pi R^2 - \\dfrac{1}{2}R^2 = \\dfrac{\\pi - 2}{4}R^2$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "$AN$ là phân giác của $\\widehat{BAC}$ nên $\\widehat{BAN} = \\widehat{CAN}$. Hai góc nội tiếp này lần lượt chắn hai cung nhỏ nào của $(O)$?",
+        "Để chứng minh $IB \\cdot IC = IA \\cdot IN$, hãy viết tỉ lệ thức $\\dfrac{IA}{IC} = \\dfrac{IB}{IN}$ rồi xét cặp tam giác $\\triangle IAB$ và $\\triangle ICN$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Từ $OB = OC = R$ và $NB = NC$, suy ra đường thẳng $ON$ (hay $OM$) là đường gì của đoạn thẳng $BC$? Từ đó xét $\\triangle OBM$ và $\\triangle OCM$.",
+        "Khi đã có $MB \\perp OB$ tại $B$ và $MC \\perp OC$ tại $C$, hai tam giác vuông $\\triangle OBM$ và $\\triangle OCM$ cùng có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh tứ giác $AEKF$ nội tiếp đường tròn đường kính $AK$, từ đó suy ra $\\widehat{KAF} = \\widehat{KEF} = 45^\\circ$ rồi tính $\\widehat{ACB}$ trong $\\triangle ADC$ vuông tại $D$.",
+        "Từ $\\widehat{ACB} = 45^\\circ$, tính góc ở tâm $\\widehat{AOB}$ cùng chắn $\\cung{AB}$. Áp dụng định lí Pythagore cho $\\triangle AOB$ và công thức $S_{\\text{viên phân}} = S_{q(AOB)} - S_{\\triangle AOB}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_25_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 25 · Đường tròn, tiếp tuyến, tứ giác nội tiếp và hình viên phân",
+    "thoiLuong": "08:58",
+    "thoiLuongGiay": 537.57,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 56,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 101,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 148,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 196,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 257,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 306,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 361,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 415,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 493,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

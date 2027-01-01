@@ -1,0 +1,45 @@
+<svg id="hinh-ve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" role="img" aria-label="Hình vẽ Bài 26: Đường tròn (O) đường kính AB, tiếp tuyến AM, phân giác AE, trực tâm H và tứ giác nội tiếp DCHE">
+  <defs>
+    <radialGradient id="bgGlow26" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7fcfc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="480" height="480" rx="14" fill="url(#bgGlow26)"/>
+
+  <!-- Lớp phụ 1: Tam giác vuông cân ABC & phân giác AE (ẩn mặc định) -->
+
+  <!-- Lớp phụ 2: Đường tròn ngoại tiếp tứ giác DCHE (đường kính DH, ẩn mặc định) -->
+
+  <!-- Đường tròn (O) -->
+  <circle cx="230.0" cy="315.0" r="135.0" fill="none" stroke="#1E1A1B" stroke-width="1.9"/>
+
+  <!-- Ký hiệu góc vuông chính tại A, C -->
+  <path d="M 95.00,315.00 L 95.00,304.00 L 106.00,304.00 L 106.00,315.00 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 230.00,180.00 L 222.58,187.42 L 230.00,194.85 L 237.42,187.42 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+
+  <!-- Lớp phụ 3: Góc vuông tại E và F (ẩn mặc định) -->
+
+  <!-- Các đoạn thẳng chính -->
+  <line class="seg" x1="95.0" y1="315.0" x2="365.0" y2="315.0" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="seg" x1="95.0" y1="315.0" x2="95.0" y2="45.0" stroke="#1E1A1B" stroke-width="1.7" stroke-linecap="round"/>
+  <line class="seg" x1="95.0" y1="45.0" x2="365.0" y2="315.0" stroke="#1E1A1B" stroke-width="1.7" stroke-linecap="round"/>
+  <line class="seg" x1="95.0" y1="315.0" x2="285.92" y2="124.08" stroke="#1E1A1B" stroke-width="1.6" stroke-linecap="round"/>
+  <line class="seg" x1="365.0" y1="315.0" x2="285.92" y2="124.08" stroke="#1E1A1B" stroke-width="1.6" stroke-linecap="round"/>
+  <line class="seg" x1="95.0" y1="315.0" x2="325.46" y2="219.54" stroke="#1C7378" stroke-width="1.7" stroke-linecap="round"/>
+  <line class="seg" x1="285.92" y1="235.92" x2="285.92" y2="315.0" stroke="#1E1A1B" stroke-width="1.5" stroke-dasharray="5 3" stroke-linecap="round"/>
+
+  <!-- Đường kính DH nổi bật màu đỏ -->
+  <line class="seg" x1="285.92" y1="124.08" x2="285.92" y2="235.92" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Các điểm và nhãn -->
+  <circle cx="230.0" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="230.0" y="333.0" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">O</text>
+  <circle cx="95.0" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="78.0" y="331.0" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">A</text>
+  <circle cx="365.0" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="382.0" y="331.0" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">B</text>
+  <circle cx="230.0" cy="180.0" r="3.2" fill="#1E1A1B"/><text x="230.00" y="210.00" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">C</text>
+  <circle cx="95.0" cy="45.0" r="3.2" fill="#1E1A1B"/><text x="79.0" y="49.0" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">M</text>
+  <circle cx="325.46" cy="219.54" r="3.2" fill="#1E1A1B"/><text x="343.5" y="215.5" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">E</text>
+  <circle cx="285.92" cy="235.92" r="3.2" fill="#1E1A1B"/><text x="310.54" y="245.26" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">H</text>
+  <circle cx="285.92" cy="124.08" r="3.2" fill="#1E1A1B"/><text x="293.9" y="114.1" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">D</text>
+  <circle cx="285.92" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="285.9" y="333.0" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="16" font-weight="700" text-anchor="middle" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">F</text>
+</svg>

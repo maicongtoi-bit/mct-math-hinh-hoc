@@ -298,6 +298,84 @@ LESSONS = [
             '165727914216bbea660500bf791aa2c8ed5eb9bfd5b0aed6ec917adb9a0ea7dc': 'bản MP4 Bài 22 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-23',
+        'html': 'bai-23/bai-23.html',
+        'json': 'bai-23/bai-23-data.json',
+        'hinh': 'assets/bai-23.svg',
+        'video': 'bai-23/video/bai_23_huong_dan_giai.mp4',
+        'duration': '08:06',
+        'cues': [0, 45, 86, 128, 169, 207, 261, 329, 377, 446],
+        'solutions': {'a': 169, 'b': 261, 'c': 377},
+        'hashes': {
+            'efdd657ffb758198047f11a528fc776d145f04b4eda942f5aa202c9dc39dfaa9': 'bản MP4 Bài 23 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-24',
+        'html': 'bai-24/bai-24.html',
+        'json': 'bai-24/bai-24-data.json',
+        'hinh': 'assets/bai-24.svg',
+        'video': 'bai-24/video/bai_24_manim_full.mp4',
+        'duration': '08:45',
+        'cues': [0, 45, 85, 132, 171, 219, 272, 337, 394, 475],
+        'solutions': {'a': 171, 'b': 272, 'c': 394},
+        'hashes': {
+            '1c047225b26f07fc7740d1991b1612234aa418d41f484b3e29c8c69c5d0c904f': 'bản MP4 Bài 24 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-25',
+        'html': 'bai-25/bai-25.html',
+        'json': 'bai-25/bai-25-data.json',
+        'hinh': 'assets/bai-25.svg',
+        'video': 'bai-25/video/bai_25_hinh_hoc_manim.mp4',
+        'duration': '08:58',
+        'cues': [0, 56, 101, 148, 196, 257, 306, 361, 415, 493],
+        'solutions': {'a': 196, 'b': 306, 'c': 415},
+        'hashes': {
+            '3cf3ceff20a616a1d2a46de49733d7ab4b13e66e6bce136544f27c9c90818ab6': 'bản MP4 Bài 25 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-26',
+        'html': 'bai-26/bai-26.html',
+        'json': 'bai-26/bai-26-data.json',
+        'hinh': 'assets/bai-26.svg',
+        'video': 'bai-26/video/bai_26_manim.mp4',
+        'duration': '09:15',
+        'cues': [0, 59, 111, 161, 207, 262, 308, 366, 420, 508],
+        'solutions': {'a': 207, 'b': 308, 'c': 420},
+        'hashes': {
+            '289e73c607ad670a0c64e6ae596e715699e1b94e012199bff91dc99465e9341a': 'bản MP4 Bài 26 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-27',
+        'html': 'bai-27/bai-27.html',
+        'json': 'bai-27/bai-27-data.json',
+        'hinh': 'assets/bai-27.svg',
+        'video': 'bai-27/video/bai_27_hinh_hoc.mp4',
+        'duration': '07:53',
+        'cues': [0, 46, 89, 132, 173, 222, 272, 337, 381, 430],
+        'solutions': {'a': 173, 'b': 272, 'c': 381},
+        'hashes': {
+            'fd3027f1022fe46ea264e85b63801d33be3dccd89eafda5f0ae9ba118c90b4ce': 'bản MP4 Bài 27 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-28',
+        'html': 'bai-28/bai-28.html',
+        'json': 'bai-28/bai-28-data.json',
+        'hinh': 'assets/bai-28.svg',
+        'video': 'bai-28/video/bai_28_hinh_hoc_manim.mp4',
+        'duration': '10:17',
+        'cues': [0, 56, 106, 151, 216, 277, 336, 405, 478, 564],
+        'solutions': {'a': 216, 'b': 336, 'c': 478},
+        'hashes': {
+            '72da46f29f21f1afb9924ab4f841f2f478a7d79c7f33d101f551c81c1d659166': 'bản MP4 Bài 28 (faststart, 720p)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -349,7 +427,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22'}
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

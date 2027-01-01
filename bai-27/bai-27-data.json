@@ -1,0 +1,718 @@
+{
+  "ma": "bai-27",
+  "soThuTu": 27,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 27 — Trực tâm, đường kính và hình bình hành BHCK",
+  "tenNgan": "Bài 27 — Trực tâm, đường kính và tứ giác nội tiếp",
+  "chuDe": "Đường tròn · Trực tâm · Hình bình hành",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC nội tiếp (O; R), ba đường cao AD, BE, CF cắt nhau tại H, kẻ đường kính AK, tia KH cắt BC tại M và cắt (O) tại N: chứng minh AEHF nội tiếp, góc HEF = góc HCB, AN ⊥ KH và HF · HC = HN · HM. Khi AK = AB√2, chứng minh BHCK là hình bình hành và tính CH = R√2.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ có ba góc nhọn nội tiếp $(O; R)$. Ba đường cao $AD, BE, CF$ của $\\triangle ABC$ cắt nhau tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $AEHF$ nội tiếp và suy ra $\\widehat{HEF} = \\widehat{HCB}$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ đường kính $AK$ của $(O)$, tia $KH$ cắt $BC$ tại $M$ và cắt $(O)$ tại điểm thứ hai là $N$ ($N \\neq K$). Chứng minh $AN \\perp KH$ và $HF \\cdot HC = HN \\cdot HM$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AK = AB\\sqrt{2}$. Tính độ dài $CH$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.5513,
+        1.9225
+      ],
+      "B": [
+        -1.7321,
+        -1.0
+      ],
+      "C": [
+        1.7321,
+        -1.0
+      ],
+      "D": [
+        -0.5513,
+        -1.0
+      ],
+      "E": [
+        0.419,
+        0.6806
+      ],
+      "F": [
+        -1.2459,
+        0.2032
+      ],
+      "H": [
+        -0.5513,
+        -0.0775
+      ],
+      "K": [
+        0.5513,
+        -1.9225
+      ],
+      "M": [
+        -0.0,
+        -1.0
+      ],
+      "N": [
+        -1.4319,
+        1.3963
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $AEHF$ nội tiếp",
+      "moTa": "Hai tam giác vuông có chung cạnh huyền $AH$ cùng nội tiếp đường tròn đường kính $AH$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$A, E, H, F$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_aeh",
+          "content": "$\\triangle AEH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_afh",
+          "content": "$\\triangle AFH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle AFH$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_aeh"
+        ],
+        [
+          "a1_v2",
+          "a1_afh"
+        ],
+        [
+          "a1_aeh",
+          "a1_4d"
+        ],
+        [
+          "a1_afh",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_aeh",
+        "a1_afh",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_aeh",
+        "a1_afh",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\widehat{HEF} = \\widehat{HCB}$",
+      "moTa": "Dùng góc trung gian $\\widehat{HAF}$ kết hợp tính chất tứ giác nội tiếp và góc cùng phụ.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\widehat{HEF} = \\widehat{HCB}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_trai",
+          "content": "$\\widehat{HEF} = \\widehat{HAF}$ (cùng chắn cung $HF$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_phai",
+          "content": "$\\widehat{HCB} = \\widehat{HAF}$ (cùng phụ $\\widehat{ABC}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_nt",
+          "content": "Tứ giác $AEHF$ nội tiếp (ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v",
+          "content": "$\\triangle ABD$ vuông tại $D$, $\\triangle CBF$ vuông tại $F$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_nt",
+          "a2_trai"
+        ],
+        [
+          "a2_v",
+          "a2_phai"
+        ],
+        [
+          "a2_trai",
+          "a2_kl"
+        ],
+        [
+          "a2_phai",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_trai",
+        "a2_phai",
+        "a2_nt",
+        "a2_v"
+      ],
+      "forward": [
+        "a2_nt",
+        "a2_v",
+        "a2_trai",
+        "a2_phai",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AN \\perp KH$",
+      "moTa": "Khai thác góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AN \\perp KH$ tại $N$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_g",
+          "content": "$\\widehat{ANK} = 90^\\circ$ và $H \\in NK$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$AK$ là đường kính của $(O)$, $N \\in (O)$ ($N \\neq K$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_g"
+        ],
+        [
+          "b1_g",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_g",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_g",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $HF \\cdot HC = HN \\cdot HM$",
+      "moTa": "Chuyển đẳng thức tích về cặp tam giác đồng dạng $\\triangle HNF \\backsim \\triangle HCM$ nhờ tứ giác nội tiếp $ANFH$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$HF \\cdot HC = HN \\cdot HM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{HN}{HC} = \\dfrac{HF}{HM}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle HNF \\backsim \\triangle HCM$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{HNF} = \\widehat{HCM}$ (do $\\widehat{HNF} = \\widehat{HAF} = \\widehat{HCB}$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{NHF} = \\widehat{CHM}$ (đối đỉnh)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_nt",
+          "content": "Tứ giác $ANFH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 4,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_vuong",
+          "content": "$\\triangle ANH$ vuông tại $N$, $\\triangle AFH$ vuông tại $F$",
+          "level": 5,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_vuong",
+          "b2_nt"
+        ],
+        [
+          "b2_nt",
+          "b2_g1"
+        ],
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2",
+        "b2_nt",
+        "b2_vuong"
+      ],
+      "forward": [
+        "b2_vuong",
+        "b2_nt",
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_ti",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh tứ giác $BHCK$ là hình bình hành và $CH = BK$",
+      "moTa": "Kết hợp các góc nội tiếp chắn nửa đường tròn đường kính $AK$ với hai đường cao $BE, CF$ để suy ra hai cặp cạnh đối song song.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Tứ giác $BHCK$ là hình bình hành $\\Rightarrow CH = BK$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$BH \\parallel CK$ (cùng $\\perp AC$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s2",
+          "content": "$CH \\parallel KB$ (cùng $\\perp AB$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$BE \\perp AC$ (gt) và $\\widehat{ACK} = 90^\\circ$ (chắn nửa $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$CF \\perp AB$ (gt) và $\\widehat{ABK} = 90^\\circ$ (chắn nửa $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_s1"
+        ],
+        [
+          "c1_g2",
+          "c1_s2"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ],
+        [
+          "c1_s2",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_s2",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_s1",
+        "c1_s2",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính độ dài $CH$ theo $R$ khi $AK = AB\\sqrt{2}$",
+      "moTa": "Áp dụng định lí Pythagore trong $\\triangle ABK$ vuông tại $B$ với $AK = 2R$ để tính $KB$, rồi suy ra $CH$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$CH = BK = R\\sqrt{2}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_eq",
+          "content": "$CH = BK$ ($BHCK$ là hình bình hành)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_bk",
+          "content": "$KB = \\sqrt{AK^2 - AB^2} = \\sqrt{4R^2 - 2R^2} = R\\sqrt{2}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ab",
+          "content": "$AK = 2R$ và $AB = \\dfrac{AK}{\\sqrt{2}} = R\\sqrt{2}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_vg",
+          "content": "$\\triangle ABK$ vuông tại $B$ ($\\widehat{ABK} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ab",
+          "c2_bk"
+        ],
+        [
+          "c2_vg",
+          "c2_bk"
+        ],
+        [
+          "c2_eq",
+          "c2_kl"
+        ],
+        [
+          "c2_bk",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_eq",
+        "c2_bk",
+        "c2_ab",
+        "c2_vg"
+      ],
+      "forward": [
+        "c2_ab",
+        "c2_vg",
+        "c2_bk",
+        "c2_eq",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $AEHF$ nội tiếp và suy ra $\\widehat{HEF} = \\widehat{HCB}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AEHF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle AEH$ vuông tại $E$ (vì $BE \\perp AC$), nên $\\triangle AEH$ nội tiếp đường tròn đường kính $AH$ $(1)$.<br>Ta có $\\triangle AFH$ vuông tại $F$ (vì $CF \\perp AB$), nên $\\triangle AFH$ nội tiếp đường tròn đường kính $AH$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$.<br>Vậy tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $\\widehat{HEF} = \\widehat{HCB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$ nên $\\widehat{HEF} = \\widehat{HAF}$ (hai góc nội tiếp cùng chắn cung $HF$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, $\\widehat{HCB} = \\widehat{HAF}$ (cùng phụ với $\\widehat{ABC}$, do $\\triangle ABD$ vuông tại $D$ và $\\triangle CBF$ vuông tại $F$).<br>Do đó $\\widehat{HEF} = \\widehat{HCB}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AN \\perp KH$ và $HF \\cdot HC = HN \\cdot HM$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AN \\perp KH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ANK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$).<br>Vì $H$ thuộc đoạn $NK$ nên $AN \\perp KH$ tại $N$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $HF \\cdot HC = HN \\cdot HM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle ANH$ vuông tại $N$ (vì $AN \\perp KH$), nên $\\triangle ANH$ nội tiếp đường tròn đường kính $AH$ $(3)$.<br>Từ $(2)$ và $(3)$ suy ra bốn điểm $A, N, F, H$ cùng thuộc đường tròn đường kính $AH$, nên tứ giác $ANFH$ nội tiếp.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{HNF} = \\widehat{HAF}$ (hai góc nội tiếp cùng chắn cung $HF$).<br>Mà $\\widehat{HCB} = \\widehat{HAF}$ (cmt) nên $\\widehat{HNF} = \\widehat{HCB}$, hay $\\widehat{HNF} = \\widehat{HCM}$ (vì $M \\in BC$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle HNF$ và $\\triangle HCM$ có $\\widehat{HNF} = \\widehat{HCM}$ (cmt) và $\\widehat{NHF} = \\widehat{CHM}$ (hai góc đối đỉnh).<br>Nên $\\triangle HNF \\backsim \\triangle HCM$ (g–g). Suy ra $\\dfrac{HN}{HC} = \\dfrac{HF}{HM}$, do đó $HF \\cdot HC = HN \\cdot HM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $AK = AB\\sqrt{2}$. Tính độ dài $CH$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BHCK$ là hình bình hành",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ABK} = 90^\\circ$ và $\\widehat{ACK} = 90^\\circ$ (các góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$).<br>Nên $KB \\perp AB$ và $KC \\perp AC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét tứ giác $BHCK$, ta có $BH \\parallel CK$ (cùng $\\perp AC$) và $CH \\parallel KB$ (cùng $\\perp AB$).<br>Nên tứ giác $BHCK$ là hình bình hành, suy ra $CH = BK$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $KB$ và suy ra $CH$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABK$ vuông tại $B$, theo định lí Pythagore ta có $KB^2 = AK^2 - AB^2$.<br>Vì $AK = AB\\sqrt{2}$ nên $AB = \\dfrac{AK}{\\sqrt{2}}$ và $AK = 2R$ (đường kính của $(O; R)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $KB^2 = AK^2 - \\left(\\dfrac{AK}{\\sqrt{2}}\\right)^2 = \\dfrac{1}{2}AK^2 = \\dfrac{1}{2}(2R)^2 = 2R^2$.<br>Vì $KB > 0$ nên $KB = \\sqrt{2R^2} = R\\sqrt{2}$. Vậy $CH = BK = R\\sqrt{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác vuông $\\triangle AEH$ và $\\triangle AFH$. Chúng có chung cạnh huyền nào?",
+        "Sau khi có $AEHF$ nội tiếp, tìm góc nội tiếp cùng chắn cung $HF$ với $\\widehat{HEF}$ rồi so sánh với $\\widehat{HCB}$ qua góc phụ $\\widehat{ABC}$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Góc $\\widehat{ANK}$ chắn nửa đường tròn $(O)$ đường kính $AK$ nên có số đo bằng bao nhiêu?",
+        "Chứng minh thêm điểm $N$ cũng nằm trên đường tròn đường kính $AH$ để có tứ giác $ANFH$ nội tiếp, từ đó xét $\\triangle HNF$ và $\\triangle HCM$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ $AK$ là đường kính, ta có $KB \\perp AB$ và $KC \\perp AC$. Kết hợp với hai đường cao $BE, CF$, tứ giác $BHCK$ là hình gì?",
+        "Dùng $CH = BK$ và áp dụng định lí Pythagore cho $\\triangle ABK$ vuông tại $B$ với $AK = 2R$ và $AB = \\dfrac{AK}{\\sqrt{2}}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_27_hinh_hoc.mp4",
+    "tieuDe": "Bài 27 · Trực tâm, đường kính và hình bình hành BHCK",
+    "thoiLuong": "07:53",
+    "thoiLuongGiay": 473.0,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 46,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 89,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 132,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 173,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 222,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 272,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 337,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 381,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 430,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

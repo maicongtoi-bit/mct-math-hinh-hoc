@@ -1,0 +1,736 @@
+{
+  "ma": "bai-26",
+  "soThuTu": 26,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 26 — Đường tròn, trực tâm và tứ giác nội tiếp DCHE",
+  "tenNgan": "Bài 26 — Đường tròn, trực tâm và tứ giác nội tiếp",
+  "chuDe": "Đường tròn · Trực tâm · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho đường tròn (O) đường kính AB = 2R, lấy C thuộc (O) sao cho AC = BC, tiếp tuyến tại A cắt tia BC tại M, phân giác góc BAC cắt (O) tại E và BC tại H, tia AC cắt tia BE tại D: chứng minh AC ⊥ BM, BC · BM = AB², HE · HA = HB · HC và DH ⊥ AB tại F. Khi R = 12 cm, chứng minh DCHE nội tiếp và tính diện tích đường tròn ngoại tiếp xấp xỉ 77,62 cm².",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O)$ đường kính $AB = 2R$. Trên đường tròn lấy điểm $C$ sao cho $AC = BC$. Tiếp tuyến tại $A$ của $(O)$ cắt tia $BC$ tại $M$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $AC \\perp BM$ và $BC \\cdot BM = AB^2$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Phân giác của $\\widehat{BAC}$ cắt $(O)$ tại $E$ và cắt $BC$ tại $H$. Gọi $D$ là giao điểm của tia $AC$ và tia $BE$. Chứng minh: $HE \\cdot HA = HB \\cdot HC$ và $DH \\perp AB$ tại $F$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $R = 12\\text{ cm}$. Chứng minh: Tứ giác $DCHE$ nội tiếp và tính diện tích đường tròn ngoại tiếp tứ giác này."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -1.0,
+        0.0
+      ],
+      "B": [
+        1.0,
+        0.0
+      ],
+      "C": [
+        0.0,
+        1.0
+      ],
+      "M": [
+        -1.0,
+        2.0
+      ],
+      "E": [
+        0.7071,
+        0.7071
+      ],
+      "H": [
+        0.4142,
+        0.5858
+      ],
+      "D": [
+        0.4142,
+        1.4142
+      ],
+      "F": [
+        0.4142,
+        0.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AC \\perp BM$",
+      "moTa": "Sử dụng tính chất góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$AC \\perp BM$ tại $C$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g",
+          "content": "$\\widehat{ACB} = 90^\\circ$ và $M \\in$ tia $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$\\widehat{ACB}$ là góc nội tiếp chắn nửa $(O)$ đường kính $AB$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "Tiếp tuyến tại $A$ cắt tia $BC$ tại $M$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_g"
+        ],
+        [
+          "a1_gt2",
+          "a1_g"
+        ],
+        [
+          "a1_g",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_gt2",
+        "a1_g",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $BC \\cdot BM = AB^2$",
+      "moTa": "Đưa hệ thức tích về tỉ số cạnh của hai tam giác vuông đồng dạng $BCA$ và $BAM$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$BC \\cdot BM = AB^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_ti",
+          "content": "$\\dfrac{BC}{BA} = \\dfrac{BA}{BM}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_dd",
+          "content": "$\\triangle BCA \\backsim \\triangle BAM$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{BCA} = \\widehat{BAM} = 90^\\circ$ ($AM \\perp AB$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{ABM}$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_dd"
+        ],
+        [
+          "a2_g2",
+          "a2_dd"
+        ],
+        [
+          "a2_dd",
+          "a2_ti"
+        ],
+        [
+          "a2_ti",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_ti",
+        "a2_dd",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_dd",
+        "a2_ti",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $HE \\cdot HA = HB \\cdot HC$",
+      "moTa": "Chọn cặp tam giác vuông $AHC$ và $BHE$ có hai góc đối đỉnh tại $H$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$HE \\cdot HA = HB \\cdot HC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ti",
+          "content": "$\\dfrac{HA}{HB} = \\dfrac{HC}{HE}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle AHC \\backsim \\triangle BHE$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{ACH} = \\widehat{BEH} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{AHC} = \\widehat{BHE}$ (đối đỉnh)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$\\widehat{ACB} = \\widehat{AEB} = 90^\\circ$ (chắn nửa $(O)$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_g1"
+        ],
+        [
+          "b1_g1",
+          "b1_dd"
+        ],
+        [
+          "b1_g2",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ti"
+        ],
+        [
+          "b1_ti",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ti",
+        "b1_dd",
+        "b1_g1",
+        "b1_g2",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_g1",
+        "b1_g2",
+        "b1_dd",
+        "b1_ti",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $DH \\perp AB$ tại $F$",
+      "moTa": "Xác định hai đường cao của $\\triangle ABD$ cắt nhau tại $H$ để suy ra trực tâm.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$DH \\perp AB$ tại $F$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_dc",
+          "content": "$DH$ là đường cao thứ ba của $\\triangle ABD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ht",
+          "content": "$H$ là trực tâm của $\\triangle ABD$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gt1",
+          "content": "$AE \\perp BD$ tại $E$ ($\\widehat{AEB} = 90^\\circ$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_gt2",
+          "content": "$BC \\perp AD$ tại $C$ và $AE \\cap BC = \\{H\\}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt1",
+          "b2_ht"
+        ],
+        [
+          "b2_gt2",
+          "b2_ht"
+        ],
+        [
+          "b2_ht",
+          "b2_dc"
+        ],
+        [
+          "b2_dc",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_dc",
+        "b2_ht",
+        "b2_gt1",
+        "b2_gt2"
+      ],
+      "forward": [
+        "b2_gt1",
+        "b2_gt2",
+        "b2_ht",
+        "b2_dc",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh tứ giác $DCHE$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông $DCH$ và $DEH$ có chung cạnh huyền $DH$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Tứ giác $DCHE$ nội tiếp đường tròn đường kính $DH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_4d",
+          "content": "$D, C, H, E$ cùng thuộc đường tròn đường kính $DH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_t1",
+          "content": "$\\triangle DCH$ nội tiếp đường tròn đường kính $DH$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_t2",
+          "content": "$\\triangle DEH$ nội tiếp đường tròn đường kính $DH$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_v1",
+          "content": "$\\widehat{DCH} = 90^\\circ$ ($BC \\perp AD$ tại $C$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_v2",
+          "content": "$\\widehat{DEH} = 90^\\circ$ ($AE \\perp BD$ tại $E$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_v1",
+          "c1_t1"
+        ],
+        [
+          "c1_v2",
+          "c1_t2"
+        ],
+        [
+          "c1_t1",
+          "c1_4d"
+        ],
+        [
+          "c1_t2",
+          "c1_4d"
+        ],
+        [
+          "c1_4d",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_4d",
+        "c1_t1",
+        "c1_t2",
+        "c1_v1",
+        "c1_v2"
+      ],
+      "forward": [
+        "c1_v1",
+        "c1_v2",
+        "c1_t1",
+        "c1_t2",
+        "c1_4d",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích đường tròn ngoại tiếp $DCHE$",
+      "moTa": "Tính đường kính $DH$ qua cặp tam giác đồng dạng $\\triangle DEH \\backsim \\triangle AEB$ và tỉ số lượng giác $\\tan 22{,}5^\\circ$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S = \\pi r^2 = \\pi\\left(12\\tan 22{,}5^\\circ\\right)^2 \\approx 77{,}62\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_r",
+          "content": "$r = \\dfrac{DH}{2} = 12\\tan 22{,}5^\\circ \\approx 4{,}97\\text{ cm}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_dh",
+          "content": "$DH = AB \\cdot \\tan 22{,}5^\\circ = 24\\tan 22{,}5^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\dfrac{DH}{AB} = \\dfrac{DE}{AE}$ ($\\triangle DEH \\backsim \\triangle AEB$, g–g)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_tan",
+          "content": "$\\dfrac{DE}{AE} = \\tan\\widehat{DAE} = \\tan 22{,}5^\\circ$ ($\\triangle ADE$ vuông tại $E$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g1",
+          "content": "$\\widehat{DEH} = \\widehat{AEB} = 90^\\circ$ và $\\widehat{HDE} = \\widehat{BAE}$ (cùng phụ $\\widehat{ABD}$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_g2",
+          "content": "$\\triangle ABC$ vuông cân tại $C \\Rightarrow \\widehat{CAB} = 45^\\circ \\Rightarrow \\widehat{DAE} = 22{,}5^\\circ$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g1",
+          "c2_dd"
+        ],
+        [
+          "c2_g2",
+          "c2_tan"
+        ],
+        [
+          "c2_dd",
+          "c2_dh"
+        ],
+        [
+          "c2_tan",
+          "c2_dh"
+        ],
+        [
+          "c2_dh",
+          "c2_r"
+        ],
+        [
+          "c2_r",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_r",
+        "c2_dh",
+        "c2_dd",
+        "c2_tan",
+        "c2_g1",
+        "c2_g2"
+      ],
+      "forward": [
+        "c2_g1",
+        "c2_g2",
+        "c2_dd",
+        "c2_tan",
+        "c2_dh",
+        "c2_r",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AC \\perp BM$ và $BC \\cdot BM = AB^2$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AC \\perp BM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do điểm $M$ nằm trên tia $BC$ nên $AC \\perp BM$ tại $C$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $BC \\cdot BM = AB^2$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AM$ là tiếp tuyến tại $A$ của đường tròn $(O)$ nên $AM \\perp AB$, suy ra $\\widehat{BAM} = 90^\\circ$.<br>Xét $\\triangle BCA$ và $\\triangle BAM$ có $\\widehat{BCA} = \\widehat{BAM} = 90^\\circ$ và $\\widehat{ABM}$ chung.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle BCA \\backsim \\triangle BAM$ (góc – góc).<br>Do đó $\\dfrac{BC}{BA} = \\dfrac{BA}{BM}$, suy ra $BC \\cdot BM = AB^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $HE \\cdot HA = HB \\cdot HC$ và $DH \\perp AB$ tại $F$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $HE \\cdot HA = HB \\cdot HC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{AEB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$), suy ra $AE \\perp BD$ tại $E$.<br>Xét $\\triangle AHC$ và $\\triangle BHE$ có $\\widehat{ACH} = \\widehat{BEH} = 90^\\circ$ và $\\widehat{AHC} = \\widehat{BHE}$ (hai góc đối đỉnh).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle AHC \\backsim \\triangle BHE$ (góc – góc).<br>Do đó $\\dfrac{HA}{HB} = \\dfrac{HC}{HE}$, suy ra $HE \\cdot HA = HB \\cdot HC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $DH \\perp AB$ tại $F$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABD$ có hai đường cao $AE$ ($AE \\perp BD$) và $BC$ ($BC \\perp AD$) cắt nhau tại $H$.<br>Suy ra $H$ là trực tâm của $\\triangle ABD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó $DH$ là đường cao thứ ba của $\\triangle ABD$. Vậy $DH \\perp AB$ tại $F$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh tứ giác $DCHE$ nội tiếp và tính diện tích đường tròn ngoại tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $DCHE$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BC \\perp AD$ tại $C$ nên $\\widehat{DCH} = 90^\\circ$, suy ra $\\triangle DCH$ vuông tại $C$ nên $D, C, H$ thuộc đường tròn đường kính $DH$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AE \\perp BD$ tại $E$ nên $\\widehat{DEH} = 90^\\circ$, suy ra $\\triangle DEH$ vuông tại $E$ nên $D, E, H$ thuộc đường tròn đường kính $DH$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $D, C, H, E$ cùng thuộc đường tròn đường kính $DH$. Vậy tứ giác $DCHE$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích đường tròn ngoại tiếp tứ giác $DCHE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$ có $\\widehat{ACB} = 90^\\circ$ và $AC = BC$ (gt) nên $\\triangle ABC$ vuông cân tại $C$, suy ra $\\widehat{CAB} = 45^\\circ$.<br>Vì $AE$ là tia phân giác của $\\widehat{BAC}$ nên $\\widehat{DAE} = \\widehat{BAE} = \\dfrac{45^\\circ}{2} = 22{,}5^\\circ$.<br>Xét $\\triangle DEH$ và $\\triangle AEB$ có $\\widehat{DEH} = \\widehat{AEB} = 90^\\circ$ và $\\widehat{HDE} = \\widehat{BAE}$ (cùng phụ với $\\widehat{ABD}$), suy ra $\\triangle DEH \\backsim \\triangle AEB$ (góc – góc).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\dfrac{DH}{AB} = \\dfrac{DE}{AE}$. Trong $\\triangle ADE$ vuông tại $E$, ta có $\\dfrac{DE}{AE} = \\tan\\widehat{DAE} = \\tan 22{,}5^\\circ$.<br>Với $R = 12\\text{ cm}$, ta có $AB = 2R = 24\\text{ cm}$, suy ra $DH = 24\\tan 22{,}5^\\circ \\approx 9{,}94\\text{ cm}$.<br>Bán kính đường tròn ngoại tiếp tứ giác $DCHE$ là $r = \\dfrac{DH}{2} = 12\\tan 22{,}5^\\circ \\approx 4{,}97\\text{ cm}$.<br>Diện tích đường tròn là $S = \\pi r^2 = \\pi\\left(12\\tan 22{,}5^\\circ\\right)^2 \\approx 77{,}62\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Vì $AB$ là đường kính của $(O)$ và $C \\in (O)$, góc $\\widehat{ACB}$ bằng bao nhiêu độ? Điểm $M$ nằm trên tia nào?",
+        "Để chứng minh $BC \\cdot BM = AB^2$, hãy lập tỉ số $\\dfrac{BC}{BA} = \\dfrac{BA}{BM}$ và xét hai tam giác vuông $BCA$ và $BAM$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chú ý $\\widehat{AEB} = 90^\\circ$ (chắn nửa $(O)$). Xét hai tam giác vuông $AHC$ và $BHE$ có cặp góc nào đối đỉnh?",
+        "Trong $\\triangle ABD$, hai đoạn $AE$ và $BC$ đóng vai trò là đường gì? Giao điểm $H$ của chúng gọi là gì?"
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Hai tam giác $DCH$ và $DEH$ cùng vuông tại đâu và có chung cạnh huyền nào? Từ đó xác định tâm và bán kính đường tròn ngoại tiếp $DCHE$.",
+        "Tính $\\widehat{CAB} = 45^\\circ \\Rightarrow \\widehat{DAE} = 22{,}5^\\circ$, rồi dùng $\\triangle DEH \\backsim \\triangle AEB$ để đưa $\\dfrac{DH}{AB}$ về $\\dfrac{DE}{AE} = \\tan 22{,}5^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_26_manim.mp4",
+    "tieuDe": "Bài 26 · Đường tròn, trực tâm và tứ giác nội tiếp DCHE",
+    "thoiLuong": "09:15",
+    "thoiLuongGiay": 555.29,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 59,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 111,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 161,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 207,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 262,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 308,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 366,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 420,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 508,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
