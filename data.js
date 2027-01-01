@@ -34,7 +34,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-01/bai-01.html#loi-giai",
       "video": "bai-01/video/bai_01_cinema_pro_web.mp4",
       "trangVideo": "bai-01/bai-01.html#video",
-      "thoiLuong": "03:23"
+      "thoiLuong": "03:23",
+      "khoa": true
     },
     {
       "ma": "bai-02",
@@ -51,7 +52,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-02/bai-02.html#loi-giai",
       "video": "bai-02/video/bai_2_hinh_hoc_9_dark_mct.mp4",
       "trangVideo": "bai-02/bai-02.html#video",
-      "thoiLuong": "06:23"
+      "thoiLuong": "06:23",
+      "khoa": true
     },
     {
       "ma": "bai-03",
@@ -105,7 +107,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-05/bai-05.html#loi-giai",
       "video": "bai-05/video/bai_5_hinh_hoc_cinematic_16x9.mp4",
       "trangVideo": "bai-05/bai-05.html#video",
-      "thoiLuong": "08:46"
+      "thoiLuong": "08:46",
+      "khoa": true
     },
     {
       "ma": "bai-06",
@@ -123,7 +126,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-06/bai-06.html#loi-giai",
       "video": "bai-06/video/bai_6_hinh_hoc_cinematic_16x9_web.mp4",
       "trangVideo": "bai-06/bai-06.html#video",
-      "thoiLuong": "09:22"
+      "thoiLuong": "09:22",
+      "khoa": true
     },
     {
       "ma": "bai-07",
@@ -141,7 +145,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-07/bai-07.html#loi-giai",
       "video": "bai-07/video/bai_7_hinh_hoc_cinematic_16x9_web.mp4",
       "trangVideo": "bai-07/bai-07.html#video",
-      "thoiLuong": "05:55"
+      "thoiLuong": "05:55",
+      "khoa": true
     },
     {
       "ma": "bai-08",
@@ -159,7 +164,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-08/bai-08.html#loi-giai",
       "video": "bai-08/video/bai_8_hinh_hoc_cinematic_16x9.mp4",
       "trangVideo": "bai-08/bai-08.html#video",
-      "thoiLuong": "07:11"
+      "thoiLuong": "07:11",
+      "khoa": true
     },
     {
       "ma": "bai-09",
@@ -177,7 +183,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-09/bai-09.html#loi-giai",
       "video": "bai-09/video/bai_9_hinh_hoc_cinematic_16x9_web.mp4",
       "trangVideo": "bai-09/bai-09.html#video",
-      "thoiLuong": "06:13"
+      "thoiLuong": "06:13",
+      "khoa": true
     },
     {
       "ma": "bai-10",
@@ -195,7 +202,8 @@ window.WEB_HINH_HOC = {
       "loiGiai": "bai-10/bai-10.html#loi-giai",
       "video": "bai-10/video/bai_10_hinh_hoc_cinematic_16x9.mp4",
       "trangVideo": "bai-10/bai-10.html#video",
-      "thoiLuong": "08:14"
+      "thoiLuong": "08:14",
+      "khoa": true
     },
     {
       "ma": "bai-11",
