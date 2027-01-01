@@ -1,0 +1,603 @@
+{
+  "ma": "bai-52",
+  "soThuTu": 52,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 52 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và bài toán góc 45°",
+  "tenNgan": "Bài 52 — Hai tiếp tuyến cắt nhau & Tứ giác nội tiếp",
+  "chuDe": "Đường tròn & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh đường trung trực, tứ giác nội tiếp đường kính OA, hệ thức tam giác đồng dạng và vận dụng đường tròn đường kính OE để tính góc BHI và đoạn BE.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ ở ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $AB, AC$ đến $(O)$ ($B, C$ là các tiếp điểm). Gọi $H$ là giao điểm của $OA$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $OA$ là đường trung trực của $BC$ và tứ giác $OBAC$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh: $R = \\dfrac{(AC + AB) \\cdot OH}{BC}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Trên đoạn $AH$ lấy điểm $D$ sao cho $HB = HD$, qua $D$ kẻ $DE \\perp OA$ ($E \\in AB$), gọi $I$ là trung điểm của $OE$, cho $R = 5\\text{ cm}$. Tính số đo góc $\\widehat{BHI}$ và độ dài cạnh $BE$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OA$ là đường trung trực của $BC$",
+      "moTa": "Chứng minh hai điểm $O$ và $A$ cùng cách đều hai đầu mút $B, C$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OA$ là đường trung trực của $BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_ab",
+          "content": "$AB = AC$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_ob",
+          "content": "$OB = OC = R$ (bán kính đường tròn $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ab",
+          "a1_kl"
+        ],
+        [
+          "a1_ob",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_ab",
+        "a1_ob"
+      ],
+      "forward": [
+        "a1_ab",
+        "a1_ob",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $OBAC$ nội tiếp",
+      "moTa": "Hai tam giác vuông $\\triangle OBA$ và $\\triangle OCA$ có chung cạnh huyền $OA$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $OBAC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$O, B, A, C$ cùng thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_b",
+          "content": "$\\triangle OBA$ vuông tại $B$ ($AB$ là tiếp tuyến của $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_c",
+          "content": "$\\triangle OCA$ vuông tại $C$ ($AC$ là tiếp tuyến của $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_b",
+          "a2_4d"
+        ],
+        [
+          "a2_c",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_b",
+        "a2_c"
+      ],
+      "forward": [
+        "a2_b",
+        "a2_c",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b (Ý 1) — Chứng minh $\\triangle OHB \\backsim \\triangle OBA$ và hệ thức tích",
+      "moTa": "Từ hai tam giác vuông có chung góc $\\widehat{BOA}$, suy ra tỉ số cạnh và tích $OB \\cdot BH = OH \\cdot AB$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$OB \\cdot BH = OH \\cdot AB$ (với $OB = R$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ts",
+          "content": "$\\dfrac{OH}{OB} = \\dfrac{BH}{AB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle OHB \\backsim \\triangle OBA$ (g.g): $\\widehat{BOA}$ chung, $\\widehat{OHB} = \\widehat{OBA} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_dd",
+          "b1_ts"
+        ],
+        [
+          "b1_ts",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ts",
+        "b1_dd"
+      ],
+      "forward": [
+        "b1_dd",
+        "b1_ts",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b (Ý 2) — Biến đổi suy ra $R = \\dfrac{(AC + AB) \\cdot OH}{BC}$",
+      "moTa": "Nhân cả tử và mẫu với $2$, rồi thay $2AB = AC + AB$ và $2BH = BC$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$R = \\dfrac{(AC + AB) \\cdot OH}{BC}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_r",
+          "content": "$R = \\dfrac{2AB \\cdot OH}{2BH}$ (do $AB = AC$, $BC = 2BH$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g",
+          "content": "$R \\cdot BH = OH \\cdot AB$ (Ý 1)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g",
+          "b2_r"
+        ],
+        [
+          "b2_r",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_r",
+        "b2_g"
+      ],
+      "forward": [
+        "b2_g",
+        "b2_r",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính số đo góc $\\widehat{BHI}$",
+      "moTa": "Chứng minh $HI$ là tia phân giác của góc vuông $\\widehat{BHD}$ nhờ hai tam giác bằng nhau $\\triangle HBI = \\triangle HDI$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\widehat{BHI} = 45^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_pg",
+          "content": "$HI$ là tia phân giác của $\\widehat{BHD} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_eq",
+          "content": "$\\triangle HBI = \\triangle HDI$ (c.c.c) $\\Rightarrow \\widehat{BHI} = \\widehat{DHI}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_in",
+          "content": "Tia $HI$ nằm trong góc $\\widehat{BHD}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_ib",
+          "content": "$IB = ID = \\dfrac{OE}{2}$ (trung tuyến cạnh huyền)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_hb",
+          "content": "$HB = HD$ (gt) và $HI$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_vuong",
+          "content": "$\\triangle OBE$ vuông tại $B$, $\\triangle ODE$ vuông tại $D$, $I$ là trung điểm $OE$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_vuong",
+          "c1_ib"
+        ],
+        [
+          "c1_ib",
+          "c1_eq"
+        ],
+        [
+          "c1_hb",
+          "c1_eq"
+        ],
+        [
+          "c1_eq",
+          "c1_pg"
+        ],
+        [
+          "c1_in",
+          "c1_pg"
+        ],
+        [
+          "c1_pg",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_pg",
+        "c1_eq",
+        "c1_in",
+        "c1_ib",
+        "c1_hb",
+        "c1_vuong"
+      ],
+      "forward": [
+        "c1_vuong",
+        "c1_ib",
+        "c1_hb",
+        "c1_eq",
+        "c1_in",
+        "c1_pg",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính độ dài cạnh $BE$",
+      "moTa": "Chứng minh $\\triangle OBE$ vuông cân tại $B$ nhờ tứ giác nội tiếp $OBED$ (đường kính $OE$).",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$BE = OB = R = 5\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_vc",
+          "content": "$\\triangle OBE$ vuông cân tại $B$ ($\\widehat{OEB} = 45^\\circ$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_nt",
+          "content": "$\\widehat{OEB} = \\widehat{ODB}$ (cùng chắn cung $OB$ của $(I)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_45",
+          "content": "$\\widehat{ODB} = \\widehat{HDB} = 45^\\circ$ ($H$ nằm giữa $O, D$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_4d",
+          "content": "$O, B, E, D$ cùng thuộc đường tròn đường kính $OE$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_hbd",
+          "content": "$\\triangle HBD$ vuông cân tại $H$ ($HB = HD$, $\\widehat{BHD} = 90^\\circ$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_4d",
+          "c2_nt"
+        ],
+        [
+          "c2_hbd",
+          "c2_45"
+        ],
+        [
+          "c2_nt",
+          "c2_vc"
+        ],
+        [
+          "c2_45",
+          "c2_vc"
+        ],
+        [
+          "c2_vc",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_vc",
+        "c2_nt",
+        "c2_45",
+        "c2_4d",
+        "c2_hbd"
+      ],
+      "forward": [
+        "c2_4d",
+        "c2_hbd",
+        "c2_nt",
+        "c2_45",
+        "c2_vc",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OA$ là đường trung trực của $BC$ và tứ giác $OBAC$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1. Chứng minh $OA$ là đường trung trực của $BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau tại $A$) và $OB = OC = R$ (bán kính đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra hai điểm $A$ và $O$ cùng cách đều hai đầu mút $B, C$, do đó $OA$ là đường trung trực của đoạn thẳng $BC$ (suy ra $OA \\perp BC$ tại $H$ và $H$ là trung điểm $BC$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2. Chứng minh tứ giác $OBAC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là các tiếp tuyến của $(O)$ nên $AB \\perp OB$ và $AC \\perp OC$. Suy ra $\\triangle OBA$ vuông tại $B$ nội tiếp đường tròn đường kính $OA$ $(1)$, và $\\triangle OCA$ vuông tại $C$ nội tiếp đường tròn đường kính $OA$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $O, B, A, C$ cùng thuộc đường tròn đường kính $OA$. Vậy tứ giác $OBAC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $R = \\dfrac{(AC + AB) \\cdot OH}{BC}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $\\triangle OHB \\backsim \\triangle OBA$ và suy ra hệ thức",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $OA$ là đường trung trực của $BC$ (câu a) nên $OA \\perp BC$ tại $H$ và $H$ là trung điểm của $BC$, suy ra $BC = 2BH$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OHB$ và $\\triangle OBA$ có: $\\widehat{BOA}$ chung và $\\widehat{OHB} = \\widehat{OBA} = 90^\\circ$. Suy ra $\\triangle OHB \\backsim \\triangle OBA$ (g.g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ tỉ số đồng dạng ta có $\\dfrac{OH}{OB} = \\dfrac{BH}{AB} \\Rightarrow OB \\cdot BH = OH \\cdot AB$. Thay $OB = R$, ta được $R \\cdot BH = AB \\cdot OH \\Rightarrow R = \\dfrac{AB \\cdot OH}{BH}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Nhân cả tử và mẫu với $2$: $R = \\dfrac{2AB \\cdot OH}{2BH}$. Mà $AB = AC$ (nên $2AB = AC + AB$) và $2BH = BC$, suy ra $R = \\dfrac{(AC + AB) \\cdot OH}{BC}$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính số đo góc $\\widehat{BHI}$ và độ dài cạnh $BE$ (với $R = 5\\text{ cm}$)",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1. Tính số đo góc $\\widehat{BHI}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ODE$ vuông tại $D$ (do $DE \\perp OA$) và $\\triangle OBE$ vuông tại $B$ (do $AB$ là tiếp tuyến của $(O)$) có $I$ là trung điểm cạnh huyền $OE$. Theo tính chất đường trung tuyến ứng với cạnh huyền: $ID = \\dfrac{OE}{2}$ và $IB = \\dfrac{OE}{2}$, suy ra $IB = ID$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle HBI$ và $\\triangle HDI$ có: $HB = HD$ (giả thiết), $HI$ chung, $IB = ID$ (cmt) $\\Rightarrow \\triangle HBI = \\triangle HDI$ (c.c.c) $\\Rightarrow \\widehat{BHI} = \\widehat{DHI}$. Vì tia $HI$ nằm trong góc $\\widehat{BHD}$ nên $HI$ là tia phân giác của $\\widehat{BHD}$, do đó $\\widehat{BHI} = \\dfrac{1}{2}\\widehat{BHD} = \\dfrac{90^\\circ}{2} = 45^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2. Tính độ dài cạnh $BE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle HBD$ có $HB = HD$ (gt) và $\\widehat{BHD} = 90^\\circ$ ($OA \\perp BC$) nên $\\triangle HBD$ vuông cân tại $H \\Rightarrow \\widehat{HDB} = 45^\\circ$. Mặt khác, $\\triangle OBE$ vuông tại $B$ nội tiếp đường tròn đường kính $OE$ $(3)$ và $\\triangle ODE$ vuông tại $D$ nội tiếp đường tròn đường kính $OE$ $(4)$, nên bốn điểm $O, B, E, D$ cùng thuộc đường tròn đường kính $OE$ (tâm $I$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{OEB} = \\widehat{ODB}$ (hai góc nội tiếp cùng chắn cung $OB$). Vì $H$ nằm giữa $O$ và $D$ nên $\\widehat{ODB} = \\widehat{HDB} = 45^\\circ$, suy ra $\\widehat{OEB} = 45^\\circ$. Do đó $\\triangle OBE$ vuông tại $B$ có $\\widehat{OEB} = 45^\\circ$ nên vuông cân tại $B$. Vậy $BE = OB = R = 5\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Theo tính chất hai tiếp tuyến cắt nhau, em có hai đoạn thẳng nào bằng nhau xuất phát từ $A$? Kết hợp với bán kính $OB = OC = R$, em suy ra được điều gì về vị trí của $O$ và $A$ đối với $BC$?",
+        "Xét hai tam giác vuông $\\triangle OBA$ và $\\triangle OCA$. Chúng có chung cạnh huyền nào để bốn điểm $O, B, A, C$ cùng thuộc một đường tròn?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Thay $AC = AB$ và $BC = 2BH$ vào đẳng thức cần chứng minh, hệ thức sẽ rút gọn thành $R = \\dfrac{AB \\cdot OH}{BH}$, tức $OB \\cdot BH = OH \\cdot AB$.",
+        "Từ đẳng thức tích $OB \\cdot BH = OH \\cdot AB$, hãy lập tỉ số $\\dfrac{OH}{OB} = \\dfrac{BH}{AB}$ và chọn cặp tam giác vuông đồng dạng $\\triangle OHB \\backsim \\triangle OBA$ (g.g)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Vì $I$ là trung điểm cạnh huyền $OE$ của cả hai tam giác vuông $\\triangle OBE$ và $\\triangle ODE$, hãy so sánh $IB$ và $ID$, rồi xét $\\triangle HBI$ và $\\triangle HDI$.",
+        "Bốn điểm $O, B, E, D$ cùng thuộc đường tròn đường kính $OE$ (tâm $I$). Hãy dùng hai góc nội tiếp cùng chắn cung $OB$ là $\\widehat{OEB}$ và $\\widehat{ODB}$, kết hợp với tam giác vuông cân $\\triangle HBD$ để chứng minh $\\triangle OBE$ vuông cân tại $B$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_52_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 52 · Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và bài toán góc 45°",
+    "thoiLuong": "09:06",
+    "thoiLuongGiay": 546.06,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Chặng 1 · Đề bài Bài 52"
+      },
+      {
+        "giay": 55,
+        "ten": "Chặng 2 · Giả thiết & Kết luận"
+      },
+      {
+        "giay": 99,
+        "ten": "Chặng 3 · Vẽ hình từng bước"
+      },
+      {
+        "giay": 148,
+        "ten": "Chặng 4 · Câu a — Sơ đồ phân tích đi lên"
+      },
+      {
+        "giay": 194,
+        "ten": "Chặng 4 · Câu a — Lời giải chi tiết",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 241,
+        "ten": "Chặng 4 · Câu b — Sơ đồ phân tích đi lên"
+      },
+      {
+        "giay": 286,
+        "ten": "Chặng 4 · Câu b — Lời giải chi tiết",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 342,
+        "ten": "Chặng 4 · Câu c — Sơ đồ phân tích đi lên"
+      },
+      {
+        "giay": 402,
+        "ten": "Chặng 4 · Câu c — Lời giải chi tiết",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 505,
+        "ten": "Chặng 5 · Một số sai lầm thường gặp"
+      }
+    ]
+  }
+}

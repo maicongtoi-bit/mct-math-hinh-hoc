@@ -1,0 +1,688 @@
+{
+  "ma": "bai-51",
+  "soThuTu": 51,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 51 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và diện tích phần chung hai hình tròn",
+  "tenNgan": "Bài 51 — Đường tròn, tứ giác nội tiếp và phần chung hai hình tròn",
+  "chuDe": "Đường tròn, Tứ giác nội tiếp & Diện tích hình quạt",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh đường trung trực từ hai tiếp tuyến cắt nhau, tứ giác nội tiếp đường tròn đường kính AB, tam giác đồng dạng suy ra hai đường thẳng vuông góc, đường trung bình song song và tính diện tích phần chung của hai hình tròn.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ nằm ngoài đường tròn $(O; R)$ sao cho $OA > 2R$, kẻ hai tiếp tuyến $AB, AC$ đến đường tròn $(O)$ ($B, C$ là hai tiếp điểm). Kẻ đường kính $BD$ của $(O)$, đoạn thẳng $AD$ cắt $(O)$ tại điểm thứ hai là $E$ ($E \\neq D$) và $H$ là giao điểm của $AO$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $AO \\perp BC$ và tứ giác $ABHE$ nội tiếp đường tròn có tâm là $I$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $\\widehat{CHE} = \\widehat{DBE}$ và suy ra $CE \\perp HE$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $OA = R\\sqrt{5}$. Chứng minh $OI \\parallel AD$ và tính diện tích phần chung của hai hình tròn $(O)$ và $(I)$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -2.2361,
+        0.0
+      ],
+      "B": [
+        -0.4472,
+        0.8944
+      ],
+      "C": [
+        -0.4472,
+        -0.8944
+      ],
+      "H": [
+        -0.4472,
+        0.0
+      ],
+      "D": [
+        0.4472,
+        -0.8944
+      ],
+      "E": [
+        -0.8944,
+        -0.4472
+      ],
+      "I": [
+        -1.3416,
+        0.4472
+      ],
+      "K": [
+        -0.6708,
+        0.2236
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AO \\perp BC$",
+      "moTa": "Chứng minh $AO$ là đường trung trực của đoạn thẳng $BC$ từ hai điểm cách đều hai đầu mút.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$AO \\perp BC$ tại trung điểm $H$ của $BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$AO$ là đường trung trực của đoạn thẳng $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ob",
+          "content": "$OB = OC = R$ (bán kính của $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_ab",
+          "content": "$AB = AC$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ob",
+          "a1_tt"
+        ],
+        [
+          "a1_ab",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_ob",
+        "a1_ab"
+      ],
+      "forward": [
+        "a1_ob",
+        "a1_ab",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ABHE$ nội tiếp đường tròn tâm $I$",
+      "moTa": "Hai tam giác vuông có chung cạnh huyền $AB$ cùng nội tiếp đường tròn đường kính $AB$, tâm $I$ là trung điểm của $AB$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $ABHE$ nội tiếp đường tròn tâm $I$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, B, H, E$ cùng thuộc đường tròn đường kính $AB$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_abh",
+          "content": "$\\triangle ABH$ vuông tại $H$ ($AO \\perp BC$, cmt)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_abe",
+          "content": "$\\triangle ABE$ vuông tại $E$ ($BE \\perp AD$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_bed",
+          "content": "$\\widehat{BED} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_bed",
+          "a2_abe"
+        ],
+        [
+          "a2_abh",
+          "a2_4d"
+        ],
+        [
+          "a2_abe",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_abh",
+        "a2_abe",
+        "a2_bed"
+      ],
+      "forward": [
+        "a2_abh",
+        "a2_bed",
+        "a2_abe",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{CHE} = \\widehat{DBE}$",
+      "moTa": "Dùng $\\widehat{BAE}$ làm góc trung gian, kết hợp tứ giác nội tiếp $ABHE$ và hai góc cùng phụ với $\\widehat{ABE}$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{CHE} = \\widehat{DBE}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_trai",
+          "content": "$\\widehat{CHE} = \\widehat{BAE}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_phai",
+          "content": "$\\widehat{DBE} = \\widehat{BAE}$ (cùng phụ $\\widehat{ABE}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_kb",
+          "content": "$\\widehat{CHE} + \\widehat{BHE} = 180^\\circ$ (kề bù) và $\\widehat{BHE} + \\widehat{BAE} = 180^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "b1_v",
+          "content": "$\\widehat{ABD} = 90^\\circ$ ($AB$ tiếp tuyến) và $\\widehat{AEB} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_kb",
+          "b1_trai"
+        ],
+        [
+          "b1_v",
+          "b1_phai"
+        ],
+        [
+          "b1_trai",
+          "b1_kl"
+        ],
+        [
+          "b1_phai",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_trai",
+        "b1_kb",
+        "b1_phai",
+        "b1_v"
+      ],
+      "forward": [
+        "b1_kb",
+        "b1_trai",
+        "b1_v",
+        "b1_phai",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Suy ra $CE \\perp HE$",
+      "moTa": "Chứng minh $\\triangle CEH \\backsim \\triangle DEB$ (g–g) để chuyển góc vuông $\\widehat{DEB} = 90^\\circ$ sang $\\widehat{CEH} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$CE \\perp HE$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_g90",
+          "content": "$\\widehat{CEH} = \\widehat{DEB} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle CEH \\backsim \\triangle DEB$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{CHE} = \\widehat{DBE}$ (chứng minh ở ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{ECH} = \\widehat{ECB} = \\widehat{EDB}$ (cùng chắn $\\overset{\\frown}{EB}$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_g90"
+        ],
+        [
+          "b2_g90",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_g90",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_g90",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $OI \\parallel AD$",
+      "moTa": "Nhận diện hai trung điểm $O$ của $BD$ và $I$ của $AB$ để dùng đường trung bình trong $\\triangle ABD$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$OI \\parallel AD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_dtb",
+          "content": "$OI$ là đường trung bình của $\\triangle ABD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_o",
+          "content": "$O$ là trung điểm của đường kính $BD$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_i",
+          "content": "$I$ là trung điểm của đường kính $AB$ (câu a)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_o",
+          "c1_dtb"
+        ],
+        [
+          "c1_i",
+          "c1_dtb"
+        ],
+        [
+          "c1_dtb",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_dtb",
+        "c1_o",
+        "c1_i"
+      ],
+      "forward": [
+        "c1_o",
+        "c1_i",
+        "c1_dtb",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích phần chung của $(O)$ và $(I)$ theo $R$",
+      "moTa": "Chứng minh $(O)$ và $(I)$ có cùng bán kính $R$ và góc ở tâm $\\widehat{BOE} = 90^\\circ$, từ đó tính tổng hai hình viên phân bằng nhau.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S = 2(S_{\\text{quạt } BOE} - S_{\\triangle BOE}) = \\left(\\dfrac{\\pi}{2} - 1\\right)R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_r",
+          "content": "$(O)$ và $(I)$ cùng bán kính $R$, chung dây $BE$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_g",
+          "content": "$\\widehat{BOE} = 2\\widehat{BOK} = 90^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ab",
+          "content": "$AB = \\sqrt{OA^2 - OB^2} = 2R \\Rightarrow R_I = R$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_45",
+          "content": "$\\widehat{BOI} = \\widehat{BDA} = 45^\\circ$ ($OI \\parallel AD$) và $OK$ là phân giác",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_vc",
+          "content": "$\\triangle ABD$ vuông cân tại $B$ ($AB = BD = 2R$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ab",
+          "c2_r"
+        ],
+        [
+          "c2_ab",
+          "c2_vc"
+        ],
+        [
+          "c2_vc",
+          "c2_45"
+        ],
+        [
+          "c2_45",
+          "c2_g"
+        ],
+        [
+          "c2_r",
+          "c2_kl"
+        ],
+        [
+          "c2_g",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_r",
+        "c2_ab",
+        "c2_g",
+        "c2_45",
+        "c2_vc"
+      ],
+      "forward": [
+        "c2_ab",
+        "c2_r",
+        "c2_vc",
+        "c2_45",
+        "c2_g",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AO \\perp BC$ và tứ giác $ABHE$ nội tiếp đường tròn tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AO \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OB = OC = R$ (cùng là bán kính của $(O)$) và $AB = AC$ (tính chất hai tiếp tuyến cắt nhau của $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $AO$ là đường trung trực của đoạn thẳng $BC$.<br>Do đó $AO \\perp BC$ tại trung điểm $H$ của $BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ABHE$ nội tiếp đường tròn tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BED} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $BD$).<br>Suy ra $BE \\perp AD$ tại $E$, nên $\\triangle ABE$ vuông tại $E$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\triangle ABH$ vuông tại $H$ nên ba điểm $A, B, H$ cùng thuộc đường tròn đường kính $AB$ $(1)$.<br>Vì $\\triangle ABE$ vuông tại $E$ nên ba điểm $A, B, E$ cùng thuộc đường tròn đường kính $AB$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra tứ giác $ABHE$ nội tiếp đường tròn đường kính $AB$, tâm $I$ là trung điểm của $AB$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{CHE} = \\widehat{DBE}$ và suy ra $CE \\perp HE$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{CHE} = \\widehat{DBE}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $ABHE$ là tứ giác nội tiếp (câu a) nên $\\widehat{BHE} + \\widehat{BAE} = 180^\\circ$.<br>Mà $\\widehat{CHE} + \\widehat{BHE} = 180^\\circ$ (hai góc kề bù, vì $H \\in BC$).<br>Suy ra $\\widehat{CHE} = \\widehat{BAE} \\quad (3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AB$ là tiếp tuyến của $(O)$ tại $B$ nên $AB \\perp BD$, tức $\\widehat{ABD} = 90^\\circ$, suy ra $\\widehat{DBE} + \\widehat{ABE} = 90^\\circ$.<br>Lại có $\\triangle ABE$ vuông tại $E$ nên $\\widehat{BAE} + \\widehat{ABE} = 90^\\circ$.<br>Suy ra $\\widehat{DBE} = \\widehat{BAE}$ (cùng phụ với $\\widehat{ABE}$) $(4)$.<br>Từ $(3)$ và $(4)$ suy ra $\\widehat{CHE} = \\widehat{DBE}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $CE \\perp HE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trên đường tròn $(O)$, ta có $\\widehat{ECB} = \\widehat{EDB}$ (hai góc nội tiếp cùng chắn cung $EB$).<br>Vì $H$ thuộc đoạn $BC$ nên $\\widehat{ECH} = \\widehat{ECB} = \\widehat{EDB}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle CEH$ và $\\triangle DEB$ có $\\widehat{CHE} = \\widehat{DBE}$ (cmt) và $\\widehat{ECH} = \\widehat{EDB}$ (cmt).<br>Suy ra $\\triangle CEH \\backsim \\triangle DEB$ (góc – góc).<br>Do đó $\\widehat{CEH} = \\widehat{DEB} = 90^\\circ$. Vậy $CE \\perp HE$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $OI \\parallel AD$ và tính diện tích phần chung của $(O)$ và $(I)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OI \\parallel AD$ và tính $\\widehat{BOE}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABD$ có $O$ là trung điểm của đường kính $BD$ và $I$ là trung điểm của đường kính $AB$ (câu a).<br>Suy ra $OI$ là đường trung bình của $\\triangle ABD$, do đó $OI \\parallel AD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Áp dụng định lí Pythagore vào $\\triangle ABO$ vuông tại $B$:<br>$AB^2 = OA^2 - OB^2 = (R\\sqrt{5})^2 - R^2 = 4R^2 \\Rightarrow AB = 2R$.<br>Suy ra đường tròn $(I)$ đường kính $AB$ có bán kính $R_I = \\dfrac{AB}{2} = R$.<br>Xét $\\triangle ABD$ vuông tại $B$ có $AB = BD = 2R$ nên $\\triangle ABD$ vuông cân tại $B$, suy ra $\\widehat{BDA} = 45^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích phần chung của hai hình tròn $(O)$ và $(I)$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $K$ là giao điểm của $OI$ và $BE$. Vì $BE \\perp AD$ và $OI \\parallel AD$ nên $OI \\perp BE$ tại $K$.<br>Trong $\\triangle OBE$ cân tại $O$ ($OB = OE = R$), đường cao $OK$ đồng thời là phân giác của $\\widehat{BOE}$.<br>Mà $\\widehat{BOI} = \\widehat{BDA} = 45^\\circ$ (hai góc đồng vị, vì $OI \\parallel AD$).<br>Suy ra $\\widehat{BOE} = 2\\widehat{BOK} = 2 \\cdot 45^\\circ = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Diện tích hình quạt tròn $BOE$ (bán kính $R$, góc ở tâm $90^\\circ$) là $S_{\\text{quạt } BOE} = \\dfrac{\\pi R^2 \\cdot 90}{360} = \\dfrac{\\pi R^2}{4}$.<br>Diện tích $\\triangle BOE$ vuông tại $O$ là $S_{\\triangle BOE} = \\dfrac{1}{2} OB \\cdot OE = \\dfrac{1}{2} R^2$.<br>Vì $(O)$ và $(I)$ có cùng bán kính $R$ và cắt nhau theo dây chung $BE$, nên phần chung của hai hình tròn gồm $2$ hình viên phân bằng nhau:<br>$S = 2(S_{\\text{quạt } BOE} - S_{\\triangle BOE}) = 2\\left(\\dfrac{\\pi R^2}{4} - \\dfrac{1}{2}R^2\\right) = \\left(\\dfrac{\\pi}{2} - 1\\right)R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất hai tiếp tuyến cắt nhau $AB = AC$ và hai bán kính $OB = OC = R$, em rút ra nhận xét gì về đường thẳng $AO$ với đoạn $BC$?",
+        "Xét hai tam giác $ABH$ và $ABE$: chúng lần lượt vuông tại đâu và có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Hãy dùng góc trung gian $\\widehat{BAE}$: so sánh $\\widehat{CHE}$ với $\\widehat{BAE}$ nhờ tứ giác nội tiếp $ABHE$, và so sánh $\\widehat{DBE}$ với $\\widehat{BAE}$ vì cùng phụ với góc nào?",
+        "Để suy ra $\\widehat{CEH} = 90^\\circ$, hãy chứng minh $\\triangle CEH \\backsim \\triangle DEB$ (g–g) bằng cách tìm thêm một cặp góc nội tiếp cùng chắn cung $EB$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Trong $\\triangle ABD$, hai điểm $O$ và $I$ lần lượt là trung điểm của hai cạnh nào?",
+        "Tính $AB$ theo định lí Pythagore trong $\\triangle ABO$ vuông tại $B$, từ đó nhận xét về bán kính của $(I)$ và số đo $\\widehat{BDA}$, $\\widehat{BOE}$. Phần chung của hai hình tròn gồm mấy hình viên phân bằng nhau?"
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_51_hinh_hoc.mp4",
+    "tieuDe": "Bài 51 · Đường tròn, tứ giác nội tiếp và phần chung của hai hình tròn",
+    "thoiLuong": "09:38",
+    "thoiLuongGiay": 577.86,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 54,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 103,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 150,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 196,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 242,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 294,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 365,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 428,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 518,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

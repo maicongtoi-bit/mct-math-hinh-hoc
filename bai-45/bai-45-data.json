@@ -1,0 +1,625 @@
+{
+  "ma": "bai-45",
+  "soThuTu": 45,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 45 — Tiếp tuyến, tam giác đồng dạng và tính diện tích tam giác OEB",
+  "tenNgan": "Bài 45 — Tiếp tuyến, đồng dạng và diện tích tam giác",
+  "chuDe": "Đường tròn, Tiếp tuyến & Tam giác đồng dạng",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tam giác nội tiếp nửa đường tròn, đường trung trực dây nối tiếp điểm, hệ thức OD² = OH·OM, chứng minh hai góc bằng nhau qua tam giác đồng dạng và tính diện tích tam giác OEB theo R.",
+  "deBai": {
+    "moDau": "Từ một điểm $M$ nằm ngoài đường tròn $(O; R)$ với $OM = 2R$, kẻ hai tiếp tuyến $MA, MC$ đến đường tròn ($A, C$ là các tiếp điểm). Vẽ đường kính $AB$ của đường tròn $(O)$. Gọi $D$ là giao điểm thứ hai của $MB$ với $(O)$. $OM$ cắt $AC$ tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tam giác $ABD$ vuông và $OM \\perp AC$ tại $H$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $OD^2 = OH \\cdot OM$ và $\\widehat{ODH} = \\widehat{DAC}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $K$ là trung điểm $BD$. Tia $AC$ cắt $OK$ tại $E$. Tính diện tích tam giác $OEB$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tam giác $ABD$ vuông",
+      "moTa": "Khai thác góc nội tiếp chắn nửa đường tròn đường kính $AB$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\triangle ABD$ vuông tại $D$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g",
+          "content": "$\\widehat{ADB} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$D \\in (O)$ và $AB$ là đường kính của $(O)$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_g"
+        ],
+        [
+          "a1_g",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_g",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $OM \\perp AC$ tại $H$",
+      "moTa": "Chứng minh $OM$ là đường trung trực của đoạn thẳng $AC$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$OM \\perp AC$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_tt",
+          "content": "$OM$ là đường trung trực của $AC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_m",
+          "content": "$MA = MC$ (hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_o",
+          "content": "$OA = OC = R$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_m",
+          "a2_tt"
+        ],
+        [
+          "a2_o",
+          "a2_tt"
+        ],
+        [
+          "a2_tt",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_tt",
+        "a2_m",
+        "a2_o"
+      ],
+      "forward": [
+        "a2_m",
+        "a2_o",
+        "a2_tt",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $OD^2 = OH \\cdot OM$",
+      "moTa": "Chứng minh $OA^2 = OH \\cdot OM$ bằng tam giác đồng dạng rồi thay $OA = OD = R$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$OD^2 = OH \\cdot OM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_oa",
+          "content": "$OA^2 = OH \\cdot OM$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_od",
+          "content": "$OA = OD = R$",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle OHA \\backsim \\triangle OAM$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$\\widehat{AOM}$ chung và $\\widehat{OHA} = \\widehat{OAM} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_oa"
+        ],
+        [
+          "b1_oa",
+          "b1_kl"
+        ],
+        [
+          "b1_od",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_oa",
+        "b1_od",
+        "b1_dd",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_dd",
+        "b1_oa",
+        "b1_od",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{ODH} = \\widehat{DAC}$",
+      "moTa": "Bắc cầu hai góc cùng bằng góc trung gian $\\widehat{OMD}$ (đã điều chỉnh đúng đỉnh góc).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{ODH} = \\widehat{DAC}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_l1",
+          "content": "$\\widehat{ODH} = \\widehat{OMD}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_r1",
+          "content": "$\\widehat{DAC} = \\widehat{OMD}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_l2",
+          "content": "$\\triangle ODH \\backsim \\triangle OMD$ (c–g–c)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_r2",
+          "content": "Cùng phụ với $\\widehat{ANM}$ ($N = MB \\cap AC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_l3",
+          "content": "$\\dfrac{OD}{OM} = \\dfrac{OH}{OD}$ và $\\widehat{DOM}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_r3",
+          "content": "$\\triangle ADN$ vuông tại $D$; $\\triangle MHN$ vuông tại $H$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_l3",
+          "b2_l2"
+        ],
+        [
+          "b2_l2",
+          "b2_l1"
+        ],
+        [
+          "b2_l1",
+          "b2_kl"
+        ],
+        [
+          "b2_r3",
+          "b2_r2"
+        ],
+        [
+          "b2_r2",
+          "b2_r1"
+        ],
+        [
+          "b2_r1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_l1",
+        "b2_r1",
+        "b2_l2",
+        "b2_r2",
+        "b2_l3",
+        "b2_r3"
+      ],
+      "forward": [
+        "b2_l3",
+        "b2_r3",
+        "b2_l2",
+        "b2_r2",
+        "b2_l1",
+        "b2_r1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c (Ý 1) — Tính $MA, MB, BD, BK$ và $OK$ theo $R$",
+      "moTa": "Dùng Pythagore tính $MA, MB$, sau đó dùng $\\triangle BAD \\backsim \\triangle BMA$ tìm $BD, BK$ và $OK$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$BK = \\dfrac{2R\\sqrt{7}}{7}$ và $OK = \\dfrac{R\\sqrt{21}}{7}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_bk",
+          "content": "$BD = \\dfrac{BA^2}{BM} = \\dfrac{4R\\sqrt{7}}{7} \\Rightarrow BK = \\dfrac{BD}{2}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_ok",
+          "content": "$OK = \\sqrt{OB^2 - BK^2} = \\dfrac{R\\sqrt{21}}{7}$ ($OK \\perp BD$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_py",
+          "content": "Pythagore: $MA = R\\sqrt{3}$, $MB = R\\sqrt{7}$ ($OM = 2R$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_py",
+          "c1_bk"
+        ],
+        [
+          "c1_bk",
+          "c1_ok"
+        ],
+        [
+          "c1_bk",
+          "c1_kl"
+        ],
+        [
+          "c1_ok",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_bk",
+        "c1_ok",
+        "c1_py"
+      ],
+      "forward": [
+        "c1_py",
+        "c1_bk",
+        "c1_ok",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c (Ý 2) — Tính $OE$ và diện tích $\\triangle OEB$ theo $R$",
+      "moTa": "Chứng minh $OK \\cdot OE = OA^2 = R^2$ rồi thay vào $S_{\\triangle OEB} = \\dfrac{1}{2}BK \\cdot OE$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle OEB} = \\dfrac{1}{2}BK \\cdot OE = \\dfrac{R^2\\sqrt{3}}{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_oe",
+          "content": "$OE = \\dfrac{OA^2}{OK} = \\dfrac{R\\sqrt{21}}{3}$ và $BK \\perp OE$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\triangle OHE \\backsim \\triangle OKM$ (g–g) $\\Rightarrow OK \\cdot OE = OH \\cdot OM = OA^2$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g",
+          "content": "$OK = \\dfrac{R\\sqrt{21}}{7}$, $BK = \\dfrac{2R\\sqrt{7}}{7}$ (Ý 1)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g",
+          "c2_dd"
+        ],
+        [
+          "c2_dd",
+          "c2_oe"
+        ],
+        [
+          "c2_oe",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_oe",
+        "c2_dd",
+        "c2_g"
+      ],
+      "forward": [
+        "c2_g",
+        "c2_dd",
+        "c2_oe",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tam giác ABD vuông và OM ⊥ AC tại H",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tam giác $ABD$ vuông",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $D \\in (O)$ và $AB$ là đường kính của $(O)$ nên $\\widehat{ADB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra tam giác $ABD$ vuông tại $D$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $OM \\perp AC$ tại $H$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ có $MA, MC$ là hai tiếp tuyến cắt nhau tại $M$ nên $MA = MC$ (tính chất hai tiếp tuyến cắt nhau).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Lại có $OA = OC = R$. Do đó $OM$ là đường trung trực của đoạn thẳng $AC$, suy ra $OM \\perp AC$ tại trung điểm $H$ của $AC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh OD² = OH · OM và góc ODH = góc DAC",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OD^2 = OH \\cdot OM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OHA$ và $\\triangle OAM$ có: $\\widehat{AOM}$ chung và $\\widehat{OHA} = \\widehat{OAM} = 90^\\circ$ (vì $OM \\perp AC$ tại $H$ và $MA$ là tiếp tuyến của $(O)$). Suy ra $\\triangle OHA \\backsim \\triangle OAM$ (g–g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ hai tam giác đồng dạng ta có $\\dfrac{OH}{OA} = \\dfrac{OA}{OM} \\Rightarrow OA^2 = OH \\cdot OM$.<br>Mà $OA = OD = R$ (cùng là bán kính của $(O)$), suy ra $OD^2 = OH \\cdot OM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{ODH} = \\widehat{DAC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $OD^2 = OH \\cdot OM \\Rightarrow \\dfrac{OD}{OM} = \\dfrac{OH}{OD}$. Xét $\\triangle ODH$ và $\\triangle OMD$ có $\\widehat{DOM}$ chung và $\\dfrac{OD}{OM} = \\dfrac{OH}{OD}$ nên $\\triangle ODH \\backsim \\triangle OMD$ (c–g–c), suy ra $\\widehat{ODH} = \\widehat{OMD}$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Gọi $N$ là giao điểm của $MB$ và $AC$. Xét $\\triangle ADN$ vuông tại $D$ (vì $\\widehat{ADB} = 90^\\circ$) và $\\triangle MHN$ vuông tại $H$ (vì $OM \\perp AC$): hai góc $\\widehat{DAN}$ và $\\widehat{HMN}$ cùng phụ với $\\widehat{ANM}$ nên $\\widehat{DAC} = \\widehat{OMD}$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra $\\widehat{ODH} = \\widehat{DAC}$ (cùng bằng $\\widehat{OMD}$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích tam giác OEB theo R",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $MA, MB, BD$ và $BK$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Áp dụng định lí Pythagore cho $\\triangle OAM$ vuông tại $A$: $MA = \\sqrt{OM^2 - OA^2} = \\sqrt{(2R)^2 - R^2} = R\\sqrt{3}$.<br>Áp dụng định lí Pythagore cho $\\triangle BAM$ vuông tại $A$ (với $AB = 2R$): $MB = \\sqrt{AB^2 + MA^2} = \\sqrt{4R^2 + 3R^2} = R\\sqrt{7}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BAD$ và $\\triangle BMA$ có $\\widehat{ABM}$ chung và $\\widehat{ADB} = \\widehat{BAM} = 90^\\circ \\Rightarrow \\triangle BAD \\backsim \\triangle BMA$ (g–g).<br>Suy ra $\\dfrac{BD}{BA} = \\dfrac{BA}{BM} \\Rightarrow BD = \\dfrac{BA^2}{BM} = \\dfrac{4R^2}{R\\sqrt{7}} = \\dfrac{4R\\sqrt{7}}{7}$. Vì $K$ là trung điểm $BD$ nên $BK = \\dfrac{BD}{2} = \\dfrac{2R\\sqrt{7}}{7}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $OK, OE$ và diện tích $\\triangle OEB$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OBD$ cân tại $O$ ($OB = OD = R$) có $OK$ là đường trung tuyến nên $OK \\perp BD$ tại $K$.<br>Áp dụng định lí Pythagore cho $\\triangle OKB$ vuông tại $K$: $OK = \\sqrt{OB^2 - BK^2} = \\sqrt{R^2 - \\dfrac{4R^2}{7}} = \\sqrt{\\dfrac{3R^2}{7}} = \\dfrac{R\\sqrt{21}}{7}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OHE$ và $\\triangle OKM$ có $\\widehat{EOM}$ chung và $\\widehat{OHE} = \\widehat{OKM} = 90^\\circ \\Rightarrow \\triangle OHE \\backsim \\triangle OKM$ (g–g), suy ra $\\dfrac{OH}{OK} = \\dfrac{OE}{OM} \\Rightarrow OK \\cdot OE = OH \\cdot OM = OA^2 = R^2$.<br>Do đó $OE = \\dfrac{R^2}{OK} = \\dfrac{R^2}{\\dfrac{R\\sqrt{21}}{7}} = \\dfrac{R\\sqrt{21}}{3}$. Vì $OK \\perp BD$ tại $K$ và $K \\in OE$ nên $BK \\perp OE$ tại $K$.<br>Vậy $S_{\\triangle OEB} = \\dfrac{1}{2}BK \\cdot OE = \\dfrac{1}{2} \\cdot \\dfrac{2R\\sqrt{7}}{7} \\cdot \\dfrac{R\\sqrt{21}}{3} = \\dfrac{7R^2\\sqrt{3}}{21} = \\dfrac{R^2\\sqrt{3}}{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Điểm $D$ nằm trên đường tròn $(O)$ đường kính $AB$ cho ta góc $\\widehat{ADB}$ bằng bao nhiêu độ?",
+        "So sánh $MA$ với $MC$ và $OA$ với $OC$ để nhận ra $OM$ là đường trung trực của đoạn $AC$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Từ hai tam giác vuông $\\triangle OHA$ và $\\triangle OAM$ đồng dạng, hãy viết hệ thức của $OA^2$ rồi thay $OA = OD = R$.",
+        "Chứng minh $\\triangle ODH \\backsim \\triangle OMD$ (c–g–c) để có $\\widehat{ODH} = \\widehat{OMD}$, rồi chứng minh $\\widehat{DAC}$ cũng bằng $\\widehat{OMD}$ vì cùng phụ với $\\widehat{ANM}$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng định lí Pythagore tính $MA, MB$; dùng $\\triangle BAD \\backsim \\triangle BMA$ để tính $BD$ và $BK = \\dfrac{BD}{2}$.",
+        "Chứng minh $OK \\perp BD$ tại $K$ để tính $OK$, dùng $\\triangle OHE \\backsim \\triangle OKM$ suy ra $OK \\cdot OE = OH \\cdot OM = R^2$, rồi tính $S_{\\triangle OEB} = \\dfrac{1}{2}BK \\cdot OE$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_45_manim.mp4",
+    "tieuDe": "Bài 45 · Tiếp tuyến, tam giác đồng dạng và tính diện tích tam giác OEB",
+    "thoiLuong": "08:38",
+    "thoiLuongGiay": 517.75,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 49,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 93,
+        "ten": "Vẽ hình từng bước"
+      },
+      {
+        "giay": 140,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 164,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 194,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 229,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 272,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 346,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 471,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

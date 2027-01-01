@@ -1,0 +1,693 @@
+{
+  "ma": "bai-44",
+  "soThuTu": 44,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 44 — Hai tiếp tuyến cắt nhau, đường song song và diện tích hình thoi AOBI",
+  "tenNgan": "Bài 44 — Tiếp tuyến, tứ giác nội tiếp và hình thoi",
+  "chuDe": "Đường tròn, Tiếp tuyến & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập tính chất hai tiếp tuyến cắt nhau, bốn điểm cùng thuộc đường tròn đường kính MO, chứng minh song song, tam giác đồng dạng và tính diện tích hình thoi AOBI theo R.",
+  "deBai": {
+    "moDau": "Cho điểm $M$ nằm ngoài đường tròn $(O; R)$ sao cho $OM = 2R$. Từ $M$, vẽ hai tiếp tuyến $MA, MB$ của đường tròn $(O)$ ($A, B$ là các tiếp điểm). Gọi $H$ là giao điểm của $MO$ và $AB$. Vẽ đường kính $AC$ của đường tròn $(O)$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $MO \\perp AB$ tại $H$ và bốn điểm $M, A, O, B$ cùng thuộc một đường tròn tâm $I$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $BC \\parallel MO$ và $4 \\cdot OH \\cdot OM = AC^2$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tính diện tích tứ giác $AOBI$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "M": [
+        -2.0,
+        0.0
+      ],
+      "I": [
+        -1.0,
+        0.0
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "A": [
+        -0.5,
+        0.866
+      ],
+      "B": [
+        -0.5,
+        -0.866
+      ],
+      "C": [
+        0.5,
+        -0.866
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $MO \\perp AB$ tại $H$",
+      "moTa": "Dùng tính chất hai tiếp tuyến cắt nhau và bán kính để chứng minh $MO$ là đường trung trực của $AB$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$MO \\perp AB$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$MO$ là đường trung trực của $AB$ (và $H = MO \\cap AB$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ma",
+          "content": "$MA = MB$ (tính chất 2 tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_oa",
+          "content": "$OA = OB = R$ (bán kính đường tròn $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ma",
+          "a1_tt"
+        ],
+        [
+          "a1_oa",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_ma",
+        "a1_oa"
+      ],
+      "forward": [
+        "a1_ma",
+        "a1_oa",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $M, A, O, B$ cùng thuộc đường tròn $(I)$",
+      "moTa": "Hai tam giác vuông $\\triangle MAO$ và $\\triangle MBO$ có chung cạnh huyền $MO$ nên cùng nội tiếp đường tròn đường kính $MO$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$M, A, O, B$ cùng thuộc đường tròn $(I)$ đường kính $MO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_mao",
+          "content": "$\\triangle MAO$ nội tiếp đường tròn $(I)$ đường kính $MO$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_mbo",
+          "content": "$\\triangle MBO$ nội tiếp đường tròn $(I)$ đường kính $MO$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle MAO$ vuông tại $A$ (vì $MA \\perp OA$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle MBO$ vuông tại $B$ (vì $MB \\perp OB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_v1",
+          "a2_mao"
+        ],
+        [
+          "a2_v2",
+          "a2_mbo"
+        ],
+        [
+          "a2_mao",
+          "a2_kl"
+        ],
+        [
+          "a2_mbo",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_mao",
+        "a2_mbo",
+        "a2_v1",
+        "a2_v2"
+      ],
+      "forward": [
+        "a2_v1",
+        "a2_v2",
+        "a2_mao",
+        "a2_mbo",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $BC \\parallel MO$",
+      "moTa": "Chứng minh cả $BC$ và $MO$ cùng vuông góc với đường thẳng $AB$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$BC \\parallel MO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_bc",
+          "content": "$BC \\perp AB$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_mo",
+          "content": "$MO \\perp AB$ (chứng minh câu a)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_goc",
+          "content": "$\\widehat{ABC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_dk",
+          "content": "$AC$ là đường kính của $(O)$ và $B \\in (O)$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_dk",
+          "b1_goc"
+        ],
+        [
+          "b1_goc",
+          "b1_bc"
+        ],
+        [
+          "b1_bc",
+          "b1_kl"
+        ],
+        [
+          "b1_mo",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_bc",
+        "b1_mo",
+        "b1_goc",
+        "b1_dk"
+      ],
+      "forward": [
+        "b1_dk",
+        "b1_goc",
+        "b1_bc",
+        "b1_mo",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $4 \\cdot OH \\cdot OM = AC^2$",
+      "moTa": "Đưa $AC = 2AO$ về hệ thức $OH \\cdot OM = AO^2$ rồi dùng cặp tam giác đồng dạng $\\triangle MAO \\backsim \\triangle AHO$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$4 \\cdot OH \\cdot OM = AC^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ao2",
+          "content": "$OH \\cdot OM = AO^2$ (vì $AO = \\dfrac{AC}{2}$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{OM}{AO} = \\dfrac{AO}{OH}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle MAO \\backsim \\triangle AHO$ (g–g)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{MAO} = \\widehat{AHO} = 90^\\circ$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{MOA}$ là góc chung",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_ao2"
+        ],
+        [
+          "b2_ao2",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ao2",
+        "b2_ti",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_ti",
+        "b2_ao2",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài đoạn $AB$ theo $R$",
+      "moTa": "Tính $MA$ bằng định lí Pythagore, suy ra đường cao $AH$ từ tam giác đồng dạng, rồi nhân đôi do $H$ là trung điểm $AB$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$AB = R\\sqrt{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ah",
+          "content": "$AH = \\dfrac{R\\sqrt{3}}{2}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_td",
+          "content": "$AB = 2AH$ ($H$ là trung điểm $AB$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_ti",
+          "content": "$AH = \\dfrac{MA \\cdot AO}{MO}$ (từ $\\triangle MAO \\backsim \\triangle AHO$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_py",
+          "content": "$MA = \\sqrt{MO^2 - AO^2} = R\\sqrt{3}$ (Pythagore)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_py",
+          "c1_ti"
+        ],
+        [
+          "c1_ti",
+          "c1_ah"
+        ],
+        [
+          "c1_ah",
+          "c1_kl"
+        ],
+        [
+          "c1_td",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ah",
+        "c1_td",
+        "c1_ti",
+        "c1_py"
+      ],
+      "forward": [
+        "c1_py",
+        "c1_ti",
+        "c1_ah",
+        "c1_td",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Chứng minh $AOBI$ là hình thoi và tính $S_{AOBI}$",
+      "moTa": "Chỉ ra bốn cạnh $OA = OB = IA = IB = R$ để kết luận $AOBI$ là hình thoi, từ đó tính diện tích qua hai đường chéo $AB$ và $OI$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{AOBI} = \\dfrac{1}{2} \\cdot AB \\cdot OI = \\dfrac{\\sqrt{3}}{2} R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ht",
+          "content": "$AOBI$ là hình thoi ($OA = OB = IA = IB = R$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ab",
+          "content": "$AB = R\\sqrt{3}$ và $OI = R$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_r1",
+          "content": "$IA = IB = IO = \\dfrac{MO}{2} = R$ (bán kính $(I)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_r2",
+          "content": "$OA = OB = R$ (bán kính $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_r1",
+          "c2_ht"
+        ],
+        [
+          "c2_r2",
+          "c2_ht"
+        ],
+        [
+          "c2_r1",
+          "c2_ab"
+        ],
+        [
+          "c2_ht",
+          "c2_kl"
+        ],
+        [
+          "c2_ab",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ht",
+        "c2_ab",
+        "c2_r1",
+        "c2_r2"
+      ],
+      "forward": [
+        "c2_r1",
+        "c2_r2",
+        "c2_ht",
+        "c2_ab",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $MO \\perp AB$ tại $H$ và bốn điểm $M, A, O, B$ cùng thuộc một đường tròn tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $MO \\perp AB$ tại $H$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $MA = MB$ (tính chất hai tiếp tuyến cắt nhau của đường tròn $(O)$) và $OA = OB = R$ (bán kính đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $MO$ là đường trung trực của đoạn thẳng $AB$.<br>Vì $H$ là giao điểm của $MO$ và $AB$ nên $MO \\perp AB$ tại $H$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh bốn điểm $M, A, O, B$ cùng thuộc một đường tròn tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $I$ là trung điểm của đoạn thẳng $MO$.<br>Vì $MA$ là tiếp tuyến của $(O)$ tại $A$ nên $MA \\perp OA$, suy ra $\\triangle MAO$ vuông tại $A$. Do đó $\\triangle MAO$ nội tiếp đường tròn tâm $I$, đường kính $MO$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tương tự, vì $MB$ là tiếp tuyến của $(O)$ tại $B$ nên $MB \\perp OB$, suy ra $\\triangle MBO$ vuông tại $B$. Do đó $\\triangle MBO$ nội tiếp đường tròn tâm $I$, đường kính $MO$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $M, A, O, B$ cùng thuộc đường tròn tâm $I$, đường kính $MO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $BC \\parallel MO$ và $4 \\cdot OH \\cdot OM = AC^2$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $BC \\parallel MO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ đường kính $AC$, điểm $B$ thuộc đường tròn $(O)$ nên $\\widehat{ABC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn). Suy ra $BC \\perp AB$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, theo câu a ta có $MO \\perp AB$.<br>Vì $BC$ và $MO$ cùng vuông góc với $AB$ nên $BC \\parallel MO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $4 \\cdot OH \\cdot OM = AC^2$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MAO$ và $\\triangle AHO$ (đúng thứ tự đỉnh), ta có:<br>$\\widehat{MAO} = \\widehat{AHO} = 90^\\circ$ và $\\widehat{MOA}$ là góc chung.<br>Suy ra $\\triangle MAO \\backsim \\triangle AHO$ (góc – góc).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle MAO \\backsim \\triangle AHO$ suy ra $\\dfrac{OM}{AO} = \\dfrac{AO}{OH} \\Rightarrow OH \\cdot OM = AO^2$.<br>Mà $AC$ là đường kính của $(O)$ nên $AO = \\dfrac{AC}{2}$, do đó $OH \\cdot OM = \\left(\\dfrac{AC}{2}\\right)^2 = \\dfrac{AC^2}{4}$.<br>Vậy $4 \\cdot OH \\cdot OM = AC^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích tứ giác $AOBI$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài đoạn thẳng $AB$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Áp dụng định lí Pythagore cho $\\triangle MAO$ vuông tại $A$, ta có:<br>$MA = \\sqrt{MO^2 - AO^2} = \\sqrt{(2R)^2 - R^2} = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle MAO \\backsim \\triangle AHO$ (câu b) suy ra $\\dfrac{MA}{AH} = \\dfrac{MO}{AO}$, do đó $AH = \\dfrac{MA \\cdot AO}{MO} = \\dfrac{R\\sqrt{3} \\cdot R}{2R} = \\dfrac{R\\sqrt{3}}{2}$.<br>Vì $MO$ là đường trung trực của $AB$ cắt $AB$ tại $H$ nên $H$ là trung điểm của $AB$. Suy ra $AB = 2AH = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AOBI$ là hình thoi và tính $S_{AOBI}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $M, A, O, B$ cùng thuộc đường tròn tâm $I$, đường kính $MO = 2R$ nên $IA = IB = IO = \\dfrac{MO}{2} = R$.<br>Lại có $OA = OB = R$ (bán kính đường tròn $(O)$).<br>Suy ra $OA = OB = IA = IB = R$, nên tứ giác $AOBI$ là hình thoi.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AOBI$ là hình thoi nên hai đường chéo $AB$ và $OI$ vuông góc với nhau.<br>Diện tích tứ giác $AOBI$ là:<br>$S_{AOBI} = \\dfrac{1}{2} \\cdot AB \\cdot OI = \\dfrac{1}{2} \\cdot R\\sqrt{3} \\cdot R = \\dfrac{\\sqrt{3}}{2} R^2$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất hai tiếp tuyến cắt nhau $MA, MB$ và bán kính $OA, OB$, em hãy chỉ ra $MO$ là đường gì của đoạn thẳng $AB$?",
+        "Hai tam giác $MAO$ và $MBO$ vuông tại đâu và có chung cạnh huyền nào? Tâm $I$ nằm ở vị trí nào trên cạnh huyền đó?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Vì $AC$ là đường kính của $(O)$ và $B \\in (O)$ nên $\\widehat{ABC}$ bằng bao nhiêu độ? Từ đó so sánh quan hệ vuông góc của $BC$ và $MO$ với $AB$.",
+        "Đổi $AC = 2AO$ để thấy $4 \\cdot OH \\cdot OM = AC^2$ tương đương với $OH \\cdot OM = AO^2$. Hãy xét cặp tam giác vuông $\\triangle MAO$ và $\\triangle AHO$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tính $MA$ bằng định lí Pythagore trong $\\triangle MAO$, rồi tính $AH$ từ $\\triangle MAO \\backsim \\triangle AHO$. Đừng quên $H$ là trung điểm của $AB$ nên $AB = 2AH$.",
+        "So sánh bốn đoạn $OA, OB, IA, IB$ với $R$ để nhận dạng tứ giác $AOBI$ là hình thoi, rồi áp dụng công thức diện tích bằng nửa tích hai đường chéo."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_44_huong_dan_giai.mp4",
+    "tieuDe": "Bài 44 · Tiếp tuyến, tứ giác nội tiếp và hình thoi AOBI",
+    "thoiLuong": "07:37",
+    "thoiLuongGiay": 457.31,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 45,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 83,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 120,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 155,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 200,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 241,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 297,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 343,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 415,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

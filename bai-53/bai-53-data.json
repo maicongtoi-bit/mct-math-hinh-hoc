@@ -1,0 +1,796 @@
+{
+  "ma": "bai-53",
+  "soThuTu": 53,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 53 — Hai tiếp tuyến cắt nhau, 5 điểm cùng thuộc đường tròn và diện tích hình viên phân",
+  "tenNgan": "Bài 53 — Hai tiếp tuyến, cát tuyến và hình viên phân",
+  "chuDe": "Đường tròn & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính OA, hệ thức tích qua tam giác đồng dạng, 5 điểm cùng thuộc một đường tròn và tính diện tích tứ giác ABOC, hình viên phân cung nhỏ CD.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ ở ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $AB, AC$ đến $(O)$ (với $B, C$ là các tiếp điểm). Gọi $H$ là giao điểm của $OA$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $ABOC$ nội tiếp và $AB^2 = AH \\cdot AO$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ cát tuyến $AMN$ của đường tròn $(O)$ sao cho $M$ nằm giữa $A$ và $N$, đồng thời tia $AM$ nằm giữa hai tia $AO$ và $AB$. Gọi $I$ là trung điểm của đoạn thẳng $MN$ và $K$ là giao điểm của $BC$ và $MN$. Chứng minh 5 điểm $A, B, O, I, C$ cùng thuộc một đường tròn và chứng minh rằng $AM \\cdot AN = AK \\cdot AI$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $AB = R\\sqrt{3}$. Kẻ đường kính $BD$ của đường tròn $(O)$. Hãy tính diện tích tứ giác $ABOC$ theo $R$ và diện tích hình viên phân giới hạn bởi dây cung $CD$ và cung nhỏ $CD$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        2.0,
+        0.0
+      ],
+      "B": [
+        0.5,
+        0.866
+      ],
+      "C": [
+        0.5,
+        -0.866
+      ],
+      "D": [
+        -0.5,
+        -0.866
+      ],
+      "H": [
+        0.5,
+        0.0
+      ],
+      "M": [
+        0.9467,
+        0.322
+      ],
+      "N": [
+        -0.6048,
+        0.7964
+      ],
+      "I": [
+        0.171,
+        0.5592
+      ],
+      "K": [
+        0.5,
+        0.4586
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $ABOC$ nội tiếp",
+      "moTa": "Hai tam giác vuông tại tiếp điểm $B$ và $C$ có chung cạnh huyền $OA$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $ABOC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$A, B, O, C$ cùng thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_abo",
+          "content": "$\\triangle ABO$ nội tiếp đường tròn đường kính $OA$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_aco",
+          "content": "$\\triangle ACO$ nội tiếp đường tròn đường kính $OA$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($AB$ là tiếp tuyến)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($AC$ là tiếp tuyến)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_abo"
+        ],
+        [
+          "a1_v2",
+          "a1_aco"
+        ],
+        [
+          "a1_abo",
+          "a1_4d"
+        ],
+        [
+          "a1_aco",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_abo",
+        "a1_aco",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_abo",
+        "a1_aco",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $AB^2 = AH \\cdot AO$",
+      "moTa": "Đưa đẳng thức tích về cặp tam giác vuông đồng dạng $\\triangle ABH \\backsim \\triangle AOB$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$AB^2 = AH \\cdot AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_ti",
+          "content": "$\\dfrac{AB}{AH} = \\dfrac{AO}{AB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_dd",
+          "content": "$\\triangle ABH \\backsim \\triangle AOB$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gv",
+          "content": "$\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gc",
+          "content": "$\\widehat{OAB}$ là góc chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_tt",
+          "content": "$OA \\perp BC$ tại $H$ ($OA$ là trung trực của $BC$)",
+          "level": 4,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$AB = AC$ và $OB = OC = R$",
+          "level": 5,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_tt"
+        ],
+        [
+          "a2_tt",
+          "a2_gv"
+        ],
+        [
+          "a2_gv",
+          "a2_dd"
+        ],
+        [
+          "a2_gc",
+          "a2_dd"
+        ],
+        [
+          "a2_dd",
+          "a2_ti"
+        ],
+        [
+          "a2_ti",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_ti",
+        "a2_dd",
+        "a2_gv",
+        "a2_gc",
+        "a2_tt",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_tt",
+        "a2_gv",
+        "a2_gc",
+        "a2_dd",
+        "a2_ti",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh 5 điểm $A, B, O, I, C$ cùng thuộc một đường tròn",
+      "moTa": "Chứng minh điểm $I$ cũng thuộc đường tròn đường kính $OA$ bằng tính chất tam giác cân $OMN$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "5 điểm $A, B, O, I, C$ cùng thuộc đường tròn đường kính $OA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_4d",
+          "content": "$A, B, O, C$ thuộc đường tròn đường kính $OA$ (câu a)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_oia",
+          "content": "$\\triangle OIA$ nội tiếp đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_vg",
+          "content": "$OI \\perp MN$ tại $I \\Rightarrow \\triangle OIA$ vuông tại $I$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$\\triangle OMN$ cân tại $O$ ($OM = ON = R$) và $I$ là trung điểm $MN$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_vg"
+        ],
+        [
+          "b1_vg",
+          "b1_oia"
+        ],
+        [
+          "b1_4d",
+          "b1_kl"
+        ],
+        [
+          "b1_oia",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_4d",
+        "b1_oia",
+        "b1_vg",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_vg",
+        "b1_oia",
+        "b1_4d",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AM \\cdot AN = AK \\cdot AI$",
+      "moTa": "Dùng cầu nối $AB^2 = AH \\cdot AO$ từ câu a kết hợp hai cặp tam giác đồng dạng.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AM \\cdot AN = AK \\cdot AI$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_l1",
+          "content": "$AB^2 = AM \\cdot AN$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_r1",
+          "content": "$AH \\cdot AO = AK \\cdot AI$ (và $AB^2 = AH \\cdot AO$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_l2",
+          "content": "$\\triangle ABM \\backsim \\triangle ANB$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_r2",
+          "content": "$\\triangle AHK \\backsim \\triangle AIO$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_l3",
+          "content": "$\\widehat{BAN}$ chung và $\\widehat{ABM} = \\widehat{MNB}$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_r3",
+          "content": "$\\widehat{HAK} = \\widehat{IAO}$ chung và $\\widehat{AHK} = \\widehat{AIO} = 90^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_l4",
+          "content": "Kẻ đường kính $BD$: $\\widehat{ABM} = \\widehat{MDB} = \\widehat{MNB}$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_l4",
+          "b2_l3"
+        ],
+        [
+          "b2_l3",
+          "b2_l2"
+        ],
+        [
+          "b2_l2",
+          "b2_l1"
+        ],
+        [
+          "b2_r3",
+          "b2_r2"
+        ],
+        [
+          "b2_r2",
+          "b2_r1"
+        ],
+        [
+          "b2_l1",
+          "b2_kl"
+        ],
+        [
+          "b2_r1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_l1",
+        "b2_r1",
+        "b2_l2",
+        "b2_r2",
+        "b2_l3",
+        "b2_r3",
+        "b2_l4"
+      ],
+      "forward": [
+        "b2_l4",
+        "b2_l3",
+        "b2_l2",
+        "b2_l1",
+        "b2_r3",
+        "b2_r2",
+        "b2_r1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính diện tích tứ giác $ABOC$ theo $R$",
+      "moTa": "Tách tứ giác $ABOC$ thành hai tam giác vuông bằng nhau $\\triangle ABO$ và $\\triangle ACO$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$S_{ABOC} = R^2\\sqrt{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_eq",
+          "content": "$S_{ABOC} = 2 \\cdot S_{\\triangle ABO}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$S_{\\triangle ABO} = \\dfrac{1}{2} AB \\cdot OB = \\dfrac{R^2\\sqrt{3}}{2}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_bg",
+          "content": "$\\triangle ABO = \\triangle ACO$ (cạnh huyền – cạnh góc vuông)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$\\triangle ABO$ vuông tại $B$, $AB = R\\sqrt{3}$, $OB = R$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_bg",
+          "c1_eq"
+        ],
+        [
+          "c1_gt",
+          "c1_s1"
+        ],
+        [
+          "c1_eq",
+          "c1_kl"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_eq",
+        "c1_s1",
+        "c1_bg",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_bg",
+        "c1_gt",
+        "c1_eq",
+        "c1_s1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích hình viên phân cung nhỏ $CD$",
+      "moTa": "Tính số đo góc ở tâm $\\widehat{COD} = 60^\\circ$, từ đó lấy diện tích hình quạt trừ diện tích tam giác đều $COD$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\text{vp}} = \\dfrac{2\\pi - 3\\sqrt{3}}{12} R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_q",
+          "content": "$S_{\\text{quạt } COD} = \\dfrac{\\pi R^2 \\cdot 60}{360} = \\dfrac{\\pi R^2}{6}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_t",
+          "content": "$S_{\\triangle COD} = \\dfrac{R^2\\sqrt{3}}{4}$ ($\\triangle COD$ đều cạnh $R$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_cod",
+          "content": "$\\widehat{COD} = 180^\\circ - \\widehat{BOC} = 60^\\circ$ ($BD$ là đường kính)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_boc",
+          "content": "$\\widehat{BOC} = 2\\widehat{AOB} = 120^\\circ$ ($OA$ là phân giác $\\widehat{BOC}$)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_aob",
+          "content": "$\\tan \\widehat{AOB} = \\dfrac{AB}{OB} = \\sqrt{3} \\Rightarrow \\widehat{AOB} = 60^\\circ$",
+          "level": 4,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_aob",
+          "c2_boc"
+        ],
+        [
+          "c2_boc",
+          "c2_cod"
+        ],
+        [
+          "c2_cod",
+          "c2_q"
+        ],
+        [
+          "c2_cod",
+          "c2_t"
+        ],
+        [
+          "c2_q",
+          "c2_kl"
+        ],
+        [
+          "c2_t",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_q",
+        "c2_t",
+        "c2_cod",
+        "c2_boc",
+        "c2_aob"
+      ],
+      "forward": [
+        "c2_aob",
+        "c2_boc",
+        "c2_cod",
+        "c2_q",
+        "c2_t",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $ABOC$ nội tiếp và $AB^2 = AH \\cdot AO$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $ABOC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$ (vì $AB$ là tiếp tuyến của $(O)$), suy ra $\\triangle ABO$ nội tiếp đường tròn đường kính $OA$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ACO$ vuông tại $C$ (vì $AC$ là tiếp tuyến của $(O)$), suy ra $\\triangle ACO$ nội tiếp đường tròn đường kính $OA$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $OA$. Vậy tứ giác $ABOC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AB^2 = AH \\cdot AO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$ có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$.<br>Suy ra $OA$ là đường trung trực của $BC$. Mà $H$ là giao điểm của $OA$ và $BC$ nên $OA \\perp BC$ tại $H$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABH$ và $\\triangle AOB$ có $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$ và $\\widehat{OAB}$ chung.<br>Suy ra $\\triangle ABH \\backsim \\triangle AOB$ (góc – góc). Do đó $\\dfrac{AB}{AH} = \\dfrac{AO}{AB}$, suy ra $AB^2 = AH \\cdot AO$ $(3)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh 5 điểm $A, B, O, I, C$ cùng thuộc một đường tròn và $AM \\cdot AN = AK \\cdot AI$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh 5 điểm $A, B, O, I, C$ cùng thuộc một đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OMN$ có $OM = ON = R$ nên $\\triangle OMN$ cân tại $O$. Mà $I$ là trung điểm của đoạn thẳng $MN$ nên $OI \\perp MN$ tại $I$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle OIA$ vuông tại $I$, do đó $\\triangle OIA$ nội tiếp đường tròn đường kính $OA$ $(4)$.<br>Từ $(1)$, $(2)$ và $(4)$ suy ra 5 điểm $A, B, O, I, C$ cùng thuộc đường tròn đường kính $OA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AM \\cdot AN = AK \\cdot AI$",
+          "cacBuoc": [
+            {
+              "noiDung": "Kẻ đường kính $BD$ của đường tròn $(O)$. Ta có $\\widehat{ABM} + \\widehat{MBD} = 90^\\circ$ (vì $AB \\perp OB$) và $\\widehat{MDB} + \\widehat{MBD} = 90^\\circ$ (vì $\\widehat{BMD} = 90^\\circ$, góc nội tiếp chắn nửa đường tròn). Suy ra $\\widehat{ABM} = \\widehat{MDB}$.<br>Mà $\\widehat{MDB} = \\widehat{MNB}$ (hai góc nội tiếp cùng chắn cung nhỏ $BM$) nên $\\widehat{ABM} = \\widehat{MNB}$.<br>Xét $\\triangle ABM$ và $\\triangle ANB$ có $\\widehat{BAN}$ chung và $\\widehat{ABM} = \\widehat{MNB}$, suy ra $\\triangle ABM \\backsim \\triangle ANB$ (g–g). Do đó $\\dfrac{AB}{AN} = \\dfrac{AM}{AB} \\Rightarrow AB^2 = AM \\cdot AN$ $(5)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AHK$ và $\\triangle AIO$ có $\\widehat{HAK} = \\widehat{IAO}$ (góc chung) và $\\widehat{AHK} = \\widehat{AIO} = 90^\\circ$ (do $OA \\perp BC$ tại $H$ và $OI \\perp MN$ tại $I$).<br>Suy ra $\\triangle AHK \\backsim \\triangle AIO$ (g–g). Do đó $\\dfrac{AH}{AI} = \\dfrac{AK}{AO} \\Rightarrow AH \\cdot AO = AK \\cdot AI$ $(6)$.<br>Từ $(3)$, $(5)$ và $(6)$ suy ra $AM \\cdot AN = AK \\cdot AI$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích tứ giác $ABOC$ và diện tích hình viên phân cung nhỏ $CD$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính diện tích tứ giác $ABOC$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$ có $OA$ là cạnh huyền chung và $OB = OC = R$.<br>Suy ra $\\triangle ABO = \\triangle ACO$ (cạnh huyền – cạnh góc vuông).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Diện tích tam giác vuông $ABO$ là $S_{\\triangle ABO} = \\dfrac{1}{2} \\cdot AB \\cdot OB = \\dfrac{1}{2} \\cdot R\\sqrt{3} \\cdot R = \\dfrac{R^2\\sqrt{3}}{2}$.<br>Vậy diện tích tứ giác $ABOC$ là $S_{ABOC} = 2 \\cdot S_{\\triangle ABO} = R^2\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích hình viên phân giới hạn bởi dây $CD$ và cung nhỏ $CD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle ABO$ vuông tại $B$, ta có $\\tan \\widehat{AOB} = \\dfrac{AB}{OB} = \\dfrac{R\\sqrt{3}}{R} = \\sqrt{3} \\Rightarrow \\widehat{AOB} = 60^\\circ$.<br>Theo tính chất hai tiếp tuyến cắt nhau, $OA$ là tia phân giác của $\\widehat{BOC}$ nên $\\widehat{BOC} = 2 \\cdot \\widehat{AOB} = 120^\\circ$.<br>Vì $BD$ là đường kính nên $B, O, D$ thẳng hàng, suy ra $\\widehat{COD} = 180^\\circ - \\widehat{BOC} = 60^\\circ$.<br>Xét $\\triangle COD$ có $OC = OD = R$ và $\\widehat{COD} = 60^\\circ$ nên $\\triangle COD$ là tam giác đều cạnh $R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Diện tích hình quạt tròn $COD$ (ứng với cung nhỏ $CD$) là $S_{\\text{quạt } COD} = \\dfrac{\\pi R^2 \\cdot 60}{360} = \\dfrac{\\pi R^2}{6}$.<br>Diện tích tam giác đều $COD$ cạnh $R$ là $S_{\\triangle COD} = \\dfrac{R^2\\sqrt{3}}{4}$.<br>Vậy diện tích hình viên phân cần tìm là $S_{\\text{vp}} = S_{\\text{quạt } COD} - S_{\\triangle COD} = \\dfrac{\\pi R^2}{6} - \\dfrac{R^2\\sqrt{3}}{4} = \\dfrac{2\\pi - 3\\sqrt{3}}{12} R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Hai tam giác $\\triangle ABO$ và $\\triangle ACO$ đều vuông ở đâu và có chung cạnh huyền nào?",
+        "Chứng minh $OA \\perp BC$ tại $H$ bằng tính chất đường trung trực, sau đó xét cặp tam giác vuông $\\triangle ABH$ và $\\triangle AOB$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Tam giác $OMN$ cân tại $O$ có $I$ là trung điểm $MN$ nên $OI$ vuông góc với đường thẳng nào? Từ đó $I$ nằm trên đường tròn đường kính nào?",
+        "Dùng $AB^2 = AH \\cdot AO$ làm cầu nối: chứng minh $AB^2 = AM \\cdot AN$ (nhờ kẻ đường kính $BD$ để tránh dùng tắt góc tiếp tuyến – dây cung) và $AH \\cdot AO = AK \\cdot AI$ (nhờ $\\triangle AHK \\backsim \\triangle AIO$)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tứ giác $ABOC$ được ghép bởi hai tam giác vuông nào bằng nhau?",
+        "Tính $\\tan \\widehat{AOB} = \\dfrac{AB}{OB}$ để suy ra $\\widehat{AOB} = 60^\\circ$, từ đó tính $\\widehat{BOC}$, $\\widehat{COD}$, rồi lấy diện tích hình quạt $COD$ trừ diện tích tam giác đều $COD$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_53_huong_dan_giai.mp4",
+    "tieuDe": "Bài 53 · Hai tiếp tuyến, cát tuyến và hình viên phân",
+    "thoiLuong": "11:02",
+    "thoiLuongGiay": 662.5,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 66,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 120,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 167,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 220,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 286,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 356,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 458,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 526,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 616,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

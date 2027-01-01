@@ -1,0 +1,727 @@
+{
+  "ma": "bai-55",
+  "soThuTu": 55,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 55 — Tiếp tuyến, tứ giác nội tiếp và tam giác vuông HEI",
+  "tenNgan": "Bài 55 — Tiếp tuyến, tứ giác nội tiếp và tam giác vuông HEI",
+  "chuDe": "Đường tròn & Tiếp tuyến",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh đường trung trực, tứ giác nội tiếp đường kính AB, hệ thức tích, góc vuông qua tam giác đồng dạng và tính chu vi, diện tích tam giác vuông HEI theo R.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ nằm ngoài đường tròn $(O; R)$ kẻ hai tiếp tuyến $AB, AC$ đến $(O)$ (với $B, C$ là các tiếp điểm). Kẻ đường kính $BD$ của $(O)$, $AD$ cắt $(O)$ tại $E$ ($E$ khác $D$). Gọi $H$ là giao điểm của $AO$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $OA \\perp BC$ tại $H$ và tứ giác $ABHE$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $I$ là trung điểm $AH$. Chứng minh $AE \\cdot AD = AH \\cdot AO$ và $\\widehat{HEI} = 90^\\circ$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Biết $OA = 2R$. Tính chu vi và diện tích tam giác $HEI$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -2.0,
+        0.0
+      ],
+      "B": [
+        -0.5,
+        0.866
+      ],
+      "C": [
+        -0.5,
+        -0.866
+      ],
+      "D": [
+        0.5,
+        -0.866
+      ],
+      "E": [
+        -0.9286,
+        -0.3712
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "I": [
+        -1.25,
+        0.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OA \\perp BC$ tại $H$",
+      "moTa": "Chứng minh $OA$ là đường trung trực của đoạn thẳng $BC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OA \\perp BC$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$OA$ là đường trung trực của $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ab",
+          "content": "$AB = AC$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_ob",
+          "content": "$OB = OC = R$ (bán kính $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ab",
+          "a1_tt"
+        ],
+        [
+          "a1_ob",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_ab",
+        "a1_ob"
+      ],
+      "forward": [
+        "a1_ab",
+        "a1_ob",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $ABHE$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông có chung cạnh huyền $AB$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $ABHE$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, B, H, E$ cùng thuộc đường tròn đường kính $AB$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ahb",
+          "content": "$\\triangle AHB$ vuông tại $H$ ($OA \\perp BC$, ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_aeb",
+          "content": "$\\triangle AEB$ vuông tại $E$ ($\\widehat{AEB} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_bed",
+          "content": "$\\widehat{BED} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$) và kề bù",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_bed",
+          "a2_aeb"
+        ],
+        [
+          "a2_ahb",
+          "a2_4d"
+        ],
+        [
+          "a2_aeb",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_ahb",
+        "a2_aeb",
+        "a2_bed"
+      ],
+      "forward": [
+        "a2_ahb",
+        "a2_bed",
+        "a2_aeb",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $AE \\cdot AD = AH \\cdot AO$",
+      "moTa": "Dùng cầu nối $AB^2$ thông qua hai cặp tam giác vuông đồng dạng.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$AE \\cdot AD = AH \\cdot AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_trai",
+          "content": "$AH \\cdot AO = AB^2$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_phai",
+          "content": "$AE \\cdot AD = AB^2$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd1",
+          "content": "$\\triangle AHB \\backsim \\triangle ABO$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_dd2",
+          "content": "$\\triangle AEB \\backsim \\triangle ABD$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt1",
+          "content": "$\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$ và $\\widehat{BAO}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt2",
+          "content": "$\\widehat{AEB} = \\widehat{ABD} = 90^\\circ$ và $\\widehat{BAD}$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt1",
+          "b1_dd1"
+        ],
+        [
+          "b1_dd1",
+          "b1_trai"
+        ],
+        [
+          "b1_gt2",
+          "b1_dd2"
+        ],
+        [
+          "b1_dd2",
+          "b1_phai"
+        ],
+        [
+          "b1_trai",
+          "b1_kl"
+        ],
+        [
+          "b1_phai",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_trai",
+        "b1_phai",
+        "b1_dd1",
+        "b1_dd2",
+        "b1_gt1",
+        "b1_gt2"
+      ],
+      "forward": [
+        "b1_gt1",
+        "b1_dd1",
+        "b1_trai",
+        "b1_gt2",
+        "b1_dd2",
+        "b1_phai",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{HEI} = 90^\\circ$",
+      "moTa": "Đưa $\\widehat{HEI}$ về góc vuông $\\widehat{DBA}$ bằng cách chứng minh $\\triangle HEI \\backsim \\triangle DBA$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{HEI} = \\widehat{DBA} = 90^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle HEI \\backsim \\triangle DBA$ (c–g–c)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{HE}{BD} = \\dfrac{HI}{AD}$ (thay $AH = 2HI$, $BD = 2OD$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_goc",
+          "content": "$\\widehat{EHI} = \\widehat{BDA}$ (tức $\\widehat{AHE} = \\widehat{ADO}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ahe",
+          "content": "$\\triangle AHE \\backsim \\triangle ADO$ (c–g–c)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_gt",
+          "content": "$\\dfrac{AH}{AE} = \\dfrac{AD}{AO}$ (ý 1) và $\\widehat{OAD}$ chung",
+          "level": 4,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt",
+          "b2_ahe"
+        ],
+        [
+          "b2_ahe",
+          "b2_ti"
+        ],
+        [
+          "b2_ahe",
+          "b2_goc"
+        ],
+        [
+          "b2_ti",
+          "b2_dd"
+        ],
+        [
+          "b2_goc",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_dd",
+        "b2_ti",
+        "b2_goc",
+        "b2_ahe",
+        "b2_gt"
+      ],
+      "forward": [
+        "b2_gt",
+        "b2_ahe",
+        "b2_ti",
+        "b2_goc",
+        "b2_dd",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính chu vi $\\triangle HEI$ theo $R$",
+      "moTa": "Tính lần lượt ba cạnh $HI$, $HE$, $IE$ theo $R$ rồi cộng lại.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$P_{HEI} = \\dfrac{3R(7 + 2\\sqrt{7} + \\sqrt{21})}{28}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ie",
+          "content": "$IE = \\sqrt{HI^2 - HE^2} = \\dfrac{3R\\sqrt{21}}{28}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_hi",
+          "content": "$HI = \\dfrac{AH}{2} = \\dfrac{3R}{4}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_he",
+          "content": "$HE = OD \\cdot \\dfrac{AH}{AD} = \\dfrac{3R\\sqrt{7}}{14}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_ab",
+          "content": "$AB = R\\sqrt{3} \\Rightarrow AH = \\dfrac{AB^2}{AO} = \\dfrac{3R}{2}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_ad",
+          "content": "$AD = \\sqrt{AB^2 + BD^2} = R\\sqrt{7}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_ab",
+          "c1_hi"
+        ],
+        [
+          "c1_ab",
+          "c1_ad"
+        ],
+        [
+          "c1_ad",
+          "c1_he"
+        ],
+        [
+          "c1_hi",
+          "c1_ie"
+        ],
+        [
+          "c1_he",
+          "c1_ie"
+        ],
+        [
+          "c1_ie",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ie",
+        "c1_hi",
+        "c1_he",
+        "c1_ab",
+        "c1_ad"
+      ],
+      "forward": [
+        "c1_ab",
+        "c1_hi",
+        "c1_ad",
+        "c1_he",
+        "c1_ie",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle HEI$ theo $R$",
+      "moTa": "Tận dụng $\\triangle HEI$ vuông tại $E$ để tính nhanh bằng nửa tích hai cạnh góc vuông.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{HEI} = \\dfrac{9R^2\\sqrt{3}}{112}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ct",
+          "content": "$S_{HEI} = \\dfrac{1}{2} \\cdot HE \\cdot IE$ ($\\triangle HEI$ vuông tại $E$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_he",
+          "content": "$HE = \\dfrac{3R\\sqrt{7}}{14}$ (ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_ie",
+          "content": "$IE = \\dfrac{3R\\sqrt{21}}{28}$ (ý 1)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_he",
+          "c2_ct"
+        ],
+        [
+          "c2_ie",
+          "c2_ct"
+        ],
+        [
+          "c2_ct",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ct",
+        "c2_he",
+        "c2_ie"
+      ],
+      "forward": [
+        "c2_he",
+        "c2_ie",
+        "c2_ct",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OA \\perp BC$ tại $H$ và tứ giác $ABHE$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OA \\perp BC$ tại $H$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$.<br>Suy ra $OA$ là đường trung trực của đoạn thẳng $BC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $H$ là giao điểm của $OA$ và $BC$ nên $OA \\perp BC$ tại $H$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $ABHE$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ có $\\widehat{BED} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $BD$).<br>Vì $E$ thuộc đoạn $AD$ nên $\\widehat{AEB} + \\widehat{BED} = 180^\\circ$ (kề bù), suy ra $\\widehat{AEB} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle AHB$ vuông tại $H$ nên $A, H, B$ thuộc đường tròn đường kính $AB$ $(1)$.<br>$\\triangle AEB$ vuông tại $E$ nên $A, E, B$ thuộc đường tròn đường kính $AB$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $A, B, H, E$ cùng thuộc đường tròn đường kính $AB$. Vậy tứ giác $ABHE$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $AE \\cdot AD = AH \\cdot AO$ và $\\widehat{HEI} = 90^\\circ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AE \\cdot AD = AH \\cdot AO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AHB$ và $\\triangle ABO$ có $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$ và $\\widehat{BAO}$ chung.<br>Suy ra $\\triangle AHB \\backsim \\triangle ABO$ (g–g) $\\Rightarrow \\dfrac{AH}{AB} = \\dfrac{AB}{AO} \\Rightarrow AH \\cdot AO = AB^2 \\quad (1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AEB$ và $\\triangle ABD$ có $\\widehat{AEB} = \\widehat{ABD} = 90^\\circ$ và $\\widehat{BAD}$ chung.<br>Suy ra $\\triangle AEB \\backsim \\triangle ABD$ (g–g) $\\Rightarrow \\dfrac{AE}{AB} = \\dfrac{AB}{AD} \\Rightarrow AE \\cdot AD = AB^2 \\quad (2)$.<br>Từ $(1)$ và $(2)$ suy ra $AE \\cdot AD = AH \\cdot AO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{HEI} = 90^\\circ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $AE \\cdot AD = AH \\cdot AO \\Rightarrow \\dfrac{AH}{AE} = \\dfrac{AD}{AO}$.<br>Xét $\\triangle AHE$ và $\\triangle ADO$ có $\\dfrac{AH}{AE} = \\dfrac{AD}{AO}$ và $\\widehat{OAD}$ chung.<br>Suy ra $\\triangle AHE \\backsim \\triangle ADO$ (c–g–c) $\\Rightarrow \\widehat{AHE} = \\widehat{ADO}$ (hay $\\widehat{EHI} = \\widehat{BDA}$) và $\\dfrac{HE}{OD} = \\dfrac{AH}{AD}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $I$ là trung điểm $AH$ và $BD$ là đường kính nên $AH = 2HI$ và $BD = 2OD$.<br>Do đó $\\dfrac{HE}{OD} = \\dfrac{2HI}{AD} \\Rightarrow \\dfrac{HE}{HI} = \\dfrac{2OD}{AD} = \\dfrac{BD}{AD} \\Rightarrow \\dfrac{HE}{BD} = \\dfrac{HI}{AD}$.<br>Xét $\\triangle HEI$ và $\\triangle DBA$ có $\\dfrac{HE}{BD} = \\dfrac{HI}{AD}$ và $\\widehat{EHI} = \\widehat{BDA}$ (cmt).<br>Suy ra $\\triangle HEI \\backsim \\triangle DBA$ (c–g–c), vậy $\\widehat{HEI} = \\widehat{DBA} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Biết $OA = 2R$. Tính chu vi và diện tích $\\triangle HEI$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài các cạnh $HI$, $HE$, $IE$ và chu vi $\\triangle HEI$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$, theo định lý Pythagore: $AB = \\sqrt{OA^2 - OB^2} = \\sqrt{(2R)^2 - R^2} = R\\sqrt{3}$.<br>Từ $AH \\cdot AO = AB^2 \\Rightarrow AH = \\dfrac{AB^2}{AO} = \\dfrac{3R^2}{2R} = \\dfrac{3R}{2}$. Vì $I$ là trung điểm $AH$ nên $HI = \\dfrac{AH}{2} = \\dfrac{3R}{4}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABD$ vuông tại $B$, ta có $AD = \\sqrt{AB^2 + BD^2} = \\sqrt{3R^2 + (2R)^2} = R\\sqrt{7}$.<br>Từ $\\triangle AHE \\backsim \\triangle ADO$ (câu b), tỉ số đồng dạng là $k = \\dfrac{AH}{AD} = \\dfrac{3R/2}{R\\sqrt{7}} = \\dfrac{3\\sqrt{7}}{14}$.<br>Suy ra $HE = OD \\cdot k = R \\cdot \\dfrac{3\\sqrt{7}}{14} = \\dfrac{3R\\sqrt{7}}{14}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\triangle HEI$ vuông tại $E$ (câu b), theo định lý Pythagore:<br>$IE = \\sqrt{HI^2 - HE^2} = \\sqrt{\\left(\\dfrac{3R}{4}\\right)^2 - \\left(\\dfrac{3R\\sqrt{7}}{14}\\right)^2} = \\sqrt{\\dfrac{9R^2}{16} - \\dfrac{9R^2}{28}} = \\sqrt{\\dfrac{27R^2}{112}} = \\dfrac{3R\\sqrt{21}}{28}$.<br>Chu vi $\\triangle HEI$ là $P_{HEI} = HI + HE + IE = \\dfrac{3R}{4} + \\dfrac{3R\\sqrt{7}}{14} + \\dfrac{3R\\sqrt{21}}{28} = \\dfrac{3R(7 + 2\\sqrt{7} + \\sqrt{21})}{28}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích $\\triangle HEI$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle HEI$ vuông tại $E$ nên diện tích $\\triangle HEI$ là:<br>$S_{HEI} = \\dfrac{1}{2} \\cdot HE \\cdot IE = \\dfrac{1}{2} \\cdot \\dfrac{3R\\sqrt{7}}{14} \\cdot \\dfrac{3R\\sqrt{21}}{28} = \\dfrac{9R^2 \\cdot 7\\sqrt{3}}{2 \\cdot 14 \\cdot 28} = \\dfrac{9R^2\\sqrt{3}}{112}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ $AB = AC$ và $OB = OC = R$, em suy ra tính chất gì của đường thẳng $OA$ đối với đoạn $BC$?",
+        "Góc $\\widehat{BED}$ chắn nửa đường tròn đường kính $BD$ nên có số đo bao nhiêu? Từ đó xét hai tam giác vuông $AHB$ và $AEB$ có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Hãy cùng chứng minh $AH \\cdot AO = AB^2$ và $AE \\cdot AD = AB^2$ bằng hai cặp tam giác vuông đồng dạng.",
+        "Từ $AE \\cdot AD = AH \\cdot AO$, chứng minh $\\triangle AHE \\backsim \\triangle ADO$ (c–g–c), rồi thay $AH = 2HI$ và $BD = 2OD$ để chứng minh $\\triangle HEI \\backsim \\triangle DBA$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng định lý Pythagore tính $AB$ trong $\\triangle ABO$ và $AD$ trong $\\triangle ABD$, sau đó dùng tỉ số đồng dạng của $\\triangle AHE \\backsim \\triangle ADO$ để tìm $HE$.",
+        "Vì $\\triangle HEI$ đã vuông tại $E$, dùng Pythagore tìm $IE$ rồi tính thẳng $S_{HEI} = \\dfrac{1}{2} \\cdot HE \\cdot IE$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_55_huong_dan_giai.mp4",
+    "tieuDe": "Bài 55 · Tiếp tuyến, tứ giác nội tiếp và tam giác vuông HEI",
+    "thoiLuong": "08:31",
+    "thoiLuongGiay": 511.33,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 50,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 80,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 119,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 161,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 212,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 260,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 351,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 394,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 459,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

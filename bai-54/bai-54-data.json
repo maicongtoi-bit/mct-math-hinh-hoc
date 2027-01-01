@@ -1,0 +1,712 @@
+{
+  "ma": "bai-54",
+  "soThuTu": 54,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 54 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và diện tích tam giác ABD",
+  "tenNgan": "Bài 54 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và tính diện tích",
+  "chuDe": "Đường tròn, Tiếp tuyến & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính AM, hệ thức tích qua tam giác đồng dạng (g.g và c.g.c), chứng minh góc vuông và tính diện tích tam giác ABD theo R.",
+  "deBai": {
+    "moDau": "Từ điểm $M$ nằm ngoài đường tròn $(O; R)$ kẻ hai tiếp tuyến $MA, MB$ đến $(O)$ (với $A, B$ là các tiếp điểm). Kẻ đường kính $AC$ của $(O)$, đoạn thẳng $MC$ cắt $(O)$ tại $D$ ($D \\ne C$). Gọi $H$ là giao điểm của $AB$ và $MO$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $MDHA$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $MD \\cdot MC = MH \\cdot MO$ và $\\widehat{MHD} = \\widehat{DBA}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Chứng minh $\\widehat{HDB} = 90^\\circ$ và tính theo $R$ diện tích $\\triangle ABD$ trong trường hợp $MA = 2R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OM \\perp AB$ tại $H$ và $\\widehat{ADM} = 90^\\circ$",
+      "moTa": "Xác định hai góc vuông tại $H$ và $D$ cùng nhìn đoạn thẳng $AM$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\widehat{AHM} = 90^\\circ$ và $\\widehat{ADM} = 90^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_h",
+          "content": "$OM \\perp AB$ tại $H$ ($OM$ là trung trực của $AB$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_d",
+          "content": "$\\widehat{ADC} = 90^\\circ$ và $C, D, M$ thẳng hàng",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$OA = OB = R$ và $MA = MB$ (hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "$AC$ là đường kính của $(O)$, $D \\in (O)$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_h"
+        ],
+        [
+          "a1_gt2",
+          "a1_d"
+        ],
+        [
+          "a1_h",
+          "a1_kl"
+        ],
+        [
+          "a1_d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_h",
+        "a1_d",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_gt2",
+        "a1_h",
+        "a1_d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $MDHA$ nội tiếp",
+      "moTa": "Hai tam giác vuông $\\triangle AHM$ và $\\triangle ADM$ có chung cạnh huyền $AM$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $MDHA$ nội tiếp đường tròn đường kính $AM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "Bốn điểm $M, D, H, A$ cùng thuộc đường tròn đường kính $AM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ahm",
+          "content": "$\\triangle AHM$ nội tiếp đường tròn đường kính $AM$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_adm",
+          "content": "$\\triangle ADM$ nội tiếp đường tròn đường kính $AM$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle AHM$ vuông tại $H$ ($\\widehat{AHM} = 90^\\circ$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle ADM$ vuông tại $D$ ($\\widehat{ADM} = 90^\\circ$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_v1",
+          "a2_ahm"
+        ],
+        [
+          "a2_v2",
+          "a2_adm"
+        ],
+        [
+          "a2_ahm",
+          "a2_4d"
+        ],
+        [
+          "a2_adm",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_ahm",
+        "a2_adm",
+        "a2_v1",
+        "a2_v2"
+      ],
+      "forward": [
+        "a2_v1",
+        "a2_v2",
+        "a2_ahm",
+        "a2_adm",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $MD \\cdot MC = MH \\cdot MO$",
+      "moTa": "Chứng minh cả hai tích cùng bằng $MA^2$ thông qua hai cặp tam giác vuông đồng dạng.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$MD \\cdot MC = MH \\cdot MO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_trai",
+          "content": "$MH \\cdot MO = MA^2$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_phai",
+          "content": "$MD \\cdot MC = MA^2$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd1",
+          "content": "$\\triangle MHA \\backsim \\triangle MAO$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_dd2",
+          "content": "$\\triangle MDA \\backsim \\triangle MAC$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt1",
+          "content": "$\\widehat{MHA} = \\widehat{MAO} = 90^\\circ$ và $\\widehat{AMO}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt2",
+          "content": "$\\widehat{MDA} = \\widehat{MAC} = 90^\\circ$ và $\\widehat{AMC}$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt1",
+          "b1_dd1"
+        ],
+        [
+          "b1_gt2",
+          "b1_dd2"
+        ],
+        [
+          "b1_dd1",
+          "b1_trai"
+        ],
+        [
+          "b1_dd2",
+          "b1_phai"
+        ],
+        [
+          "b1_trai",
+          "b1_kl"
+        ],
+        [
+          "b1_phai",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_trai",
+        "b1_phai",
+        "b1_dd1",
+        "b1_dd2",
+        "b1_gt1",
+        "b1_gt2"
+      ],
+      "forward": [
+        "b1_gt1",
+        "b1_gt2",
+        "b1_dd1",
+        "b1_dd2",
+        "b1_trai",
+        "b1_phai",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{MHD} = \\widehat{DBA}$",
+      "moTa": "Dùng $\\widehat{DCA}$ làm góc trung gian; chú ý trường hợp đồng dạng cạnh – góc – cạnh (c–g–c).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{MHD} = \\widehat{DBA}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_trai",
+          "content": "$\\widehat{MHD} = \\widehat{MCO} = \\widehat{DCA}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_phai",
+          "content": "$\\widehat{DCA} = \\widehat{DBA}$ (cùng chắn $\\wideparen{AD}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle MDH \\backsim \\triangle MOC$ (c–g–c)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{MD}{MO} = \\dfrac{MH}{MC}$ (từ $MD \\cdot MC = MH \\cdot MO$) và $\\widehat{OMC}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_ti",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_trai"
+        ],
+        [
+          "b2_trai",
+          "b2_kl"
+        ],
+        [
+          "b2_phai",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_trai",
+        "b2_phai",
+        "b2_dd",
+        "b2_ti"
+      ],
+      "forward": [
+        "b2_ti",
+        "b2_dd",
+        "b2_trai",
+        "b2_phai",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $\\widehat{HDB} = 90^\\circ$",
+      "moTa": "Chứng minh tổng hai góc nhọn $\\widehat{DBH} + \\widehat{DHB} = 90^\\circ$ trong tam giác $HDB$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\widehat{HDB} = 90^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_tong",
+          "content": "$\\widehat{DBH} + \\widehat{DHB} = 90^\\circ$ (trong $\\triangle HDB$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_phu",
+          "content": "$\\widehat{MHD} + \\widehat{DHB} = 90^\\circ$ (vì $OM \\perp AB$ tại $H$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_bang",
+          "content": "$\\widehat{MHD} = \\widehat{DBA} = \\widehat{DBH}$ (câu b, $H \\in AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_phu",
+          "c1_tong"
+        ],
+        [
+          "c1_bang",
+          "c1_tong"
+        ],
+        [
+          "c1_tong",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_tong",
+        "c1_phu",
+        "c1_bang"
+      ],
+      "forward": [
+        "c1_phu",
+        "c1_bang",
+        "c1_tong",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $S_{\\triangle ABD}$ theo $R$ khi $MA = 2R$",
+      "moTa": "Tính cạnh đáy $AB$ và đường cao $DE$ (với $E$ là hình chiếu của $D$ trên $HB$).",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle ABD} = \\dfrac{1}{2} DE \\cdot AB = \\dfrac{2R^2}{5}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ab",
+          "content": "$AB = 2AH = \\dfrac{4R}{\\sqrt{5}}$ và $HB = AH = \\dfrac{2R}{\\sqrt{5}}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_de",
+          "content": "Kẻ $DE \\perp HB \\Rightarrow DE = \\dfrac{1}{2}HB = \\dfrac{R}{\\sqrt{5}}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ah",
+          "content": "$\\triangle OHA \\backsim \\triangle OAM$ (g–g) $\\Rightarrow AH = \\dfrac{OA \\cdot AM}{OM}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_can",
+          "content": "$\\triangle HDB$ vuông cân tại $D$ ($\\widehat{HBD} = \\widehat{ACM} = 45^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_om",
+          "content": "$OM = \\sqrt{OA^2 + AM^2} = R\\sqrt{5}$ (Pythagore)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_mac",
+          "content": "$\\triangle MAC$ vuông cân tại $A$ ($MA = AC = 2R$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_om",
+          "c2_ah"
+        ],
+        [
+          "c2_ah",
+          "c2_ab"
+        ],
+        [
+          "c2_mac",
+          "c2_can"
+        ],
+        [
+          "c2_can",
+          "c2_de"
+        ],
+        [
+          "c2_ab",
+          "c2_kl"
+        ],
+        [
+          "c2_de",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ab",
+        "c2_de",
+        "c2_ah",
+        "c2_can",
+        "c2_om",
+        "c2_mac"
+      ],
+      "forward": [
+        "c2_om",
+        "c2_mac",
+        "c2_ah",
+        "c2_can",
+        "c2_ab",
+        "c2_de",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $MDHA$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{ADM} = 90^\\circ$ và $OM \\perp AB$ tại $H$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AC$ là đường kính của $(O)$ và $D \\in (O)$ nên $\\widehat{ADC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Vì $C, D, M$ thẳng hàng nên $\\widehat{ADM} = 180^\\circ - \\widehat{ADC} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $OA = OB = R$ và $MA = MB$ (tính chất hai tiếp tuyến cắt nhau).<br>Suy ra $OM$ là đường trung trực của đoạn thẳng $AB$. Do đó $OM \\perp AB$ tại $H$ và $H$ là trung điểm của $AB$, suy ra $\\widehat{AHM} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Kết luận tứ giác $MDHA$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "$\\triangle AHM$ vuông tại $H$ nên $\\triangle AHM$ nội tiếp đường tròn đường kính $AM \\quad (1)$.<br>$\\triangle ADM$ vuông tại $D$ nên $\\triangle ADM$ nội tiếp đường tròn đường kính $AM \\quad (2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $M, D, H, A$ cùng thuộc đường tròn đường kính $AM$.<br>Vậy tứ giác $MDHA$ nội tiếp đường tròn đường kính $AM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MD \\cdot MC = MH \\cdot MO$ và $\\widehat{MHD} = \\widehat{DBA}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $MD \\cdot MC = MH \\cdot MO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MHA$ và $\\triangle MAO$ có $\\widehat{MHA} = \\widehat{MAO} = 90^\\circ$ (do $OM \\perp AB$ và $MA$ là tiếp tuyến) và $\\widehat{AMO}$ chung.<br>Suy ra $\\triangle MHA \\backsim \\triangle MAO$ (g–g) $\\Rightarrow \\dfrac{MH}{MA} = \\dfrac{MA}{MO} \\Rightarrow MH \\cdot MO = MA^2 \\quad (3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MDA$ và $\\triangle MAC$ có $\\widehat{MDA} = \\widehat{MAC} = 90^\\circ$ và $\\widehat{AMC}$ chung.<br>Suy ra $\\triangle MDA \\backsim \\triangle MAC$ (g–g) $\\Rightarrow \\dfrac{MD}{MA} = \\dfrac{MA}{MC} \\Rightarrow MD \\cdot MC = MA^2 \\quad (4)$.<br>Từ $(3)$ và $(4)$ suy ra $MD \\cdot MC = MH \\cdot MO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{MHD} = \\widehat{DBA}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $MD \\cdot MC = MH \\cdot MO$ suy ra $\\dfrac{MD}{MO} = \\dfrac{MH}{MC}$.<br>Xét $\\triangle MDH$ và $\\triangle MOC$ có $\\dfrac{MD}{MO} = \\dfrac{MH}{MC}$ và $\\widehat{OMC}$ chung nên $\\triangle MDH \\backsim \\triangle MOC$ (c–g–c).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{MHD} = \\widehat{MCO}$ (hai góc tương ứng). Vì $D \\in MC$ và $O \\in AC$ nên $\\widehat{MCO} = \\widehat{DCA}$, do đó $\\widehat{MHD} = \\widehat{DCA}$.<br>Mà $\\widehat{DCA} = \\widehat{DBA}$ (hai góc nội tiếp cùng chắn cung $AD$ của $(O)$). Vậy $\\widehat{MHD} = \\widehat{DBA}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $\\widehat{HDB} = 90^\\circ$ và tính diện tích $\\triangle ABD$ khi $MA = 2R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{HDB} = 90^\\circ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB \\perp OM$ tại $H$ và tia $HD$ nằm trong góc $\\widehat{MHB}$ nên $\\widehat{MHD} + \\widehat{DHB} = 90^\\circ$.<br>Mà $\\widehat{MHD} = \\widehat{DBA} = \\widehat{DBH}$ (theo câu b và $H \\in AB$), nên $\\widehat{DBH} + \\widehat{DHB} = 90^\\circ$.<br>Xét $\\triangle HDB$ có $\\widehat{DBH} + \\widehat{DHB} = 90^\\circ$, suy ra $\\widehat{HDB} = 180^\\circ - 90^\\circ = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính theo $R$ diện tích $\\triangle ABD$ khi $MA = 2R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OAM$ vuông tại $A$, theo định lí Pythagore ta có: $OM = \\sqrt{OA^2 + AM^2} = \\sqrt{R^2 + (2R)^2} = R\\sqrt{5}$.<br>Xét $\\triangle OHA$ và $\\triangle OAM$ có $\\widehat{AOM}$ chung và $\\widehat{OHA} = \\widehat{OAM} = 90^\\circ$, nên $\\triangle OHA \\backsim \\triangle OAM$ (g–g).<br>Suy ra $\\dfrac{OA}{OM} = \\dfrac{AH}{AM} \\Rightarrow AH = \\dfrac{OA \\cdot AM}{OM} = \\dfrac{R \\cdot 2R}{R\\sqrt{5}} = \\dfrac{2R}{\\sqrt{5}}$. Vì $H$ là trung điểm của $AB$ nên $HB = AH = \\dfrac{2R}{\\sqrt{5}}$ và $AB = 2AH = \\dfrac{4R}{\\sqrt{5}}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MAC$ có $\\widehat{MAC} = 90^\\circ$ và $MA = AC = 2R$ nên $\\triangle MAC$ vuông cân tại $A$, suy ra $\\widehat{ACM} = 45^\\circ$.<br>Vì $D \\in MC$ nên $\\widehat{ACD} = \\widehat{ACM} = 45^\\circ$, suy ra $\\widehat{ABD} = \\widehat{ACD} = 45^\\circ$ (hai góc nội tiếp cùng chắn cung $AD$).<br>Tam giác $HDB$ vuông tại $D$ có $\\widehat{HBD} = 45^\\circ$ nên $\\triangle HDB$ vuông cân tại $D$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Kẻ đường cao $DE$ của $\\triangle HDB$ ($E \\in HB$, khi đó $DE \\perp AB$ tại $E$). Vì $\\triangle HDB$ vuông cân tại $D$ nên $DE$ đồng thời là đường trung tuyến ứng với cạnh huyền $HB$, suy ra $DE = \\dfrac{1}{2}HB = \\dfrac{1}{2} \\cdot \\dfrac{2R}{\\sqrt{5}} = \\dfrac{R}{\\sqrt{5}}$.<br>Vậy diện tích $\\triangle ABD$ là: $S_{\\triangle ABD} = \\dfrac{1}{2} DE \\cdot AB = \\dfrac{1}{2} \\cdot \\dfrac{R}{\\sqrt{5}} \\cdot \\dfrac{4R}{\\sqrt{5}} = \\dfrac{2R^2}{5}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chứng minh $OM$ là đường trung trực của $AB$ để suy ra $\\widehat{AHM} = 90^\\circ$.",
+        "Vì $AC$ là đường kính nên $\\widehat{ADC} = 90^\\circ$, từ đó suy ra góc kề bù $\\widehat{ADM} = 90^\\circ$. Hai tam giác vuông $\\triangle AHM$ và $\\triangle ADM$ có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Để chứng minh $MD \\cdot MC = MH \\cdot MO$, hãy chứng minh cả hai tích cùng bằng $MA^2$ nhờ hai cặp tam giác vuông đồng dạng chứa cạnh $MA$.",
+        "Từ hệ thức tích vừa chứng minh, lập tỉ số $\\dfrac{MD}{MO} = \\dfrac{MH}{MC}$ để chứng minh $\\triangle MDH \\backsim \\triangle MOC$ (c–g–c), rồi bắc cầu qua góc $\\widehat{DCA}$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ $OM \\perp AB$ ta có $\\widehat{MHD} + \\widehat{DHB} = 90^\\circ$. Thay $\\widehat{MHD} = \\widehat{DBH}$ (từ câu b) vào tổng trên để suy ra góc còn lại của $\\triangle HDB$.",
+        "Khi $MA = 2R$, chứng minh $\\triangle MAC$ vuông cân tại $A$ để suy ra $\\widehat{ABD} = 45^\\circ$ và $\\triangle HDB$ vuông cân tại $D$. Kẻ thêm đường cao $DE \\perp AB$ ($E \\in HB$) rồi tính $DE = \\dfrac{1}{2}HB$ và $AB = 2AH$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_54_manim.mp4",
+    "tieuDe": "Bài 54 · Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và diện tích tam giác ABD",
+    "thoiLuong": "06:39",
+    "thoiLuongGiay": 399.36,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 45,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 83,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 120,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 149,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 179,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 208,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 251,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 280,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 358,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

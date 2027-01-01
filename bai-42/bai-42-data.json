@@ -1,0 +1,671 @@
+{
+  "ma": "bai-42",
+  "soThuTu": 42,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 42 — Đường tròn, tiếp tuyến, tỉ số Thalès và chu vi tam giác BCK",
+  "tenNgan": "Bài 42 — Tiếp tuyến đường tròn và tỉ số Thalès",
+  "chuDe": "Đường tròn, Tiếp tuyến & Định lí Thalès",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính OD, tính chất hai tiếp tuyến cắt nhau, hệ quả và định lí Thalès đảo, chứng minh trung điểm bằng tỉ số song song và tính chu vi tam giác theo bán kính R.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O)$ đường kính $AB = 2R$, trên đường tròn lấy điểm $C$ sao cho $AC < BC$. Tiếp tuyến tại $C$ của $(O)$ lần lượt cắt tiếp tuyến $Ax$, $By$ của $(O)$ tại $D$ và $E$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $AOCD$ nội tiếp và $DE = AD + BE$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $K$ là giao điểm của $AE$ và $BD$. Chứng minh: $\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$ và suy ra: $CK \\perp AB$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $\\widehat{ABC} = 30^\\circ$, tính chu vi tam giác $BCK$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -1.0,
+        0.0
+      ],
+      "B": [
+        1.0,
+        0.0
+      ],
+      "C": [
+        -0.5,
+        0.866
+      ],
+      "D": [
+        -1.0,
+        0.5774
+      ],
+      "E": [
+        1.0,
+        1.7321
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "K": [
+        -0.5,
+        0.433
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $AOCD$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông $\\triangle DOC$ và $\\triangle DAO$ có chung cạnh huyền $OD$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $AOCD$ nội tiếp đường tròn đường kính $OD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_r1",
+          "content": "$\\triangle DOC$ nội tiếp đường tròn đường kính $OD$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_r2",
+          "content": "$\\triangle DAO$ nội tiếp đường tròn đường kính $OD$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a1_s1",
+          "content": "$\\triangle DOC$ vuông tại $C$ ($DC \\perp OC$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_s2",
+          "content": "$\\triangle DAO$ vuông tại $A$ ($DA \\perp OA$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_s1",
+          "a1_r1"
+        ],
+        [
+          "a1_s2",
+          "a1_r2"
+        ],
+        [
+          "a1_r1",
+          "a1_kl"
+        ],
+        [
+          "a1_r2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_r1",
+        "a1_r2",
+        "a1_s1",
+        "a1_s2"
+      ],
+      "forward": [
+        "a1_s1",
+        "a1_s2",
+        "a1_r1",
+        "a1_r2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $DE = AD + BE$",
+      "moTa": "Tách $DE = DC + EC$ rồi dùng tính chất hai tiếp tuyến cắt nhau tại $D$ và $E$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$DE = AD + BE$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_r1",
+          "content": "$DC + EC = AD + BE$ (vì $C$ nằm giữa $D, E$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_s1",
+          "content": "$DC = AD$ (hai tiếp tuyến cắt nhau tại $D$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_s2",
+          "content": "$EC = BE$ (hai tiếp tuyến cắt nhau tại $E$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_s1",
+          "a2_r1"
+        ],
+        [
+          "a2_s2",
+          "a2_r1"
+        ],
+        [
+          "a2_r1",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_r1",
+        "a2_s1",
+        "a2_s2"
+      ],
+      "forward": [
+        "a2_s1",
+        "a2_s2",
+        "a2_r1",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$",
+      "moTa": "Chứng minh hai tiếp tuyến $Ax, By$ song song rồi áp dụng hệ quả định lí Thalès tại giao điểm $K$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$AD \\parallel BE$ và $K = AE \\cap BD$ (hệ quả Thalès)",
+          "level": 1,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$AD \\perp AB$ và $BE \\perp AB$ ($Ax, By$ là tiếp tuyến)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_s1"
+        ],
+        [
+          "b1_s1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_s1",
+        "b1_g1"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_s1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Suy ra $CK \\perp AB$",
+      "moTa": "Thay $AD = DC, BE = EC$ vào tỉ số ý 1 để dùng định lí Thalès đảo trong $\\triangle BDE$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$CK \\perp AB$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_r1",
+          "content": "$CK \\parallel BE$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$BE \\perp AB$ (gt)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\dfrac{DC}{EC} = \\dfrac{DK}{BK}$ trong $\\triangle BDE$ (Thalès đảo)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$ và $AD = DC, BE = EC$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_s1"
+        ],
+        [
+          "b2_s1",
+          "b2_r1"
+        ],
+        [
+          "b2_r1",
+          "b2_kl"
+        ],
+        [
+          "b2_g2",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_r1",
+        "b2_g2",
+        "b2_s1",
+        "b2_g1"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_s1",
+        "b2_r1",
+        "b2_g2",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Bước 1 — Chứng minh $K$ là trung điểm của $CH$",
+      "moTa": "Kéo dài $CK$ cắt $AB$ tại $H$, so sánh $\\dfrac{KH}{AD}$ và $\\dfrac{CK}{AD}$ qua cặp tỉ số Thalès $\\dfrac{BK}{BD} = \\dfrac{EK}{EA}$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$KH = CK$ ($K$ là trung điểm $CH$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_r1",
+          "content": "$\\dfrac{KH}{AD} = \\dfrac{CK}{AD}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\dfrac{KH}{AD} = \\dfrac{BK}{BD}$ và $\\dfrac{CK}{AD} = \\dfrac{EK}{EA}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_s2",
+          "content": "$\\dfrac{BK}{BD} = \\dfrac{EK}{EA}$ (do $AD \\parallel BE$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$CH \\parallel AD$ (cùng vuông góc $AB$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_s1"
+        ],
+        [
+          "c1_s1",
+          "c1_r1"
+        ],
+        [
+          "c1_s2",
+          "c1_r1"
+        ],
+        [
+          "c1_r1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_r1",
+        "c1_s1",
+        "c1_s2",
+        "c1_g1"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_s1",
+        "c1_s2",
+        "c1_r1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Bước 2 — Tính chu vi $\\triangle BCK$ theo $R$",
+      "moTa": "Dùng tỉ số lượng giác góc $30^\\circ$ để tính $BC, BH, CH$, suy ra $CK = KH$, rồi dùng Pythagore tính $BK$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$P_{\\triangle BCK} = BC + CK + BK = \\dfrac{5R\\sqrt{3} + R\\sqrt{39}}{4}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_r1",
+          "content": "$BC = R\\sqrt{3}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_r2",
+          "content": "$CK = KH = \\dfrac{R\\sqrt{3}}{4}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_r3",
+          "content": "$BK = \\dfrac{R\\sqrt{39}}{4}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$\\triangle ABC$ vuông tại $C$, $\\widehat{ABC} = 30^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_s2",
+          "content": "$CH = \\dfrac{R\\sqrt{3}}{2}, \\; BH = \\dfrac{3R}{2}$ ($\\triangle BCH$ vuông tại $H$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_s1",
+          "c2_r1"
+        ],
+        [
+          "c2_s2",
+          "c2_r2"
+        ],
+        [
+          "c2_s2",
+          "c2_r3"
+        ],
+        [
+          "c2_r1",
+          "c2_kl"
+        ],
+        [
+          "c2_r2",
+          "c2_kl"
+        ],
+        [
+          "c2_r3",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_r1",
+        "c2_r2",
+        "c2_r3",
+        "c2_s1",
+        "c2_s2"
+      ],
+      "forward": [
+        "c2_s1",
+        "c2_s2",
+        "c2_r1",
+        "c2_r2",
+        "c2_r3",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $AOCD$ nội tiếp và $DE = AD + BE$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AOCD$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle DOC$ vuông tại $C$ (vì $DC \\perp OC$, do $DC$ là tiếp tuyến tại $C$ của $(O)$).<br>Do đó $\\triangle DOC$ nội tiếp đường tròn đường kính $OD$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle DAO$ vuông tại $A$ (vì $DA \\perp OA$, do $Ax$ là tiếp tuyến tại $A$ của $(O)$).<br>Do đó $\\triangle DAO$ nội tiếp đường tròn đường kính $OD$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, O, C, D$ cùng thuộc đường tròn đường kính $OD$. Vậy tứ giác $AOCD$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $DE = AD + BE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $DC = AD$ (tính chất hai tiếp tuyến cắt nhau tại $D$ của $(O)$) và $EC = BE$ (tính chất hai tiếp tuyến cắt nhau tại $E$ của $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Cộng vế theo vế ta được $DC + EC = AD + BE$. Vì $C$ nằm giữa $D$ và $E$ nên $DC + EC = DE$.<br>Vậy $DE = AD + BE$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$ và suy ra $CK \\perp AB$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AD \\perp AB$ và $BE \\perp AB$ ($Ax, By$ là các tiếp tuyến của $(O)$ tại $A, B$) nên $AD \\parallel BE$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do $K$ là giao điểm của $AE$ và $BD$, kết hợp $AD \\parallel BE$, áp dụng hệ quả định lí Thalès ta có $\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $CK \\perp AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Theo câu a ta có $AD = DC$ và $BE = EC$. Thay vào hệ thức $\\dfrac{AD}{BE} = \\dfrac{DK}{BK}$ ta được $\\dfrac{DC}{EC} = \\dfrac{DK}{BK}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BDE$ có $C \\in DE$, $K \\in DB$ và $\\dfrac{DC}{EC} = \\dfrac{DK}{BK}$ nên $CK \\parallel BE$ (theo định lí Thalès đảo).<br>Mà $BE \\perp AB$ nên suy ra $CK \\perp AB$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $\\widehat{ABC} = 30^\\circ$, tính chu vi $\\triangle BCK$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $K$ là trung điểm của $CH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $H$ là giao điểm của $CK$ và $AB$. Theo câu b ta có $CH \\perp AB$, mà $AD \\perp AB$ nên $CH \\parallel AD$.<br>Xét $\\triangle BAD$ có $KH \\parallel AD$ nên $\\dfrac{KH}{AD} = \\dfrac{BK}{BD}$ $(3)$ (hệ quả định lí Thalès).<br>Xét $\\triangle EAD$ có $CK \\parallel AD$ nên $\\dfrac{CK}{AD} = \\dfrac{EK}{EA}$ $(4)$ (hệ quả định lí Thalès).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Lại có $AD \\parallel BE$ nên theo hệ quả định lí Thalès: $\\dfrac{BK}{DK} = \\dfrac{EK}{AK} \\Rightarrow \\dfrac{BK}{BK + DK} = \\dfrac{EK}{EK + AK} \\Rightarrow \\dfrac{BK}{BD} = \\dfrac{EK}{EA}$ $(5)$.<br>Từ $(3)$, $(4)$ và $(5)$ suy ra $\\dfrac{KH}{AD} = \\dfrac{CK}{AD} \\Rightarrow KH = CK$, hay $K$ là trung điểm của $CH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính các cạnh và chu vi $\\triangle BCK$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$) nên $\\triangle ABC$ vuông tại $C$.<br>Suy ra $BC = AB \\cdot \\cos\\widehat{ABC} = 2R \\cdot \\cos 30^\\circ = 2R \\cdot \\dfrac{\\sqrt{3}}{2} = R\\sqrt{3}$.<br>Xét $\\triangle BCH$ vuông tại $H$ có $\\widehat{CBH} = 30^\\circ$: $BH = BC \\cdot \\cos 30^\\circ = \\dfrac{3R}{2}$ và $CH = BC \\cdot \\sin 30^\\circ = \\dfrac{R\\sqrt{3}}{2}$.<br>Vì $K$ là trung điểm của $CH$ nên $CK = HK = \\dfrac{1}{2}CH = \\dfrac{R\\sqrt{3}}{4}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Áp dụng định lí Pythagore trong $\\triangle BHK$ vuông tại $H$:<br>$BK = \\sqrt{BH^2 + HK^2} = \\sqrt{\\left(\\dfrac{3R}{2}\\right)^2 + \\left(\\dfrac{R\\sqrt{3}}{4}\\right)^2} = \\sqrt{\\dfrac{39R^2}{16}} = \\dfrac{R\\sqrt{39}}{4}$.<br>Vậy chu vi tam giác $BCK$ là:<br>$P_{\\triangle BCK} = BC + CK + BK = R\\sqrt{3} + \\dfrac{R\\sqrt{3}}{4} + \\dfrac{R\\sqrt{39}}{4} = \\dfrac{5R\\sqrt{3} + R\\sqrt{39}}{4}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Tiếp tuyến tại $A$ và $C$ của $(O)$ lần lượt vuông góc với bán kính nào? Hai tam giác vuông $\\triangle DAO$ và $\\triangle DOC$ có chung cạnh huyền nào?",
+        "Điểm $C$ nằm giữa $D$ và $E$ nên $DE = DC + EC$. Hãy liên hệ $DC$ với $AD$ và $EC$ với $BE$ bằng tính chất hai tiếp tuyến cắt nhau."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Hai tiếp tuyến $Ax$ và $By$ cùng vuông góc với đường kính $AB$ nên chúng có quan hệ gì? Từ đó áp dụng hệ quả định lí Thalès cho giao điểm $K$ của $AE$ và $BD$.",
+        "Thay $AD = DC$ và $BE = EC$ (từ câu a) vào tỉ số vừa chứng minh, rồi xét $\\triangle BDE$ theo định lí Thalès đảo."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Gọi $H$ là giao điểm của $CK$ và $AB$. Hãy chứng minh $KH = CK$ bằng cách biểu diễn cả $\\dfrac{KH}{AD}$ và $\\dfrac{CK}{AD}$ theo tỉ số trên $BD$ và $EA$.",
+        "Xét $\\triangle ABC$ vuông tại $C$ ($\\widehat{ABC} = 30^\\circ$) để tính $BC$, rồi xét $\\triangle BCH$ vuông tại $H$ để tính $BH, CH, CK = HK$, cuối cùng dùng Pythagore trong $\\triangle BHK$ tính $BK$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_42_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 42 · Đường tròn, tiếp tuyến và tỉ số Thalès",
+    "thoiLuong": "07:35",
+    "thoiLuongGiay": 455.04,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 44,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 86,
+        "ten": "Vẽ hình từng bước"
+      },
+      {
+        "giay": 131,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 174,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 213,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 252,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 298,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 341,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 414,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

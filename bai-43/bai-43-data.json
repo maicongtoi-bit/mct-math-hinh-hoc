@@ -1,0 +1,676 @@
+{
+  "ma": "bai-43",
+  "soThuTu": 43,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 43 — Hai tiếp tuyến cắt nhau, đường kính BD, trung điểm I và diện tích tứ giác AMOC",
+  "tenNgan": "Bài 43 — Tiếp tuyến, trung điểm CK và diện tích tứ giác AMOC",
+  "chuDe": "Tiếp tuyến · Định lý Thalès · Diện tích tứ giác",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Từ điểm A ngoài (O; R) vẽ hai tiếp tuyến AB, AC, đường kính BD, hình chiếu K của C trên BD, I = CK ∩ AD, H = OA ∩ BC: chứng minh ABOC nội tiếp, AO ⊥ BC và I là trung điểm CK. Khi BD ∩ AC = S, SI ∩ AB = M và AO = 2R, tính diện tích tứ giác AMOC = (3R²√3)/4.",
+  "deBai": {
+    "moDau": "Từ điểm $A$ nằm ngoài đường tròn $(O; R)$ vẽ hai tiếp tuyến $AB, AC$ ($B, C$ là tiếp điểm). Vẽ đường kính $BD$ của đường tròn $(O)$. Gọi $K$ là hình chiếu của $C$ trên $BD$. $CK$ cắt $AD$ tại $I$. Gọi $H$ là giao điểm của $OA$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $ABOC$ nội tiếp và $AO \\perp BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh: $I$ là trung điểm của $CK$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Đường thẳng $BD$ và đường thẳng $AC$ cắt nhau tại $S$. Tia $SI$ cắt $AB$ tại $M$. Giả sử $AO = 2R$. Hãy tính diện tích của tứ giác $AMOC$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "nhanhId": "a1",
+      "cau": "a",
+      "tieuDe": "Câu a (Ý 1) — Chứng minh tứ giác $ABOC$ nội tiếp",
+      "moTa": "Chứng minh bốn điểm $A, B, O, C$ cùng cách đều trung điểm $E$ của đoạn $AO$.",
+      "nodes": [
+        {
+          "id": "kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "Tứ giác $ABOC$ nội tiếp đường tròn $(E; OE)$"
+        },
+        {
+          "id": "r1",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$EB = EC = OE = AE = \\dfrac{AO}{2}$"
+        },
+        {
+          "id": "s1",
+          "level": 2,
+          "col": -1,
+          "kind": "step",
+          "content": "$\\triangle ABO$ vuông tại $B$, $BE$ là trung tuyến ứng cạnh huyền $AO$"
+        },
+        {
+          "id": "s2",
+          "level": 2,
+          "col": 1,
+          "kind": "step",
+          "content": "$\\triangle ACO$ vuông tại $C$, $CE$ là trung tuyến ứng cạnh huyền $AO$"
+        },
+        {
+          "id": "g1",
+          "level": 3,
+          "col": 0,
+          "kind": "given",
+          "content": "$AB, AC$ là hai tiếp tuyến của $(O)$ ($B, C$ là tiếp điểm) và $E$ là trung điểm $AO$"
+        }
+      ],
+      "edges": [
+        [
+          "g1",
+          "s1"
+        ],
+        [
+          "g1",
+          "s2"
+        ],
+        [
+          "s1",
+          "r1"
+        ],
+        [
+          "s2",
+          "r1"
+        ],
+        [
+          "r1",
+          "kl"
+        ]
+      ],
+      "backward": [
+        "kl",
+        "r1",
+        "s1",
+        "s2",
+        "g1"
+      ],
+      "forward": [
+        "g1",
+        "s1",
+        "s2",
+        "r1",
+        "kl"
+      ]
+    },
+    {
+      "nhanhId": "a2",
+      "cau": "a",
+      "tieuDe": "Câu a (Ý 2) — Chứng minh $AO \\perp BC$",
+      "moTa": "Chứng minh $AO$ là đường trung trực của đoạn thẳng $BC$.",
+      "nodes": [
+        {
+          "id": "kl",
+          "level": 0,
+          "col": 0,
+          "kind": "goal",
+          "content": "$AO \\perp BC$ (tại $H$)"
+        },
+        {
+          "id": "r1",
+          "level": 1,
+          "col": 0,
+          "kind": "result",
+          "content": "$AO$ là đường trung trực của đoạn thẳng $BC$"
+        },
+        {
+          "id": "s1",
+          "level": 2,
+          "col": -1,
+          "kind": "step",
+          "content": "$AB = AC$ (tính chất hai tiếp tuyến cắt nhau)"
+        },
+        {
+          "id": "s2",
+          "level": 2,
+          "col": 1,
+          "kind": "step",
+          "content": "$OB = OC = R$ (cùng là bán kính của $(O)$)"
+        },
+        {
+          "id": "g1",
+          "level": 3,
+          "col": 0,
+          "kind": "given",
+          "content": "$AB, AC$ là hai tiếp tuyến của $(O; R)$ cắt nhau tại $A$"
+        }
+      ],
+      "edges": [
+        [
+          "g1",
+          "s1"
+        ],
+        [
+          "g1",
+          "s2"
+        ],
+        [
+          "s1",
+          "r1"
+        ],
+        [
+          "s2",
+          "r1"
+        ],
+        [
+          "r1",
+          "kl"
+        ]
+      ],
+      "backward": [
+        "kl",
+        "r1",
+        "s1",
+        "s2",
+        "g1"
+      ],
+      "forward": [
+        "g1",
+        "s1",
+        "s2",
+        "r1",
+        "kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b (Ý 1) — Chứng minh $CK \\parallel AB$ và lập tỉ số Thales",
+      "moTa": "Từ $CK \\perp BD$ và $AB \\perp BD$ suy ra $CK \\parallel AB$, rồi dùng hệ quả định lý Thales trong $\\triangle ABD$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\dfrac{IK}{AB} = \\dfrac{DK}{DB}$ (hệ quả Thales trong $\\triangle ABD$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ss",
+          "content": "$CK \\parallel AB$ (từ vuông góc đến song song)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_v1",
+          "content": "$CK \\perp BD$ (do $K$ là hình chiếu của $C$ trên $BD$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v2",
+          "content": "$AB \\perp BD$ ($AB$ là tiếp tuyến của $(O)$ tại $B$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_v1",
+          "b1_ss"
+        ],
+        [
+          "b1_v2",
+          "b1_ss"
+        ],
+        [
+          "b1_ss",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ss",
+        "b1_v1",
+        "b1_v2"
+      ],
+      "forward": [
+        "b1_v1",
+        "b1_v2",
+        "b1_ss",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b (Ý 2) — Tam giác đồng dạng và suy ra $I$ là trung điểm $CK$",
+      "moTa": "Chứng minh $\\triangle CKD \\backsim \\triangle OBA$ để lập tỉ số $\\dfrac{CK}{AB} = \\dfrac{DK}{OB}$, kết hợp Ý 1 suy ra $IK = \\dfrac{1}{2}CK$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$I$ là trung điểm của $CK$ ($IK = \\dfrac{1}{2}CK$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_r1",
+          "content": "$\\dfrac{IK}{CK} = \\dfrac{OB}{DB} = \\dfrac{1}{2}$ (chia hai tỉ số vế theo vế)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_s1",
+          "content": "$\\dfrac{IK}{AB} = \\dfrac{DK}{DB}$ (Ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_s2",
+          "content": "$\\dfrac{CK}{AB} = \\dfrac{DK}{OB}$ ($\\triangle CKD \\backsim \\triangle OBA$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g",
+          "content": "$CD \\parallel AO$ (cùng $\\perp BC$) $\\Rightarrow \\widehat{CDK} = \\widehat{AOB}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g",
+          "b2_s2"
+        ],
+        [
+          "b2_s1",
+          "b2_r1"
+        ],
+        [
+          "b2_s2",
+          "b2_r1"
+        ],
+        [
+          "b2_r1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_r1",
+        "b2_s1",
+        "b2_s2",
+        "b2_g"
+      ],
+      "forward": [
+        "b2_g",
+        "b2_s2",
+        "b2_s1",
+        "b2_r1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c (Ý 1) — Chứng minh $M$ là trung điểm của $AB$",
+      "moTa": "Áp dụng hệ quả Thales với $CK \\parallel AB$ cho hai tam giác $\\triangle SMB$ và $\\triangle SMA$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$M$ là trung điểm của $AB$ ($AM = MB = \\dfrac{AB}{2}$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_r",
+          "content": "$\\dfrac{KI}{MB} = \\dfrac{CI}{MA}$ và $KI = CI \\Rightarrow MB = MA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\dfrac{KI}{MB} = \\dfrac{SI}{SM}$ (Thales trong $\\triangle SMB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_s2",
+          "content": "$\\dfrac{CI}{MA} = \\dfrac{SI}{SM}$ (Thales trong $\\triangle SMA$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g",
+          "content": "$CK \\parallel AB$ và $I$ là trung điểm $CK$ (câu b)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g",
+          "c1_s1"
+        ],
+        [
+          "c1_g",
+          "c1_s2"
+        ],
+        [
+          "c1_s1",
+          "c1_r"
+        ],
+        [
+          "c1_s2",
+          "c1_r"
+        ],
+        [
+          "c1_r",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_r",
+        "c1_s1",
+        "c1_s2",
+        "c1_g"
+      ],
+      "forward": [
+        "c1_g",
+        "c1_s1",
+        "c1_s2",
+        "c1_r",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c (Ý 2) — Tính diện tích tứ giác $AMOC$ theo $R$",
+      "moTa": "Tách $S_{AMOC} = S_{\\triangle ACO} + S_{\\triangle AMO}$ khi $AO = 2R$ và tính từng phần.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{AMOC} = \\dfrac{3R^2\\sqrt{3}}{4}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_r1",
+          "content": "$S_{\\triangle ACO} = \\dfrac{1}{2}AC \\cdot OC = \\dfrac{R^2\\sqrt{3}}{2}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_r2",
+          "content": "$S_{\\triangle AMO} = \\dfrac{1}{2}OB \\cdot AM = \\dfrac{R^2\\sqrt{3}}{4}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_s1",
+          "content": "$AC = AB = \\sqrt{AO^2 - OC^2} = R\\sqrt{3}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_s2",
+          "content": "$AM = \\dfrac{AB}{2} = \\dfrac{R\\sqrt{3}}{2}$ (do $M$ là trung điểm $AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_g",
+          "content": "$AO = 2R$, $OB = OC = R$, $OB \\perp AB$, $OC \\perp AC$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g",
+          "c2_s1"
+        ],
+        [
+          "c2_s1",
+          "c2_r1"
+        ],
+        [
+          "c2_s1",
+          "c2_s2"
+        ],
+        [
+          "c2_s2",
+          "c2_r2"
+        ],
+        [
+          "c2_r1",
+          "c2_kl"
+        ],
+        [
+          "c2_r2",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_r1",
+        "c2_r2",
+        "c2_s1",
+        "c2_s2",
+        "c2_g"
+      ],
+      "forward": [
+        "c2_g",
+        "c2_s1",
+        "c2_s2",
+        "c2_r1",
+        "c2_r2",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $ABOC$ nội tiếp và $AO \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1: Chứng minh tứ giác $ABOC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là hai tiếp tuyến của đường tròn $(O)$ ($B, C$ là tiếp điểm) nên $AB \\perp OB$ tại $B$ và $AC \\perp OC$ tại $C \\Rightarrow \\widehat{ABO} = 90^\\circ$ và $\\widehat{ACO} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Gọi $E$ là trung điểm của $AO$. Xét $\\triangle ABO$ vuông tại $B$ có $BE$ là đường trung tuyến ứng với cạnh huyền $AO$ nên $BE = OE = AE = \\dfrac{AO}{2}$ $(1)$. Tương tự, $\\triangle ACO$ vuông tại $C$ có $CE$ là đường trung tuyến ứng với cạnh huyền $AO$ nên $CE = OE = AE = \\dfrac{AO}{2}$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra $EB = EC = OE = AE = \\dfrac{AO}{2}$. Vậy bốn điểm $A, B, O, C$ cùng thuộc đường tròn tâm $E$ bán kính $OE$, hay tứ giác $ABOC$ nội tiếp đường tròn $(E; OE)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2: Chứng minh $AO \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau tại $A$) và $OB = OC = R$ (bán kính của $(O)$). Suy ra $AO$ là đường trung trực của đoạn thẳng $BC$, do đó $AO \\perp BC$ tại $H$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $I$ là trung điểm của $CK$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1: Chứng minh $CK \\parallel AB$ và $CD \\parallel AO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $CK \\perp BD$ (do $K$ là hình chiếu của $C$ trên $BD$) và $AB \\perp BD$ (do $AB$ là tiếp tuyến tại $B$ của $(O)$ và $BD$ là đường kính). Suy ra $CK \\parallel AB$ (cùng vuông góc với $BD$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BCD$ nội tiếp đường tròn $(O)$ có cạnh $BD$ là đường kính nên $\\triangle BCD$ vuông tại $C \\Rightarrow CD \\perp BC$. Lại có $AO \\perp BC$ (cmt) nên $CD \\parallel AO$ (cùng vuông góc với $BC$). Suy ra $\\widehat{CDK} = \\widehat{AOB}$ (hai góc đồng vị).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2: Lập tỉ số từ hệ quả định lý Thales và tam giác đồng dạng",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABD$ có $IK \\parallel AB$ ($I \\in CK$ và $CK \\parallel AB$), theo hệ quả định lý Thales ta có $\\dfrac{IK}{AB} = \\dfrac{DK}{DB}$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle CKD$ và $\\triangle OBA$ có $\\widehat{CKD} = \\widehat{OBA} = 90^\\circ$ và $\\widehat{CDK} = \\widehat{AOB}$ (cmt). Suy ra $\\triangle CKD \\backsim \\triangle OBA$ (g–g) $\\Rightarrow \\dfrac{CK}{OB} = \\dfrac{DK}{AB}$ hay $\\dfrac{CK}{AB} = \\dfrac{DK}{OB}$ $(4)$. Từ $(3)$ và $(4)$ suy ra $\\dfrac{IK}{CK} = \\dfrac{OB}{DB} = \\dfrac{OB}{2OB} = \\dfrac{1}{2} \\Rightarrow IK = \\dfrac{1}{2}CK$. Mà $I$ thuộc đoạn $CK$, vậy $I$ là trung điểm của $CK$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích tứ giác $AMOC$ theo $R$ khi $AO = 2R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Ý 1: Chứng minh $M$ là trung điểm của $AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle SMB$ có $KI \\parallel MB$ ($CK \\parallel AB$, $I \\in CK$, $M \\in AB$), theo hệ quả định lý Thales ta có $\\dfrac{KI}{MB} = \\dfrac{SI}{SM}$ $(5)$. Xét $\\triangle SMA$ có $CI \\parallel MA$ ($CK \\parallel AB$), theo hệ quả định lý Thales ta có $\\dfrac{CI}{MA} = \\dfrac{SI}{SM}$ $(6)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(5)$ và $(6)$ suy ra $\\dfrac{KI}{MB} = \\dfrac{CI}{MA}$. Mà $KI = CI$ (do $I$ là trung điểm của $CK$, cmt) nên $MA = MB$, hay $M$ là trung điểm của $AB$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "Ý 2: Tính độ dài $AC, AM$ và diện tích tứ giác $AMOC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Áp dụng định lý Pythagore cho $\\triangle ACO$ vuông tại $C$ ($AO = 2R$, $OC = R$): $AC = \\sqrt{AO^2 - OC^2} = \\sqrt{(2R)^2 - R^2} = R\\sqrt{3}$. Do đó $AB = AC = R\\sqrt{3}$ và $AM = \\dfrac{AB}{2} = \\dfrac{R\\sqrt{3}}{2}$. Diện tích $\\triangle ACO$ là $S_{\\triangle ACO} = \\dfrac{1}{2}AC \\cdot OC = \\dfrac{1}{2} \\cdot R\\sqrt{3} \\cdot R = \\dfrac{\\sqrt{3}}{2}R^2$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $OB \\perp AB$ tại $B$ và $M \\in AB$ nên $OB$ là đường cao ứng với cạnh đáy $AM$ của $\\triangle AMO$. Do đó $S_{\\triangle AMO} = \\dfrac{1}{2}OB \\cdot AM = \\dfrac{1}{2} \\cdot R \\cdot \\dfrac{R\\sqrt{3}}{2} = \\dfrac{\\sqrt{3}}{4}R^2$. Vậy $S_{AMOC} = S_{\\triangle ACO} + S_{\\triangle AMO} = \\dfrac{\\sqrt{3}}{2}R^2 + \\dfrac{\\sqrt{3}}{4}R^2 = \\dfrac{3\\sqrt{3}}{4}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác vuông $\\triangle ABO$ (vuông tại $B$) và $\\triangle ACO$ (vuông tại $C$) có chung cạnh huyền $AO$.",
+        "Gọi $E$ là trung điểm $AO$, dùng tính chất đường trung tuyến ứng với cạnh huyền để suy ra $EB = EC = OE = AE$. Với ý $AO \\perp BC$, dùng $AB = AC$ và $OB = OC$ để kết luận $AO$ là đường trung trực của $BC$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $CK \\parallel AB$ (cùng vuông góc $BD$) và $CD \\parallel AO$ (cùng vuông góc $BC$).",
+        "Áp dụng hệ quả Thales trong $\\triangle ABD$ được $\\dfrac{IK}{AB} = \\dfrac{DK}{DB}$. Chứng minh $\\triangle CKD \\backsim \\triangle OBA$ (g–g) để có $\\dfrac{CK}{AB} = \\dfrac{DK}{OB}$. Chia hai đẳng thức vế theo vế suy ra $\\dfrac{IK}{CK} = \\dfrac{OB}{DB} = \\dfrac{1}{2}$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Áp dụng hệ quả Thales cho $CK \\parallel AB$ trong hai tam giác $\\triangle SMB$ và $\\triangle SMA$ để chứng minh $M$ là trung điểm $AB$.",
+        "Tính $AC = AB = R\\sqrt{3}$ bằng Pythagore trong $\\triangle ACO$, từ đó $AM = \\dfrac{R\\sqrt{3}}{2}$. Tách $S_{AMOC} = S_{\\triangle ACO} + S_{\\triangle AMO}$, chú ý $OB \\perp AM$ nên $S_{\\triangle AMO} = \\dfrac{1}{2}OB \\cdot AM$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_43_huong_dan_giai.mp4",
+    "tieuDe": "Bài 43 · Hai tiếp tuyến cắt nhau, đường kính BD, trung điểm I và diện tích tứ giác AMOC",
+    "thoiLuong": "09:46",
+    "thoiLuongGiay": 585.69,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 55,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 99,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 149,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 186,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 247,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 305,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 391,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 457,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 538,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

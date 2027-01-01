@@ -1,0 +1,674 @@
+{
+  "ma": "bai-47",
+  "soThuTu": 47,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 47 — Đường tròn, tiếp tuyến, đường tròn nội tiếp và tứ giác nội tiếp (C, H, E, A)",
+  "tenNgan": "Bài 47 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+  "chuDe": "Đường tròn, tiếp tuyến & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh đường trung trực và hệ thức cạnh bằng tam giác đồng dạng, tính đoạn thẳng theo R và r nhờ tâm đường tròn nội tiếp, và chứng minh bốn điểm C, H, E, A cùng thuộc một đường tròn bằng hệ quả định lí Thalès và trực tâm.",
+  "deBai": {
+    "moDau": "Từ một điểm $A$ nằm ngoài đường tròn $(O; R)$, kẻ hai tiếp tuyến $AB, AC$ với đường tròn ($B, C$ là hai tiếp điểm). Vẽ đường kính $BS$ của đường tròn $(O)$. Đoạn thẳng $OA$ cắt $(O)$ tại $I$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $OA \\perp BC$ tại $H$ và $BC^2 = 2 \\cdot SC \\cdot HA$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $r$ là bán kính của đường tròn nội tiếp $\\triangle ABC$. Tính độ dài đoạn thẳng $CS$ theo $R$ và $r$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Vẽ $HD \\perp AB$ tại $D$. Lấy $F$ là trung điểm của $OB$, gọi $E$ là giao điểm của $AF$ với $CD$. Chứng minh: bốn điểm $C, H, E, A$ cùng thuộc một đường tròn."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        4.4,
+        0.0
+      ],
+      "B": [
+        0.9091,
+        1.7814
+      ],
+      "C": [
+        0.9091,
+        -1.7814
+      ],
+      "S": [
+        -0.9091,
+        -1.7814
+      ],
+      "I": [
+        2.0,
+        0.0
+      ],
+      "H": [
+        0.9091,
+        0.0
+      ],
+      "D": [
+        1.6304,
+        1.4134
+      ],
+      "F": [
+        0.4545,
+        0.8907
+      ],
+      "E": [
+        1.4611,
+        0.6635
+      ],
+      "K": [
+        1.2697,
+        1.5974
+      ],
+      "G": [
+        1.2697,
+        0.7067
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OA \\perp BC$ tại $H$",
+      "moTa": "Chứng minh $OA$ là đường trung trực của đoạn thẳng $BC$ bằng hai cặp đoạn thẳng bằng nhau.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OA \\perp BC$ tại $H$ (và $HB = HC$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$OA$ là đường trung trực của $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ob",
+          "content": "$OB = OC = R$ (bán kính $(O; R)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_ab",
+          "content": "$AB = AC$ (t/c hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_ob",
+          "a1_tt"
+        ],
+        [
+          "a1_ab",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_ob",
+        "a1_ab"
+      ],
+      "forward": [
+        "a1_ob",
+        "a1_ab",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $BC^2 = 2 \\cdot SC \\cdot HA$",
+      "moTa": "Đổi $BC = 2BH$ và $SC = 2HO$ nhờ đường trung bình $\\triangle BSC$, đưa về chứng minh $BH^2 = HO \\cdot HA$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$BC^2 = 2 \\cdot SC \\cdot HA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_bh2",
+          "content": "$BH^2 = HO \\cdot HA$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_dtb",
+          "content": "$BH = \\dfrac{BC}{2}$ và $OH = \\dfrac{SC}{2}$ ($OH$ đtb $\\triangle BSC$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_dd",
+          "content": "$\\triangle HBO \\backsim \\triangle HAB$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_goc",
+          "content": "$\\widehat{BHO} = \\widehat{BHA} = 90^\\circ$ và $\\widehat{BOH} = \\widehat{HBA}$ (cùng phụ $\\widehat{OBH}$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_goc",
+          "a2_dd"
+        ],
+        [
+          "a2_dd",
+          "a2_bh2"
+        ],
+        [
+          "a2_bh2",
+          "a2_kl"
+        ],
+        [
+          "a2_dtb",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_bh2",
+        "a2_dtb",
+        "a2_dd",
+        "a2_goc"
+      ],
+      "forward": [
+        "a2_goc",
+        "a2_dd",
+        "a2_bh2",
+        "a2_dtb",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b (Ý 1) — Chứng minh $I$ là tâm đường tròn nội tiếp $\\triangle ABC$",
+      "moTa": "Chỉ ra $AI$ và $CI$ là hai đường phân giác trong của $\\triangle ABC$, từ đó suy ra $IH = r$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$I$ là tâm đường tròn nội tiếp $\\triangle ABC \\Rightarrow IH = r$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ai",
+          "content": "$AI$ là phân giác $\\widehat{BAC}$ (tính chất 2 tiếp tuyến)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_ci",
+          "content": "$CI$ là phân giác $\\widehat{BCA}$ ($\\widehat{ICA} = \\widehat{ICH}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "b1_ai",
+          "b1_kl"
+        ],
+        [
+          "b1_ci",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ai",
+        "b1_ci"
+      ],
+      "forward": [
+        "b1_ai",
+        "b1_ci",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b (Ý 2) — Tính độ dài đoạn thẳng $CS$ theo $R$ và $r$",
+      "moTa": "Từ $IH = r$ và $OI = R$ tính được $OH = R - r$, rồi nhân đôi để được $CS$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$CS = 2(R - r)$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_oh",
+          "content": "$OH = OI - IH = R - r$ ($H$ nằm giữa $O, I$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_cs",
+          "content": "$CS = 2 \\cdot OH$ (đường trung bình ở câu a)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g",
+          "content": "$OI = R$ và $IH = r$ (Ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g",
+          "b2_oh"
+        ],
+        [
+          "b2_oh",
+          "b2_kl"
+        ],
+        [
+          "b2_cs",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_oh",
+        "b2_cs",
+        "b2_g"
+      ],
+      "forward": [
+        "b2_g",
+        "b2_oh",
+        "b2_cs",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $G$ là trung điểm $HD$ ($G = AF \\cap HD$)",
+      "moTa": "Chứng minh $HD \\parallel OB$ rồi áp dụng Hệ quả định lí Thalès trong hai tam giác $\\triangle ABF$ và $\\triangle AOF$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$GD = GH$ ($G$ là trung điểm $HD$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ti",
+          "content": "$\\dfrac{GD}{BF} = \\dfrac{GH}{OF}$ và $BF = OF$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_t1",
+          "content": "$\\dfrac{GD}{BF} = \\dfrac{AG}{AF}$ (Hệ quả Thalès trong $\\triangle ABF$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_t2",
+          "content": "$\\dfrac{GH}{OF} = \\dfrac{AG}{AF}$ (Hệ quả Thalès trong $\\triangle AOF$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_ss",
+          "content": "$HD \\parallel OB$ (cùng $\\perp AB$) và $F$ là trung điểm $OB$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_ss",
+          "c1_t1"
+        ],
+        [
+          "c1_ss",
+          "c1_t2"
+        ],
+        [
+          "c1_t1",
+          "c1_ti"
+        ],
+        [
+          "c1_t2",
+          "c1_ti"
+        ],
+        [
+          "c1_ti",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ti",
+        "c1_t1",
+        "c1_t2",
+        "c1_ss"
+      ],
+      "forward": [
+        "c1_ss",
+        "c1_t1",
+        "c1_t2",
+        "c1_ti",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Chứng minh $C, H, E, A$ cùng thuộc một đường tròn",
+      "moTa": "Lấy $K$ là trung điểm $BD$, chỉ ra $KH \\parallel DC$ và $G$ là trực tâm $\\triangle HKA$ để chứng minh $\\widehat{CEA} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$C, H, E, A$ cùng thuộc đường tròn đường kính $AC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_cea",
+          "content": "$\\widehat{CEA} = 90^\\circ$ (tức $AG \\perp DC$ tại $E$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_cha",
+          "content": "$\\widehat{CHA} = 90^\\circ$ ($OA \\perp BC$, cmt)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_ag",
+          "content": "$AG \\perp HK$ ($G$ là trực tâm $\\triangle HKA$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_kh",
+          "content": "$KH \\parallel DC$ ($KH$ là đtb $\\triangle BDC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_tt",
+          "content": "$KG \\perp HA$ ($KG \\parallel BH$) và $HG \\perp AK$ ($HD \\perp AB$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_tt",
+          "c2_ag"
+        ],
+        [
+          "c2_ag",
+          "c2_cea"
+        ],
+        [
+          "c2_kh",
+          "c2_cea"
+        ],
+        [
+          "c2_cea",
+          "c2_kl"
+        ],
+        [
+          "c2_cha",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_cea",
+        "c2_cha",
+        "c2_ag",
+        "c2_kh",
+        "c2_tt"
+      ],
+      "forward": [
+        "c2_tt",
+        "c2_ag",
+        "c2_kh",
+        "c2_cea",
+        "c2_cha",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OA \\perp BC$ tại $H$ và $BC^2 = 2 \\cdot SC \\cdot HA$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OA \\perp BC$ tại $H$ và $H$ là trung điểm của $BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OB = OC = R$ (cùng là bán kính đường tròn $(O; R)$) và $AB = AC$ (tính chất hai tiếp tuyến cắt nhau tại $A$).<br>Do đó $OA$ là đường trung trực của đoạn thẳng $BC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $OA \\perp BC$ tại $H$ và $H$ là trung điểm của $BC$, tức là $HB = HC = \\dfrac{BC}{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $BC^2 = 2 \\cdot SC \\cdot HA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle BSC$ có $O$ là trung điểm của $BS$ (vì $BS$ là đường kính của $(O)$) và $H$ là trung điểm của $BC$ (cmt).<br>Suy ra $OH$ là đường trung bình của $\\triangle BSC$, nên $OH = \\dfrac{SC}{2}$ (hay $SC = 2 \\cdot OH$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AB$ là tiếp tuyến của $(O)$ tại $B$ nên $OB \\perp AB \\Rightarrow \\widehat{OBA} = 90^\\circ$.<br>Xét $\\triangle HBO$ và $\\triangle HAB$ có: $\\widehat{BHO} = \\widehat{BHA} = 90^\\circ$ (do $OA \\perp BC$) và $\\widehat{BOH} = \\widehat{HBA}$ (cùng phụ với $\\widehat{OBH}$).<br>Suy ra $\\triangle HBO \\backsim \\triangle HAB$ (g–g) $\\Rightarrow \\dfrac{HB}{HA} = \\dfrac{HO}{HB} \\Rightarrow BH^2 = HO \\cdot HA$.<br>Thay $BH = \\dfrac{BC}{2}$ và $HO = \\dfrac{SC}{2}$ ta được $\\dfrac{BC}{2} \\cdot \\dfrac{BC}{2} = \\dfrac{SC}{2} \\cdot HA \\Rightarrow BC^2 = 2 \\cdot SC \\cdot HA$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Tính độ dài đoạn thẳng $CS$ theo $R$ và $r$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $I$ là tâm đường tròn nội tiếp $\\triangle ABC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là hai tiếp tuyến cắt nhau tại $A$ nên $AO$ (tức $AI$) là tia phân giác của $\\widehat{BAC}$ $(1)$.<br>Lại có $OC = OI = R$ nên $\\triangle OCI$ cân tại $O \\Rightarrow \\widehat{OCI} = \\widehat{OIC}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AC$ là tiếp tuyến của $(O)$ tại $C$ nên $OC \\perp AC \\Rightarrow \\widehat{OCA} = 90^\\circ$.<br>Suy ra $\\widehat{ICA} + \\widehat{OCI} = 90^\\circ$. Mặt khác, trong $\\triangle IHC$ vuông tại $H$ có $\\widehat{ICH} + \\widehat{OIC} = 90^\\circ$.<br>Do $\\widehat{OCI} = \\widehat{OIC}$ nên $\\widehat{ICA} = \\widehat{ICH}$, suy ra $CI$ là tia phân giác của $\\widehat{BCA}$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$, $I$ là giao điểm hai đường phân giác trong của $\\triangle ABC$, nên $I$ là tâm đường tròn nội tiếp $\\triangle ABC$.<br>Vì $IH \\perp BC$ tại $H$ nên khoảng cách từ $I$ đến cạnh $BC$ chính là $IH = r$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài $CS$ theo $R$ và $r$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle OBA$ vuông tại $B$ có đường cao $BH$, ta có $OH < OB = R = OI$ nên điểm $H$ nằm giữa $O$ và $I$.<br>Do đó $OH = OI - IH = R - r$.<br>Mà theo câu a, $CS = SC = 2 \\cdot OH$, nên $CS = 2(R - r)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh bốn điểm $C, H, E, A$ cùng thuộc một đường tròn",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Dựng đường phụ và chứng minh $G$ là trung điểm của $HD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $K$ là trung điểm của $BD$ và $G$ là giao điểm của $AF$ với $HD$.<br>Xét $\\triangle BDC$ có $K$ là trung điểm $BD$ và $H$ là trung điểm $BC$ (cmt), nên $KH$ là đường trung bình của $\\triangle BDC \\Rightarrow KH \\parallel DC$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $HD \\perp AB$ (gt) và $OB \\perp AB$ (vì $AB$ là tiếp tuyến của $(O)$) $\\Rightarrow HD \\parallel OB$.<br>Áp dụng Hệ quả định lí Thalès: trong $\\triangle ABF$ ($GD \\parallel BF$) có $\\dfrac{GD}{BF} = \\dfrac{AG}{AF}$; trong $\\triangle AOF$ ($GH \\parallel OF$) có $\\dfrac{GH}{OF} = \\dfrac{AG}{AF}$.<br>Suy ra $\\dfrac{GD}{BF} = \\dfrac{GH}{OF}$. Mà $BF = OF$ ($F$ là trung điểm $OB$) $\\Rightarrow GD = GH$, tức $G$ là trung điểm của $HD$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $G$ là trực tâm $\\triangle HKA$ và kết luận",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle BDH$ có $K, G$ lần lượt là trung điểm của $BD, HD$ nên $KG$ là đường trung bình của $\\triangle BDH \\Rightarrow KG \\parallel BH$.<br>Mà $BH \\perp OA$ (cmt) $\\Rightarrow KG \\perp HA$.<br>Lại có $HG \\perp AK$ (do $HD \\perp AB$, với $G \\in HD$ và $K \\in AB$).<br>Trong $\\triangle HKA$, hai đường cao $KG$ và $HG$ cắt nhau tại $G$, nên $G$ là trực tâm của $\\triangle HKA \\Rightarrow AG \\perp HK$ $(4)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(3)$ và $(4)$ suy ra $AG \\perp DC$. Vì $E$ là giao điểm của $AF$ (tức $AG$) với $CD$ nên $AE \\perp CE$ tại $E$, hay $\\widehat{CEA} = 90^\\circ$.<br>Xét $\\triangle CHA$ vuông tại $H$ và $\\triangle CEA$ vuông tại $E$ có chung cạnh huyền $AC$.<br>Suy ra bốn điểm $C, H, E, A$ cùng thuộc đường tròn đường kính $AC$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Dùng $OB = OC = R$ và $AB = AC$ để suy ra $OA$ là đường trung trực của $BC$. Khi đó $H$ là trung điểm $BC$, còn $O$ là trung điểm đường kính $BS$ — vậy $OH$ là đường gì của $\\triangle BSC$?",
+        "Thay $BC = 2BH$ và $SC = 2OH$ vào hệ thức cần chứng minh để rút gọn thành $BH^2 = HO \\cdot HA$. Sau đó xét hai tam giác vuông $\\triangle HBO$ và $\\triangle HAB$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Muốn liên hệ bán kính nội tiếp $r$ với đoạn thẳng trên $OA$, hãy chứng minh $I$ chính là tâm đường tròn nội tiếp $\\triangle ABC$. Đã có $AI$ là phân giác $\\widehat{BAC}$, em cần chứng minh thêm $CI$ là phân giác góc nào?",
+        "Dùng $\\triangle OCI$ cân tại $O$ và hai góc cùng phụ với $\\widehat{OCI} = \\widehat{OIC}$ để chứng minh $\\widehat{ICA} = \\widehat{ICH}$. Từ $IH = r$ và $OH < OB = OI$, suy ra $OH = R - r$ rồi thay vào $CS = 2 \\cdot OH$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Đã có $\\widehat{CHA} = 90^\\circ$, nên ta dự đoán $\\widehat{CEA} = 90^\\circ$ (tức $AF \\perp CD$). Gọi $G = AF \\cap HD$, dùng $HD \\parallel OB$ và Hệ quả định lí Thalès để chứng minh $G$ là trung điểm $HD$.",
+        "Lấy thêm $K$ là trung điểm $BD$. Khi đó $KH$ là đường trung bình $\\triangle BDC$ ($KH \\parallel DC$) còn $KG$ là đường trung bình $\\triangle BDH$ ($KG \\parallel BH \\perp HA$). Hãy chỉ ra $G$ là trực tâm $\\triangle HKA$ để suy ra $AG \\perp HK$, từ đó $AG \\perp DC$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_47_manim_hd.mp4",
+    "tieuDe": "Bài 47 · Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+    "thoiLuong": "07:41",
+    "thoiLuongGiay": 461.02,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài Bài 47"
+      },
+      {
+        "giay": 46,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 76,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 112,
+        "ten": "Câu a · Sơ đồ phân tích"
+      },
+      {
+        "giay": 154,
+        "ten": "Câu a · Lời giải chi tiết",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 208,
+        "ten": "Câu b · Sơ đồ phân tích"
+      },
+      {
+        "giay": 244,
+        "ten": "Câu b · Lời giải chi tiết",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 301,
+        "ten": "Câu c · Sơ đồ phân tích"
+      },
+      {
+        "giay": 354,
+        "ten": "Câu c · Lời giải chi tiết",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 424,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

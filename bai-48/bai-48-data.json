@@ -1,0 +1,765 @@
+{
+  "ma": "bai-48",
+  "soThuTu": 48,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 48 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và diện tích tam giác HFI",
+  "tenNgan": "Bài 48 — Hai tiếp tuyến, tứ giác nội tiếp và diện tích",
+  "chuDe": "Đường tròn, Tiếp tuyến & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính OM, góc bằng nhau qua tam giác đồng dạng, trung điểm của đoạn thẳng và tính diện tích tam giác theo R.",
+  "deBai": {
+    "moDau": "Từ một điểm $M$ nằm ngoài $(O; R)$, kẻ hai tiếp tuyến $MA, MB$ với đường tròn ($A, B$ là hai tiếp điểm). Đoạn thẳng $OM$ cắt $AB$ tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: tứ giác $MAOB$ nội tiếp và $OM$ vuông góc với $AB$ tại $H$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Vẽ đường kính $AC$ của đường tròn $(O)$. $MC$ cắt $(O)$ tại $D$, $BD$ cắt $OM$ tại $I$. Chứng minh: $\\widehat{MHD} = \\widehat{MCO}$ và $I$ là trung điểm của $MH$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Vẽ $HN$ vuông góc với $MA$ tại $N$. Từ $M$ kẻ đường thẳng vuông góc $BN$ tại $E$, $ME$ cắt $OA$ tại $F$. Chứng minh: $F$ là trung điểm của $OA$. Giả sử $MA = R\\sqrt{3}$, tính diện tích $\\triangle HFI$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "M": [
+        2.0,
+        0.0
+      ],
+      "A": [
+        0.5,
+        0.866
+      ],
+      "B": [
+        0.5,
+        -0.866
+      ],
+      "H": [
+        0.5,
+        0.0
+      ],
+      "C": [
+        -0.5,
+        -0.866
+      ],
+      "D": [
+        0.9286,
+        -0.3712
+      ],
+      "I": [
+        1.25,
+        0.0
+      ],
+      "N": [
+        0.875,
+        0.6495
+      ],
+      "E": [
+        0.7885,
+        0.2998
+      ],
+      "F": [
+        0.25,
+        0.433
+      ],
+      "K": [
+        0.25,
+        0.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $MAOB$ nội tiếp",
+      "moTa": "Khai thác hai góc vuông tạo bởi tiếp tuyến và bán kính để xác định đường tròn đường kính $OM$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $MAOB$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$M, A, O, B$ cùng thuộc đường tròn đường kính $OM$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_mao",
+          "content": "$\\triangle MAO$ vuông tại $A$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_mbo",
+          "content": "$\\triangle MBO$ vuông tại $B$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$MA \\perp OA$ tại $A$ (tính chất tiếp tuyến)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "$MB \\perp OB$ tại $B$ (tính chất tiếp tuyến)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_mao"
+        ],
+        [
+          "a1_gt2",
+          "a1_mbo"
+        ],
+        [
+          "a1_mao",
+          "a1_4d"
+        ],
+        [
+          "a1_mbo",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_mao",
+        "a1_mbo",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_gt2",
+        "a1_mao",
+        "a1_mbo",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $OM \\perp AB$ tại $H$",
+      "moTa": "Chứng minh $OM$ là đường trung trực của đoạn thẳng $AB$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$OM \\perp AB$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_tt",
+          "content": "$OM$ là đường trung trực của $AB$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_m",
+          "content": "$MA = MB$ (hai tiếp tuyến cắt nhau)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_o",
+          "content": "$OA = OB = R$ (bán kính $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_m",
+          "a2_tt"
+        ],
+        [
+          "a2_o",
+          "a2_tt"
+        ],
+        [
+          "a2_tt",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_tt",
+        "a2_m",
+        "a2_o"
+      ],
+      "forward": [
+        "a2_m",
+        "a2_o",
+        "a2_tt",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{MHD} = \\widehat{MCO}$",
+      "moTa": "Dùng hệ thức chung $MA^2 = MD \\cdot MC = MH \\cdot MO$ để lập cặp tam giác đồng dạng theo trường hợp c–g–c.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{MHD} = \\widehat{MCO}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle MHD \\backsim \\triangle MCO$ (c–g–c)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ts",
+          "content": "$\\dfrac{MH}{MC} = \\dfrac{MD}{MO}$ (và $\\widehat{OMC}$ chung)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_ma1",
+          "content": "$MD \\cdot MC = MA^2$ ($\\triangle MDA \\backsim \\triangle MAC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_ma2",
+          "content": "$MH \\cdot MO = MA^2$ ($\\triangle MHA \\backsim \\triangle MAO$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{MDA} = \\widehat{MAC} = 90^\\circ$ ($AC$ là đường kính)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{MHA} = \\widehat{MAO} = 90^\\circ$ (câu a)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_ma1"
+        ],
+        [
+          "b1_g2",
+          "b1_ma2"
+        ],
+        [
+          "b1_ma1",
+          "b1_ts"
+        ],
+        [
+          "b1_ma2",
+          "b1_ts"
+        ],
+        [
+          "b1_ts",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_dd",
+        "b1_ts",
+        "b1_ma1",
+        "b1_ma2",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_ma1",
+        "b1_ma2",
+        "b1_ts",
+        "b1_dd",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $I$ là trung điểm của $MH$",
+      "moTa": "Biểu diễn cả $IH^2$ và $IM^2$ cùng bằng tích $ID \\cdot IB$ qua hai cặp tam giác đồng dạng.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$I$ là trung điểm của $MH$ ($IH = IM$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_eq",
+          "content": "$IH^2 = IM^2$ (cùng bằng $ID \\cdot IB$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ih",
+          "content": "$IH^2 = ID \\cdot IB$ ($\\triangle IHD \\backsim \\triangle IBH$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_im",
+          "content": "$IM^2 = ID \\cdot IB$ ($\\triangle IMD \\backsim \\triangle IBM$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{IHD} = \\widehat{MCO} = \\widehat{DCA} = \\widehat{DBA} = \\widehat{IBH}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{MDI} = \\widehat{BDC} = \\widehat{BAC} = \\widehat{BAO} = \\widehat{OMB} = \\widehat{IMB}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_ih"
+        ],
+        [
+          "b2_g2",
+          "b2_im"
+        ],
+        [
+          "b2_ih",
+          "b2_eq"
+        ],
+        [
+          "b2_im",
+          "b2_eq"
+        ],
+        [
+          "b2_eq",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_eq",
+        "b2_ih",
+        "b2_im",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_ih",
+        "b2_im",
+        "b2_eq",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $F$ là trung điểm của $OA$",
+      "moTa": "Chuyển tỷ số cạnh từ cặp $\\triangle ANB \\backsim \\triangle OFM$ sang cặp $\\triangle AHN \\backsim \\triangle AOM$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$F$ là trung điểm của $OA$ ($OF = \\dfrac{1}{2}OA$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_of",
+          "content": "$\\dfrac{OF}{OM} = \\dfrac{AN}{AB} = \\dfrac{AN}{2AH} = \\dfrac{OA}{2OM}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_d1",
+          "content": "$\\triangle ANB \\backsim \\triangle OFM$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_d2",
+          "content": "$\\triangle AHN \\backsim \\triangle AOM$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$BEHM$ nội tiếp $\\Rightarrow \\widehat{ABN} = \\widehat{OMF}$; $\\widehat{BAN} = \\widehat{FOM}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$\\widehat{HNA}=\\widehat{MAO}=90^\\circ$, $\\widehat{HAN}=\\widehat{AOM}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_d1"
+        ],
+        [
+          "c1_g2",
+          "c1_d2"
+        ],
+        [
+          "c1_d1",
+          "c1_of"
+        ],
+        [
+          "c1_d2",
+          "c1_of"
+        ],
+        [
+          "c1_of",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_of",
+        "c1_d1",
+        "c1_d2",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_d1",
+        "c1_d2",
+        "c1_of",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle HFI$ theo $R$ khi $MA = R\\sqrt{3}$",
+      "moTa": "Kẻ đường cao $FK \\perp OM$ rồi tính $FK$ và đáy $HI$ theo góc $30^\\circ$ của $\\triangle AMO$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle HFI} = \\dfrac{1}{2} FK \\cdot HI = \\dfrac{3\\sqrt{3}R^2}{32}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_fk",
+          "content": "$FK = \\dfrac{1}{2}AH = \\dfrac{R\\sqrt{3}}{4}$ ($FK \\parallel AH$, $F$ trung điểm $OA$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_hi",
+          "content": "$HI = \\dfrac{1}{2}HM = \\dfrac{3R}{4}$ ($I$ trung điểm $MH$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ahm",
+          "content": "$\\triangle AHM$ vuông tại $H \\Rightarrow AH = \\dfrac{R\\sqrt{3}}{2},\\; HM = \\dfrac{3R}{2}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_amo",
+          "content": "$\\triangle AMO$ vuông tại $A$: $\\tan\\widehat{AMO} = \\dfrac{OA}{AM} = \\dfrac{1}{\\sqrt{3}} \\Rightarrow \\widehat{AMO} = 30^\\circ$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_amo",
+          "c2_ahm"
+        ],
+        [
+          "c2_ahm",
+          "c2_fk"
+        ],
+        [
+          "c2_ahm",
+          "c2_hi"
+        ],
+        [
+          "c2_fk",
+          "c2_kl"
+        ],
+        [
+          "c2_hi",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_fk",
+        "c2_hi",
+        "c2_ahm",
+        "c2_amo"
+      ],
+      "forward": [
+        "c2_amo",
+        "c2_ahm",
+        "c2_fk",
+        "c2_hi",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $MAOB$ nội tiếp và $OM \\perp AB$ tại $H$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $MAOB$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $MA, MB$ là hai tiếp tuyến của $(O)$ lần lượt tại $A, B$ nên $MA \\perp OA$ và $MB \\perp OB$ (tính chất tiếp tuyến), suy ra $\\widehat{MAO} = 90^\\circ$ và $\\widehat{MBO} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MAO$ vuông tại $A$ nên $A$ thuộc đường tròn đường kính $OM$ $(1)$.<br>Xét $\\triangle MBO$ vuông tại $B$ nên $B$ thuộc đường tròn đường kính $OM$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $M, A, O, B$ cùng thuộc đường tròn đường kính $OM$. Vậy tứ giác $MAOB$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $OM \\perp AB$ tại $H$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $MA = MB$ (tính chất hai tiếp tuyến cắt nhau) và $OA = OB = R$ (bán kính đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $OM$ là đường trung trực của đoạn thẳng $AB$.<br>Mà $OM$ cắt $AB$ tại $H$ nên $OM \\perp AB$ tại $H$ (và $H$ là trung điểm của $AB$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{MHD} = \\widehat{MCO}$ và $I$ là trung điểm của $MH$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{MHD} = \\widehat{MCO}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AC$ là đường kính của $(O)$ và $D \\in (O)$ nên $\\widehat{ADC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn). Do $D \\in MC$ nên $\\widehat{MDA} = 90^\\circ$. Mặt khác $MA \\perp AC$ nên $\\widehat{MAC} = 90^\\circ$.<br>Xét $\\triangle MDA$ và $\\triangle MAC$ có: $\\widehat{AMD}$ chung và $\\widehat{MDA} = \\widehat{MAC} = 90^\\circ$, suy ra $\\triangle MDA \\backsim \\triangle MAC$ (g–g) $\\Rightarrow \\dfrac{MD}{MA} = \\dfrac{MA}{MC} \\Rightarrow MA^2 = MD \\cdot MC$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MHA$ và $\\triangle MAO$ có: $\\widehat{AMO}$ chung và $\\widehat{MHA} = \\widehat{MAO} = 90^\\circ$, suy ra $\\triangle MHA \\backsim \\triangle MAO$ (g–g) $\\Rightarrow \\dfrac{MH}{MA} = \\dfrac{MA}{MO} \\Rightarrow MA^2 = MH \\cdot MO$ $(4)$.<br>Từ $(3)$ và $(4)$ suy ra $MD \\cdot MC = MH \\cdot MO \\Rightarrow \\dfrac{MH}{MC} = \\dfrac{MD}{MO}$.<br>Xét $\\triangle MHD$ và $\\triangle MCO$ có $\\widehat{OMC}$ chung và $\\dfrac{MH}{MC} = \\dfrac{MD}{MO}$, suy ra $\\triangle MHD \\backsim \\triangle MCO$ (c–g–c) $\\Rightarrow \\widehat{MHD} = \\widehat{MCO}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $I$ là trung điểm của $MH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{MCO} = \\widehat{DCA} = \\widehat{DBA} = \\widehat{DBH}$ (hai góc nội tiếp cùng chắn cung $AD$ của $(O)$). Kết hợp với $\\widehat{MHD} = \\widehat{MCO}$ suy ra $\\widehat{IHD} = \\widehat{MHD} = \\widehat{DBH} = \\widehat{IBH}$.<br>Xét $\\triangle IHD$ và $\\triangle IBH$ có $\\widehat{HID}$ chung và $\\widehat{IHD} = \\widehat{IBH}$, suy ra $\\triangle IHD \\backsim \\triangle IBH$ (g–g) $\\Rightarrow \\dfrac{IH}{IB} = \\dfrac{ID}{IH} \\Rightarrow IH^2 = ID \\cdot IB$ $(5)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{MDI} = \\widehat{BDC}$ (đối đỉnh), $\\widehat{BDC} = \\widehat{BAC}$ (hai góc nội tiếp cùng chắn cung $BC$ của $(O)$), và $\\widehat{BAC} = \\widehat{BAO} = \\widehat{OMB} = \\widehat{IMB}$ (hai góc nội tiếp cùng chắn cung $OB$ của đường tròn đường kính $OM$). Suy ra $\\widehat{MDI} = \\widehat{IMB}$.<br>Xét $\\triangle IMD$ và $\\triangle IBM$ có $\\widehat{BIM}$ chung và $\\widehat{MDI} = \\widehat{IMB}$, suy ra $\\triangle IMD \\backsim \\triangle IBM$ (g–g) $\\Rightarrow \\dfrac{IM}{IB} = \\dfrac{ID}{IM} \\Rightarrow IM^2 = ID \\cdot IB$ $(6)$.<br>Từ $(5)$ và $(6)$ suy ra $IH^2 = IM^2 \\Rightarrow IH = IM$. Vì $I$ nằm giữa $M$ và $H$ nên $I$ là trung điểm của $MH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $F$ là trung điểm của $OA$ và tính diện tích $\\triangle HFI$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $F$ là trung điểm của $OA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle BEM$ vuông tại $E$ ($ME \\perp BN$) và $\\triangle BHM$ vuông tại $H$ ($OM \\perp AB$) nên bốn điểm $B, E, H, M$ cùng thuộc đường tròn đường kính $BM$.<br>Suy ra $\\widehat{ABN} = \\widehat{HBE} = \\widehat{HME} = \\widehat{OMF}$ (hai góc nội tiếp cùng chắn cung $EH$ của đường tròn đường kính $BM$).<br>Mặt khác $\\widehat{BAN} = \\widehat{FOM}$ vì cùng phụ với $\\widehat{OAB}$ (do $\\widehat{MAO} = 90^\\circ$ và $\\widehat{AHO} = 90^\\circ$).<br>Xét $\\triangle ANB$ và $\\triangle OFM$ có $\\widehat{ABN} = \\widehat{OMF}$ và $\\widehat{BAN} = \\widehat{FOM}$, suy ra $\\triangle ANB \\backsim \\triangle OFM$ (g–g) $\\Rightarrow \\dfrac{AN}{OF} = \\dfrac{AB}{OM} \\Rightarrow \\dfrac{OF}{OM} = \\dfrac{AN}{AB} = \\dfrac{AN}{2AH}$ $(7)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AHN$ và $\\triangle AOM$ có $\\widehat{HNA} = \\widehat{MAO} = 90^\\circ$ và $\\widehat{HAN} = \\widehat{AOM}$ (cùng phụ với $\\widehat{OAH}$), suy ra $\\triangle AHN \\backsim \\triangle AOM$ (g–g) $\\Rightarrow \\dfrac{AN}{OA} = \\dfrac{AH}{OM} \\Rightarrow \\dfrac{AN}{AH} = \\dfrac{OA}{OM}$ $(8)$.<br>Từ $(7)$ và $(8)$ suy ra $\\dfrac{OF}{OM} = \\dfrac{OA}{2OM} \\Rightarrow OF = \\dfrac{1}{2}OA$. Mà $F$ thuộc đoạn $OA$ nên $F$ là trung điểm của $OA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích $\\triangle HFI$ theo $R$ khi $MA = R\\sqrt{3}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AMO$ vuông tại $A$ có $\\tan\\widehat{AMO} = \\dfrac{OA}{AM} = \\dfrac{R}{R\\sqrt{3}} = \\dfrac{1}{\\sqrt{3}} \\Rightarrow \\widehat{AMO} = 30^\\circ$.<br>Xét $\\triangle AHM$ vuông tại $H$ có: $AH = AM \\cdot \\sin 30^\\circ = R\\sqrt{3} \\cdot \\dfrac{1}{2} = \\dfrac{R\\sqrt{3}}{2}$ và $HM = AM \\cdot \\cos 30^\\circ = R\\sqrt{3} \\cdot \\dfrac{\\sqrt{3}}{2} = \\dfrac{3R}{2}$.<br>Vì $I$ là trung điểm của $MH$ nên $HI = \\dfrac{1}{2}HM = \\dfrac{3R}{4}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Kẻ $FK \\perp OM$ tại $K$. Trong $\\triangle AHO$ có $FK \\parallel AH$ (cùng vuông góc với $OM$) và $F$ là trung điểm của $OA$ nên $FK$ là đường trung bình của $\\triangle AHO$, suy ra $FK = \\dfrac{1}{2}AH = \\dfrac{R\\sqrt{3}}{4}$.<br>Vậy diện tích $\\triangle HFI$ là: $S_{\\triangle HFI} = \\dfrac{1}{2} FK \\cdot HI = \\dfrac{1}{2} \\cdot \\dfrac{R\\sqrt{3}}{4} \\cdot \\dfrac{3R}{4} = \\dfrac{3\\sqrt{3}R^2}{32}$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Tiếp tuyến $MA, MB$ vuông góc với các bán kính $OA, OB$ tạo ra hai tam giác vuông nào có chung cạnh huyền $OM$?",
+        "So sánh độ dài $MA$ với $MB$, và $OA$ với $OB$ để chỉ ra $OM$ là đường trung trực của dây $AB$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $MA^2 = MD \\cdot MC$ và $MA^2 = MH \\cdot MO$ bằng hai cặp tam giác vuông đồng dạng để suy ra $\\triangle MHD \\backsim \\triangle MCO$.",
+        "Để chứng minh $IH = IM$, hãy chứng minh cả $IH^2$ và $IM^2$ cùng bằng tích $ID \\cdot IB$ thông qua $\\triangle IHD \\backsim \\triangle IBH$ và $\\triangle IMD \\backsim \\triangle IBM$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh tứ giác $BEHM$ nội tiếp đường tròn đường kính $BM$ để suy ra $\\widehat{ABN} = \\widehat{OMF}$, rồi xét $\\triangle ANB \\backsim \\triangle OFM$ kết hợp $\\triangle AHN \\backsim \\triangle AOM$.",
+        "Từ $\\triangle AMO$ vuông tại $A$ tính được $\\widehat{AMO} = 30^\\circ$, suy ra $AH, HM, HI$. Kẻ $FK \\perp OM$ để dùng đường trung bình $FK = \\dfrac{1}{2}AH$ tính $S_{\\triangle HFI}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_48_manim_web.mp4",
+    "tieuDe": "Bài 48 · Hai tiếp tuyến, tứ giác nội tiếp và diện tích tam giác HFI",
+    "thoiLuong": "10:07",
+    "thoiLuongGiay": 606.68,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 49,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 100,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 145,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 183,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 237,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 305,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 393,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 457,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 554,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "ma": "bai-50",
+  "soThuTu": 50,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 50 — Hai tiếp tuyến cắt nhau, tam giác đồng dạng và diện tích phần chung hai đường tròn",
+  "tenNgan": "Bài 50 — Tiếp tuyến, tứ giác nội tiếp và phần chung hai đường tròn",
+  "chuDe": "Đường tròn · Tiếp tuyến · Phần chung hai đường tròn",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh bốn điểm cùng thuộc đường tròn tâm I, song song, đẳng thức tích qua tam giác đồng dạng và tính diện tích phần chung hai đường tròn bằng nhau.",
+  "deBai": {
+    "moDau": "Từ điểm $M$ nằm ngoài đường tròn $(O; R)$, vẽ hai tiếp tuyến $MA, MB$ của $(O)$ ($A, B$ là các tiếp điểm). Gọi $H$ là giao điểm của $MO$ và $AB$; vẽ đường kính $AC$ của $(O)$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh bốn điểm $M, A, O, B$ cùng thuộc một đường tròn và xác định tâm $I$ của đường tròn này."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh $OM \\parallel BC$ và $AM \\cdot AC = OM \\cdot AB$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Cho $OM = 2R$. Tính diện tích phần chung của hai đường tròn $(O)$ và $(I)$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a (Ý 1) — Hai tam giác vuông chung cạnh huyền $MO$",
+      "moTa": "Từ tính chất tiếp tuyến vuông góc với bán kính, chỉ ra hai góc vuông tại $A$ và $B$ cùng nhìn đoạn $MO$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\triangle MAO, \\triangle MBO$ cùng nội tiếp đường tròn đường kính $MO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle MAO$ vuông tại $A$ ($MA \\perp OA$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle MBO$ vuông tại $B$ ($MB \\perp OB$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$MA, MB$ là hai tiếp tuyến của $(O)$ tại $A, B$ (gt)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_v1"
+        ],
+        [
+          "a1_gt",
+          "a1_v2"
+        ],
+        [
+          "a1_v1",
+          "a1_kl"
+        ],
+        [
+          "a1_v2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_v1",
+        "a1_v2",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_v1",
+        "a1_v2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a (Ý 2) — Xác định tâm $I$ của đường tròn qua $M, A, O, B$",
+      "moTa": "Bốn điểm cùng thuộc đường tròn đường kính $MO$, nên tâm là trung điểm $I$ của $MO$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Bốn điểm $M, A, O, B$ thuộc $(I; IO)$ với $I$ là trung điểm $MO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_r",
+          "content": "$IM = IO = IA = IB = \\dfrac{MO}{2}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_g",
+          "content": "$\\triangle MAO, \\triangle MBO$ vuông chung cạnh huyền $MO$ (Ý 1)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g",
+          "a2_r"
+        ],
+        [
+          "a2_r",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_r",
+        "a2_g"
+      ],
+      "forward": [
+        "a2_g",
+        "a2_r",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $OM \\parallel BC$",
+      "moTa": "Chứng minh hai đường thẳng $OM$ và $BC$ cùng vuông góc với dây $AB$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$OM \\parallel BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_l1",
+          "content": "$OM \\perp AB$ tại $H$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_r1",
+          "content": "$BC \\perp AB$ ($\\widehat{ABC} = 90^\\circ$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_l2",
+          "content": "$OM$ là đường trung trực của $AB$ ($OA = OB = R$, $MA = MB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_r2",
+          "content": "$\\widehat{ABC}$ là góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AC$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_l2",
+          "b1_l1"
+        ],
+        [
+          "b1_r2",
+          "b1_r1"
+        ],
+        [
+          "b1_l1",
+          "b1_kl"
+        ],
+        [
+          "b1_r1",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_l1",
+        "b1_r1",
+        "b1_l2",
+        "b1_r2"
+      ],
+      "forward": [
+        "b1_l2",
+        "b1_l1",
+        "b1_r2",
+        "b1_r1",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AM \\cdot AC = OM \\cdot AB$",
+      "moTa": "Đưa đẳng thức tích về tỉ lệ thức và chọn đúng cặp tam giác đồng dạng theo trường hợp góc – góc.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AM \\cdot AC = OM \\cdot AB$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_tl",
+          "content": "$\\dfrac{MO}{AC} = \\dfrac{MA}{AB}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle MOA \\backsim \\triangle ACB$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{MAO} = \\widehat{ABC} = 90^\\circ$ (cmt)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{MOA} = \\widehat{ACB}$ (hai góc đồng vị, do $OM \\parallel BC$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_tl"
+        ],
+        [
+          "b2_tl",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_tl",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_tl",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c (Ý 1) — Xác định $\\widehat{AOB}$ và độ dài $OH, AB$",
+      "moTa": "Khi $OM = 2R$, hai tam giác $\\triangle OAI, \\triangle OBI$ đều cạnh $R$ nên $\\widehat{AOB} = 120^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\widehat{AOB} = 120^\\circ$, $OH = \\dfrac{R}{2}$, $AB = R\\sqrt{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_s1",
+          "content": "$\\widehat{AOI} = \\widehat{BOI} = 60^\\circ \\Rightarrow \\widehat{AOB} = 120^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_s2",
+          "content": "$OH = \\dfrac{OI}{2} = \\dfrac{R}{2}$, $AH = \\dfrac{R\\sqrt{3}}{2} \\Rightarrow AB = R\\sqrt{3}$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g",
+          "content": "$OM = 2R \\Rightarrow OI = IA = IB = OA = OB = R$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g",
+          "c1_s1"
+        ],
+        [
+          "c1_g",
+          "c1_s2"
+        ],
+        [
+          "c1_s1",
+          "c1_kl"
+        ],
+        [
+          "c1_s2",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_s1",
+        "c1_s2",
+        "c1_g"
+      ],
+      "forward": [
+        "c1_g",
+        "c1_s1",
+        "c1_s2",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c (Ý 2) — Tính diện tích phần chung của $(O)$ và $(I)$",
+      "moTa": "Do hai đường tròn bằng nhau đối xứng qua dây chung $AB$, phần chung bằng $2$ lần một hình viên phân.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S = 2\\left(S_{\\text{quạt }OAB} - S_{\\triangle OAB}\\right) = \\dfrac{4\\pi - 3\\sqrt{3}}{6}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_q",
+          "content": "$S_{\\text{quạt }OAB} = \\dfrac{\\pi R^2 \\cdot 120}{360} = \\dfrac{\\pi R^2}{3}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_t",
+          "content": "$S_{\\triangle OAB} = \\dfrac{1}{2}OH \\cdot AB = \\dfrac{R^2\\sqrt{3}}{4}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_g",
+          "content": "$\\widehat{AOB} = 120^\\circ$, $OH = \\dfrac{R}{2}$, $AB = R\\sqrt{3}$ (Ý 1)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_g",
+          "c2_q"
+        ],
+        [
+          "c2_g",
+          "c2_t"
+        ],
+        [
+          "c2_q",
+          "c2_kl"
+        ],
+        [
+          "c2_t",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_q",
+        "c2_t",
+        "c2_g"
+      ],
+      "forward": [
+        "c2_g",
+        "c2_q",
+        "c2_t",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh bốn điểm $M, A, O, B$ cùng thuộc một đường tròn và xác định tâm $I$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $M, A, O, B$ cùng thuộc đường tròn đường kính $MO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $MA$ là tiếp tuyến của đường tròn $(O)$ tại tiếp điểm $A$ nên $MA \\perp OA$ tại $A$, suy ra $\\widehat{MAO} = 90^\\circ$.<br>Do đó $\\triangle MAO$ vuông tại $A$, nên $\\triangle MAO$ nội tiếp đường tròn đường kính $MO$. $(1)$",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tương tự, vì $MB$ là tiếp tuyến của đường tròn $(O)$ tại tiếp điểm $B$ nên $MB \\perp OB$ tại $B$, suy ra $\\widehat{MBO} = 90^\\circ$.<br>Do đó $\\triangle MBO$ vuông tại $B$, nên $\\triangle MBO$ nội tiếp đường tròn đường kính $MO$. $(2)$",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $M, A, O, B$ cùng thuộc đường tròn đường kính $MO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Xác định tâm $I$ của đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Đường tròn đi qua bốn điểm $M, A, O, B$ nhận đoạn thẳng $MO$ làm đường kính, nên tâm $I$ của đường tròn này là trung điểm của đoạn thẳng $MO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $OM \\parallel BC$ và $AM \\cdot AC = OM \\cdot AB$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OM \\parallel BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OA = OB = R$ và $MA = MB$ (tính chất hai tiếp tuyến cắt nhau của $(O)$).<br>Suy ra $OM$ là đường trung trực của đoạn thẳng $AB$, nên $OM \\perp AB$ tại $H$. $(3)$",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{ABC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AC$), suy ra $BC \\perp AB$. $(4)$<br>Từ $(3)$ và $(4)$ suy ra $OM \\parallel BC$ (cùng vuông góc với $AB$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AM \\cdot AC = OM \\cdot AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MOA$ và $\\triangle ACB$ có:<br>• $\\widehat{MAO} = \\widehat{ABC} = 90^\\circ$ (chứng minh trên);<br>• $\\widehat{MOA} = \\widehat{ACB}$ (hai góc đồng vị, do $OM \\parallel BC$).<br>Suy ra $\\triangle MOA \\backsim \\triangle ACB$ (g–g).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle MOA \\backsim \\triangle ACB$ suy ra $\\dfrac{MO}{AC} = \\dfrac{MA}{AB}$ (tỉ số các cạnh tương ứng).<br>Nhân chéo ta được $AM \\cdot AC = OM \\cdot AB$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Cho $OM = 2R$. Tính diện tích phần chung của hai đường tròn $(O)$ và $(I)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Xác định góc ở tâm $\\widehat{AOB}$ và độ dài $OH, AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $I$ là trung điểm của $MO$ và $OM = 2R$ nên $OI = IA = IB = \\dfrac{OM}{2} = R$.<br>Mà $OA = OB = R$, suy ra $OA = OI = IA = R$ và $OB = OI = IB = R$.<br>Do đó $\\triangle OAI$ và $\\triangle OBI$ đều cạnh $R$, nên $\\widehat{AOI} = \\widehat{BOI} = 60^\\circ \\Rightarrow \\widehat{AOB} = 120^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $OM$ là đường trung trực của $AB$ nên $H$ là trung điểm của $AB$ ($AB = 2AH$) và $AH \\perp OI$ tại $H$.<br>Trong tam giác đều $OAI$, đường cao $AH$ đồng thời là đường trung tuyến nên $OH = \\dfrac{OI}{2} = \\dfrac{R}{2}$.<br>Áp dụng định lí Pythagore trong $\\triangle AHO$ vuông tại $H$: $AH = \\sqrt{OA^2 - OH^2} = \\sqrt{R^2 - \\dfrac{R^2}{4}} = \\dfrac{R\\sqrt{3}}{2} \\Rightarrow AB = 2AH = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích phần chung của hai đường tròn $(O)$ và $(I)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Diện tích hình quạt tròn $OAB$ (góc ở tâm $120^\\circ$) của $(O; R)$ là:<br>$S_{\\text{quạt }OAB} = \\dfrac{\\pi R^2 \\cdot 120}{360} = \\dfrac{\\pi R^2}{3}$.<br>Diện tích tam giác $OAB$ là:<br>$S_{\\triangle OAB} = \\dfrac{1}{2} \\cdot OH \\cdot AB = \\dfrac{1}{2} \\cdot \\dfrac{R}{2} \\cdot R\\sqrt{3} = \\dfrac{R^2\\sqrt{3}}{4}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Hai đường tròn $(O; R)$ và $(I; R)$ bằng nhau, cắt nhau tại $A$ và $B$ nên phần chung của hai đường tròn gồm hai hình viên phân bằng nhau đối xứng qua dây chung $AB$.<br>Vậy diện tích phần chung cần tìm là:<br>$S = 2\\left(S_{\\text{quạt }OAB} - S_{\\triangle OAB}\\right) = 2\\left(\\dfrac{\\pi R^2}{3} - \\dfrac{R^2\\sqrt{3}}{4}\\right) = \\dfrac{4\\pi - 3\\sqrt{3}}{6}R^2$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Tiếp tuyến $MA, MB$ vuông góc với bán kính tại tiếp điểm nên $\\triangle MAO$ và $\\triangle MBO$ vuông ở đâu?",
+        "Hai tam giác vuông có chung cạnh huyền $MO$ cùng nội tiếp đường tròn đường kính nào, tâm là điểm nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $OM \\perp AB$ (tính chất đường trung trực) và $BC \\perp AB$ (góc nội tiếp chắn nửa đường tròn), từ đó suy ra $OM \\parallel BC$.",
+        "Để có $AM \\cdot AC = OM \\cdot AB$, hãy lập tỉ lệ thức $\\dfrac{MO}{AC} = \\dfrac{MA}{AB}$ và chứng minh $\\triangle MOA \\backsim \\triangle ACB$ (g–g)."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Khi $OM = 2R$, bán kính đường tròn $(I)$ là $R_{(I)} = \\dfrac{OM}{2} = R$, nên $(O; R)$ và $(I; R)$ là hai đường tròn bằng nhau.",
+        "Chứng minh $\\triangle OAI$ và $\\triangle OBI$ đều cạnh $R$ để suy ra $\\widehat{AOB} = 120^\\circ$, $OH = \\dfrac{R}{2}$ và $AB = R\\sqrt{3}$.",
+        "Phần chung của $(O)$ và $(I)$ gồm hai hình viên phân bằng nhau đối xứng qua dây chung $AB$: $S = 2\\left(S_{\\text{quạt }OAB} - S_{\\triangle OAB}\\right)$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_50_manim_huong_dan.mp4",
+    "tieuDe": "Bài 50 · Tiếp tuyến, tứ giác nội tiếp và phần chung hai đường tròn",
+    "thoiLuong": "07:42",
+    "thoiLuongGiay": 462.17,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 43,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 85,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 129,
+        "ten": "Câu a · Sơ đồ phân tích"
+      },
+      {
+        "giay": 161,
+        "ten": "Câu a · Lời giải chi tiết",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 202,
+        "ten": "Câu b · Sơ đồ phân tích"
+      },
+      {
+        "giay": 250,
+        "ten": "Câu b · Lời giải chi tiết",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 312,
+        "ten": "Câu c · Sơ đồ phân tích"
+      },
+      {
+        "giay": 353,
+        "ten": "Câu c · Lời giải chi tiết",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 427,
+        "ten": "Một số sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "ma": "bai-46",
+  "soThuTu": 46,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 46 — Tiếp tuyến, cát tuyến, trung điểm CK và diện tích tam giác MCD",
+  "tenNgan": "Bài 46 — Tiếp tuyến, cát tuyến và diện tích tam giác MCD",
+  "chuDe": "Đường tròn, Tiếp tuyến & Hệ thức hình học",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính MO, hệ thức tiếp tuyến - cát tuyến, tam giác cân, trung điểm theo định lí Thalès và tính diện tích tam giác MCD theo R.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ và một điểm $M$ nằm ngoài đường tròn sao cho $OM = 2R$. Từ $M$ kẻ hai tiếp tuyến $MA, MC$ của đường tròn $(O)$ ($A, C$ là các tiếp điểm). Vẽ đường kính $AB$ của $(O)$ và cát tuyến $MDB$ ($D$ nằm giữa $M$ và $B$). Gọi $H$ là giao điểm của $OM$ và $AC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $MAOC$ nội tiếp và $MA^2 = MD \\cdot MB$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kéo dài $BC$ cắt $MA$ tại $F$, kẻ $CK \\perp AB$ tại $K$. Gọi $I$ là giao điểm của $MB$ và $CK$. Chứng minh $\\triangle MCF$ cân và $I$ là trung điểm của $CK$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tính độ dài đoạn thẳng $MB$, $MD$ theo $R$ và tính diện tích tam giác $MCD$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $MAOC$ nội tiếp",
+      "moTa": "Hai tam giác vuông cùng có cạnh huyền $MO$ nên bốn đỉnh cùng thuộc đường tròn đường kính $MO$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $MAOC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$M, A, O, C$ cùng thuộc đường tròn đường kính $MO$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_mao",
+          "content": "$\\triangle MAO$ nội tiếp đường tròn đường kính $MO$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_mco",
+          "content": "$\\triangle MCO$ nội tiếp đường tròn đường kính $MO$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle MAO$ vuông tại $A$ (do $MA \\perp OA$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle MCO$ vuông tại $C$ (do $MC \\perp OC$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_mao"
+        ],
+        [
+          "a1_v2",
+          "a1_mco"
+        ],
+        [
+          "a1_mao",
+          "a1_4d"
+        ],
+        [
+          "a1_mco",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_mao",
+        "a1_mco",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_mao",
+        "a1_mco",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $MA^2 = MD \\cdot MB$",
+      "moTa": "Đưa đẳng thức tích về tỉ số cạnh của hai tam giác vuông đồng dạng $MAD$ và $MBA$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$MA^2 = MD \\cdot MB$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_ti",
+          "content": "$\\dfrac{MA}{MB} = \\dfrac{MD}{MA}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_dd",
+          "content": "$\\triangle MAD \\backsim \\triangle MBA$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{AMB}$ là góc chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{MDA} = \\widehat{MAB} = 90^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$\\widehat{ADB} = 90^\\circ$ (chắn nửa $(O)$) và $MA \\perp AB$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_g2"
+        ],
+        [
+          "a2_g1",
+          "a2_dd"
+        ],
+        [
+          "a2_g2",
+          "a2_dd"
+        ],
+        [
+          "a2_dd",
+          "a2_ti"
+        ],
+        [
+          "a2_ti",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_ti",
+        "a2_dd",
+        "a2_g1",
+        "a2_g2",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_g1",
+        "a2_g2",
+        "a2_dd",
+        "a2_ti",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\triangle MCF$ cân tại $M$",
+      "moTa": "Chứng minh hai góc ở đáy $\\widehat{AFC}$ và $\\widehat{MCF}$ cùng phụ với hai góc bằng nhau của tam giác cân $MAC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle MCF$ cân tại $M$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_goc",
+          "content": "$\\widehat{AFC} = \\widehat{MCF}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_phu",
+          "content": "$\\widehat{AFC} = 90^\\circ - \\widehat{MAC}$ và $\\widehat{MCF} = 90^\\circ - \\widehat{MCA}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_can",
+          "content": "$\\widehat{MAC} = \\widehat{MCA}$ ($\\triangle MAC$ cân tại $M$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_v",
+          "content": "$\\widehat{ACB} = 90^\\circ \\Rightarrow \\triangle ACF$ vuông tại $C$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$MA = MC$ (tính chất hai tiếp tuyến cắt nhau)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_v",
+          "b1_phu"
+        ],
+        [
+          "b1_tt",
+          "b1_can"
+        ],
+        [
+          "b1_phu",
+          "b1_goc"
+        ],
+        [
+          "b1_can",
+          "b1_goc"
+        ],
+        [
+          "b1_goc",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_goc",
+        "b1_phu",
+        "b1_can",
+        "b1_v",
+        "b1_tt"
+      ],
+      "forward": [
+        "b1_v",
+        "b1_tt",
+        "b1_phu",
+        "b1_can",
+        "b1_goc",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $I$ là trung điểm của $CK$",
+      "moTa": "Kết hợp $CK \\parallel AF$ và $MF = MA$ với hệ quả định lí Thalès trong hai tam giác $MBF$ và $MBA$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$I$ là trung điểm của $CK$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_eq",
+          "content": "$CI = IK$ (với $I \\in CK$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{CI}{MF} = \\dfrac{IK}{MA}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_mf",
+          "content": "$MF = MA$ (cùng bằng $MC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$\\dfrac{CI}{MF} = \\dfrac{BI}{BM}$ (Thalès trong $\\triangle MBF$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_t2",
+          "content": "$\\dfrac{IK}{MA} = \\dfrac{BI}{BM}$ (Thalès trong $\\triangle MBA$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ss",
+          "content": "$CK \\parallel AF$ (cùng vuông góc với $AB$)",
+          "level": 4,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_ss",
+          "b2_t1"
+        ],
+        [
+          "b2_ss",
+          "b2_t2"
+        ],
+        [
+          "b2_t1",
+          "b2_ti"
+        ],
+        [
+          "b2_t2",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_eq"
+        ],
+        [
+          "b2_mf",
+          "b2_eq"
+        ],
+        [
+          "b2_eq",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_eq",
+        "b2_ti",
+        "b2_mf",
+        "b2_t1",
+        "b2_t2",
+        "b2_ss"
+      ],
+      "forward": [
+        "b2_ss",
+        "b2_t1",
+        "b2_t2",
+        "b2_ti",
+        "b2_mf",
+        "b2_eq",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài $MB$ và $MD$ theo $R$",
+      "moTa": "Dùng định lí Pythagore hai lần trong $\\triangle MAO$ và $\\triangle MAB$, sau đó áp dụng kết quả câu a.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$MB = R\\sqrt{7}$ và $MD = \\dfrac{3R\\sqrt{7}}{7}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_md",
+          "content": "$MD = \\dfrac{MA^2}{MB} = \\dfrac{3R^2}{R\\sqrt{7}} = \\dfrac{3R\\sqrt{7}}{7}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_mb",
+          "content": "$MB = \\sqrt{MA^2 + AB^2} = R\\sqrt{7}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_ht",
+          "content": "$MA^2 = MD \\cdot MB$ (câu a)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_ma",
+          "content": "$MA = \\sqrt{OM^2 - OA^2} = R\\sqrt{3}$ và $AB = 2R$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_ma",
+          "c1_mb"
+        ],
+        [
+          "c1_mb",
+          "c1_md"
+        ],
+        [
+          "c1_ht",
+          "c1_md"
+        ],
+        [
+          "c1_md",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_md",
+        "c1_mb",
+        "c1_ht",
+        "c1_ma"
+      ],
+      "forward": [
+        "c1_ma",
+        "c1_mb",
+        "c1_ht",
+        "c1_md",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích tam giác $MCD$ theo $R$",
+      "moTa": "Hạ đường cao $CP \\perp MB$ và $KQ \\perp MB$, chứng minh $CP = KQ$ nhờ $I$ là trung điểm $CK$, rồi tính $KQ$ bằng tam giác đồng dạng.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle MCD} = \\dfrac{3\\sqrt{3}}{28}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_s",
+          "content": "$S_{\\triangle MCD} = \\dfrac{1}{2}MD \\cdot CP$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_cp",
+          "content": "$CP = KQ = \\dfrac{R\\sqrt{3}}{2\\sqrt{7}}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_md",
+          "content": "$MD = \\dfrac{3R\\sqrt{7}}{7}$ (ý 1)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_eq",
+          "content": "$CP = KQ$ ($\\triangle IPC = \\triangle IQK$, ch–gn)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_kq",
+          "content": "$KQ = \\dfrac{MA \\cdot BK}{BM}$ ($\\triangle BQK \\backsim \\triangle BAM$, g–g)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_bk",
+          "content": "$OH = \\dfrac{R}{2} \\Rightarrow AC = R\\sqrt{3} \\Rightarrow BC = R \\Rightarrow BK = \\dfrac{R}{2}$",
+          "level": 4,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "c2_bk",
+          "c2_kq"
+        ],
+        [
+          "c2_eq",
+          "c2_cp"
+        ],
+        [
+          "c2_kq",
+          "c2_cp"
+        ],
+        [
+          "c2_cp",
+          "c2_s"
+        ],
+        [
+          "c2_md",
+          "c2_s"
+        ],
+        [
+          "c2_s",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_s",
+        "c2_cp",
+        "c2_md",
+        "c2_eq",
+        "c2_kq",
+        "c2_bk"
+      ],
+      "forward": [
+        "c2_bk",
+        "c2_eq",
+        "c2_kq",
+        "c2_cp",
+        "c2_md",
+        "c2_s",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $MAOC$ nội tiếp và $MA^2 = MD \\cdot MB$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $MAOC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $MA$ là tiếp tuyến của $(O)$ tại $A$ nên $MA \\perp OA$, suy ra $\\triangle MAO$ vuông tại $A$. Do đó $\\triangle MAO$ nội tiếp đường tròn đường kính $MO$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $MC$ là tiếp tuyến của $(O)$ tại $C$ nên $MC \\perp OC$, suy ra $\\triangle MCO$ vuông tại $C$. Do đó $\\triangle MCO$ nội tiếp đường tròn đường kính $MO$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $M, A, O, C$ cùng thuộc đường tròn đường kính $MO$. Vậy tứ giác $MAOC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $MA^2 = MD \\cdot MB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét đường tròn $(O)$ có $\\widehat{ADB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $AB$) nên $AD \\perp BD$ tại $D$. Vì $D$ nằm giữa $M$ và $B$ nên $\\widehat{MDA} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle MAD$ và $\\triangle MBA$ có: $\\widehat{AMB}$ là góc chung và $\\widehat{MDA} = \\widehat{MAB} = 90^\\circ$ (do $AD \\perp BD$ và $MA$ là tiếp tuyến của $(O)$).<br>Suy ra $\\triangle MAD \\backsim \\triangle MBA$ (g–g). Do đó $\\dfrac{MA}{MB} = \\dfrac{MD}{MA}$, hay $MA^2 = MD \\cdot MB$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\triangle MCF$ cân và $I$ là trung điểm của $CK$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\triangle MCF$ cân tại $M$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $AB$) nên $AC \\perp BF$ tại $C$, suy ra $\\triangle ACF$ vuông tại $C$.<br>Lại có $MA = MC$ (tính chất hai tiếp tuyến cắt nhau) nên $\\triangle MAC$ cân tại $M$, suy ra $\\widehat{MAC} = \\widehat{MCA}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle ACF$ vuông tại $C$, ta có $\\widehat{AFC} = 90^\\circ - \\widehat{MAC}$ và $\\widehat{MCF} = 90^\\circ - \\widehat{MCA}$ (do tia $CM$ nằm giữa hai tia $CA, CF$).<br>Mà $\\widehat{MAC} = \\widehat{MCA}$ (cmt) nên $\\widehat{AFC} = \\widehat{MCF}$. Vậy $\\triangle MCF$ cân tại $M$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $I$ là trung điểm của $CK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $\\triangle MCF$ cân tại $M$ nên $MC = MF$. Mà $MA = MC$ (tính chất hai tiếp tuyến cắt nhau) nên $MA = MF$.<br>Mặt khác, $CK \\perp AB$ và $MA \\perp AB$ nên $CK \\parallel AF$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Áp dụng hệ quả định lí Thalès cho $\\triangle MBF$ ($CI \\parallel MF$): $\\dfrac{CI}{MF} = \\dfrac{BI}{BM}$.<br>Áp dụng hệ quả định lí Thalès cho $\\triangle MBA$ ($IK \\parallel MA$): $\\dfrac{IK}{MA} = \\dfrac{BI}{BM}$.<br>Suy ra $\\dfrac{CI}{MF} = \\dfrac{IK}{MA}$. Mà $MF = MA$ (cmt) nên $CI = IK$. Vì $I$ nằm trên đoạn $CK$ nên $I$ là trung điểm của $CK$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính độ dài $MB$, $MD$ và diện tích tam giác $MCD$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài đoạn thẳng $MB$, $MD$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MAO$ vuông tại $A$, theo định lí Pythagore: $MA = \\sqrt{OM^2 - OA^2} = \\sqrt{(2R)^2 - R^2} = R\\sqrt{3}$.<br>Xét $\\triangle MAB$ vuông tại $A$ có $AB = 2R$: $MB = \\sqrt{MA^2 + AB^2} = \\sqrt{3R^2 + 4R^2} = R\\sqrt{7}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Theo câu a, $MA^2 = MD \\cdot MB$, suy ra $MD = \\dfrac{MA^2}{MB} = \\dfrac{3R^2}{R\\sqrt{7}} = \\dfrac{3R\\sqrt{7}}{7}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích tam giác $MCD$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $MA = MC$ và $OA = OC$ nên $OM$ là đường trung trực của $AC$, suy ra $OM \\perp AC$ tại trung điểm $H$ của $AC$.<br>Xét $\\triangle OAH$ và $\\triangle OMA$ có $\\widehat{AOM}$ chung và $\\widehat{OHA} = \\widehat{OAM} = 90^\\circ$ nên $\\triangle OAH \\backsim \\triangle OMA$ (g–g).<br>Suy ra $\\dfrac{OA}{OM} = \\dfrac{OH}{OA} \\Rightarrow OH = \\dfrac{OA^2}{OM} = \\dfrac{R^2}{2R} = \\dfrac{R}{2}$.<br>Trong $\\triangle OAH$ vuông tại $H$: $AH = \\sqrt{OA^2 - OH^2} = \\dfrac{R\\sqrt{3}}{2}$, suy ra $AC = 2AH = R\\sqrt{3}$.<br>Trong $\\triangle ABC$ vuông tại $C$: $BC = \\sqrt{AB^2 - AC^2} = \\sqrt{4R^2 - 3R^2} = R$.<br>Xét $\\triangle BCK$ và $\\triangle BAC$ có $\\widehat{ABC}$ chung và $\\widehat{BKC} = \\widehat{BCA} = 90^\\circ$ nên $\\triangle BCK \\backsim \\triangle BAC$ (g–g), suy ra $BK = \\dfrac{BC^2}{AB} = \\dfrac{R^2}{2R} = \\dfrac{R}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Kẻ $CP \\perp MB$ tại $P$ và $KQ \\perp MB$ tại $Q$.<br>Vì $I$ là trung điểm $CK$, hai tam giác vuông $\\triangle IPC$ và $\\triangle IQK$ có $IC = IK$ và $\\widehat{CIP} = \\widehat{KIQ}$ (đối đỉnh) nên $\\triangle IPC = \\triangle IQK$ (cạnh huyền – góc nhọn), suy ra $CP = KQ$.<br>Xét $\\triangle BQK$ và $\\triangle BAM$ có $\\widehat{ABM}$ chung và $\\widehat{BQK} = \\widehat{BAM} = 90^\\circ$ nên $\\triangle BQK \\backsim \\triangle BAM$ (g–g).<br>Suy ra $CP = KQ = \\dfrac{MA \\cdot BK}{BM} = \\dfrac{R\\sqrt{3} \\cdot \\frac{R}{2}}{R\\sqrt{7}} = \\dfrac{R\\sqrt{3}}{2\\sqrt{7}}$.<br>Diện tích $\\triangle MCD$ là: $S_{\\triangle MCD} = \\dfrac{1}{2} MD \\cdot CP = \\dfrac{1}{2} \\cdot \\dfrac{3R\\sqrt{7}}{7} \\cdot \\dfrac{R\\sqrt{3}}{2\\sqrt{7}} = \\dfrac{3\\sqrt{3}}{28} R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất tiếp tuyến tại $A$ và $C$, hai tam giác vuông $\\triangle MAO$ và $\\triangle MCO$ có chung cạnh huyền nào?",
+        "Để chứng minh $MA^2 = MD \\cdot MB$, hãy chứng minh $\\widehat{ADB} = 90^\\circ$ rồi xét cặp tam giác vuông $\\triangle MAD$ và $\\triangle MBA$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $\\triangle ACF$ vuông tại $C$ rồi so sánh $\\widehat{AFC}$ và $\\widehat{MCF}$ thông qua hai góc nhọn phụ với $\\widehat{MAC}$ và $\\widehat{MCA}$.",
+        "Vì $CK \\perp AB$ và $MA \\perp AB$ nên $CK \\parallel AF$. Hãy áp dụng hệ quả định lí Thalès trong $\\triangle MBF$ và $\\triangle MBA$ kết hợp $MF = MA$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Áp dụng định lí Pythagore trong $\\triangle MAO$ và $\\triangle MAB$ để tính $MA, MB$, sau đó dùng $MA^2 = MD \\cdot MB$ để tìm $MD$.",
+        "Kẻ $CP \\perp MB$ và $KQ \\perp MB$. Dùng $I$ là trung điểm $CK$ để suy ra $CP = KQ$, rồi tính $KQ$ nhờ $\\triangle BQK \\backsim \\triangle BAM$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_46_huong_dan_giai.mp4",
+    "tieuDe": "Bài 46 · Tiếp tuyến, cát tuyến và diện tích tam giác MCD",
+    "thoiLuong": "09:49",
+    "thoiLuongGiay": 588.99,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 57,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 110,
+        "ten": "Vẽ hình từng bước"
+      },
+      {
+        "giay": 162,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 207,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 270,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 311,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 393,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 445,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 548,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

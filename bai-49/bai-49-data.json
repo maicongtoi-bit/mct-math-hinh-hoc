@@ -1,0 +1,757 @@
+{
+  "ma": "bai-49",
+  "soThuTu": 49,
+  "tongSoBaiDuAn": 55,
+  "ten": "Bài 49 — Đường tròn, tiếp tuyến, cát tuyến và diện tích tứ giác OHDE",
+  "tenNgan": "Bài 49 — Đường tròn, tiếp tuyến, cát tuyến và diện tích",
+  "chuDe": "Đường tròn, Tiếp tuyến & Hệ thức lượng",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh 5 điểm cùng thuộc đường tròn đường kính OA, góc bằng nhau và hệ thức AH·AO = AD·AE bằng tam giác đồng dạng, tính diện tích tứ giác OHDE theo R.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$. Lấy điểm $A$ nằm ngoài $(O)$ sao cho $OA = 2R$. Từ $A$ vẽ hai tiếp tuyến $AB, AC$ với $(O)$ ($B, C$ là hai tiếp điểm). Vẽ cát tuyến qua $A$ cắt đường tròn $(O)$ tại $D$ và $E$ ($O$ nằm trong $\\widehat{BAE}$; $D$ nằm giữa $A$ và $E$). Gọi $I$ là trung điểm của $ED$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $OI \\perp AE$. Chứng minh $5$ điểm $A, B, O, I, C$ cùng thuộc một đường tròn và xác định tâm của đường tròn đó."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ đường kính $BN$ của $(O)$. Gọi $H$ là giao điểm của $OA$ và $BC$. Chứng minh $\\widehat{ABD} = \\widehat{AEB}$ và $AH \\cdot AO = AD \\cdot AE$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $OI = \\dfrac{1}{2}R$. Tính diện tích tứ giác $OHDE$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        2.0,
+        0.0
+      ],
+      "B": [
+        0.5,
+        0.866
+      ],
+      "C": [
+        0.5,
+        -0.866
+      ],
+      "N": [
+        -0.5,
+        -0.866
+      ],
+      "H": [
+        0.5,
+        0.0
+      ],
+      "K": [
+        1.0,
+        0.0
+      ],
+      "I": [
+        0.125,
+        -0.4841
+      ],
+      "D": [
+        0.9635,
+        -0.2676
+      ],
+      "E": [
+        -0.7135,
+        -0.7006
+      ],
+      "L": [
+        0.9635,
+        0.0
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OI \\perp AE$",
+      "moTa": "Khai thác tam giác cân $OED$ có trung tuyến $OI$ ứng với cạnh đáy $ED$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OI \\perp AE$ tại $I$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_ed",
+          "content": "$OI \\perp ED$ (vì $I \\in ED \\subset AE$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_dc",
+          "content": "$OI$ là đường trung tuyến đồng thời là đường cao của $\\triangle OED$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_can",
+          "content": "$\\triangle OED$ cân tại $O$ ($OE = OD = R$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_td",
+          "content": "$I$ là trung điểm của dây $ED$ (gt)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_can",
+          "a1_dc"
+        ],
+        [
+          "a1_td",
+          "a1_dc"
+        ],
+        [
+          "a1_dc",
+          "a1_ed"
+        ],
+        [
+          "a1_ed",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_ed",
+        "a1_dc",
+        "a1_can",
+        "a1_td"
+      ],
+      "forward": [
+        "a1_can",
+        "a1_td",
+        "a1_dc",
+        "a1_ed",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $5$ điểm $A, B, O, I, C$ cùng thuộc một đường tròn",
+      "moTa": "Ba tam giác vuông $\\triangle ABO, \\triangle ACO, \\triangle AIO$ có chung cạnh huyền $OA$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$5$ điểm $A, B, O, I, C$ cùng thuộc đường tròn đường kính $OA$, tâm $K$ (trung điểm $OA$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_b",
+          "content": "$A, B, O$ thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ci",
+          "content": "$A, C, O$ và $A, I, O$ thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_vb",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($AB$ là tiếp tuyến của $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_vci",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($AC$ tiếp tuyến) và $\\triangle AIO$ vuông tại $I$ ($OI \\perp AE$, ý 1)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_vb",
+          "a2_b"
+        ],
+        [
+          "a2_vci",
+          "a2_ci"
+        ],
+        [
+          "a2_b",
+          "a2_kl"
+        ],
+        [
+          "a2_ci",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_b",
+        "a2_ci",
+        "a2_vb",
+        "a2_vci"
+      ],
+      "forward": [
+        "a2_vb",
+        "a2_vci",
+        "a2_b",
+        "a2_ci",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{ABD} = \\widehat{AEB}$",
+      "moTa": "Dùng $\\widehat{BND}$ làm góc trung gian qua đường kính $BN$ (chuẩn GDPT 2018).",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{ABD} = \\widehat{AEB}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_trai",
+          "content": "$\\widehat{ABD} = \\widehat{BND}$ (cùng phụ với $\\widehat{DBN}$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_phai",
+          "content": "$\\widehat{AEB} = \\widehat{BND}$ (hai góc nội tiếp cùng chắn cung $BD$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v1",
+          "content": "$\\widehat{ABN} = 90^\\circ$ ($AB$ tiếp tuyến, $BN$ đường kính) $\\Rightarrow \\widehat{ABD} + \\widehat{DBN} = 90^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v2",
+          "content": "$\\widehat{BDN} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn) $\\Rightarrow \\widehat{BND} + \\widehat{DBN} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_v1",
+          "b1_trai"
+        ],
+        [
+          "b1_v2",
+          "b1_trai"
+        ],
+        [
+          "b1_trai",
+          "b1_kl"
+        ],
+        [
+          "b1_phai",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_trai",
+        "b1_phai",
+        "b1_v1",
+        "b1_v2"
+      ],
+      "forward": [
+        "b1_v1",
+        "b1_v2",
+        "b1_trai",
+        "b1_phai",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AH \\cdot AO = AD \\cdot AE$",
+      "moTa": "Chứng minh cả hai vế cùng bằng $AB^2$ nhờ hai cặp tam giác đồng dạng.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AH \\cdot AO = AD \\cdot AE$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_l1",
+          "content": "$AH \\cdot AO = AB^2$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_r1",
+          "content": "$AD \\cdot AE = AB^2$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_l2",
+          "content": "$\\triangle AHB \\backsim \\triangle ABO$ (g–g)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_r2",
+          "content": "$\\triangle ABD \\backsim \\triangle AEB$ (g–g)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_l3",
+          "content": "$\\widehat{BAO}$ chung và $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$ ($OA$ là trung trực $BC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_r3",
+          "content": "$\\widehat{BAE}$ chung và $\\widehat{ABD} = \\widehat{AEB}$ (ý 1)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_l3",
+          "b2_l2"
+        ],
+        [
+          "b2_l2",
+          "b2_l1"
+        ],
+        [
+          "b2_l1",
+          "b2_kl"
+        ],
+        [
+          "b2_r3",
+          "b2_r2"
+        ],
+        [
+          "b2_r2",
+          "b2_r1"
+        ],
+        [
+          "b2_r1",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_l1",
+        "b2_r1",
+        "b2_l2",
+        "b2_r2",
+        "b2_l3",
+        "b2_r3"
+      ],
+      "forward": [
+        "b2_l3",
+        "b2_l2",
+        "b2_l1",
+        "b2_r3",
+        "b2_r2",
+        "b2_r1",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính các đoạn thẳng $AB, AH, ID, IA, AD, AE$ và đường cao $DL$",
+      "moTa": "Áp dụng định lí Pythagore, kết quả câu b và tam giác đồng dạng $\\triangle ALD \\backsim \\triangle AOI$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$AH = \\dfrac{3}{2}R$, $AE = \\dfrac{\\sqrt{15}+\\sqrt{3}}{2}R$, $DL = \\dfrac{\\sqrt{15}-\\sqrt{3}}{8}R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_l1",
+          "content": "$AH = \\dfrac{AB^2}{AO} = \\dfrac{3}{2}R$ và $AB = \\sqrt{3}R$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_r1",
+          "content": "$DL = \\dfrac{AD \\cdot OI}{AO} = \\dfrac{\\sqrt{15}-\\sqrt{3}}{8}R$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_l2",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($OA = 2R, OB = R$) và $AH \\cdot AO = AB^2$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_r2",
+          "content": "$\\triangle ALD \\backsim \\triangle AOI$ (g–g) và $AD = IA - ID = \\dfrac{\\sqrt{15}-\\sqrt{3}}{2}R$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_r3",
+          "content": "Pythagore trong $\\triangle OID, \\triangle OIA$ với $OI = \\dfrac{1}{2}R$: $ID = \\dfrac{\\sqrt{3}}{2}R$, $IA = \\dfrac{\\sqrt{15}}{2}R$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_l2",
+          "c1_l1"
+        ],
+        [
+          "c1_l1",
+          "c1_kl"
+        ],
+        [
+          "c1_r3",
+          "c1_r2"
+        ],
+        [
+          "c1_r2",
+          "c1_r1"
+        ],
+        [
+          "c1_r1",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_l1",
+        "c1_r1",
+        "c1_l2",
+        "c1_r2",
+        "c1_r3"
+      ],
+      "forward": [
+        "c1_l2",
+        "c1_l1",
+        "c1_r3",
+        "c1_r2",
+        "c1_r1",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích tứ giác $OHDE$ theo $R$",
+      "moTa": "Tách $S_{OHDE} = S_{\\triangle OAE} - S_{\\triangle AHD}$ (chú ý dấu trừ và mẫu số chung $32$).",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{OHDE} = \\dfrac{\\sqrt{15} + 7\\sqrt{3}}{32}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_hieu",
+          "content": "$S_{OHDE} = S_{\\triangle OAE} - S_{\\triangle AHD}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_l1",
+          "content": "$S_{\\triangle OAE} = \\dfrac{1}{2} OI \\cdot AE = \\dfrac{\\sqrt{15} + \\sqrt{3}}{8}R^2$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_r1",
+          "content": "$S_{\\triangle AHD} = \\dfrac{1}{2} DL \\cdot AH = \\dfrac{3(\\sqrt{15} - \\sqrt{3})}{32}R^2$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_l2",
+          "content": "$OI = \\dfrac{1}{2}R$ và $AE = \\dfrac{\\sqrt{15}+\\sqrt{3}}{2}R$ (ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_r2",
+          "content": "$DL = \\dfrac{\\sqrt{15}-\\sqrt{3}}{8}R$ và $AH = \\dfrac{3}{2}R$ (ý 1)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_l2",
+          "c2_l1"
+        ],
+        [
+          "c2_r2",
+          "c2_r1"
+        ],
+        [
+          "c2_l1",
+          "c2_hieu"
+        ],
+        [
+          "c2_r1",
+          "c2_hieu"
+        ],
+        [
+          "c2_hieu",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_hieu",
+        "c2_l1",
+        "c2_r1",
+        "c2_l2",
+        "c2_r2"
+      ],
+      "forward": [
+        "c2_l2",
+        "c2_l1",
+        "c2_r2",
+        "c2_r1",
+        "c2_hieu",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OI \\perp AE$, $5$ điểm $A, B, O, I, C$ cùng thuộc một đường tròn và xác định tâm",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OI \\perp AE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OED$ có $OE = OD = R$ nên $\\triangle OED$ cân tại $O$.<br>Mà $I$ là trung điểm của cạnh đáy $ED$ (gt) nên đường trung tuyến $OI$ đồng thời là đường cao của $\\triangle OED$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $OI \\perp ED$ tại $I$. Vì $D, I, E$ cùng thuộc đường thẳng $AE$ nên $OI \\perp AE$ tại $I$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $5$ điểm $A, B, O, I, C$ cùng thuộc một đường tròn và xác định tâm",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$ ($AB$ là tiếp tuyến của $(O)$) $\\Rightarrow$ ba điểm $A, B, O$ cùng thuộc đường tròn đường kính $OA$ $(1)$.<br>Xét $\\triangle ACO$ vuông tại $C$ ($AC$ là tiếp tuyến của $(O)$) $\\Rightarrow$ ba điểm $A, C, O$ cùng thuộc đường tròn đường kính $OA$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AIO$ vuông tại $I$ (do $OI \\perp AE$ tại $I$) $\\Rightarrow$ ba điểm $A, I, O$ cùng thuộc đường tròn đường kính $OA$ $(3)$.<br>Từ $(1), (2)$ và $(3)$ suy ra $5$ điểm $A, B, O, I, C$ cùng thuộc đường tròn đường kính $OA$. Tâm của đường tròn này là trung điểm $K$ của đoạn thẳng $OA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{ABD} = \\widehat{AEB}$ và $AH \\cdot AO = AD \\cdot AE$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{ABD} = \\widehat{AEB}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB$ là tiếp tuyến của $(O)$ tại $B$ và $BN$ là đường kính nên $\\widehat{ABN} = 90^\\circ \\Rightarrow \\widehat{ABD} + \\widehat{DBN} = 90^\\circ$.<br>Xét $(O)$ có $\\widehat{BDN} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $BN$) nên $\\triangle BDN$ vuông tại $D \\Rightarrow \\widehat{BND} + \\widehat{DBN} = 90^\\circ$.<br>Suy ra $\\widehat{ABD} = \\widehat{BND}$ (cùng phụ với $\\widehat{DBN}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $(O)$, hai góc nội tiếp $\\widehat{AEB}$ và $\\widehat{BND}$ cùng chắn cung nhỏ $BD$ nên $\\widehat{AEB} = \\widehat{BND}$.<br>Từ đó suy ra $\\widehat{ABD} = \\widehat{AEB}$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AH \\cdot AO = AD \\cdot AE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$ nên $OA$ là đường trung trực của $BC \\Rightarrow OA \\perp BC$ tại $H$, tức $\\widehat{AHB} = 90^\\circ$.<br>Xét $\\triangle AHB$ và $\\triangle ABO$ có $\\widehat{BAO}$ chung và $\\widehat{AHB} = \\widehat{ABO} = 90^\\circ$.<br>Suy ra $\\triangle AHB \\backsim \\triangle ABO$ (g–g) $\\Rightarrow \\dfrac{AH}{AB} = \\dfrac{AB}{AO} \\Rightarrow AH \\cdot AO = AB^2 \\quad (4)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABD$ và $\\triangle AEB$ có $\\widehat{BAE}$ chung và $\\widehat{ABD} = \\widehat{AEB}$ (cmt).<br>Suy ra $\\triangle ABD \\backsim \\triangle AEB$ (g–g) $\\Rightarrow \\dfrac{AB}{AE} = \\dfrac{AD}{AB} \\Rightarrow AD \\cdot AE = AB^2 \\quad (5)$.<br>Từ $(4)$ và $(5)$ suy ra $AH \\cdot AO = AD \\cdot AE$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $OI = \\dfrac{1}{2}R$. Tính diện tích tứ giác $OHDE$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính các đoạn thẳng $AB, AH, ID, IA, AD, AE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABO$ vuông tại $B$, theo định lí Pythagore ta có:<br>$AB = \\sqrt{OA^2 - OB^2} = \\sqrt{(2R)^2 - R^2} = \\sqrt{3}R$.<br>Từ kết quả $AH \\cdot AO = AB^2$ ở câu b suy ra $AH = \\dfrac{AB^2}{AO} = \\dfrac{(\\sqrt{3}R)^2}{2R} = \\dfrac{3R^2}{2R} = \\dfrac{3}{2}R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OID$ vuông tại $I$: $ID = \\sqrt{OD^2 - OI^2} = \\sqrt{R^2 - \\left(\\dfrac{R}{2}\\right)^2} = \\dfrac{\\sqrt{3}}{2}R$.<br>Xét $\\triangle OIA$ vuông tại $I$: $IA = \\sqrt{OA^2 - OI^2} = \\sqrt{(2R)^2 - \\left(\\dfrac{R}{2}\\right)^2} = \\dfrac{\\sqrt{15}}{2}R$.<br>Vì $D$ nằm giữa $A, E$ và $I$ là trung điểm $ED$ ($ID = IE = \\dfrac{\\sqrt{3}}{2}R$) nên:<br>$AD = IA - ID = \\dfrac{\\sqrt{15} - \\sqrt{3}}{2}R$ và $AE = IA + IE = \\dfrac{\\sqrt{15} + \\sqrt{3}}{2}R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Dựng đường cao $DL \\perp OA$ và tính diện tích tứ giác $OHDE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Kẻ $DL \\perp OA$ tại $L$. Xét $\\triangle ALD$ và $\\triangle AOI$ có $\\widehat{OAI}$ chung và $\\widehat{ALD} = \\widehat{OIA} = 90^\\circ$.<br>Suy ra $\\triangle ALD \\backsim \\triangle AOI$ (g–g) $\\Rightarrow \\dfrac{DL}{OI} = \\dfrac{AD}{AO}$.<br>Do đó $DL = \\dfrac{AD \\cdot OI}{AO} = \\dfrac{\\dfrac{\\sqrt{15} - \\sqrt{3}}{2}R \\cdot \\dfrac{R}{2}}{2R} = \\dfrac{\\sqrt{15} - \\sqrt{3}}{8}R$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $S_{OHDE} = S_{\\triangle OAE} - S_{\\triangle AHD} = \\dfrac{1}{2} OI \\cdot AE - \\dfrac{1}{2} DL \\cdot AH$.<br>Thay số vào công thức:<br>$S_{OHDE} = \\dfrac{1}{2} \\cdot \\dfrac{R}{2} \\cdot \\dfrac{\\sqrt{15} + \\sqrt{3}}{2}R - \\dfrac{1}{2} \\cdot \\dfrac{\\sqrt{15} - \\sqrt{3}}{8}R \\cdot \\dfrac{3}{2}R = \\dfrac{4(\\sqrt{15} + \\sqrt{3}) - 3(\\sqrt{15} - \\sqrt{3})}{32}R^2 = \\dfrac{\\sqrt{15} + 7\\sqrt{3}}{32}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét $\\triangle OED$ có $OE = OD = R$. Khi $I$ là trung điểm $ED$, đường trung tuyến $OI$ có tính chất gì?",
+        "Tìm ba tam giác vuông nhận đoạn $OA$ làm cạnh huyền chung để suy ra $5$ điểm $A, B, O, I, C$ cùng nằm trên một đường tròn."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Dùng đường kính $BN$ để chỉ ra $\\widehat{ABN} = 90^\\circ$ và $\\widehat{BDN} = 90^\\circ$. Từ đó so sánh $\\widehat{ABD}$ và $\\widehat{AEB}$ qua góc trung gian $\\widehat{BND}$.",
+        "Chứng minh $OA \\perp BC$ tại $H$, rồi dùng hai cặp tam giác đồng dạng $\\triangle AHB \\backsim \\triangle ABO$ và $\\triangle ABD \\backsim \\triangle AEB$ để đưa cả hai vế về $AB^2$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Tách diện tích tứ giác $OHDE$ thành hiệu diện tích hai tam giác lớn hơn: $S_{OHDE} = S_{\\triangle OAE} - S_{\\triangle AHD}$.",
+        "Kẻ đường cao $DL \\perp OA$ của $\\triangle AHD$, rồi dùng $\\triangle ALD \\backsim \\triangle AOI$ (g–g) để tính $DL$ theo $AD, OI, AO$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_49_huong_dan_giai.mp4",
+    "tieuDe": "Bài 49 · Đường tròn, tiếp tuyến, cát tuyến và diện tích tứ giác OHDE",
+    "thoiLuong": "10:33",
+    "thoiLuongGiay": 632.86,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 67,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 113,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 167,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 222,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 286,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 357,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 438,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 488,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 585,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

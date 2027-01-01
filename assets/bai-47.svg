@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Hình vẽ Bài 47: Đường tròn (O; R), tiếp tuyến AB, AC, đường kính BS và bốn điểm C, H, E, A">
+  <rect x="0" y="0" width="480" height="480" fill="#FCFDFE" rx="12" />
+  
+  <circle cx="166.33" cy="240.00" r="117.87" fill="none" stroke="#1246A3" stroke-width="2.1" />
+  
+  <line x1="166.33" y1="240.00" x2="219.91" y2="344.99" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4,4" />
+  <line x1="219.91" y1="135.01" x2="112.76" y2="344.99" stroke="#1E293B" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="112.76" y1="344.99" x2="219.91" y2="344.99" stroke="#B0781E" stroke-width="2.0" stroke-linecap="round" />
+  <line x1="425.64" y1="240.00" x2="219.91" y2="135.01" stroke="#0F172A" stroke-width="2.0" stroke-linecap="round" />
+  <line x1="425.64" y1="240.00" x2="219.91" y2="344.99" stroke="#0F172A" stroke-width="2.0" stroke-linecap="round" />
+  <line x1="166.33" y1="240.00" x2="425.64" y2="240.00" stroke="#1246A3" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="219.91" y1="135.01" x2="219.91" y2="344.99" stroke="#1246A3" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="219.91" y1="240.00" x2="262.42" y2="156.70" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="425.64" y1="240.00" x2="193.12" y2="187.51" stroke="#C82828" stroke-width="1.7" stroke-linecap="round" />
+  <line x1="219.91" y1="344.99" x2="262.42" y2="156.70" stroke="#C82828" stroke-width="1.7" stroke-linecap="round" />
+  
+  <polyline points="215.97,142.73 223.69,146.67 227.63,138.96" fill="none" stroke="#64748B" stroke-width="1.3" />
+  <polyline points="215.97,337.27 223.69,333.33 227.63,341.04" fill="none" stroke="#64748B" stroke-width="1.3" />
+  <polyline points="219.91,231.77 228.14,231.77 228.14,240.00" fill="none" stroke="#1246A3" stroke-width="1.3" />
+  <polyline points="259.08,163.27 252.51,159.92 255.86,153.36" fill="none" stroke="#7C3AED" stroke-width="1.3" />
+  
+  <circle cx="166.33" cy="240.00" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="152.47" y="244.33" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">O</text><circle cx="425.64" cy="240.00" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="436.04" y="244.33" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">A</text><circle cx="219.91" cy="135.01" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="218.16" y="124.65" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">B</text><circle cx="219.91" cy="344.99" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="219.89" y="360.55" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">C</text><circle cx="112.76" cy="344.99" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="100.64" y="357.09" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">S</text><circle cx="284.20" cy="240.00" r="3.4" fill="#C82828" stroke="#FFFFFF" stroke-width="1.2" /><text x="291.13" y="231.33" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#C82828">I</text><circle cx="219.91" cy="240.00" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="208.63" y="253.00" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">H</text><circle cx="262.42" cy="156.70" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="269.38" y="148.05" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">D</text><circle cx="193.12" cy="187.51" r="3.4" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.2" /><text x="180.11" y="184.01" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#0F172A">F</text><circle cx="252.44" cy="200.90" r="3.4" fill="#C82828" stroke="#FFFFFF" stroke-width="1.2" /><text x="262.01" y="194.85" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="14" fill="#C82828">E</text>
+</svg>
