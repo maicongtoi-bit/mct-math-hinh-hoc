@@ -1,0 +1,35 @@
+<svg id="hinh-ve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" role="img" aria-label="Hình vẽ Bài 31: Đường tròn (O; R), tam giác ABC nhọn, hai đường cao BE, CF cắt nhau tại H, điểm M và N">
+  <defs>
+    <radialGradient id="bgGlow31" cx="62%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f7fcfc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="480" height="480" rx="14" fill="url(#bgGlow31)"/>
+
+  <!-- Các lớp phụ (ẩn mặc định, bật bằng nút) -->
+
+  <!-- Đường tròn (O; R) -->
+  <circle cx="308.70" cy="237.20" r="130.72" fill="none" stroke="#1E1A1B" stroke-width="1.9"/>
+
+  <!-- Ký hiệu góc vuông tại E và F -->
+  <path d="M 314.14,195.73 L 308.39,189.34 L 314.78,183.58" fill="none" stroke="#1C7378" stroke-width="1.3"/>
+  <path d="M 225.29,238.68 L 227.95,230.50 L 219.77,227.84" fill="none" stroke="#1C7378" stroke-width="1.3"/>
+
+  <!-- Tam giác ABC -->
+  <polygon points="255.53,117.78 195.49,302.56 421.91,302.56"
+           fill="#1C7378" fill-opacity=".035" stroke="#1E1A1B" stroke-width="1.9" stroke-linejoin="round"/>
+
+  <!-- Hai đường cao BE, CF -->
+  <line x1="195.49" y1="302.56" x2="320.53" y2="189.98" stroke="#1C7378" stroke-width="1.6"/>
+  <line x1="421.91" y1="302.56" x2="217.11" y2="236.02" stroke="#1C7378" stroke-width="1.6"/>
+
+  <!-- Tia EF cắt tia CB tại M và cát tuyến MA cắt (O) tại N -->
+  <line x1="320.53" y1="189.98" x2="67.66" y2="302.56" stroke="#B0781E" stroke-width="1.75"/>
+  <line x1="195.49" y1="302.56" x2="67.66" y2="302.56" stroke="#B0781E" stroke-width="1.75"/>
+  <line x1="255.53" y1="117.78" x2="67.66" y2="302.56" stroke="#BA3A2C" stroke-width="1.85"/>
+  <line x1="190.18" y1="182.06" x2="217.11" y2="236.02" stroke="#BA3A2C" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+  <!-- Các điểm và nhãn -->
+  <circle cx="308.70" cy="237.20" r="2.92" fill="#1E1A1B"/><text x="319.88" y="249.24" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">O</text><circle cx="255.53" cy="117.78" r="2.92" fill="#1E1A1B"/><text x="255.53" y="105.74" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">A</text><circle cx="195.49" cy="302.56" r="2.92" fill="#1E1A1B"/><text x="182.49" y="330.08" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">B</text><circle cx="421.91" cy="302.56" r="2.92" fill="#1E1A1B"/><text x="433.95" y="316.32" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">C</text><circle cx="320.53" cy="189.98" r="2.92" fill="#1E1A1B"/><text x="333.43" y="183.96" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">E</text><circle cx="217.11" cy="236.02" r="2.92" fill="#1E1A1B"/><text x="194.56" y="232.81" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">F</text><circle cx="255.53" cy="248.50" r="2.92" fill="#BA3A2C"/><text x="260.04" y="279.11" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#BA3A2C" stroke="#fff" stroke-width="3.5" paint-order="stroke">H</text><circle cx="67.66" cy="302.56" r="2.92" fill="#1E1A1B"/><text x="53.04" y="307.72" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3.5" paint-order="stroke">M</text><circle cx="190.18" cy="182.06" r="2.92" fill="#BA3A2C"/><text x="176.42" y="174.32" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#BA3A2C" stroke="#fff" stroke-width="3.5" paint-order="stroke">N</text>
+</svg>

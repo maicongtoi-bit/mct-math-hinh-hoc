@@ -1,0 +1,791 @@
+{
+  "ma": "bai-31",
+  "soThuTu": 31,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 31 — Đường tròn, tứ giác nội tiếp và hệ thức tích",
+  "tenNgan": "Bài 31 — Đường tròn, tứ giác nội tiếp và hệ thức tích",
+  "chuDe": "Đường tròn · Tứ giác nội tiếp · Hệ thức tích",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC nội tiếp (O; R), hai đường cao BE, CF cắt nhau tại H, tia EF cắt tia CB tại M, AM cắt (O) tại N: chứng minh BCEF và AEHF nội tiếp, MB · MC = MF · ME = MN · MA. Khi góc ABE = 30°, R = 15 cm, tính BC = 15√3 cm và chu vi đường tròn ngoại tiếp ΔANF bằng 15π cm (xấp xỉ 47,12 cm).",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ có ba góc nhọn nội tiếp $(O; R)$, hai đường cao $BE, CF$ của $\\triangle ABC$ cắt nhau tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh các tứ giác $BCEF$ và tứ giác $AEHF$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $M$ là giao điểm của tia $EF$ và tia $CB$, gọi $N$ là giao điểm của $AM$ và $(O)$ ($N \\ne A$). Chứng minh: $MB \\cdot MC = MF \\cdot ME = MN \\cdot MA$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $\\widehat{ABE} = 30^\\circ$, $R = 15\\text{ cm}$. Tính $BC$ và chu vi đường tròn ngoại tiếp $\\triangle ANF$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.406737,
+        0.913545
+      ],
+      "B": [
+        -0.866025,
+        -0.5
+      ],
+      "C": [
+        0.866025,
+        -0.5
+      ],
+      "E": [
+        0.090524,
+        0.361281
+      ],
+      "F": [
+        -0.700629,
+        0.009037
+      ],
+      "G": [
+        -0.406737,
+        -0.5
+      ],
+      "H": [
+        -0.406737,
+        -0.086455
+      ],
+      "M": [
+        -1.843945,
+        -0.5
+      ],
+      "N": [
+        -0.906668,
+        0.421845
+      ],
+      "K": [
+        0.866025,
+        0.5
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $BCEF$ nội tiếp",
+      "moTa": "Tìm hai tam giác vuông có chung cạnh huyền $BC$ để chỉ ra bốn điểm cùng thuộc một đường tròn.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $BCEF$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$B, C, E, F$ cùng thuộc đường tròn đường kính $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_bec",
+          "content": "$\\triangle BCE$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_bfc",
+          "content": "$\\triangle BCF$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle BCE$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle BCF$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_bec"
+        ],
+        [
+          "a1_v2",
+          "a1_bfc"
+        ],
+        [
+          "a1_bec",
+          "a1_4d"
+        ],
+        [
+          "a1_bfc",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_bec",
+        "a1_bfc",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_bec",
+        "a1_bfc",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $AEHF$ nội tiếp",
+      "moTa": "Hoàn toàn tương tự ý 1, dùng hai tam giác vuông chung cạnh huyền $AH$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $AEHF$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$A, E, H, F$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_aeh",
+          "content": "$\\triangle AEH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_afh",
+          "content": "$\\triangle AFH$ nội tiếp đường tròn đường kính $AH$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle AFH$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_v1",
+          "a2_aeh"
+        ],
+        [
+          "a2_v2",
+          "a2_afh"
+        ],
+        [
+          "a2_aeh",
+          "a2_4d"
+        ],
+        [
+          "a2_afh",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_aeh",
+        "a2_afh",
+        "a2_v1",
+        "a2_v2"
+      ],
+      "forward": [
+        "a2_v1",
+        "a2_v2",
+        "a2_aeh",
+        "a2_afh",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $MB \\cdot MC = MF \\cdot ME$",
+      "moTa": "Đưa đẳng thức tích về cặp tam giác đồng dạng có chung góc đỉnh $M$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$MB \\cdot MC = MF \\cdot ME$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ts",
+          "content": "$\\dfrac{MB}{MF} = \\dfrac{ME}{MC}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle MBE \\backsim \\triangle MFC$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$\\widehat{CME}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$\\widehat{MEB} = \\widehat{MCF}$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_nt",
+          "content": "Tứ giác $BCEF$ nội tiếp (cmt), cùng chắn cung $BF$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_nt",
+          "b1_g2"
+        ],
+        [
+          "b1_g1",
+          "b1_dd"
+        ],
+        [
+          "b1_g2",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ts"
+        ],
+        [
+          "b1_ts",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ts",
+        "b1_dd",
+        "b1_g1",
+        "b1_g2",
+        "b1_nt"
+      ],
+      "forward": [
+        "b1_nt",
+        "b1_g1",
+        "b1_g2",
+        "b1_dd",
+        "b1_ts",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $MB \\cdot MC = MN \\cdot MA$",
+      "moTa": "Khai thác hai góc nội tiếp cùng chắn cung $AC$ trên đường tròn $(O)$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$MB \\cdot MC = MN \\cdot MA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ts",
+          "content": "$\\dfrac{MB}{MN} = \\dfrac{MA}{MC}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle MBA \\backsim \\triangle MNC$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{CMA}$ chung",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{MAB} = \\widehat{MCN}$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_nt",
+          "content": "$A, N, B, C \\in (O)$, hai góc nội tiếp cùng chắn cung $BN$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_nt",
+          "b2_g2"
+        ],
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ts"
+        ],
+        [
+          "b2_ts",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ts",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2",
+        "b2_nt"
+      ],
+      "forward": [
+        "b2_nt",
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_ts",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $BC$ và chứng minh $AH = R = 15\\text{ cm}$",
+      "moTa": "Kẻ đường kính $BK$ của $(O)$ để lập hình bình hành $AHCK$ và tam giác vuông $BCK$ có góc $60^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$BC = 15\\sqrt{3}\\text{ cm}$ và $AH = 15\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_tg",
+          "content": "$\\triangle BCK$ vuông tại $C$, $\\widehat{BKC} = 60^\\circ$, $BK = 30\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_hbh",
+          "content": "$AHCK$ là hình bình hành $\\Rightarrow AH = CK$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_g60",
+          "content": "$\\widehat{BAC} = 60^\\circ$ ($\\triangle ABE$ vuông, $\\widehat{ABE} = 30^\\circ$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_ss",
+          "content": "$AH \\parallel KC$ ($\\perp BC$) và $CH \\parallel KA$ ($\\perp AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$H$ là trực tâm $\\triangle ABC \\Rightarrow AH \\perp BC$; đk $BK \\Rightarrow \\widehat{BCK} = \\widehat{BAK} = 90^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_tt",
+          "c1_ss"
+        ],
+        [
+          "c1_ss",
+          "c1_hbh"
+        ],
+        [
+          "c1_g60",
+          "c1_tg"
+        ],
+        [
+          "c1_tg",
+          "c1_kl"
+        ],
+        [
+          "c1_hbh",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_tg",
+        "c1_hbh",
+        "c1_g60",
+        "c1_ss",
+        "c1_tt"
+      ],
+      "forward": [
+        "c1_tt",
+        "c1_g60",
+        "c1_ss",
+        "c1_tg",
+        "c1_hbh",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính chu vi đường tròn ngoại tiếp $\\triangle ANF$",
+      "moTa": "Chứng minh $N$ cùng thuộc đường tròn đường kính $AH$ bằng cách chỉ ra $\\widehat{ANH} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "Chu vi $C = \\pi \\cdot AH = 15\\pi\\text{ cm} \\approx 47,12\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_dt",
+          "content": "$\\triangle ANF$ nội tiếp đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_vuong",
+          "content": "$\\widehat{ANH} = 90^\\circ$ (và $\\widehat{AFH} = 90^\\circ$)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\triangle ANH \\backsim \\triangle AGM$ (c–g–c)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_tich",
+          "content": "$AN \\cdot AM = AH \\cdot AG$ ($= AF \\cdot AB$)",
+          "level": 4,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_2cap",
+          "content": "$\\triangle ANF \\backsim \\triangle ABM$ và $\\triangle AFH \\backsim \\triangle AGB$ (g–g)",
+          "level": 5,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_2cap",
+          "c2_tich"
+        ],
+        [
+          "c2_tich",
+          "c2_dd"
+        ],
+        [
+          "c2_dd",
+          "c2_vuong"
+        ],
+        [
+          "c2_vuong",
+          "c2_dt"
+        ],
+        [
+          "c2_dt",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_dt",
+        "c2_vuong",
+        "c2_dd",
+        "c2_tich",
+        "c2_2cap"
+      ],
+      "forward": [
+        "c2_2cap",
+        "c2_tich",
+        "c2_dd",
+        "c2_vuong",
+        "c2_dt",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh các tứ giác $BCEF$ và $AEHF$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BCEF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BE$ là đường cao của $\\triangle ABC$ nên $BE \\perp AC$ tại $E$, suy ra $\\triangle BCE$ vuông tại $E$. Do đó, $\\triangle BCE$ nội tiếp đường tròn đường kính $BC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $CF$ là đường cao của $\\triangle ABC$ nên $CF \\perp AB$ tại $F$, suy ra $\\triangle BCF$ vuông tại $F$. Do đó, $\\triangle BCF$ nội tiếp đường tròn đường kính $BC$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $B, C, E, F$ cùng thuộc đường tròn đường kính $BC$. Vậy tứ giác $BCEF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $AEHF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BE \\perp AC$ tại $E$ nên $\\triangle AEH$ vuông tại $E$. Do đó, $\\triangle AEH$ nội tiếp đường tròn đường kính $AH$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $CF \\perp AB$ tại $F$ nên $\\triangle AFH$ vuông tại $F$. Do đó, $\\triangle AFH$ nội tiếp đường tròn đường kính $AH$ $(4)$.<br>Từ $(3)$ và $(4)$, bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$. Vậy tứ giác $AEHF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MB \\cdot MC = MF \\cdot ME = MN \\cdot MA$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $MB \\cdot MC = MF \\cdot ME$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MBE$ và $\\triangle MFC$ có: $\\widehat{CME}$ chung; $\\widehat{MEB} = \\widehat{MCF}$ (hai góc nội tiếp cùng chắn cung $BF$ của đường tròn ngoại tiếp tứ giác $BCEF$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle MBE \\backsim \\triangle MFC$ (g–g). Do đó $\\dfrac{MB}{MF} = \\dfrac{ME}{MC} \\Rightarrow MB \\cdot MC = MF \\cdot ME$ $(5)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $MB \\cdot MC = MN \\cdot MA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MBA$ và $\\triangle MNC$ có: $\\widehat{CMA}$ chung; $\\widehat{MAB} = \\widehat{MCN}$ (hai góc nội tiếp cùng chắn cung $BN$ của đường tròn $(O)$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle MBA \\backsim \\triangle MNC$ (g–g). Do đó $\\dfrac{MB}{MN} = \\dfrac{MA}{MC} \\Rightarrow MB \\cdot MC = MN \\cdot MA$ $(6)$.<br>Từ $(5)$ và $(6)$, ta kết luận $MB \\cdot MC = MF \\cdot ME = MN \\cdot MA$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $BC$ và chu vi đường tròn ngoại tiếp $\\triangle ANF$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài $BC$ và chứng minh $AH = R = 15\\text{ cm}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Gọi $G$ là giao điểm của $AH$ và $BC$. Vì hai đường cao $BE, CF$ cắt nhau tại $H$ nên $H$ là trực tâm $\\triangle ABC$, suy ra $AH \\perp BC$ tại $G$.<br>Kẻ đường kính $BK$ của $(O)$, ta có $\\widehat{BCK} = 90^\\circ$ và $\\widehat{BAK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn). Suy ra $KC \\perp BC$ và $KA \\perp AB$. Do đó $AH \\parallel KC$ và $CH \\parallel KA$, nên tứ giác $AHCK$ là hình bình hành $\\Rightarrow AH = CK$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABE$ vuông tại $E$ có $\\widehat{ABE} = 30^\\circ \\Rightarrow \\widehat{BAC} = 90^\\circ - 30^\\circ = 60^\\circ$.<br>Trên $(O)$, ta có $\\widehat{BKC} = \\widehat{BAC} = 60^\\circ$ (cùng chắn cung $BC$).<br>Xét $\\triangle BCK$ vuông tại $C$ với $BK = 2R = 30\\text{ cm}$: $BC = BK \\cdot \\sin 60^\\circ = 30 \\cdot \\dfrac{\\sqrt{3}}{2} = 15\\sqrt{3}\\text{ cm}$; $CK = BK \\cdot \\cos 60^\\circ = 30 \\cdot \\dfrac{1}{2} = 15\\text{ cm} \\Rightarrow AH = CK = 15\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\triangle ANF$ nội tiếp đường tròn đường kính $AH$ và tính chu vi",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $MF \\cdot ME = MN \\cdot MA \\Rightarrow \\dfrac{MF}{MA} = \\dfrac{MN}{ME}$. Kết hợp $\\widehat{FMN}$ chung, suy ra $\\triangle MFN \\backsim \\triangle MAE$ (c–g–c) $\\Rightarrow \\widehat{MNF} = \\widehat{MEA}$.<br>Mà $\\widehat{MNF} + \\widehat{ANF} = 180^\\circ$ (kề bù) và $\\widehat{MEA} + \\widehat{ABM} = 180^\\circ$ (vì tứ giác $BCEF$ nội tiếp) $\\Rightarrow \\widehat{ANF} = \\widehat{ABM}$.<br>Xét $\\triangle ANF$ và $\\triangle ABM$ có $\\widehat{BAM}$ chung và $\\widehat{ANF} = \\widehat{ABM} \\Rightarrow \\triangle ANF \\backsim \\triangle ABM$ (g–g) $\\Rightarrow AN \\cdot AM = AF \\cdot AB$ $(7)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AFH$ và $\\triangle AGB$ có $\\widehat{FAH}$ chung, $\\widehat{AFH} = \\widehat{AGB} = 90^\\circ \\Rightarrow \\triangle AFH \\backsim \\triangle AGB$ (g–g) $\\Rightarrow AH \\cdot AG = AF \\cdot AB$ $(8)$.<br>Từ $(7)$ và $(8) \\Rightarrow AN \\cdot AM = AH \\cdot AG \\Rightarrow \\dfrac{AN}{AG} = \\dfrac{AH}{AM}$. Kết hợp $\\widehat{MAG}$ chung $\\Rightarrow \\triangle ANH \\backsim \\triangle AGM$ (c–g–c) $\\Rightarrow \\widehat{ANH} = \\widehat{AGM} = 90^\\circ$.<br>Suy ra $N$ thuộc đường tròn đường kính $AH$, nên năm điểm $A, N, F, H, E$ cùng thuộc đường tròn đường kính $AH$. Vậy đường tròn ngoại tiếp $\\triangle ANF$ có đường kính $AH = 15\\text{ cm}$, chu vi $C = \\pi \\cdot AH = 15\\pi\\text{ cm} \\approx 47,12\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Hai đường cao $BE, CF$ tạo ra các tam giác vuông nào có chung cạnh huyền $BC$?",
+        "Tương tự, xét hai tam giác vuông $\\triangle AEH$ và $\\triangle AFH$: chúng có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Để chứng minh $MB \\cdot MC = MF \\cdot ME$, em hãy tìm cặp tam giác đồng dạng chứa $M$ và dùng tứ giác nội tiếp $BCEF$ để chỉ ra góc bằng nhau.",
+        "Tương tự, để chứng minh $MB \\cdot MC = MN \\cdot MA$, xét $\\triangle MBA$ và $\\triangle MNC$ với hai góc nội tiếp cùng chắn cung $BN$ của $(O)$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Kẻ đường kính $BK$ của $(O)$ để tạo hình bình hành $AHCK$ ($AH = CK$) và dùng $\\triangle BCK$ vuông có $\\widehat{BKC} = 60^\\circ$ để tính $BC$ và $CK$.",
+        "Gọi $G = AH \\cap BC$. Chứng minh $AN \\cdot AM = AF \\cdot AB = AH \\cdot AG$ để suy ra $\\triangle ANH \\backsim \\triangle AGM$ (c–g–c), từ đó $\\widehat{ANH} = 90^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_31_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 31 · Đường tròn, tứ giác nội tiếp và hệ thức tích",
+    "thoiLuong": "07:51",
+    "thoiLuongGiay": 471.4,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 46,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 93,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 139,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 161,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 186,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 215,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 244,
+        "ten": "Câu c · Ý 1 · Sơ đồ"
+      },
+      {
+        "giay": 271,
+        "ten": "Câu c · Ý 1 · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 318,
+        "ten": "Câu c · Ý 2 · Sơ đồ"
+      },
+      {
+        "giay": 358,
+        "ten": "Câu c · Ý 2 · Lời giải"
+      },
+      {
+        "giay": 426,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

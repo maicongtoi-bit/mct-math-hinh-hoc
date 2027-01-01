@@ -1,0 +1,735 @@
+{
+  "ma": "bai-30",
+  "soThuTu": 30,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 30 — Đường tròn, tiếp tuyến và tứ giác nội tiếp (O, I, K, E, M)",
+  "tenNgan": "Bài 30 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC (AB < AC), đường tròn (O) đường kính BC cắt AB, AC tại D, E, trực tâm H, đường tròn (I) ngoại tiếp AEHD cắt OA tại K: chứng minh AH ⊥ BC, IE là tiếp tuyến của (O) và AE · AC = AK · AO. Khi góc ABC = 60°, DE = R, N là trung điểm CE, tia IE cắt ON tại M, tính diện tích đường tròn ngoại tiếp ΔKEM bằng πR²/3.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$. Dựng đường tròn $(O)$ đường kính $BC$ lần lượt cắt $AB$ và $AC$ tại $D$ và $E$. Gọi $H$ là giao điểm của $BE$ và $CD$, tia $AH$ cắt $BC$ tại $F$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $AH \\perp BC$ và tứ giác $AEHD$ nội tiếp một đường tròn có tâm là $I$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Đường tròn tâm $I$ cắt $OA$ tại $K$. Chứng minh: $IE$ là tiếp tuyến của $(O)$ và $AE \\cdot AC = AK \\cdot AO$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $\\widehat{ABC} = 60^\\circ$ và $DE = R$. Gọi $N$ là trung điểm của $CE$, tia $IE$ cắt $ON$ tại $M$. Tính diện tích đường tròn ngoại tiếp tam giác $KEM$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0,
+        0
+      ],
+      "B": [
+        -2,
+        0
+      ],
+      "C": [
+        2,
+        0
+      ],
+      "A": [
+        -0.65,
+        3.35
+      ],
+      "D": [
+        -1.4412,
+        1.3867
+      ],
+      "E": [
+        0.4604,
+        1.9463
+      ],
+      "F": [
+        -0.65,
+        0
+      ],
+      "H": [
+        -0.65,
+        1.0679
+      ],
+      "I": [
+        -0.65,
+        2.209
+      ],
+      "K": [
+        -0.2233,
+        1.1507
+      ],
+      "N": [
+        1.2302,
+        0.9731
+      ],
+      "M": [
+        2.0,
+        1.5821
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AH \\perp BC$",
+      "moTa": "Khai thác hai góc nội tiếp chắn nửa đường tròn $(O)$ để tìm hai đường cao và trực tâm $H$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$AH \\perp BC$ tại $F$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_dc",
+          "content": "$AH$ là đường cao thứ ba của $\\triangle ABC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_ht",
+          "content": "$H$ là trực tâm của $\\triangle ABC$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_cd",
+          "content": "$CD \\perp AB$ ($\\widehat{BDC} = 90^\\circ$, chắn nửa $(O)$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_be",
+          "content": "$BE \\perp AC$ ($\\widehat{BEC} = 90^\\circ$, chắn nửa $(O)$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_cd",
+          "a1_ht"
+        ],
+        [
+          "a1_be",
+          "a1_ht"
+        ],
+        [
+          "a1_ht",
+          "a1_dc"
+        ],
+        [
+          "a1_dc",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_dc",
+        "a1_ht",
+        "a1_cd",
+        "a1_be"
+      ],
+      "forward": [
+        "a1_cd",
+        "a1_be",
+        "a1_ht",
+        "a1_dc",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $AEHD$ nội tiếp $(I)$",
+      "moTa": "Sử dụng tính chất hai tam giác vuông có chung cạnh huyền $AH$ để chỉ ra đường tròn đường kính $AH$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $AEHD$ nội tiếp $(I)$, $I$ là trung điểm $AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_dt",
+          "content": "$A, E, H, D$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_adh",
+          "content": "$\\triangle ADH$ vuông tại $D$ ($CD \\perp AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_aeh",
+          "content": "$\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_adh",
+          "a2_dt"
+        ],
+        [
+          "a2_aeh",
+          "a2_dt"
+        ],
+        [
+          "a2_dt",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_dt",
+        "a2_adh",
+        "a2_aeh"
+      ],
+      "forward": [
+        "a2_adh",
+        "a2_aeh",
+        "a2_dt",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $IE$ là tiếp tuyến của $(O)$",
+      "moTa": "Chuyển hai góc $\\widehat{IEA}$ và $\\widehat{OEC}$ về hai góc nhọn phụ nhau trong tam giác vuông $AFC$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$IE$ là tiếp tuyến của $(O)$ ($\\widehat{IEO} = 90^\\circ$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_t90",
+          "content": "$\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$ (vì $E \\in AC$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_c1",
+          "content": "$\\widehat{IEA} = \\widehat{IAE}$ ($\\triangle IAE$ cân tại $I$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_c2",
+          "content": "$\\widehat{OEC} = \\widehat{OCE}$ ($\\triangle OCE$ cân tại $O$)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        },
+        {
+          "id": "b1_afc",
+          "content": "$\\widehat{IAE} + \\widehat{OCE} = 90^\\circ$ ($\\triangle AFC$ vuông tại $F$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_c1",
+          "b1_t90"
+        ],
+        [
+          "b1_c2",
+          "b1_t90"
+        ],
+        [
+          "b1_afc",
+          "b1_t90"
+        ],
+        [
+          "b1_t90",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_t90",
+        "b1_c1",
+        "b1_c2",
+        "b1_afc"
+      ],
+      "forward": [
+        "b1_c1",
+        "b1_c2",
+        "b1_afc",
+        "b1_t90",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $AE \\cdot AC = AK \\cdot AO$",
+      "moTa": "Đưa đẳng thức tích về cặp tam giác đồng dạng $\\triangle AKE \\backsim \\triangle ACO$ qua góc trung gian $\\widehat{AHE}$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$AE \\cdot AC = AK \\cdot AO$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle AKE \\backsim \\triangle ACO$ (g–g)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{CAO}$ chung",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{AKE} = \\widehat{ACO}$ (cùng bằng $\\widehat{AHE}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_k1",
+          "content": "$\\widehat{AKE} = \\widehat{AHE}$ (chắn $\\wideparen{AE}$ của $(I)$)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        },
+        {
+          "id": "b2_k2",
+          "content": "$\\widehat{ACO} = \\widehat{AHE}$ (cùng phụ $\\widehat{CAF}$)",
+          "level": 3,
+          "col": 2,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_k1",
+          "b2_g2"
+        ],
+        [
+          "b2_k2",
+          "b2_g2"
+        ],
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2",
+        "b2_k1",
+        "b2_k2"
+      ],
+      "forward": [
+        "b2_k1",
+        "b2_k2",
+        "b2_g2",
+        "b2_g1",
+        "b2_dd",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Xác định đường tròn ngoại tiếp $\\triangle KEM$",
+      "moTa": "Nối hai đẳng thức $OE^2 = OK \\cdot OA$ và $OE^2 = ON \\cdot OM$ để chứng minh $\\widehat{OKM} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\triangle KEM$ nội tiếp đường tròn đường kính $OM$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_nt",
+          "content": "$\\widehat{OEM} = 90^\\circ$ và $\\widehat{OKM} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\triangle OKM \\backsim \\triangle ONA$ (c–g–c) $\\Rightarrow \\widehat{OKM} = \\widehat{ONA} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_eq",
+          "content": "$OK \\cdot OA = ON \\cdot OM$ ($= OE^2$)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_p1",
+          "content": "$OE^2 = OK \\cdot OA$ ($\\triangle OKE \\backsim \\triangle OEA$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_p2",
+          "content": "$OE^2 = ON \\cdot OM$ ($\\triangle OEN \\backsim \\triangle OME$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_p1",
+          "c1_eq"
+        ],
+        [
+          "c1_p2",
+          "c1_eq"
+        ],
+        [
+          "c1_eq",
+          "c1_dd"
+        ],
+        [
+          "c1_dd",
+          "c1_nt"
+        ],
+        [
+          "c1_nt",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_nt",
+        "c1_dd",
+        "c1_eq",
+        "c1_p1",
+        "c1_p2"
+      ],
+      "forward": [
+        "c1_p1",
+        "c1_p2",
+        "c1_eq",
+        "c1_dd",
+        "c1_nt",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $OM$ và diện tích đường tròn $(KEM)$",
+      "moTa": "Chứng minh $\\widehat{EON} = 30^\\circ$, dùng $\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$ tính $OM$ rồi suy ra diện tích $S$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{(KEM)} = \\pi \\left(\\dfrac{OM}{2}\\right)^2 = \\dfrac{\\pi R^2}{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_om",
+          "content": "$OM = \\dfrac{OE}{\\cos 30^\\circ} = \\dfrac{2R\\sqrt{3}}{3}$ ($\\triangle OEM$ vuông tại $E$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_eon",
+          "content": "$\\widehat{EON} = \\widehat{CON} = 30^\\circ$ ($ON$ là phân giác $\\widehat{COE}$)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_con",
+          "content": "$\\widehat{CON} = \\widehat{CBE} = 30^\\circ$ ($ON \\parallel BE$)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ode",
+          "content": "$\\triangle ODE$ đều $\\Rightarrow \\widehat{DOE} = 60^\\circ \\Rightarrow \\widehat{DBE} = 30^\\circ$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_ss",
+          "content": "$ON \\perp AC$ và $BE \\perp AC \\Rightarrow ON \\parallel BE$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ode",
+          "c2_con"
+        ],
+        [
+          "c2_ss",
+          "c2_con"
+        ],
+        [
+          "c2_con",
+          "c2_eon"
+        ],
+        [
+          "c2_eon",
+          "c2_om"
+        ],
+        [
+          "c2_om",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_om",
+        "c2_eon",
+        "c2_con",
+        "c2_ode",
+        "c2_ss"
+      ],
+      "forward": [
+        "c2_ode",
+        "c2_ss",
+        "c2_con",
+        "c2_eon",
+        "c2_om",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AH \\perp BC$ và tứ giác $AEHD$ nội tiếp $(I)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AH \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BDC} = 90^\\circ$ và $\\widehat{BEC} = 90^\\circ$ (các góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $BC$).<br>Suy ra $CD \\perp AB$ tại $D$ và $BE \\perp AC$ tại $E$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABC$ có hai đường cao $BE$ và $CD$ cắt nhau tại $H$, nên $H$ là trực tâm của $\\triangle ABC$.<br>Do đó $AH$ chứa đường cao thứ ba của $\\triangle ABC$, suy ra $AH \\perp BC$ tại $F$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $AEHD$ nội tiếp đường tròn tâm $I$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ADH$ vuông tại $D$ (vì $CD \\perp AB$), nên ba điểm $A, D, H$ cùng thuộc đường tròn đường kính $AH$ $(1)$.<br>Xét $\\triangle AEH$ vuông tại $E$ (vì $BE \\perp AC$), nên ba điểm $A, E, H$ cùng thuộc đường tròn đường kính $AH$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $A, E, H, D$ cùng nằm trên đường tròn đường kính $AH$.<br>Vậy tứ giác $AEHD$ nội tiếp một đường tròn có tâm $I$ là trung điểm của $AH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $IE$ là tiếp tuyến của $(O)$ và $AE \\cdot AC = AK \\cdot AO$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $IE$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $IA = IE$ (bán kính đường tròn $(I)$) $\\Rightarrow \\triangle IAE$ cân tại $I \\Rightarrow \\widehat{IEA} = \\widehat{IAE}$.<br>Tương tự, $OC = OE$ (bán kính đường tròn $(O)$) $\\Rightarrow \\triangle OCE$ cân tại $O \\Rightarrow \\widehat{OEC} = \\widehat{OCE}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle AFC$ vuông tại $F$: $\\widehat{IAE} + \\widehat{OCE} = 90^\\circ$, suy ra $\\widehat{IEA} + \\widehat{OEC} = 90^\\circ$.<br>Vì $E \\in AC$ nên $\\widehat{IEA} + \\widehat{IEO} + \\widehat{OEC} = 180^\\circ \\Rightarrow \\widehat{IEO} = 180^\\circ - 90^\\circ = 90^\\circ$.<br>Suy ra $IE \\perp OE$ tại $E \\in (O)$. Vậy $IE$ là tiếp tuyến của đường tròn $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AE \\cdot AC = AK \\cdot AO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{AKE} = \\widehat{AHE}$ (hai góc nội tiếp đường tròn $(I)$ cùng chắn cung $AE$).<br>Lại có $\\widehat{ACO} = \\widehat{AHE}$ (cùng phụ với $\\widehat{CAF}$ trong hai tam giác vuông $\\triangle AFC$ và $\\triangle AEH$).<br>Suy ra $\\widehat{AKE} = \\widehat{ACO}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AKE$ và $\\triangle ACO$ có: $\\widehat{CAO}$ chung và $\\widehat{AKE} = \\widehat{ACO}$ (cmt).<br>Do đó $\\triangle AKE \\backsim \\triangle ACO$ (g–g) $\\Rightarrow \\dfrac{AK}{AC} = \\dfrac{AE}{AO} \\Rightarrow AE \\cdot AC = AK \\cdot AO$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính diện tích đường tròn ngoại tiếp tam giác $KEM$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $O, K, E, M$ cùng thuộc đường tròn đường kính $OM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{AKE} = \\widehat{ACE}$ (câu b) và $\\widehat{OEC} = \\widehat{ACE}$ ($\\triangle OCE$ cân tại $O$), suy ra $\\widehat{AKE} = \\widehat{OEC}$.<br>Suy ra $\\widehat{OKE} = \\widehat{OEA}$ (cùng kề bù với hai góc bằng nhau).<br>Xét $\\triangle OKE$ và $\\triangle OEA$ có $\\widehat{EOA}$ chung và $\\widehat{OKE} = \\widehat{OEA} \\Rightarrow \\triangle OKE \\backsim \\triangle OEA$ (g–g) $\\Rightarrow OE^2 = OK \\cdot OA$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\triangle OCE$ cân tại $O$ có $N$ là trung điểm $CE$ nên $ON \\perp CE$ tại $N$ (tức $\\widehat{ONE} = \\widehat{ONA} = 90^\\circ$ vì $A, E, N, C$ thẳng hàng).<br>Xét $\\triangle OEN$ và $\\triangle OME$ có $\\widehat{EOM}$ chung và $\\widehat{ONE} = \\widehat{OEM} = 90^\\circ \\Rightarrow \\triangle OEN \\backsim \\triangle OME$ (g–g) $\\Rightarrow OE^2 = ON \\cdot OM$ $(4)$.<br>Từ $(3)$ và $(4)$ suy ra $OK \\cdot OA = ON \\cdot OM \\Rightarrow \\dfrac{OK}{ON} = \\dfrac{OM}{OA}$. Kết hợp $\\widehat{AOM}$ chung $\\Rightarrow \\triangle OKM \\backsim \\triangle ONA$ (c–g–c) $\\Rightarrow \\widehat{OKM} = \\widehat{ONA} = 90^\\circ$.<br>Vì $\\triangle OEM$ vuông tại $E$ và $\\triangle OKM$ vuông tại $K$ nên bốn điểm $O, K, E, M$ cùng thuộc đường tròn đường kính $OM$. Do đó đường tròn ngoại tiếp $\\triangle KEM$ có đường kính $OM$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $OM$ và diện tích đường tròn ngoại tiếp $\\triangle KEM$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OD = OE = DE = R \\Rightarrow \\triangle ODE$ đều $\\Rightarrow \\widehat{DOE} = 60^\\circ$.<br>Suy ra $\\widehat{DBE} = \\dfrac{1}{2}\\widehat{DOE} = 30^\\circ$ (góc nội tiếp và góc ở tâm cùng chắn cung $DE$ của $(O)$).<br>Vì $\\widehat{ABC} = 60^\\circ$ nên $\\widehat{CBE} = \\widehat{ABC} - \\widehat{DBE} = 60^\\circ - 30^\\circ = 30^\\circ$.<br>Lại có $ON \\perp AC$ và $BE \\perp AC \\Rightarrow ON \\parallel BE \\Rightarrow \\widehat{CON} = \\widehat{CBE} = 30^\\circ$ (đồng vị).<br>Trong $\\triangle OCE$ cân tại $O$, đường cao $ON$ đồng thời là phân giác nên $\\widehat{EON} = \\widehat{CON} = 30^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OEM$ vuông tại $E$, có $OE = R$ và $\\widehat{EOM} = \\widehat{EON} = 30^\\circ$:<br>$OM = \\dfrac{OE}{\\cos 30^\\circ} = \\dfrac{R}{\\frac{\\sqrt{3}}{2}} = \\dfrac{2R\\sqrt{3}}{3}$.<br>Bán kính đường tròn ngoại tiếp $\\triangle KEM$ là: $R_{(KEM)} = \\dfrac{OM}{2} = \\dfrac{R\\sqrt{3}}{3}$.<br>Vậy diện tích đường tròn ngoại tiếp $\\triangle KEM$ là: $S = \\pi R_{(KEM)}^2 = \\pi \\left(\\dfrac{R\\sqrt{3}}{3}\\right)^2 = \\dfrac{\\pi R^2}{3}$ (đvdt).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Chú ý $BC$ là đường kính của $(O)$ nên $\\widehat{BDC} = \\widehat{BEC} = 90^\\circ$. Suy ra $BE, CD$ là hai đường cao của $\\triangle ABC$, giao nhau tại trực tâm $H$.",
+        "Hai tam giác vuông $\\triangle ADH$ và $\\triangle AEH$ có chung cạnh huyền $AH$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Muốn chứng minh $IE \\perp OE$, hãy tính tổng $\\widehat{IEA} + \\widehat{OEC}$ thông qua hai tam giác cân $\\triangle IAE$ và $\\triangle OCE$.",
+        "Để có $AE \\cdot AC = AK \\cdot AO$, xét $\\triangle AKE$ và $\\triangle ACO$ với góc trung gian là $\\widehat{AHE}$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh cầu nối $OE^2 = OK \\cdot OA$ và $OE^2 = ON \\cdot OM$, rồi dùng tam giác đồng dạng c–g–c để có $\\widehat{OKM} = 90^\\circ$. Khi đó $\\triangle KEM$ nội tiếp đường tròn đường kính $OM$.",
+        "Tính $\\widehat{EON} = 30^\\circ$ từ $\\triangle ODE$ đều và $ON \\parallel BE$, chú ý $\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_30_manim.mp4",
+    "tieuDe": "Bài 30 · Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+    "thoiLuong": "10:04",
+    "thoiLuongGiay": 604.07,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 46,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 89,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 140,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 183,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 236,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 286,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 360,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 418,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 561,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

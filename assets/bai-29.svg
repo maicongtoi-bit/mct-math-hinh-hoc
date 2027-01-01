@@ -1,0 +1,35 @@
+<svg id="hinh-ve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" role="img" aria-label="Hình vẽ Bài 29: Đường tròn (O) đường kính AB, dây CD vuông góc AB tại H, các điểm F, I và hai tiếp tuyến KC, KB">
+  <defs>
+    <radialGradient id="bgGlow29" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7fcfc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="480" height="480" rx="14" fill="url(#bgGlow29)"/>
+  <!-- Đường tròn phụ (ẩn mặc định, bật bằng nút) -->
+
+  <!-- Đường tròn (O) -->
+  <circle cx="225.0" cy="305.0" r="138.0" fill="none" stroke="#1E1A1B" stroke-width="1.8"/>
+
+  <!-- Ký hiệu góc vuông -->
+  <path d="M 156.00,305.00 L 166.50,305.00 L 166.50,294.50 L 156.00,294.50 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 156.00,185.49 L 161.00,194.15 L 169.66,189.15 L 164.66,180.49 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+
+  <!-- Các đoạn thẳng chính -->
+  <line class="seg" x1="87.0" y1="305.0" x2="363.0" y2="305.0" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="seg" x1="156.0" y1="185.49" x2="156.0" y2="424.51" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="seg" x1="87.0" y1="305.0" x2="156.0" y2="185.49" stroke="#1E1A1B" stroke-width="1.6" stroke-linecap="round"/>
+  <line class="seg" x1="363.0" y1="305.0" x2="156.0" y2="185.49" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="seg" x1="363.0" y1="305.0" x2="156.0" y2="424.51" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="seg" x1="225.0" y1="305.0" x2="156.0" y2="185.49" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <line class="seg" x1="156.0" y1="424.51" x2="363.0" y2="65.98" stroke="#1C7378" stroke-width="1.7" stroke-linecap="round"/>
+  <line class="seg" x1="156.0" y1="185.49" x2="294.0" y2="185.49" stroke="#2C5D96" stroke-width="1.5" stroke-linecap="round"/>
+  <line class="seg" x1="156.0" y1="305.0" x2="259.5" y2="245.24" stroke="#1C7378" stroke-width="1.4" stroke-dasharray="5 3" stroke-linecap="round"/>
+
+  <!-- Hai tiếp tuyến KC và KB nổi bật màu đỏ -->
+  <line class="seg" x1="156.0" y1="185.49" x2="363.0" y2="65.98" stroke="#C62828" stroke-width="2.1" stroke-linecap="round"/>
+  <line class="seg" x1="363.0" y1="305.0" x2="363.0" y2="65.98" stroke="#C62828" stroke-width="2.1" stroke-linecap="round"/>
+
+  <!-- Các điểm và nhãn -->
+  <circle cx="225.0" cy="305.0" r="3.2" fill="#1E1A1B"/><text x="238.00" y="332.52" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">O</text><circle cx="87.0" cy="305.0" r="3.2" fill="#1E1A1B"/><text x="72.00" y="310.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">A</text><circle cx="363.0" cy="305.0" r="3.2" fill="#1E1A1B"/><text x="379.00" y="310.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">B</text><circle cx="156.0" cy="185.49" r="3.2" fill="#1E1A1B"/><text x="141.00" y="175.49" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">C</text><circle cx="156.0" cy="424.51" r="3.2" fill="#1E1A1B"/><text x="142.00" y="442.51" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">D</text><circle cx="156.0" cy="305.0" r="3.2" fill="#1E1A1B"/><text x="142.00" y="324.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">H</text><circle cx="259.5" cy="245.24" r="3.2" fill="#1E1A1B"/><text x="252.77" y="225.13" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">F</text><circle cx="294.0" cy="185.49" r="3.2" fill="#1E1A1B"/><text x="287.27" y="165.38" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">I</text><circle cx="363.0" cy="65.98" r="3.2" fill="#1E1A1B"/><text x="377.00" y="57.98" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">K</text>
+</svg>

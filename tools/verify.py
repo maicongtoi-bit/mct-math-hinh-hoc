@@ -376,6 +376,45 @@ LESSONS = [
             '72da46f29f21f1afb9924ab4f841f2f478a7d79c7f33d101f551c81c1d659166': 'bản MP4 Bài 28 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-29',
+        'html': 'bai-29/bai-29.html',
+        'json': 'bai-29/bai-29-data.json',
+        'hinh': 'assets/bai-29.svg',
+        'video': 'bai-29/video/bai_29_huong_dan_giai.mp4',
+        'duration': '09:41',
+        'cues': [0, 51, 93, 137, 187, 248, 309, 380, 440, 536],
+        'solutions': {'a': 187, 'b': 309, 'c': 440},
+        'hashes': {
+            '220035badef5e2ce68f36844c3159d4992f9ace655b324258150a805ecee5d26': 'bản MP4 Bài 29 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-30',
+        'html': 'bai-30/bai-30.html',
+        'json': 'bai-30/bai-30-data.json',
+        'hinh': 'assets/bai-30.svg',
+        'video': 'bai-30/video/bai_30_manim.mp4',
+        'duration': '10:04',
+        'cues': [0, 46, 89, 140, 183, 236, 286, 360, 418, 561],
+        'solutions': {'a': 183, 'b': 286, 'c': 418},
+        'hashes': {
+            '4978af08efe7f88b6cddaca5c626a1f16064d67ead85d7a7e58db58bb87597a0': 'bản MP4 Bài 30 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-31',
+        'html': 'bai-31/bai-31.html',
+        'json': 'bai-31/bai-31-data.json',
+        'hinh': 'assets/bai-31.svg',
+        'video': 'bai-31/video/bai_31_hinh_hoc_manim.mp4',
+        'duration': '07:51',
+        'cues': [0, 46, 93, 139, 161, 186, 215, 244, 271, 318, 358, 426],
+        'solutions': {'a': 161, 'b': 215, 'c': 271},
+        'hashes': {
+            '70dc4f7028a1c57bca322b41b8bf89d39dacd5ecff2abb2b1721e594c9df194f': 'bản MP4 Bài 31 (faststart, 720p)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -427,7 +466,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28'}
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 28** (12 bài sau ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 31** (9 bài sau ở trạng thái **Sắp có**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Từ **Bài 11 đến Bài 28**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Từ **Bài 11 đến Bài 31**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -38,6 +38,9 @@ Từ **Bài 11 đến Bài 28**, toàn bộ các mục (**Đề bài**, hình v�
 | [Bài 26](bai-26/bai-26.html) | Đường tròn, trực tâm và tứ giác nội tiếp DCHE | 3,0 điểm (12 bước) | [09:15 · 10 mốc](bai-26/bai-26.html#video) |
 | [Bài 27](bai-27/bai-27.html) | Trực tâm, đường kính và hình bình hành BHCK | 3,0 điểm (12 bước) | [07:53 · 10 mốc](bai-27/bai-27.html#video) |
 | [Bài 28](bai-28/bai-28.html) | Tiếp tuyến, tứ giác nội tiếp và tính chu vi tứ giác AMHG | 3,0 điểm (12 bước) | [10:17 · 10 mốc](bai-28/bai-28.html#video) |
+| [Bài 29](bai-29/bai-29.html) | Đường tròn, tứ giác nội tiếp và tiếp tuyến | 3,0 điểm (12 bước) | [09:41 · 10 mốc](bai-29/bai-29.html#video) |
+| [Bài 30](bai-30/bai-30.html) | Đường tròn, tiếp tuyến và tứ giác nội tiếp (O, I, K, E, M) | 3,0 điểm (12 bước) | [10:04 · 10 mốc](bai-30/bai-30.html#video) |
+| [Bài 31](bai-31/bai-31.html) | Đường tròn, tứ giác nội tiếp và hệ thức tích | 3,0 điểm (12 bước) | [07:51 · 12 mốc](bai-31/bai-31.html#video) |
 
 ## Chạy thử và kiểm tra
 

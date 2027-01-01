@@ -1,0 +1,775 @@
+{
+  "ma": "bai-29",
+  "soThuTu": 29,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 29 — Đường tròn, tứ giác nội tiếp và tiếp tuyến",
+  "tenNgan": "Bài 29 — Đường tròn, tứ giác nội tiếp và tiếp tuyến",
+  "chuDe": "Đường tròn · Tứ giác nội tiếp · Tiếp tuyến",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho đường tròn (O) đường kính AB = 2R, lấy C thuộc (O) sao cho AC = R, kẻ dây cung CD ⊥ AB tại H, tia DO cắt BC tại F, tia OF cắt (O) tại I và cắt tiếp tuyến tại C ở K: chứng minh HC = HD, ΔBCD đều, BDHF nội tiếp, góc OHF = góc OBD, BK là tiếp tuyến của (O) và đường tròn nội tiếp ΔCBK có tâm I, bán kính r = R/2.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O)$ đường kính $AB = 2R$. Trên $(O)$ lấy điểm $C$ sao cho $AC = R$. Kẻ dây cung $CD$ của $(O)$ vuông góc với $AB$ tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: $HC = HD$ và $\\triangle BCD$ đều."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Tia $DO$ cắt $BC$ tại $F$. Chứng minh: Tứ giác $BDHF$ nội tiếp và suy ra $\\widehat{OHF} = \\widehat{OBD}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tia $OF$ cắt $(O)$ tại $I$ và cắt tiếp tuyến tại $C$ của $(O)$ tại $K$. Chứng minh: $BK$ là tiếp tuyến của $(O)$ và xác định tâm, bán kính của đường tròn nội tiếp $\\triangle CBK$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -1.0,
+        0.0
+      ],
+      "B": [
+        1.0,
+        0.0
+      ],
+      "C": [
+        -0.5,
+        0.866
+      ],
+      "D": [
+        -0.5,
+        -0.866
+      ],
+      "H": [
+        -0.5,
+        0.0
+      ],
+      "F": [
+        0.25,
+        0.433
+      ],
+      "I": [
+        0.5,
+        0.866
+      ],
+      "K": [
+        1.0,
+        1.7321
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $HC = HD$",
+      "moTa": "Khai thác tam giác cân $OCD$ có đường cao $OH$ hạ từ đỉnh $O$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$HC = HD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tt",
+          "content": "$OH$ là đường trung trực của $CD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_can",
+          "content": "$\\triangle OCD$ cân tại $O$ ($OC = OD = R$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_vg",
+          "content": "$OH \\perp CD$ tại $H$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_can",
+          "a1_tt"
+        ],
+        [
+          "a1_vg",
+          "a1_tt"
+        ],
+        [
+          "a1_tt",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tt",
+        "a1_can",
+        "a1_vg"
+      ],
+      "forward": [
+        "a1_can",
+        "a1_vg",
+        "a1_tt",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\triangle BCD$ đều",
+      "moTa": "Chứng minh $\\triangle BCD$ cân tại $B$ và có một góc bằng $60^\\circ$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\triangle BCD$ đều",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_can",
+          "content": "$\\triangle BCD$ cân tại $B$ ($BC = BD$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_g60",
+          "content": "$\\widehat{BCD} = 60^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_tt",
+          "content": "$AB$ là đường trung trực của $CD$ (ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_phu",
+          "content": "$\\widehat{BCD} = \\widehat{BAC}$ (cùng phụ $\\widehat{CBA}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_cos",
+          "content": "$\\cos\\widehat{BAC} = \\dfrac{AC}{AB} = \\dfrac{R}{2R} = \\dfrac{1}{2} \\Rightarrow \\widehat{BAC} = 60^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_vuong",
+          "content": "$\\triangle ABC$ vuông tại $C$ ($\\widehat{ACB} = 90^\\circ$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_tt",
+          "a2_can"
+        ],
+        [
+          "a2_vuong",
+          "a2_cos"
+        ],
+        [
+          "a2_cos",
+          "a2_phu"
+        ],
+        [
+          "a2_phu",
+          "a2_g60"
+        ],
+        [
+          "a2_can",
+          "a2_kl"
+        ],
+        [
+          "a2_g60",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_can",
+        "a2_g60",
+        "a2_tt",
+        "a2_phu",
+        "a2_cos",
+        "a2_vuong"
+      ],
+      "forward": [
+        "a2_tt",
+        "a2_can",
+        "a2_vuong",
+        "a2_cos",
+        "a2_phu",
+        "a2_g60",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh tứ giác $BDHF$ nội tiếp",
+      "moTa": "Chứng minh $DO \\perp BC$ tại $F$ thông qua hình bình hành $ACOD$, từ đó dùng hai tam giác vuông chung cạnh huyền $BD$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "Tứ giác $BDHF$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_4d",
+          "content": "$B, D, H, F$ cùng thuộc đường tròn đường kính $BD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_v1",
+          "content": "$\\triangle BHD$ vuông tại $H$ ($CD \\perp AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v2",
+          "content": "$\\triangle BFD$ vuông tại $F$ ($DO \\perp BC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_ss",
+          "content": "$AC \\parallel DO$ và $AC \\perp BC$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_hbh",
+          "content": "$ACOD$ là hình bình hành",
+          "level": 4,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_td",
+          "content": "$H$ là trung điểm $CD$ và $AO$ ($\\triangle ACO$ đều, $CH \\perp AO$)",
+          "level": 5,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_td",
+          "b1_hbh"
+        ],
+        [
+          "b1_hbh",
+          "b1_ss"
+        ],
+        [
+          "b1_ss",
+          "b1_v2"
+        ],
+        [
+          "b1_v1",
+          "b1_4d"
+        ],
+        [
+          "b1_v2",
+          "b1_4d"
+        ],
+        [
+          "b1_4d",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_4d",
+        "b1_v1",
+        "b1_v2",
+        "b1_ss",
+        "b1_hbh",
+        "b1_td"
+      ],
+      "forward": [
+        "b1_v1",
+        "b1_td",
+        "b1_hbh",
+        "b1_ss",
+        "b1_v2",
+        "b1_4d",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Suy ra $\\widehat{OHF} = \\widehat{OBD}$",
+      "moTa": "Dùng hai góc nội tiếp cùng chắn cung $BF$ của đường tròn ngoại tiếp $BDHF$, rồi đổi đỉnh từ $B$ sang $O$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{OHF} = \\widehat{OBD}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_bhf",
+          "content": "$\\widehat{BHF} = \\widehat{OBD}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_trung",
+          "content": "$\\widehat{OHF} = \\widehat{BHF}$ (do $O$ thuộc đoạn $HB$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_nt",
+          "content": "$\\widehat{BHF} = \\widehat{BDF}$ ($BDHF$ nội tiếp, cùng chắn cung $BF$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_can",
+          "content": "$\\widehat{OBD} = \\widehat{ODB} = \\widehat{BDF}$ ($\\triangle OBD$ cân tại $O$, $O \\in DF$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_nt",
+          "b2_bhf"
+        ],
+        [
+          "b2_can",
+          "b2_bhf"
+        ],
+        [
+          "b2_bhf",
+          "b2_kl"
+        ],
+        [
+          "b2_trung",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_bhf",
+        "b2_trung",
+        "b2_nt",
+        "b2_can"
+      ],
+      "forward": [
+        "b2_nt",
+        "b2_can",
+        "b2_bhf",
+        "b2_trung",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $BK$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $OF$ là đường trung trực của $BC$, từ đó suy ra $\\triangle BOK = \\triangle COK$ (c–c–c) để có $\\widehat{OBK} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$BK$ là tiếp tuyến của $(O)$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_vg",
+          "content": "$\\widehat{OBK} = 90^\\circ$ ($BK \\perp OB$ tại $B \\in (O)$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_bang",
+          "content": "$\\triangle BOK = \\triangle COK$ (c–c–c) và $\\widehat{OCK} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_kbkc",
+          "content": "$KB = KC$ ($K$ thuộc trung trực $OF$ của $BC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$OB = OC = R$ và $OK$ chung",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$\\triangle OBC$ cân tại $O$, $OF \\perp BC \\Rightarrow OF$ là trung trực $BC$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_tt",
+          "c1_kbkc"
+        ],
+        [
+          "c1_kbkc",
+          "c1_bang"
+        ],
+        [
+          "c1_gt",
+          "c1_bang"
+        ],
+        [
+          "c1_bang",
+          "c1_vg"
+        ],
+        [
+          "c1_vg",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_vg",
+        "c1_bang",
+        "c1_kbkc",
+        "c1_gt",
+        "c1_tt"
+      ],
+      "forward": [
+        "c1_tt",
+        "c1_kbkc",
+        "c1_gt",
+        "c1_bang",
+        "c1_vg",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tâm và bán kính đường tròn nội tiếp $\\triangle CBK$",
+      "moTa": "Chứng minh $I$ là giao điểm hai đường phân giác $KF$ và $CI$ của $\\triangle CBK$, rồi tính $r = IF = OI - OF$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "Tâm là $I$, bán kính $r = \\dfrac{R}{2}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_tam",
+          "content": "$I$ là tâm đường tròn nội tiếp $\\triangle CBK$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_bk",
+          "content": "$r = IF = OI - OF = R - \\dfrac{R}{2} = \\dfrac{R}{2}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_pg1",
+          "content": "$KF$ là phân giác $\\widehat{BKC}$ ($KB, KC$ là hai tiếp tuyến)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_pg2",
+          "content": "$CI$ là phân giác $\\widehat{KCB}$ ($\\widehat{KCI} = \\widehat{ICF}$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_phu",
+          "content": "$\\widehat{OCI} = \\widehat{OIC}$ ($\\triangle OCI$ cân), phụ với $\\widehat{KCI}$ và $\\widehat{ICF}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_of",
+          "content": "$OF = OB \\cdot \\sin 30^\\circ = \\dfrac{R}{2}$ ($\\triangle OFB$ vuông tại $F$, $\\widehat{CBA} = 30^\\circ$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_phu",
+          "c2_pg2"
+        ],
+        [
+          "c2_pg1",
+          "c2_tam"
+        ],
+        [
+          "c2_pg2",
+          "c2_tam"
+        ],
+        [
+          "c2_of",
+          "c2_bk"
+        ],
+        [
+          "c2_tam",
+          "c2_kl"
+        ],
+        [
+          "c2_bk",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_tam",
+        "c2_bk",
+        "c2_pg1",
+        "c2_pg2",
+        "c2_phu",
+        "c2_of"
+      ],
+      "forward": [
+        "c2_phu",
+        "c2_pg1",
+        "c2_pg2",
+        "c2_tam",
+        "c2_of",
+        "c2_bk",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $HC = HD$ và $\\triangle BCD$ đều",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $HC = HD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OC = OD = R$ (bán kính đường tròn $(O)$) nên $\\triangle OCD$ cân tại $O$.<br>Lại có $CD \\perp AB$ tại $H$ nên $OH$ là đường cao của $\\triangle OCD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $OH$ đồng thời là đường trung trực của đoạn thẳng $CD$ (tính chất tam giác cân).<br>Do đó $HC = HD$ (và $AB$ là đường trung trực của $CD$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\triangle BCD$ đều",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$) nên $\\triangle ABC$ vuông tại $C$.<br>Xét $\\triangle ABC$ vuông tại $C$: $\\cos\\widehat{BAC} = \\dfrac{AC}{AB} = \\dfrac{R}{2R} = \\dfrac{1}{2} \\Rightarrow \\widehat{BAC} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABC$ vuông tại $C$ và $\\triangle BCH$ vuông tại $H$, ta có $\\widehat{BCD} = \\widehat{BAC} = 60^\\circ$ (cùng phụ với $\\widehat{CBA}$, vì $H \\in CD$).<br>Mặt khác, $AB$ là đường trung trực của $CD$ nên $BC = BD$, suy ra $\\triangle BCD$ cân tại $B$.<br>Tam giác cân $BCD$ có $\\widehat{BCD} = 60^\\circ$ nên $\\triangle BCD$ là tam giác đều.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh tứ giác $BDHF$ nội tiếp và suy ra $\\widehat{OHF} = \\widehat{OBD}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BDHF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ACO$ có $OA = OC = AC = R$ nên $\\triangle ACO$ đều. Lại có $CH \\perp AO$ tại $H$ nên $CH$ là đường cao, đồng thời là đường trung tuyến của $\\triangle ACO$, suy ra $H$ là trung điểm của $AO$.<br>Xét tứ giác $ACOD$ có $H$ là trung điểm của cả hai đường chéo $AO$ và $CD$ nên $ACOD$ là hình bình hành. Suy ra $AC \\parallel DO$.<br>Mà $AC \\perp BC$ ($\\widehat{ACB} = 90^\\circ$) nên $DO \\perp BC$ tại $F$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle BHD$ vuông tại $H$ ($CD \\perp AB$) nên $H$ nằm trên đường tròn đường kính $BD$ $(1)$.<br>Tương tự, $\\triangle BFD$ vuông tại $F$ ($DO \\perp BC$) nên $F$ nằm trên đường tròn đường kính $BD$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $B, D, H, F$ cùng thuộc đường tròn đường kính $BD$. Vậy tứ giác $BDHF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Suy ra $\\widehat{OHF} = \\widehat{OBD}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $BDHF$ nội tiếp nên $\\widehat{BHF} = \\widehat{BDF}$ (hai góc nội tiếp cùng chắn cung $BF$).<br>Lại có $\\triangle OBD$ cân tại $O$ ($OB = OD = R$) nên $\\widehat{OBD} = \\widehat{ODB}$. Vì $O$ nằm trên đoạn $DF$ nên $\\widehat{ODB} = \\widehat{BDF}$, suy ra $\\widehat{OBD} = \\widehat{BDF}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ hai kết quả trên suy ra $\\widehat{BHF} = \\widehat{OBD}$.<br>Vì $O$ nằm trên đoạn $HB$ nên tia $HO$ trùng với tia $HB$, do đó $\\widehat{OHF} = \\widehat{BHF}$.<br>Vậy $\\widehat{OHF} = \\widehat{OBD}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $BK$ là tiếp tuyến của $(O)$ và xác định tâm, bán kính đường tròn nội tiếp $\\triangle CBK$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $BK$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle OBC$ cân tại $O$ ($OB = OC = R$) có $OF$ là đường cao ($OF \\perp BC$) nên $OF$ cũng là đường trung trực của đoạn thẳng $BC$.<br>Vì $K$ thuộc tia $OF$ nên $K$ thuộc đường trung trực của $BC$, suy ra $KB = KC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BOK$ và $\\triangle COK$ có: $OB = OC = R$, $KB = KC$ (cmt) và $OK$ là cạnh chung.<br>Suy ra $\\triangle BOK = \\triangle COK$ (c–c–c), do đó $\\widehat{OBK} = \\widehat{OCK}$.<br>Vì $KC$ là tiếp tuyến của $(O)$ tại $C$ nên $\\widehat{OCK} = 90^\\circ \\Rightarrow \\widehat{OBK} = 90^\\circ$, hay $BK \\perp OB$ tại $B \\in (O)$. Vậy $BK$ là tiếp tuyến của $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Xác định tâm và bán kính đường tròn nội tiếp $\\triangle CBK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $KB$ và $KC$ là hai tiếp tuyến của $(O)$ cắt nhau tại $K$ nên $KO$ (tức $KF$) là tia phân giác của $\\widehat{BKC}$.<br>Xét $\\triangle OCI$ cân tại $O$ ($OC = OI = R$) nên $\\widehat{OCI} = \\widehat{OIC}$.<br>Ta có $\\widehat{OCI} + \\widehat{KCI} = 90^\\circ$ (vì $KC \\perp OC$) và $\\widehat{OIC} + \\widehat{ICF} = 90^\\circ$ (vì $\\triangle ICF$ vuông tại $F$).<br>Suy ra $\\widehat{KCI} = \\widehat{ICF}$, do đó $CI$ là tia phân giác của $\\widehat{KCB}$.<br>Trong $\\triangle CBK$, hai đường phân giác $KF$ và $CI$ cắt nhau tại $I$, vậy $I$ là tâm đường tròn nội tiếp $\\triangle CBK$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $I$ là tâm đường tròn nội tiếp $\\triangle CBK$ và $IF \\perp BC$ tại $F$ nên bán kính đường tròn nội tiếp $\\triangle CBK$ là $r = IF$.<br>Trong $\\triangle ABC$ vuông tại $C$ có $\\widehat{BAC} = 60^\\circ$ nên $\\widehat{CBA} = 90^\\circ - 60^\\circ = 30^\\circ$.<br>Trong $\\triangle OFB$ vuông tại $F$: $OF = OB \\cdot \\sin\\widehat{OBF} = R \\cdot \\sin 30^\\circ = \\dfrac{R}{2}$.<br>Vì $F$ nằm giữa $O$ và $I$ nên $r = IF = OI - OF = R - \\dfrac{R}{2} = \\dfrac{R}{2}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét $\\triangle OCD$ cân tại $O$ có $OH \\perp CD$. Đường cao hạ từ đỉnh tam giác cân còn có tính chất gì?",
+        "Tính $\\widehat{BAC}$ trong $\\triangle ABC$ vuông tại $C$ bằng tỉ số lượng giác $\\cos\\widehat{BAC}$, rồi so sánh với $\\widehat{BCD}$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $\\triangle ACO$ đều để suy ra $H$ là trung điểm $AO$. Từ đó tứ giác $ACOD$ là hình gì và suy ra $DO \\perp BC$?",
+        "Khi tứ giác $BDHF$ nội tiếp, hãy tìm góc cùng chắn cung $BF$ với $\\widehat{BHF}$ và lưu ý điểm $O$ nằm trên đoạn $HB$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Chứng minh $OF$ là đường trung trực của $BC$ để có $KB = KC$, rồi xét hai tam giác $\\triangle BOK$ và $\\triangle COK$.",
+        "Chứng minh $I$ là giao điểm hai đường phân giác $KF$ và $CI$ của $\\triangle CBK$, sau đó tính $OF$ trong $\\triangle OFB$ vuông tại $F$ để tìm $r = IF = OI - OF$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_29_huong_dan_giai.mp4",
+    "tieuDe": "Bài 29 · Đường tròn, tứ giác nội tiếp và tiếp tuyến",
+    "thoiLuong": "09:41",
+    "thoiLuongGiay": 581.2,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 51,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 93,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 137,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 187,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 248,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 309,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 380,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 440,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 536,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
