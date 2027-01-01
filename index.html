@@ -158,6 +158,46 @@
   .khung-khoa-hinh .bieu-khoa{font-size:32px;line-height:1}
   .khung-khoa-hinh b{font-size:15px}
   .khung-khoa-hinh span{font-size:13px;color:var(--chu-mo)}
+
+  /* Mục lục nhanh (Bookmark) Bài 1–40 ở đầu trang */
+  .muc-luc{background:#fff;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);
+           border-radius:14px;padding:14px 16px;margin:14px 0 4px;
+           box-shadow:0 3px 14px rgba(28,115,120,.07)}
+  .ml-dau{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .ml-trai{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+  .ml-tieu-de{margin:0;font-size:16px;font-weight:800;color:#123e48;display:flex;align-items:center;gap:6px}
+  .ml-chu-thich{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--chu-mo)}
+  .ml-dot-nhan{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-weight:650}
+  .ml-dot-nhan.mo{background:#eef8f8;color:#13585b;border:1px solid #c3e2e4}
+  .ml-dot-nhan.khoa{background:#fdf0ed;color:#9e2b1e;border:1px solid #f2c9c3}
+  .ml-toggle{border:1px solid color-mix(in srgb,var(--m) 50%,#ccc);background:#f7fcfc;color:#13585b;
+             border-radius:8px;padding:6px 12px;min-height:34px;font:inherit;font-size:13px;font-weight:700;
+             cursor:pointer;white-space:nowrap}
+  .ml-toggle:hover{background:#e7f5f6;border-color:var(--de)}
+  .ml-luoi{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin-top:11px}
+  .ml-luoi[hidden]{display:none}
+  .ml-item{display:flex;align-items:center;justify-content:center;gap:3px;min-height:36px;padding:4px 4px;
+           border-radius:8px;border:1px solid #c5e2e4;background:#f1f9f9;color:#13585b;
+           text-decoration:none;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;
+           transition:background .15s ease,border-color .15s ease,color .15s ease,transform .1s ease}
+  .ml-item:hover{background:var(--de);border-color:var(--de);color:#fff;transform:translateY(-1px)}
+  .ml-item:focus-visible{outline:3px solid #7a5417;outline-offset:2px}
+  .ml-item.bi-khoa{background:#fff8f7;border-color:#efd0cb;color:#8e2c21}
+  .ml-item.bi-khoa:hover{background:var(--loi-giai);border-color:var(--loi-giai);color:#fff}
+  .ml-lock{font-size:10px;line-height:1;opacity:.85}
+  .ml-item.sap-co{background:#f3f5f8;border-color:#dce2ea;color:#62707a;cursor:default;pointer-events:none}
+  @media(max-width:860px){
+    .ml-luoi{grid-template-columns:repeat(8,minmax(0,1fr))}
+  }
+  @media(max-width:640px){
+    .muc-luc{padding:12px}
+    .ml-luoi{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+    .ml-item{min-height:40px;font-size:12.5px}
+    .ml-tieu-de{font-size:15px}
+  }
+  @media(max-width:400px){
+    .ml-luoi{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
 </style>
 </head>
 <body>
@@ -181,6 +221,17 @@
 </div></div>
 
 <main class="khung">
+  <nav class="muc-luc" id="muc-luc" aria-label="Mục lục nhanh từ Bài 1 đến Bài 40">
+    <div class="ml-dau">
+      <div class="ml-trai">
+        <h2 class="ml-tieu-de"><span aria-hidden="true">🔖</span> Mục lục nhanh (Bài 1 – Bài 40)</h2>
+        <div class="ml-chu-thich" id="ml-chu-thich"></div>
+      </div>
+      <button class="ml-toggle" id="ml-toggle" type="button" aria-expanded="true" aria-controls="ml-luoi">Thu gọn ▲</button>
+    </div>
+    <div class="ml-luoi" id="ml-luoi"></div>
+  </nav>
+
   <div class="cong-cu">
     <input class="tim" id="tim" type="search" placeholder="Tìm theo mã bài, tên bài hoặc chủ đề…" aria-label="Tìm bài học">
     <div class="loc" role="group" aria-label="Lọc theo trạng thái">
@@ -257,8 +308,58 @@
   }
   var luoi = document.getElementById("luoi");
   var thongKe = document.getElementById("thong-ke");
+  var mlLuoi = document.getElementById("ml-luoi");
+  var mlChuThich = document.getElementById("ml-chu-thich");
+  var mlToggle = document.getElementById("ml-toggle");
+
+  function veMucLuc(){
+    if (!mlLuoi) return;
+    if (!baiHoc.length){
+      mlLuoi.innerHTML = "";
+      return;
+    }
+    var daMo = daMoKhoa();
+    var soMoTuDo = 0, soDangKhoa = 0;
+    var itemsHtml = baiHoc.map(function(b){
+      var num = Number((b.ma || "").split("-").pop());
+      var target = b.de || (b.ma ? (b.ma + "/" + b.ma + ".html#de") : "");
+      var coBai = b.trangThai === "da-dang" && !!target;
+      var dangKhoa = !!(b.khoa && !daMo);
+      if (!coBai){
+        return '<span class="ml-item sap-co" aria-label="Bài ' + num + ' sắp có">Bài ' + num + '</span>';
+      }
+      if (dangKhoa){
+        soDangKhoa++;
+        var tipKhoa = "Bài " + num + " — Nhập mật khẩu để mở";
+        return '<a class="ml-item bi-khoa" href="' + thoat(target) + '" title="' + thoat(tipKhoa) + '" aria-label="' + thoat(tipKhoa) + '">'
+          + '<span class="ml-lock" aria-hidden="true">🔒</span>Bài ' + num + '</a>';
+      }
+      soMoTuDo++;
+      var tipMo = (b.tenNgan || b.ten || ("Bài " + num)) + (b.thoiLuong ? " (" + b.thoiLuong + ")" : "");
+      return '<a class="ml-item" href="' + thoat(target) + '" title="' + thoat(tipMo) + '" aria-label="' + thoat(tipMo) + '">Bài ' + num + '</a>';
+    }).join("");
+    mlLuoi.innerHTML = itemsHtml;
+    if (mlChuThich){
+      if (soDangKhoa > 0){
+        mlChuThich.innerHTML = '<span class="ml-dot-nhan mo">' + soMoTuDo + ' mở tự do</span>'
+          + '<span class="ml-dot-nhan khoa">🔒 ' + soDangKhoa + ' có mật khẩu</span>';
+      } else {
+        mlChuThich.innerHTML = '<span class="ml-dot-nhan mo">🔓 Đã mở toàn bộ ' + soMoTuDo + ' bài</span>';
+      }
+    }
+  }
+
+  if (mlToggle && mlLuoi){
+    mlToggle.addEventListener("click", function(){
+      var dangMo = !mlLuoi.hidden;
+      mlLuoi.hidden = dangMo;
+      mlToggle.setAttribute("aria-expanded", String(!dangMo));
+      mlToggle.textContent = dangMo ? "Mở rộng ▼" : "Thu gọn ▲";
+    });
+  }
 
   function ve(){
+    veMucLuc();
     var tuKhoa = boDau(document.getElementById("tim").value.trim()).replace(/\s+/g," ");
     var exact = tuKhoa.match(/^(?:bai[\s_-]*)?0*(\d+)$/);
     var ds = baiHoc.filter(function(b){
