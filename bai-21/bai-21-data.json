@@ -1,0 +1,782 @@
+{
+  "ma": "bai-21",
+  "soThuTu": 21,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 21 — Tứ giác nội tiếp, đường thẳng song song và đoạn thẳng vuông góc đường kính",
+  "tenNgan": "Bài 21 — Tứ giác nội tiếp, cát tuyến và đường kính AK",
+  "chuDe": "Đường tròn · Cát tuyến · Đường kính AK",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC nội tiếp (O; R), các đường cao BE, CF cắt (O) tại M, N, tia MN cắt tia CB tại S, đường kính AK: chứng minh BFEC nội tiếp, MN ∥ EF, góc SNB = góc SCM và SN · SM = SB · SC. Khi góc ABC = góc KMN = 60°, chứng minh IJ ⊥ AK và tính IJ = (R√3)/3.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$ và nội tiếp đường tròn $(O; R)$. Hai đường cao $BE, CF$ của $\\triangle ABC$ cắt nhau tại $H$. Tia $BE$ cắt $(O)$ tại điểm thứ hai là $M$ ($M \\ne B$), tia $CF$ cắt $(O)$ tại điểm thứ hai là $N$ ($N \\ne C$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $BFEC$ nội tiếp và suy ra $MN \\parallel EF$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $S$ là giao điểm của tia $MN$ và tia $CB$. Chứng minh $\\widehat{SNB} = \\widehat{SCM}$ và $SN \\cdot SM = SB \\cdot SC$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Kẻ đường kính $AK$ của $(O)$. Gọi $I$ là giao điểm của $AC$ và $KM$, gọi $J$ là giao điểm của $AK$ và $CN$. Giả sử $\\widehat{ABC} = \\widehat{KMN} = 60^\\circ$. Chứng minh $IJ \\perp AK$ và tính độ dài $IJ$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.3746,
+        0.9272
+      ],
+      "B": [
+        -0.848,
+        -0.5299
+      ],
+      "C": [
+        0.848,
+        -0.5299
+      ],
+      "E": [
+        0.1473,
+        0.3052
+      ],
+      "F": [
+        -0.6861,
+        -0.0314
+      ],
+      "H": [
+        -0.3746,
+        -0.1327
+      ],
+      "M": [
+        0.6691,
+        0.7431
+      ],
+      "N": [
+        -0.9976,
+        0.0698
+      ],
+      "S": [
+        -2.4818,
+        -0.5299
+      ],
+      "K": [
+        0.3746,
+        -0.9272
+      ],
+      "I": [
+        0.5147,
+        -0.1327
+      ],
+      "J": [
+        0.1183,
+        -0.2928
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $BFEC$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông cùng chung cạnh huyền $BC$ để bốn điểm $B, F, E, C$ cùng thuộc một đường tròn.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $BFEC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$B, F, E, C$ cùng thuộc đường tròn đường kính $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_bec",
+          "content": "$\\triangle BEC$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_bfc",
+          "content": "$\\triangle BFC$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle BEC$ vuông tại $E$ ($BE$ là đường cao)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle BFC$ vuông tại $F$ ($CF$ là đường cao)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_bec"
+        ],
+        [
+          "a1_v2",
+          "a1_bfc"
+        ],
+        [
+          "a1_bec",
+          "a1_4d"
+        ],
+        [
+          "a1_bfc",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_bec",
+        "a1_bfc",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_bec",
+        "a1_bfc",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $MN \\parallel EF$",
+      "moTa": "Chuyển góc qua góc trung gian $\\widehat{CBE}$ (tức $\\widehat{CBM}$) để có cặp góc đồng vị bằng nhau.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$MN \\parallel EF$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_dv",
+          "content": "$\\widehat{CFE} = \\widehat{CNM}$ (hai góc ở vị trí đồng vị)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_trai",
+          "content": "$\\widehat{CFE} = \\widehat{CBE}$ (cùng chắn $\\wideparen{CE}$ của đường tròn $(BFEC)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_phai",
+          "content": "$\\widehat{CBM} = \\widehat{CNM}$ (cùng chắn $\\wideparen{CM}$ của $(O)$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gt1",
+          "content": "Tứ giác $BFEC$ nội tiếp (ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt2",
+          "content": "$B, C, M, N \\in (O)$ và $E \\in BM, F \\in CN$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt1",
+          "a2_trai"
+        ],
+        [
+          "a2_gt2",
+          "a2_phai"
+        ],
+        [
+          "a2_trai",
+          "a2_dv"
+        ],
+        [
+          "a2_phai",
+          "a2_dv"
+        ],
+        [
+          "a2_dv",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_dv",
+        "a2_trai",
+        "a2_phai",
+        "a2_gt1",
+        "a2_gt2"
+      ],
+      "forward": [
+        "a2_gt1",
+        "a2_gt2",
+        "a2_trai",
+        "a2_phai",
+        "a2_dv",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{SNB} = \\widehat{SCM}$",
+      "moTa": "So sánh hai góc cùng bù với góc trong $\\widehat{BNM}$ của tứ giác nội tiếp $BCMN$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{SNB} = \\widehat{SCM}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_kb",
+          "content": "$\\widehat{SNB} + \\widehat{BNM} = 180^\\circ$ (hai góc kề bù)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_nt",
+          "content": "$\\widehat{BCM} + \\widehat{BNM} = 180^\\circ$ ($\\widehat{BCM} = \\widehat{SCM}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_tg",
+          "content": "Tứ giác $BCMN$ nội tiếp $(O)$ và $S \\in$ tia $CB$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_tg",
+          "b1_nt"
+        ],
+        [
+          "b1_kb",
+          "b1_kl"
+        ],
+        [
+          "b1_nt",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_kb",
+        "b1_nt",
+        "b1_tg"
+      ],
+      "forward": [
+        "b1_tg",
+        "b1_nt",
+        "b1_kb",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $SN \\cdot SM = SB \\cdot SC$",
+      "moTa": "Đưa đẳng thức tích về tỉ số cạnh của hai tam giác đồng dạng $\\triangle SNB$ và $\\triangle SCM$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$SN \\cdot SM = SB \\cdot SC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ti",
+          "content": "$\\dfrac{SN}{SC} = \\dfrac{SB}{SM}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_dd",
+          "content": "$\\triangle SNB \\backsim \\triangle SCM$ (g–g)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{NSB} = \\widehat{CSM}$ (góc chung)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{SNB} = \\widehat{SCM}$ (ý 1)",
+          "level": 3,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_dd"
+        ],
+        [
+          "b2_g2",
+          "b2_dd"
+        ],
+        [
+          "b2_dd",
+          "b2_ti"
+        ],
+        [
+          "b2_ti",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ti",
+        "b2_dd",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_dd",
+        "b2_ti",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $IJ \\perp AK$",
+      "moTa": "Chứng minh $\\triangle AKC \\backsim \\triangle AIJ$ theo trường hợp (c–g–c) để chuyển góc vuông $\\widehat{ACK} = 90^\\circ$ sang $\\widehat{AJI} = 90^\\circ$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$IJ \\perp AK$ tại $J$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_v",
+          "content": "$\\widehat{AJI} = \\widehat{ACK} = 90^\\circ$ ($AK$ là đường kính $(O)$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\triangle AKC \\backsim \\triangle AIJ$ (c–g–c)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_ti",
+          "content": "$\\dfrac{AK}{AI} = \\dfrac{AC}{AJ}$ (và $\\widehat{KAC}$ chung)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_dd2",
+          "content": "$\\triangle AKI \\backsim \\triangle ACJ$ (g–g)",
+          "level": 4,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$\\widehat{KAI} = \\widehat{CAJ}$ (góc chung)",
+          "level": 5,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$\\widehat{AKI} = \\widehat{ACJ}$ (cùng bằng $\\widehat{ABM}$)",
+          "level": 5,
+          "col": 1,
+          "kind": "reason"
+        }
+      ],
+      "edges": [
+        [
+          "c1_g1",
+          "c1_dd2"
+        ],
+        [
+          "c1_g2",
+          "c1_dd2"
+        ],
+        [
+          "c1_dd2",
+          "c1_ti"
+        ],
+        [
+          "c1_ti",
+          "c1_dd"
+        ],
+        [
+          "c1_dd",
+          "c1_v"
+        ],
+        [
+          "c1_v",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_v",
+        "c1_dd",
+        "c1_ti",
+        "c1_dd2",
+        "c1_g1",
+        "c1_g2"
+      ],
+      "forward": [
+        "c1_g1",
+        "c1_g2",
+        "c1_dd2",
+        "c1_ti",
+        "c1_dd",
+        "c1_v",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính độ dài $IJ$ theo $R$ khi $\\widehat{ABC} = \\widehat{KMN} = 60^\\circ$",
+      "moTa": "Xác định các góc $60^\\circ$ và $30^\\circ$ trong $\\triangle ACK$ và $\\triangle AIJ$, từ đó dùng tỉ số lượng giác tính $IJ$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$IJ = \\dfrac{R\\sqrt{3}}{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ij",
+          "content": "$IJ = AJ \\cdot \\tan 30^\\circ = R \\cdot \\dfrac{\\sqrt{3}}{3}$ (trong $\\triangle AIJ$ vuông tại $J$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_aj",
+          "content": "$AJ = \\dfrac{AC/2}{\\cos 30^\\circ} = R$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_kai",
+          "content": "$\\widehat{KAI} = 90^\\circ - \\widehat{AKC} = 30^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ac",
+          "content": "$AC = AK \\cdot \\sin 60^\\circ = R\\sqrt{3}$ ($\\widehat{AKC} = \\widehat{ABC} = 60^\\circ$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_acj",
+          "content": "$\\widehat{ACJ} = 90^\\circ - \\widehat{KCN} = 30^\\circ \\Rightarrow \\triangle AJC$ cân tại $J$",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$\\widehat{KCN} = \\widehat{KMN} = 60^\\circ$ (cùng chắn $\\wideparen{KN}$) và $\\widehat{ACK} = 90^\\circ$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_acj"
+        ],
+        [
+          "c2_ac",
+          "c2_aj"
+        ],
+        [
+          "c2_acj",
+          "c2_aj"
+        ],
+        [
+          "c2_ac",
+          "c2_kai"
+        ],
+        [
+          "c2_aj",
+          "c2_ij"
+        ],
+        [
+          "c2_kai",
+          "c2_ij"
+        ],
+        [
+          "c2_ij",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ij",
+        "c2_aj",
+        "c2_kai",
+        "c2_ac",
+        "c2_acj",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_ac",
+        "c2_acj",
+        "c2_kai",
+        "c2_aj",
+        "c2_ij",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $BFEC$ nội tiếp và suy ra $MN \\parallel EF$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BFEC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BE$ là đường cao của $\\triangle ABC$ nên $BE \\perp AC$ tại $E$, suy ra $\\triangle BEC$ vuông tại $E$. Do đó ba điểm $B, E, C$ cùng thuộc đường tròn đường kính $BC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $CF$ là đường cao của $\\triangle ABC$ nên $CF \\perp AB$ tại $F$, suy ra $\\triangle BFC$ vuông tại $F$. Do đó ba điểm $B, F, C$ cùng thuộc đường tròn đường kính $BC$ $(2)$.<br>Từ $(1)$ và $(2)$, bốn điểm $B, F, E, C$ cùng thuộc đường tròn đường kính $BC$. Vậy tứ giác $BFEC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $MN \\parallel EF$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $BFEC$ nội tiếp đường tròn đường kính $BC$ nên $\\widehat{CFE} = \\widehat{CBE}$ (hai góc nội tiếp cùng chắn $\\wideparen{CE}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét đường tròn $(O)$, ta có $\\widehat{CBM} = \\widehat{CNM}$ (hai góc nội tiếp cùng chắn $\\wideparen{CM}$). Vì $E$ thuộc tia $BM$ nên $\\widehat{CBE} = \\widehat{CBM}$, suy ra $\\widehat{CFE} = \\widehat{CNM}$.<br>Mà hai góc này ở vị trí đồng vị (với $F$ nằm giữa $C$ và $N$). Vậy $MN \\parallel EF$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $\\widehat{SNB} = \\widehat{SCM}$ và $SN \\cdot SM = SB \\cdot SC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{SNB} = \\widehat{SCM}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì bốn điểm $B, C, M, N$ cùng thuộc đường tròn $(O)$ nên tứ giác $BCMN$ nội tiếp $(O)$.<br>Suy ra $\\widehat{BCM} + \\widehat{BNM} = 180^\\circ$ (tổng hai góc đối của tứ giác nội tiếp).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Mặt khác, vì $S$ thuộc tia $MN$ (nên $N$ nằm giữa $S$ và $M$) ta có $\\widehat{SNB} + \\widehat{BNM} = 180^\\circ$ (hai góc kề bù).<br>Suy ra $\\widehat{SNB} = \\widehat{BCM}$. Vì $S$ thuộc tia $CB$ nên $\\widehat{BCM} = \\widehat{SCM}$. Vậy $\\widehat{SNB} = \\widehat{SCM}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $SN \\cdot SM = SB \\cdot SC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle SNB$ và $\\triangle SCM$, ta có:<br>$\\widehat{NSB} = \\widehat{CSM}$ (góc chung) và $\\widehat{SNB} = \\widehat{SCM}$ (chứng minh trên).<br>Suy ra $\\triangle SNB \\backsim \\triangle SCM$ (góc – góc).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $\\triangle SNB \\backsim \\triangle SCM$ suy ra $\\dfrac{SN}{SC} = \\dfrac{SB}{SM}$.<br>Nhân chéo ta được $SN \\cdot SM = SB \\cdot SC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $IJ \\perp AK$ và tính độ dài $IJ$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $IJ \\perp AK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$, ta có $\\widehat{AKM} = \\widehat{ABM}$ (hai góc nội tiếp cùng chắn $\\wideparen{AM}$).<br>Mặt khác, vì $\\triangle ABE$ vuông tại $E$ và $\\triangle ACF$ vuông tại $F$ có chung $\\widehat{BAC}$ nên $\\widehat{ABE} = \\widehat{ACF}$ (cùng phụ với $\\widehat{BAC}$), tức $\\widehat{ABM} = \\widehat{ACN}$.<br>Suy ra $\\widehat{AKM} = \\widehat{ACN}$, hay $\\widehat{AKI} = \\widehat{ACJ}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AKI$ và $\\triangle ACJ$, có $\\widehat{KAI} = \\widehat{CAJ}$ (góc chung) và $\\widehat{AKI} = \\widehat{ACJ}$ (cmt) nên $\\triangle AKI \\backsim \\triangle ACJ$ (góc – góc).<br>Suy ra $\\dfrac{AK}{AC} = \\dfrac{AI}{AJ} \\Rightarrow \\dfrac{AK}{AI} = \\dfrac{AC}{AJ}$.<br>Xét $\\triangle AKC$ và $\\triangle AIJ$, có $\\dfrac{AK}{AI} = \\dfrac{AC}{AJ}$ và $\\widehat{KAC}$ chung nên $\\triangle AKC \\backsim \\triangle AIJ$ (cạnh – góc – cạnh).<br>Suy ra $\\widehat{AJI} = \\widehat{ACK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn đường kính $AK$). Vậy $IJ \\perp AK$ tại $J$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài $IJ$ theo $R$ (khi $\\widehat{ABC} = \\widehat{KMN} = 60^\\circ$)",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$, ta có $\\widehat{AKC} = \\widehat{ABC} = 60^\\circ$ (cùng chắn $\\wideparen{AC}$) và $\\widehat{KCN} = \\widehat{KMN} = 60^\\circ$ (cùng chắn $\\wideparen{KN}$).<br>Trong $\\triangle ACK$ vuông tại $C$ ($\\widehat{ACK} = 90^\\circ$):<br>$\\widehat{KAI} = \\widehat{KAC} = 90^\\circ - \\widehat{AKC} = 90^\\circ - 60^\\circ = 30^\\circ$,<br>$AC = AK \\cdot \\sin\\widehat{AKC} = 2R \\cdot \\sin 60^\\circ = R\\sqrt{3}$.<br>Lại có $\\widehat{KCN} + \\widehat{ACJ} = \\widehat{ACK} = 90^\\circ \\Rightarrow \\widehat{ACJ} = 90^\\circ - 60^\\circ = 30^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\widehat{KAI} = \\widehat{ACJ} = 30^\\circ$ nên $\\triangle AJC$ cân tại $J$ ($JA = JC$). Gọi $P$ là trung điểm của $AC$, ta có $JP \\perp AC$ và $AP = \\dfrac{AC}{2} = \\dfrac{R\\sqrt{3}}{2}$.<br>Trong $\\triangle APJ$ vuông tại $P$: $AJ = \\dfrac{AP}{\\cos 30^\\circ} = \\dfrac{R\\sqrt{3}/2}{\\sqrt{3}/2} = R$.<br>Cuối cùng, trong $\\triangle AIJ$ vuông tại $J$ (vì $IJ \\perp AK$):<br>$IJ = AJ \\cdot \\tan\\widehat{KAI} = R \\cdot \\tan 30^\\circ = \\dfrac{R\\sqrt{3}}{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác vuông $\\triangle BEC$ và $\\triangle BFC$: chúng có chung cạnh huyền nào để suy ra tứ giác $BFEC$ nội tiếp?",
+        "Để chứng minh $MN \\parallel EF$, hãy so sánh $\\widehat{CFE}$ và $\\widehat{CNM}$ thông qua góc trung gian $\\widehat{CBE}$ (tức $\\widehat{CBM}$)."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Tứ giác $BCMN$ nội tiếp $(O)$. Hãy so sánh hai góc $\\widehat{SNB}$ và $\\widehat{SCM}$ vì chúng cùng bù với góc nào?",
+        "Từ $\\widehat{SNB} = \\widehat{SCM}$ và góc chung $\\widehat{NSB}$, hãy chứng minh $\\triangle SNB \\backsim \\triangle SCM$ để suy ra tích $SN \\cdot SM = SB \\cdot SC$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Để chứng minh $IJ \\perp AK$, hãy nghĩ tới góc nội tiếp chắn nửa đường tròn $\\widehat{ACK} = 90^\\circ$. Chứng minh $\\triangle AKI \\backsim \\triangle ACJ$ (g–g) trước, rồi đổi tỉ số cạnh để có $\\triangle AKC \\backsim \\triangle AIJ$ (c–g–c).",
+        "Với $\\widehat{ABC} = \\widehat{KMN} = 60^\\circ$, hãy tính $\\widehat{AKC} = 60^\\circ$, $\\widehat{KAI} = 30^\\circ$, $\\widehat{ACJ} = 30^\\circ$, suy ra $\\triangle AJC$ cân tại $J$ để tính $AJ = R$ rồi tính $IJ = AJ \\cdot \\tan 30^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_21_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 21 · Tứ giác nội tiếp, cát tuyến và đường kính AK",
+    "thoiLuong": "12:37",
+    "thoiLuongGiay": 757.1,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 71,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 137,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 194,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 262,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 332,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 404,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 476,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 561,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 703,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

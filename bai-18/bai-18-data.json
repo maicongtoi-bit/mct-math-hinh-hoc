@@ -1,0 +1,784 @@
+{
+  "ma": "bai-18",
+  "soThuTu": 18,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 18 — Tiếp tuyến, tứ giác nội tiếp, đường phân giác và hình bình hành",
+  "tenNgan": "Bài 18 — Tiếp tuyến, tứ giác nội tiếp và hình bình hành",
+  "chuDe": "Đường tròn · Tiếp tuyến · Hình bình hành",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Trên đường tròn (O; R) đường kính AB lấy C sao cho AC = R: chứng minh KB là tiếp tuyến của (O), tứ giác OBKC nội tiếp đường kính OK, CI ∥ AB (qua hình bình hành ACIO), IE/IK = CE/CK và tính CK = R√3, SK = R.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ đường kính $AB$. Trên đường tròn lấy điểm $C$ sao cho $AC = R$. Gọi $E$ là trung điểm của $BC$, tiếp tuyến tại $C$ của $(O)$ cắt $OE$ tại $K$, gọi $I$ là giao điểm của đoạn thẳng $OK$ và $(O)$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $KB$ là tiếp tuyến của $(O)$ và tứ giác $OBKC$ nội tiếp một đường tròn."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $S$ là giao điểm của $AC$ và $BI$. Chứng minh $CI \\parallel AB$ và $\\dfrac{IE}{IK} = \\dfrac{CE}{CK}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tính $SK$, $CK$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        -0.2,
+        -0.65
+      ],
+      "A": [
+        -1.6,
+        -0.65
+      ],
+      "B": [
+        1.2,
+        -0.65
+      ],
+      "C": [
+        -0.9,
+        0.5624
+      ],
+      "E": [
+        0.15,
+        -0.0438
+      ],
+      "I": [
+        0.5,
+        0.5624
+      ],
+      "K": [
+        1.2,
+        1.7749
+      ],
+      "S": [
+        -0.2,
+        1.7749
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $KB$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $KB \\perp OB$ tại $B \\in (O)$ thông qua hai tam giác bằng nhau.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$KB$ là tiếp tuyến của $(O)$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_vg",
+          "content": "$KB \\perp OB$ tại $B \\in (O)$ ($\\widehat{OBK} = 90^\\circ$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_tg",
+          "content": "$\\triangle BOK = \\triangle COK$ (c–c–c) và $\\widehat{OCK} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a1_kc",
+          "content": "$KB = KC$ ($OK$ là trung trực của $BC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$OB = OC = R$, $OK$ chung, $KC \\perp OC$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_can",
+          "content": "$\\triangle OBC$ cân tại $O$, $OE$ là trung tuyến",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_can",
+          "a1_kc"
+        ],
+        [
+          "a1_kc",
+          "a1_tg"
+        ],
+        [
+          "a1_gt",
+          "a1_tg"
+        ],
+        [
+          "a1_tg",
+          "a1_vg"
+        ],
+        [
+          "a1_vg",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_vg",
+        "a1_tg",
+        "a1_kc",
+        "a1_gt",
+        "a1_can"
+      ],
+      "forward": [
+        "a1_can",
+        "a1_kc",
+        "a1_gt",
+        "a1_tg",
+        "a1_vg",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh tứ giác $OBKC$ nội tiếp",
+      "moTa": "Hai tam giác vuông cùng nhận $OK$ làm cạnh huyền sẽ cùng nội tiếp một đường tròn.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $OBKC$ nội tiếp đường tròn đường kính $OK$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_4d",
+          "content": "$O, B, K, C$ cùng thuộc đường tròn đường kính $OK$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_bok",
+          "content": "$\\triangle BOK$ nội tiếp đường tròn đường kính $OK$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_cok",
+          "content": "$\\triangle COK$ nội tiếp đường tròn đường kính $OK$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_v1",
+          "content": "$\\triangle BOK$ vuông tại $B$ ($KB \\perp OB$, cmt)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_v2",
+          "content": "$\\triangle COK$ vuông tại $C$ ($KC \\perp OC$, gt)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_v1",
+          "a2_bok"
+        ],
+        [
+          "a2_v2",
+          "a2_cok"
+        ],
+        [
+          "a2_bok",
+          "a2_4d"
+        ],
+        [
+          "a2_cok",
+          "a2_4d"
+        ],
+        [
+          "a2_4d",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_4d",
+        "a2_bok",
+        "a2_cok",
+        "a2_v1",
+        "a2_v2"
+      ],
+      "forward": [
+        "a2_v1",
+        "a2_v2",
+        "a2_bok",
+        "a2_cok",
+        "a2_4d",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $CI \\parallel AB$",
+      "moTa": "Chứng minh tứ giác $ACIO$ là hình bình hành nhờ cặp cạnh đối $AC$ và $OI$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$CI \\parallel AB$ (tức $CI \\parallel AO$)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_hbh",
+          "content": "Tứ giác $ACIO$ là hình bình hành",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ss",
+          "content": "$AC \\parallel OI$ (cùng vuông góc $BC$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_bn",
+          "content": "$AC = OI = R$ (gt)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_vg1",
+          "content": "$AC \\perp BC$ ($\\widehat{ACB} = 90^\\circ$ chắn nửa $(O)$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_vg2",
+          "content": "$OI \\perp BC$ ($OK$ là trung trực $BC$, câu a)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_vg1",
+          "b1_ss"
+        ],
+        [
+          "b1_vg2",
+          "b1_ss"
+        ],
+        [
+          "b1_ss",
+          "b1_hbh"
+        ],
+        [
+          "b1_bn",
+          "b1_hbh"
+        ],
+        [
+          "b1_hbh",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_hbh",
+        "b1_ss",
+        "b1_bn",
+        "b1_vg1",
+        "b1_vg2"
+      ],
+      "forward": [
+        "b1_vg1",
+        "b1_vg2",
+        "b1_ss",
+        "b1_bn",
+        "b1_hbh",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\dfrac{IE}{IK} = \\dfrac{CE}{CK}$",
+      "moTa": "Áp dụng tính chất đường phân giác $CI$ trong $\\triangle CKE$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\dfrac{IE}{IK} = \\dfrac{CE}{CK}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_pg",
+          "content": "$CI$ là tia phân giác của $\\widehat{KCE}$ trong $\\triangle CKE$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g",
+          "content": "$\\widehat{KCI} = \\widehat{ICE}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_can",
+          "content": "$\\widehat{OCI} = \\widehat{OIC}$ ($\\triangle OCI$ cân tại $O$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_phu",
+          "content": "$\\widehat{OCI} + \\widehat{KCI} = 90^\\circ$ và $\\widehat{OIC} + \\widehat{ICE} = 90^\\circ$",
+          "level": 3,
+          "col": 1,
+          "kind": "reason"
+        },
+        {
+          "id": "b2_gt1",
+          "content": "$OC = OI = R$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_gt2",
+          "content": "$KC \\perp OC$ và $\\triangle CIE$ vuông tại $E$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt1",
+          "b2_can"
+        ],
+        [
+          "b2_gt2",
+          "b2_phu"
+        ],
+        [
+          "b2_can",
+          "b2_g"
+        ],
+        [
+          "b2_phu",
+          "b2_g"
+        ],
+        [
+          "b2_g",
+          "b2_pg"
+        ],
+        [
+          "b2_pg",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_pg",
+        "b2_g",
+        "b2_can",
+        "b2_phu",
+        "b2_gt1",
+        "b2_gt2"
+      ],
+      "forward": [
+        "b2_gt1",
+        "b2_gt2",
+        "b2_can",
+        "b2_phu",
+        "b2_g",
+        "b2_pg",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính $CK$ theo $R$",
+      "moTa": "Xác định $\\widehat{COK} = 60^\\circ$ từ tam giác đều $OCI$, rồi dùng tỉ số lượng giác trong $\\triangle OCK$ vuông tại $C$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$CK = R\\sqrt{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_tg",
+          "content": "$CK = CO \\cdot \\tan\\widehat{COK} = R \\cdot \\tan 60^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_g",
+          "content": "$\\widehat{COK} = 60^\\circ$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_vg",
+          "content": "$\\triangle OCK$ vuông tại $C$, $CO = R$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_deu",
+          "content": "$\\triangle OCI$ đều ($OI = OC = CI = R$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_hbh",
+          "content": "$CI = AO = R$ ($ACIO$ là hình bình hành)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_hbh",
+          "c1_deu"
+        ],
+        [
+          "c1_deu",
+          "c1_g"
+        ],
+        [
+          "c1_g",
+          "c1_tg"
+        ],
+        [
+          "c1_vg",
+          "c1_tg"
+        ],
+        [
+          "c1_tg",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_tg",
+        "c1_g",
+        "c1_vg",
+        "c1_deu",
+        "c1_hbh"
+      ],
+      "forward": [
+        "c1_hbh",
+        "c1_deu",
+        "c1_g",
+        "c1_vg",
+        "c1_tg",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $SK$ theo $R$",
+      "moTa": "Chứng minh $OBKS$ là hình bình hành nhờ hai đường chéo $OK$ và $BS$ cắt nhau tại trung điểm $I$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$SK = OB = R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_hbh",
+          "content": "Tứ giác $OBKS$ là hình bình hành",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_td1",
+          "content": "$I$ là trung điểm của $OK$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_td2",
+          "content": "$I$ là trung điểm của $BS$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ok",
+          "content": "$OK = \\dfrac{CO}{\\cos 60^\\circ} = 2R$, mà $OI = R$",
+          "level": 3,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "c2_abs",
+          "content": "$\\triangle ABS$ có $O$ là trung điểm $AB$, $OI \\parallel AS$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ok",
+          "c2_td1"
+        ],
+        [
+          "c2_abs",
+          "c2_td2"
+        ],
+        [
+          "c2_td1",
+          "c2_hbh"
+        ],
+        [
+          "c2_td2",
+          "c2_hbh"
+        ],
+        [
+          "c2_hbh",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_hbh",
+        "c2_td1",
+        "c2_td2",
+        "c2_ok",
+        "c2_abs"
+      ],
+      "forward": [
+        "c2_ok",
+        "c2_abs",
+        "c2_td1",
+        "c2_td2",
+        "c2_hbh",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $KB$ là tiếp tuyến của $(O)$ và tứ giác $OBKC$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $KB$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OB = OC = R$ nên $\\triangle OBC$ cân tại $O$.<br>Mà $OE$ là đường trung tuyến ($E$ là trung điểm $BC$) nên $OE$ (hay $OK$) là đường trung trực của $BC$ tại $E$. Suy ra $KB = KC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BOK$ và $\\triangle COK$ có: $OB = OC = R$, $OK$ chung, $KB = KC$ (cmt).<br>Nên $\\triangle BOK = \\triangle COK$ (c–c–c). Suy ra $\\widehat{OBK} = \\widehat{OCK} = 90^\\circ$ (do $KC$ là tiếp tuyến tại $C$ của $(O)$).<br>Do đó $KB \\perp OB$ tại $B \\in (O)$. Vậy $KB$ là tiếp tuyến của $(O)$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh tứ giác $OBKC$ nội tiếp một đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle BOK$ vuông tại $B$ ($KB \\perp OB$) nên $\\triangle BOK$ nội tiếp đường tròn đường kính $OK$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle COK$ vuông tại $C$ ($KC \\perp OC$) nên $\\triangle COK$ nội tiếp đường tròn đường kính $OK$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $O, B, K, C$ cùng thuộc đường tròn đường kính $OK$. Vậy tứ giác $OBKC$ nội tiếp đường tròn đường kính $OK$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $CI \\parallel AB$ và $\\dfrac{IE}{IK} = \\dfrac{CE}{CK}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $CI \\parallel AB$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$) nên $AC \\perp BC$ tại $C$.<br>Mà $OK \\perp BC$ tại $E$ (câu a) và $I \\in OK$ nên $OI \\perp BC$. Suy ra $AC \\parallel OI$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét tứ giác $ACIO$ có $AC \\parallel OI$ (cmt) và $AC = OI = R$ (giả thiết).<br>Suy ra tứ giác $ACIO$ là hình bình hành. Do đó $CI \\parallel AO$, hay $CI \\parallel AB$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\dfrac{IE}{IK} = \\dfrac{CE}{CK}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle OCI$ cân tại $O$ ($OC = OI = R$) nên $\\widehat{OCI} = \\widehat{OIC}$.<br>Mà $\\widehat{OCI} + \\widehat{KCI} = 90^\\circ$ ($KC \\perp OC$) và $\\widehat{OIC} + \\widehat{ICE} = 90^\\circ$ ($\\triangle CIE$ vuông tại $E$).<br>Suy ra $\\widehat{KCI} = \\widehat{ICE}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó $CI$ là tia phân giác của $\\widehat{KCE}$ trong $\\triangle CKE$.<br>Áp dụng tính chất đường phân giác trong $\\triangle CKE$, ta có $\\dfrac{IE}{IK} = \\dfrac{CE}{CK}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $SK$, $CK$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính $CK$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $ACIO$ là hình bình hành (câu b) nên $CI = AO = R$.<br>Mà $OC = OI = R$ nên $OI = OC = CI = R$. Suy ra $\\triangle OCI$ đều, do đó $\\widehat{COK} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OCK$ vuông tại $C$, ta có:<br>$CK = CO \\cdot \\tan\\widehat{COK} = R \\cdot \\tan 60^\\circ = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $SK$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle OCK$ vuông tại $C$, ta có $\\cos\\widehat{COK} = \\dfrac{CO}{OK} \\Rightarrow OK = \\dfrac{CO}{\\cos 60^\\circ} = \\dfrac{R}{\\frac{1}{2}} = 2R$.<br>Mà $OI = R$ và $I$ nằm trên đoạn $OK$ nên $OI = \\dfrac{1}{2}OK$, suy ra $I$ là trung điểm của $OK$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABS$ có $O$ là trung điểm của $AB$ và $OI \\parallel AS$ (vì $OI \\parallel AC$, $S \\in AC$) nên $I$ là trung điểm của $BS$.<br>Tứ giác $OBKS$ có hai đường chéo $OK$ và $BS$ cắt nhau tại trung điểm $I$ của mỗi đường nên $OBKS$ là hình bình hành. Vậy $SK = OB = R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ $OB = OC = R$ và $E$ là trung điểm $BC$, ta suy ra $OK$ là đường gì của đoạn $BC$? Từ đó so sánh hai tam giác $\\triangle BOK$ và $\\triangle COK$.",
+        "Hai tam giác $\\triangle BOK$ và $\\triangle COK$ lần lượt vuông tại $B$ và $C$, lại có chung cạnh huyền nào để suy ra bốn điểm cùng thuộc một đường tròn?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Vì $AB$ là đường kính nên $\\widehat{ACB} = 90^\\circ$. Kết hợp $OI \\perp BC$ và $AC = OI = R$, em nhận ra tứ giác $ACIO$ là hình gì?",
+        "Trong $\\triangle OCI$ cân tại $O$, hãy dùng hai cặp góc phụ nhau để chứng minh $\\widehat{KCI} = \\widehat{ICE}$, rồi áp dụng tính chất đường phân giác cho $\\triangle CKE$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Từ hình bình hành $ACIO$ suy ra $CI = AO = R$. Khi đó $\\triangle OCI$ là tam giác đều, tính được $\\widehat{COK} = 60^\\circ$ rồi áp dụng tỉ số lượng giác vào $\\triangle OCK$ vuông tại $C$.",
+        "Chứng minh $I$ là trung điểm của cả $OK$ và $BS$ (nhờ đường trung bình trong $\\triangle ABS$) để suy ra $OBKS$ là hình bình hành và $SK = OB = R$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_18_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 18 · Tiếp tuyến, tứ giác nội tiếp và hình bình hành",
+    "thoiLuong": "09:04",
+    "thoiLuongGiay": 543.83,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 95,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 138,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 184,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 241,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 297,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 368,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 424,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 496,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

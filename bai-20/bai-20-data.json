@@ -1,0 +1,714 @@
+{
+  "ma": "bai-20",
+  "soThuTu": 20,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 20 — Đường tròn, trực tâm, hình bình hành và tính độ dài, góc",
+  "tenNgan": "Bài 20 — Đường tròn, trực tâm và hình bình hành BKCH",
+  "chuDe": "Đường tròn · Trực tâm · Hình bình hành",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác nhọn ABC nội tiếp (O; R), trực tâm H, đường kính AK, HK cắt BC tại M: chứng minh BCEF nội tiếp, ΔABD đồng dạng ΔAKC, tứ giác BKCH là hình bình hành và OM ⊥ BC. Khi BC = 10√3 cm, AO = 10 cm, tính AH = 10 cm và góc BKC = 120°.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ có ba góc nhọn nội tiếp $(O; R)$. Ba đường cao $AD, BE, CF$ của $\\triangle ABC$ cắt nhau tại $H$. Kẻ đường kính $AK$ của $(O)$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $BCEF$ nội tiếp và $\\triangle ABD \\backsim \\triangle AKC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $M$ là giao điểm của $HK$ và $BC$. Chứng minh: Tứ giác $BKCH$ là hình bình hành và $OM \\perp BC$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $BC = 10\\sqrt{3}\\,\\text{cm}$, $AO = 10\\,\\text{cm}$. Tính độ dài $AH$ và số đo của $\\widehat{BKC}$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        -0.309,
+        0.9511
+      ],
+      "B": [
+        -0.866,
+        -0.5
+      ],
+      "C": [
+        0.866,
+        -0.5
+      ],
+      "D": [
+        -0.309,
+        -0.5
+      ],
+      "E": [
+        0.1801,
+        0.3471
+      ],
+      "F": [
+        -0.6436,
+        0.0795
+      ],
+      "H": [
+        -0.309,
+        -0.0489
+      ],
+      "K": [
+        0.309,
+        -0.9511
+      ],
+      "M": [
+        -0.0,
+        -0.5
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $BCEF$ nội tiếp",
+      "moTa": "Hai tam giác vuông cùng nhìn cạnh huyền $BC$ dưới một góc vuông.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $BCEF$ nội tiếp đường tròn đường kính $BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$4$ điểm $B, C, E, F$ cùng thuộc đường tròn đường kính $BC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_bce",
+          "content": "$\\triangle BCE$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_bcf",
+          "content": "$\\triangle BCF$ nội tiếp đường tròn đường kính $BC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle BCE$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle BCF$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_bce"
+        ],
+        [
+          "a1_v2",
+          "a1_bcf"
+        ],
+        [
+          "a1_bce",
+          "a1_4d"
+        ],
+        [
+          "a1_bcf",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_bce",
+        "a1_bcf",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_bce",
+        "a1_bcf",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $\\triangle ABD \\backsim \\triangle AKC$",
+      "moTa": "Tìm hai cặp góc bằng nhau để chứng minh đồng dạng theo trường hợp góc – góc.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$\\triangle ABD \\backsim \\triangle AKC$ (g–g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{ADB} = \\widehat{ACK} = 90^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{ABD} = \\widehat{AKC}$ (cùng chắn $\\wideparen{AC}$ của $(O)$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt1",
+          "content": "$AD \\perp BC$ tại $D$ (đường cao)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt2",
+          "content": "$\\widehat{ACK} = 90^\\circ$ (chắn nửa $(O)$ đường kính $AK$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt1",
+          "a2_g1"
+        ],
+        [
+          "a2_gt2",
+          "a2_g1"
+        ],
+        [
+          "a2_g1",
+          "a2_kl"
+        ],
+        [
+          "a2_g2",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_g1",
+        "a2_g2",
+        "a2_gt1",
+        "a2_gt2"
+      ],
+      "forward": [
+        "a2_gt1",
+        "a2_gt2",
+        "a2_g1",
+        "a2_g2",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh tứ giác $BKCH$ là hình bình hành",
+      "moTa": "Chứng minh hai cặp cạnh đối song song nhờ cùng vuông góc với cạnh tam giác.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "Tứ giác $BKCH$ là hình bình hành",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_ss1",
+          "content": "$BH \\parallel KC$ (cùng $\\perp AC$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ss2",
+          "content": "$CH \\parallel KB$ (cùng $\\perp AB$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_v1",
+          "content": "$BH \\perp AC$ (gt) và $KC \\perp AC$ ($\\widehat{ACK} = 90^\\circ$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_v2",
+          "content": "$CH \\perp AB$ (gt) và $KB \\perp AB$ ($\\widehat{ABK} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_v1",
+          "b1_ss1"
+        ],
+        [
+          "b1_v2",
+          "b1_ss2"
+        ],
+        [
+          "b1_ss1",
+          "b1_kl"
+        ],
+        [
+          "b1_ss2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_ss1",
+        "b1_ss2",
+        "b1_v1",
+        "b1_v2"
+      ],
+      "forward": [
+        "b1_v1",
+        "b1_v2",
+        "b1_ss1",
+        "b1_ss2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $OM \\perp BC$",
+      "moTa": "Kết hợp tính chất trung điểm hai đường chéo hình bình hành với tam giác cân $OBC$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$OM \\perp BC$ tại $M$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_dc",
+          "content": "$OM$ là đường cao của $\\triangle OBC$ cân tại $O$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_can",
+          "content": "$\\triangle OBC$ cân tại $O$ ($OB = OC = R$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_tt",
+          "content": "$OM$ là đường trung tuyến ($M$ là trung điểm $BC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_hbh",
+          "content": "$BKCH$ là hình bình hành có $BC \\cap HK = \\{M\\}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_hbh",
+          "b2_tt"
+        ],
+        [
+          "b2_can",
+          "b2_dc"
+        ],
+        [
+          "b2_tt",
+          "b2_dc"
+        ],
+        [
+          "b2_dc",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_dc",
+        "b2_can",
+        "b2_tt",
+        "b2_hbh"
+      ],
+      "forward": [
+        "b2_hbh",
+        "b2_tt",
+        "b2_can",
+        "b2_dc",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài $AH$",
+      "moTa": "Tính $OM$ bằng định lý Pythagore rồi dùng tính chất đường trung bình của $\\triangle AHK$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$AH = 2OM = 10\\,\\text{cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_dtb",
+          "content": "$OM$ là đường trung bình của $\\triangle AHK$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_om",
+          "content": "$OM = \\sqrt{OC^2 - MC^2} = 5\\,\\text{cm}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_td",
+          "content": "$O$ là trung điểm $AK$ và $M$ là trung điểm $HK$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_py",
+          "content": "$\\triangle OMC$ vuông tại $M$, $OC = 10\\,\\text{cm}$, $MC = 5\\sqrt{3}\\,\\text{cm}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_td",
+          "c1_dtb"
+        ],
+        [
+          "c1_py",
+          "c1_om"
+        ],
+        [
+          "c1_dtb",
+          "c1_kl"
+        ],
+        [
+          "c1_om",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_dtb",
+        "c1_om",
+        "c1_td",
+        "c1_py"
+      ],
+      "forward": [
+        "c1_td",
+        "c1_py",
+        "c1_dtb",
+        "c1_om",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính số đo $\\widehat{BKC}$",
+      "moTa": "Tính $\\widehat{COM}$ từ tỉ số lượng giác, suy ra $\\widehat{BAC}$ rồi dùng tứ giác nội tiếp $ABKC$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$\\widehat{BKC} = 180^\\circ - 60^\\circ = 120^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_nt",
+          "content": "$\\widehat{BKC} + \\widehat{BAC} = 180^\\circ$ ($ABKC$ nội tiếp $(O)$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_bac",
+          "content": "$\\widehat{BAC} = \\widehat{COM} = 60^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_boc",
+          "content": "$\\widehat{BOC} = 2\\widehat{COM}$ và $\\widehat{BOC} = 2\\widehat{BAC}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_sin",
+          "content": "$\\sin\\widehat{COM} = \\dfrac{CM}{CO} = \\dfrac{\\sqrt{3}}{2} \\Rightarrow \\widehat{COM} = 60^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_sin",
+          "c2_bac"
+        ],
+        [
+          "c2_boc",
+          "c2_bac"
+        ],
+        [
+          "c2_nt",
+          "c2_kl"
+        ],
+        [
+          "c2_bac",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_nt",
+        "c2_bac",
+        "c2_boc",
+        "c2_sin"
+      ],
+      "forward": [
+        "c2_sin",
+        "c2_boc",
+        "c2_bac",
+        "c2_nt",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $BCEF$ nội tiếp và $\\triangle ABD \\backsim \\triangle AKC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BCEF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle BCE$ vuông tại $E$ ($BE \\perp AC$).<br>Nên $\\triangle BCE$ nội tiếp đường tròn đường kính $BC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\triangle BCF$ vuông tại $F$ ($CF \\perp AB$).<br>Nên $\\triangle BCF$ nội tiếp đường tròn đường kính $BC$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra $4$ điểm $B, C, E, F$ cùng thuộc đường tròn đường kính $BC$. Vậy tứ giác $BCEF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\triangle ABD \\backsim \\triangle AKC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ACK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABD$ và $\\triangle AKC$ có:<br>$\\widehat{ADB} = \\widehat{ACK} = 90^\\circ$ (do $AD \\perp BC$ và cmt);<br>$\\widehat{ABD} = \\widehat{AKC}$ (hai góc nội tiếp $(O)$ cùng chắn $\\wideparen{AC}$).<br>Vậy $\\triangle ABD \\backsim \\triangle AKC$ (g–g).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh tứ giác $BKCH$ là hình bình hành và $OM \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BKCH$ là hình bình hành",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{ABK} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AK$), nên $KB \\perp AB$ tại $B$.<br>Tương tự, từ $\\widehat{ACK} = 90^\\circ$ (câu a) suy ra $KC \\perp AC$ tại $C$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét tứ giác $BKCH$ có:<br>$BH \\parallel KC$ (cùng vuông góc với $AC$);<br>$CH \\parallel KB$ (cùng vuông góc với $AB$).<br>Vậy tứ giác $BKCH$ là hình bình hành.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $OM \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $BKCH$ là hình bình hành và $M$ là giao điểm của hai đường chéo $BC$ và $HK$ (gt) nên $M$ là trung điểm của $BC$ và $HK$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $OB = OC = R$ nên $\\triangle OBC$ cân tại $O$.<br>Mà $OM$ là đường trung tuyến ứng với cạnh đáy $BC$ nên $OM$ đồng thời là đường cao và đường phân giác của $\\triangle OBC$.<br>Vậy $OM \\perp BC$ tại $M$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính độ dài $AH$ và số đo của $\\widehat{BKC}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài $AH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $M$ là trung điểm của $BC$ nên $CM = BM = \\dfrac{1}{2}BC = \\dfrac{1}{2} \\cdot 10\\sqrt{3} = 5\\sqrt{3}\\,\\text{cm}$.<br>Ta có $OC = OA = R = 10\\,\\text{cm}$. Xét $\\triangle OMC$ vuông tại $M$, theo định lý Pythagore:<br>$OM^2 = OC^2 - MC^2 = 10^2 - (5\\sqrt{3})^2 = 25 \\Rightarrow OM = 5\\,\\text{cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AHK$ có $M$ là trung điểm của $HK$ (cmt) và $O$ là trung điểm của $AK$ (đường kính của $(O)$).<br>Nên $OM$ là đường trung bình của $\\triangle AHK$.<br>Vậy $AH = 2OM = 2 \\cdot 5 = 10\\,\\text{cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính số đo của $\\widehat{BKC}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle OMC$ vuông tại $M$, ta có $\\sin\\widehat{COM} = \\dfrac{CM}{CO} = \\dfrac{5\\sqrt{3}}{10} = \\dfrac{\\sqrt{3}}{2} \\Rightarrow \\widehat{COM} = 60^\\circ$.<br>Vì $OM$ là phân giác của $\\widehat{BOC}$ nên $\\widehat{BOC} = 2\\widehat{COM}$. Lại có $\\widehat{BOC} = 2\\widehat{BAC}$ (góc ở tâm và góc nội tiếp $(O)$ cùng chắn $\\wideparen{BC}$). Suy ra $\\widehat{BAC} = \\widehat{COM} = 60^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì tứ giác $ABKC$ nội tiếp đường tròn $(O)$ nên $\\widehat{BKC} + \\widehat{BAC} = 180^\\circ$.<br>Suy ra $\\widehat{BKC} + 60^\\circ = 180^\\circ$, hay $\\widehat{BKC} = 180^\\circ - 60^\\circ = 120^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác vuông $\\triangle BCE$ và $\\triangle BCF$. Chúng vuông tại đâu và có chung cạnh huyền nào?",
+        "Vì $AK$ là đường kính của $(O)$ nên $\\widehat{ACK}$ bằng bao nhiêu độ? Tìm thêm cặp góc nội tiếp cùng chắn $\\wideparen{AC}$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Từ đường kính $AK$, suy ra $\\widehat{ABK} = 90^\\circ$ và $\\widehat{ACK} = 90^\\circ$. So sánh các cặp đường thẳng cùng vuông góc với $AB$ và $AC$.",
+        "Khi $BKCH$ là hình bình hành thì giao điểm $M$ của $HK$ và $BC$ có tính chất gì? Liên hệ với $\\triangle OBC$ cân tại $O$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Áp dụng định lý Pythagore trong $\\triangle OMC$ vuông tại $M$ để tính $OM$. Sau đó chứng minh $OM$ là đường trung bình của $\\triangle AHK$.",
+        "Tính $\\widehat{COM}$ bằng tỉ số $\\sin\\widehat{COM} = \\dfrac{CM}{CO}$, từ đó suy ra $\\widehat{BAC}$ rồi dùng tổng hai góc đối của tứ giác nội tiếp $ABKC$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_20_huong_dan_giai.mp4",
+    "tieuDe": "Bài 20 · Đường tròn, trực tâm và hình bình hành BKCH",
+    "thoiLuong": "08:48",
+    "thoiLuongGiay": 528.21,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 52,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 97,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 137,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 186,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 238,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 288,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 351,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 409,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 487,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

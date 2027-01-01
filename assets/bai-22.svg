@@ -1,0 +1,49 @@
+<svg id="hinh-ve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" role="img" aria-label="Hình vẽ Bài 22: Đường tròn (O; R) đường kính AB, tiếp tuyến Ax, By, tiếp tuyến tại Q cắt Ax, By tại D, C và các điểm H, K, M">
+  <defs>
+    <radialGradient id="bgGlow22" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7fcfc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="480" height="480" rx="14" fill="url(#bgGlow22)"/>
+
+  <!-- Đường phụ bật/tắt -->
+
+  <!-- Đường tròn (O; R) -->
+  <circle cx="250.0" cy="315.0" r="135.0" fill="none" stroke="#C62828" stroke-width="2.0"/>
+
+  <!-- Ký hiệu góc vuông -->
+  <path d="M 115.00,315.00 L 125.50,315.00 L 125.50,304.50 L 115.00,304.50 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 385.00,315.00 L 374.50,315.00 L 374.50,304.50 L 385.00,304.50 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 182.50,198.09 L 187.75,207.18 L 196.84,201.93 L 191.59,192.84 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 182.50,315.00 L 192.50,315.00 L 192.50,305.00 L 182.50,305.00 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+
+  <!-- Các đoạn thẳng & tia chính -->
+  <line x1="115.0" y1="315.0" x2="385.0" y2="315.0" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="115.0" y1="315.0" x2="115.0" y2="47.42" stroke="#1E1A1B" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="385.0" y1="315.0" x2="385.0" y2="47.42" stroke="#1E1A1B" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="115.0" y1="237.06" x2="385.0" y2="81.17" stroke="#1E1A1B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="250.0" y1="315.0" x2="182.5" y2="198.09" stroke="#1565C0" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="250.0" y1="315.0" x2="115.0" y2="237.06" stroke="#1565C0" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="250.0" y1="315.0" x2="385.0" y2="81.17" stroke="#1565C0" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="182.5" y1="198.09" x2="182.5" y2="315.0" stroke="#1E1A1B" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="385.0" y1="315.0" x2="115.0" y2="237.06" stroke="#1565C0" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="385.0" y1="315.0" x2="115.0" y2="159.12" stroke="#1565C0" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="115.0" y1="315.0" x2="182.5" y2="198.09" stroke="#1565C0" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="115.0" y1="315.0" x2="182.5" y2="256.54" stroke="#BA3A2C" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Nhãn tia x, y -->
+  <text x="102.0" y="57.42" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="17" font-weight="700" fill="#123e68">x</text>
+  <text x="398.0" y="57.42" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="17" font-weight="700" fill="#123e68">y</text>
+
+  <!-- Các điểm và nhãn -->
+  <circle cx="250.0" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="254.0" y="335.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">O</text>
+  <circle cx="115.0" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="100.0" y="331.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">A</text>
+  <circle cx="385.0" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="400.0" y="331.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">B</text>
+  <circle cx="182.5" cy="198.09" r="3.2" fill="#1E1A1B"/><text x="178.5" y="184.09" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">Q</text>
+  <circle cx="115.0" cy="237.06" r="3.2" fill="#1E1A1B"/><text x="99.0" y="243.06" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">D</text>
+  <circle cx="385.0" cy="81.17" r="3.2" fill="#1E1A1B"/><text x="401.0" y="87.17" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">C</text>
+  <circle cx="182.5" cy="315.0" r="3.2" fill="#1E1A1B"/><text x="184.5" y="335.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">H</text>
+  <circle cx="182.5" cy="256.54" r="3.2" fill="#1E1A1B"/><text x="195.5" y="250.54" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">K</text>
+  <circle cx="115.0" cy="159.12" r="3.2" fill="#1E1A1B"/><text x="98.0" y="164.12" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">M</text>
+</svg>

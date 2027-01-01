@@ -1,0 +1,692 @@
+{
+  "ma": "bai-19",
+  "soThuTu": 19,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 19 — Hai đường tròn cắt nhau, trực tâm và tứ giác nội tiếp",
+  "tenNgan": "Bài 19 — Hai đường tròn cắt nhau và tứ giác nội tiếp",
+  "chuDe": "Hai đường tròn cắt nhau · Trực tâm · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Hai đường tròn (O; R) và (O'; R') cắt nhau tại A, B (R > R'), đường kính AC và AD: chứng minh OO' = (1/2)CD, AB ⊥ CD, tứ giác SMAN nội tiếp đường kính SA (tâm K), ΔSNA đồng dạng ΔCND và khi MN = OO' = 20 cm thì SA = (40√3)/3 cm.",
+  "deBai": {
+    "moDau": "Cho hai đường tròn $(O; R)$ và $(O'; R')$ cắt nhau tại $A$ và $B$ với $R > R'$. Lần lượt kẻ đường kính $AC$ của $(O)$ và đường kính $AD$ của $(O')$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $OO' = \\dfrac{1}{2}CD$ và $AB \\perp CD$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Tia $DA$ cắt $(O)$ tại $M \\neq A$, tia $CA$ cắt $(O')$ tại $N \\neq A$. Tia $CM$ cắt tia $DN$ tại $S$. Chứng minh tứ giác $SMAN$ nội tiếp một đường tròn và xác định tâm của đường tròn này."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $MN = OO' = 20\\text{ cm}$. Chứng minh $\\triangle SNA \\backsim \\triangle CND$ và suy ra độ dài $SA$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "K": [
+        0.6135,
+        0.7729
+      ],
+      "O": [
+        -0.5583,
+        -0.6235
+      ],
+      "O'": [
+        1.1217,
+        -0.6235
+      ],
+      "A": [
+        0.6135,
+        -0.197
+      ],
+      "B": [
+        0.6135,
+        -1.05
+      ],
+      "C": [
+        -1.73,
+        -1.05
+      ],
+      "D": [
+        1.63,
+        -1.05
+      ],
+      "M": [
+        -0.3417,
+        0.6045
+      ],
+      "N": [
+        1.237,
+        0.0299
+      ],
+      "S": [
+        0.6135,
+        1.7429
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $OO' = \\dfrac{1}{2}CD$",
+      "moTa": "Nhận diện $O, O'$ là trung điểm hai cạnh của $\\triangle ACD$ để áp dụng tính chất đường trung bình.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$OO' = \\dfrac{1}{2}CD$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_tb",
+          "content": "$OO'$ là đường trung bình của $\\triangle ACD$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_o",
+          "content": "$O$ là trung điểm của $AC$ ($AC$ là đường kính $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_op",
+          "content": "$O'$ là trung điểm của $AD$ ($AD$ là đường kính $(O')$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_o",
+          "a1_tb"
+        ],
+        [
+          "a1_op",
+          "a1_tb"
+        ],
+        [
+          "a1_tb",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_tb",
+        "a1_o",
+        "a1_op"
+      ],
+      "forward": [
+        "a1_o",
+        "a1_op",
+        "a1_tb",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $AB \\perp CD$",
+      "moTa": "Chứng minh ba điểm $C, B, D$ thẳng hàng trước khi kết luận $AB \\perp CD$ tại $B$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$AB \\perp CD$ tại $B$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_th",
+          "content": "$C, B, D$ thẳng hàng ($\\widehat{ABC} + \\widehat{ABD} = 180^\\circ$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_vg",
+          "content": "$AB \\perp CB$ tại $B$ ($\\widehat{ABC} = 90^\\circ$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_g1",
+          "content": "$\\widehat{ABC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_g2",
+          "content": "$\\widehat{ABD} = 90^\\circ$ (góc nội tiếp chắn nửa $(O')$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g1",
+          "a2_th"
+        ],
+        [
+          "a2_g2",
+          "a2_th"
+        ],
+        [
+          "a2_g1",
+          "a2_vg"
+        ],
+        [
+          "a2_th",
+          "a2_kl"
+        ],
+        [
+          "a2_vg",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_th",
+        "a2_vg",
+        "a2_g1",
+        "a2_g2"
+      ],
+      "forward": [
+        "a2_g1",
+        "a2_g2",
+        "a2_th",
+        "a2_vg",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $\\widehat{SMA} = 90^\\circ$ và $\\widehat{SNA} = 90^\\circ$",
+      "moTa": "Khai thác hai góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AC$ và $(O')$ đường kính $AD$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\triangle SMA$ vuông tại $M$ và $\\triangle SNA$ vuông tại $N$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_s1",
+          "content": "$\\widehat{CMA} = 90^\\circ$ và $S, M, C$ thẳng hàng $\\Rightarrow \\widehat{SMA} = 90^\\circ$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_s2",
+          "content": "$\\widehat{DNA} = 90^\\circ$ và $S, N, D$ thẳng hàng $\\Rightarrow \\widehat{SNA} = 90^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$M \\in (O)$ đường kính $AC$; $S$ thuộc tia $CM$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$N \\in (O')$ đường kính $AD$; $S$ thuộc tia $DN$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_s1"
+        ],
+        [
+          "b1_g2",
+          "b1_s2"
+        ],
+        [
+          "b1_s1",
+          "b1_kl"
+        ],
+        [
+          "b1_s2",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_s1",
+        "b1_s2",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_g2",
+        "b1_s1",
+        "b1_s2",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $SMAN$ nội tiếp và xác định tâm $K$",
+      "moTa": "Hai tam giác vuông $\\triangle SMA$ và $\\triangle SNA$ có chung cạnh huyền $SA$ nên cùng nội tiếp đường tròn đường kính $SA$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$SMAN$ nội tiếp đường tròn đường kính $SA$, tâm $K$ là trung điểm $SA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_res",
+          "content": "Bốn điểm $S, M, A, N$ cùng thuộc đường tròn đường kính $SA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\triangle SMA$ vuông tại $M \\Rightarrow S, M, A$ thuộc đường tròn đường kính $SA$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\triangle SNA$ vuông tại $N \\Rightarrow S, N, A$ thuộc đường tròn đường kính $SA$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_res"
+        ],
+        [
+          "b2_g2",
+          "b2_res"
+        ],
+        [
+          "b2_res",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_res",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_res",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $\\triangle SNA \\backsim \\triangle CND$",
+      "moTa": "Chứng minh $A$ là trực tâm $\\triangle SCD$ để suy ra $S, A, B$ thẳng hàng và hai góc nhọn cùng phụ $\\widehat{SDC}$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\triangle SNA \\backsim \\triangle CND$ (g.g)",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_g1",
+          "content": "$\\widehat{SNA} = \\widehat{CND} = 90^\\circ$ (do $CN \\perp SD$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_g2",
+          "content": "$\\widehat{NSA} = \\widehat{NCD}$ (cùng phụ $\\widehat{SDC}$)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_th",
+          "content": "$S, A, B$ thẳng hàng và $SB \\perp CD$ tại $B$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$A$ là trực tâm $\\triangle SCD \\Rightarrow SA \\perp CD$ và $AB \\perp CD$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_tt",
+          "c1_th"
+        ],
+        [
+          "c1_th",
+          "c1_g2"
+        ],
+        [
+          "c1_g1",
+          "c1_kl"
+        ],
+        [
+          "c1_g2",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_g1",
+        "c1_g2",
+        "c1_th",
+        "c1_tt"
+      ],
+      "forward": [
+        "c1_tt",
+        "c1_th",
+        "c1_g1",
+        "c1_g2",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính độ dài đoạn thẳng $SA$",
+      "moTa": "Chứng minh $\\triangle SMN \\backsim \\triangle SCD$ để tìm $\\widehat{NSC} = 60^\\circ$, sau đó tính $SA$ qua tỉ số đồng dạng.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$SA = CD \\cdot \\cot 60^\\circ = \\dfrac{40\\sqrt{3}}{3}\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ts",
+          "content": "$\\dfrac{SA}{CD} = \\dfrac{SN}{CN} = \\cot\\widehat{NSC}$ (từ $\\triangle SNA \\backsim \\triangle CND$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_60",
+          "content": "$\\cos\\widehat{NSC} = \\dfrac{SN}{SC} = \\dfrac{1}{2} \\Rightarrow \\widehat{NSC} = 60^\\circ$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\triangle SMN \\backsim \\triangle SCD$ (g.g) $\\Rightarrow \\dfrac{SN}{SC} = \\dfrac{MN}{CD}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_goc",
+          "content": "$\\widehat{SMN} = \\widehat{SAN} = \\widehat{CDN} = \\widehat{SDC}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_cd",
+          "content": "$CD = 2OO' = 40\\text{ cm}$ và $MN = 20\\text{ cm}$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_goc",
+          "c2_dd"
+        ],
+        [
+          "c2_cd",
+          "c2_dd"
+        ],
+        [
+          "c2_dd",
+          "c2_60"
+        ],
+        [
+          "c2_ts",
+          "c2_kl"
+        ],
+        [
+          "c2_60",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ts",
+        "c2_60",
+        "c2_dd",
+        "c2_goc",
+        "c2_cd"
+      ],
+      "forward": [
+        "c2_goc",
+        "c2_cd",
+        "c2_dd",
+        "c2_60",
+        "c2_ts",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $OO' = \\dfrac{1}{2}CD$ và $AB \\perp CD$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $OO' = \\dfrac{1}{2}CD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AC$ là đường kính của $(O)$ nên $O$ là trung điểm của $AC$.<br>Vì $AD$ là đường kính của $(O')$ nên $O'$ là trung điểm của $AD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ACD$ có $O$ là trung điểm của $AC$ và $O'$ là trung điểm của $AD$ nên $OO'$ là đường trung bình của $\\triangle ACD$.<br>Suy ra $OO' = \\dfrac{1}{2}CD$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AB \\perp CD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $B \\in (O)$ có đường kính $AC$ nên $\\widehat{ABC} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Vì $B \\in (O')$ có đường kính $AD$ nên $\\widehat{ABD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{ABC} + \\widehat{ABD} = 90^\\circ + 90^\\circ = 180^\\circ$ nên ba điểm $C, B, D$ thẳng hàng.<br>Mà $AB \\perp CB$ tại $B$ (do $\\widehat{ABC} = 90^\\circ$) nên $AB \\perp CD$ tại $B$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh tứ giác $SMAN$ nội tiếp và xác định tâm",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $\\widehat{SMA} = 90^\\circ$ và $\\widehat{SNA} = 90^\\circ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $M \\in (O)$ có đường kính $AC$ nên $\\widehat{CMA} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Mà $S, M, C$ thẳng hàng ($S$ thuộc tia $CM$) nên $\\widehat{SMA} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $N \\in (O')$ có đường kính $AD$ nên $\\widehat{DNA} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).<br>Mà $S, N, D$ thẳng hàng ($S$ thuộc tia $DN$) nên $\\widehat{SNA} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Kết luận tứ giác nội tiếp và xác định tâm",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle SMA$ vuông tại $M$ nên ba điểm $S, M, A$ thuộc đường tròn đường kính $SA$.<br>Tương tự, $\\triangle SNA$ vuông tại $N$ nên ba điểm $S, N, A$ thuộc đường tròn đường kính $SA$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó bốn điểm $S, M, A, N$ cùng thuộc đường tròn đường kính $SA$.<br>Vậy tứ giác $SMAN$ nội tiếp đường tròn đường kính $SA$, có tâm là trung điểm $K$ của đoạn thẳng $SA$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $\\triangle SNA \\backsim \\triangle CND$ và tính $SA$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $S, A, B$ thẳng hàng và $\\triangle SNA \\backsim \\triangle CND$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle SCD$ có hai đường cao $DM \\perp SC$ và $CN \\perp SD$ cắt nhau tại $A$ nên $A$ là trực tâm của $\\triangle SCD$, suy ra $SA \\perp CD$.<br>Mà $AB \\perp CD$ (câu a) và qua $A$ chỉ có duy nhất một đường thẳng vuông góc với $CD$ nên đường thẳng $SA$ trùng đường thẳng $AB$, hay $S, A, B$ thẳng hàng và $SB \\perp CD$ tại $B$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle SNA$ và $\\triangle CND$ có: $\\widehat{SNA} = \\widehat{CND} = 90^\\circ$ (do $CN \\perp SD$ tại $N$) và $\\widehat{NSA} = \\widehat{NCD}$ (cùng phụ với $\\widehat{SDC}$, vì $SB \\perp CD$ và $CN \\perp SD$).<br>Suy ra $\\triangle SNA \\backsim \\triangle CND$ (g.g) (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài đoạn thẳng $SA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ câu a: $OO' = \\dfrac{1}{2}CD \\Rightarrow CD = 2OO' = 2 \\cdot 20 = 40\\text{ cm}$.<br>Vì $SMAN$ nội tiếp nên $\\widehat{SMN} = \\widehat{SAN}$ (hai góc nội tiếp cùng chắn cung $SN$). Mà $\\widehat{SAN} = \\widehat{CDN}$ (do $\\triangle SNA \\backsim \\triangle CND$) và $S, N, D$ thẳng hàng nên $\\widehat{SMN} = \\widehat{SDC}$.<br>Xét $\\triangle SMN$ và $\\triangle SCD$ có $\\widehat{MSD}$ chung và $\\widehat{SMN} = \\widehat{SDC} \\Rightarrow \\triangle SMN \\backsim \\triangle SCD$ (g.g).<br>Suy ra $\\dfrac{SN}{SC} = \\dfrac{MN}{CD} = \\dfrac{20}{40} = \\dfrac{1}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle SNC$ vuông tại $N$ có $\\cos\\widehat{NSC} = \\dfrac{SN}{SC} = \\dfrac{1}{2} \\Rightarrow \\widehat{NSC} = 60^\\circ$.<br>Mặt khác, từ $\\triangle SNA \\backsim \\triangle CND$ suy ra $\\dfrac{SA}{CD} = \\dfrac{SN}{CN}$. Trong $\\triangle SNC$ vuông tại $N$, ta có $\\dfrac{SN}{CN} = \\cot\\widehat{NSC} = \\cot 60^\\circ = \\dfrac{\\sqrt{3}}{3}$.<br>Vậy $SA = CD \\cdot \\dfrac{\\sqrt{3}}{3} = 40 \\cdot \\dfrac{\\sqrt{3}}{3} = \\dfrac{40\\sqrt{3}}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Vì $AC, AD$ lần lượt là đường kính của $(O)$ và $(O')$ nên $O, O'$ là trung điểm của $AC, AD$ — hãy dùng tính chất đường trung bình của $\\triangle ACD$.",
+        "Dùng góc nội tiếp chắn nửa đường tròn để có $\\widehat{ABC} = 90^\\circ$ và $\\widehat{ABD} = 90^\\circ$, từ đó suy ra ba điểm $C, B, D$ thẳng hàng và $AB \\perp CD$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Từ $M \\in (O)$ đường kính $AC$ và $N \\in (O')$ đường kính $AD$, suy ra $\\widehat{CMA} = 90^\\circ$ và $\\widehat{DNA} = 90^\\circ$, do đó $\\widehat{SMA} = \\widehat{SNA} = 90^\\circ$.",
+        "Hai tam giác $\\triangle SMA$ và $\\triangle SNA$ cùng vuông và có chung cạnh huyền $SA$, nên bốn điểm $S, M, A, N$ cùng thuộc đường tròn đường kính $SA$ có tâm là trung điểm $K$ của $SA$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Nhận xét $A$ là trực tâm của $\\triangle SCD$ nên $SA \\perp CD$, kết hợp $AB \\perp CD$ suy ra $S, A, B$ thẳng hàng; từ đó chứng minh $\\triangle SNA \\backsim \\triangle CND$ (g.g).",
+        "Chứng minh $\\triangle SMN \\backsim \\triangle SCD$ để tính $\\cos\\widehat{NSC} = \\dfrac{SN}{SC} = \\dfrac{MN}{CD} = \\dfrac{1}{2} \\Rightarrow \\widehat{NSC} = 60^\\circ$, rồi dùng $\\dfrac{SA}{CD} = \\dfrac{SN}{CN} = \\cot 60^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_19_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 19 · Hai đường tròn cắt nhau, trực tâm và tứ giác nội tiếp",
+    "thoiLuong": "09:13",
+    "thoiLuongGiay": 553.37,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 56,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 104,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 151,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 194,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 244,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 284,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 340,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 404,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 506,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

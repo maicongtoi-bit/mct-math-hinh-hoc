@@ -1,0 +1,710 @@
+{
+  "ma": "bai-17",
+  "soThuTu": 17,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 17 — Đường tròn đường kính AB, tiếp tuyến và tứ giác nội tiếp BOHE",
+  "tenNgan": "Bài 17 — Đường tròn đường kính AB, tiếp tuyến và tứ giác nội tiếp",
+  "chuDe": "Đường tròn · Tiếp tuyến · Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho tam giác ABC vuông tại A (AB = 16 cm, AC = 12 cm), đường tròn (O) đường kính AB cắt BC tại H: chứng minh AH ⊥ BC, tính AH = 9,6 cm, BH = 12,8 cm; chứng minh IO ⊥ AH, IH là tiếp tuyến của (O), tứ giác BOHE nội tiếp và diện tích đường tròn ngoại tiếp bằng (2500π/36) = (625π/9) cm².",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ vuông tại $A$ có $AB = 16\\text{ cm}$ và $AC = 12\\text{ cm}$. Dựng đường tròn $(O)$ đường kính $AB$, đường tròn này cắt $BC$ tại $H$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh $AH \\perp BC$ và tính độ dài các đoạn thẳng $AH, BH$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $I$ là trung điểm của $AC$. Chứng minh $IO \\perp AH$ và $IH$ là tiếp tuyến của $(O)$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Tiếp tuyến tại $B$ của $(O)$ cắt tia $IH$ tại $E$. Chứng minh tứ giác $BOHE$ nội tiếp đường tròn và tính diện tích của đường tròn này."
+      }
+    ],
+    "toaDoHinhVe": {
+      "K": [
+        0.56,
+        0.54
+      ],
+      "A": [
+        -1.78,
+        -0.5
+      ],
+      "B": [
+        1.34,
+        -0.5
+      ],
+      "C": [
+        -1.78,
+        1.84
+      ],
+      "O": [
+        -0.22,
+        -0.5
+      ],
+      "H": [
+        -0.6568,
+        0.9976
+      ],
+      "I": [
+        -1.78,
+        0.67
+      ],
+      "E": [
+        1.34,
+        1.58
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh $AH \\perp BC$",
+      "moTa": "Khai thác góc nội tiếp chắn nửa đường tròn đường kính $AB$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$AH \\perp BC$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g90",
+          "content": "$\\widehat{AHB} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$\\widehat{AHB}$ là góc nội tiếp chắn nửa $(O)$ đường kính $AB$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_g90"
+        ],
+        [
+          "a1_g90",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g90",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_g90",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Tính độ dài $AH$ và $BH$",
+      "moTa": "Dùng định lí Pythagore tìm cạnh huyền $BC$, suy ra $AH$ qua diện tích $\\triangle ABC$, rồi tính $BH$ trong $\\triangle ABH$ vuông tại $H$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$AH = 9,6\\text{ cm}$ và $BH = 12,8\\text{ cm}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_ah",
+          "content": "$AH = \\dfrac{AB \\cdot AC}{BC} = 9,6\\text{ cm}$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_bh",
+          "content": "$BH = \\sqrt{AB^2 - AH^2} = 12,8\\text{ cm}$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "a2_bc",
+          "content": "$BC = \\sqrt{AB^2 + AC^2} = 20\\text{ cm}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a2_pyth2",
+          "content": "$\\triangle ABH$ vuông tại $H$ (ý 1)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$\\triangle ABC$ vuông tại $A$, $AB = 16\\text{ cm}$, $AC = 12\\text{ cm}$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_bc"
+        ],
+        [
+          "a2_bc",
+          "a2_ah"
+        ],
+        [
+          "a2_ah",
+          "a2_kl"
+        ],
+        [
+          "a2_ah",
+          "a2_bh"
+        ],
+        [
+          "a2_pyth2",
+          "a2_bh"
+        ],
+        [
+          "a2_bh",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_ah",
+        "a2_bh",
+        "a2_bc",
+        "a2_pyth2",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_bc",
+        "a2_ah",
+        "a2_pyth2",
+        "a2_bh",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $IO \\perp AH$",
+      "moTa": "Chứng minh $IO$ là đường trung trực của đoạn thẳng $AH$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$IO \\perp AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$IO$ là đường trung trực của đoạn $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_oa",
+          "content": "$OA = OH$ (cùng bằng bán kính $(O)$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_ia",
+          "content": "$IA = IH = \\dfrac{1}{2}AC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$\\triangle AHC$ vuông tại $H$, $HI$ là trung tuyến ứng với $AC$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_ia"
+        ],
+        [
+          "b1_oa",
+          "b1_tt"
+        ],
+        [
+          "b1_ia",
+          "b1_tt"
+        ],
+        [
+          "b1_tt",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_tt",
+        "b1_oa",
+        "b1_ia",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_ia",
+        "b1_oa",
+        "b1_tt",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $IH$ là tiếp tuyến của $(O)$",
+      "moTa": "Chứng minh $IH \\perp OH$ tại $H \\in (O)$ bằng cách xét hai tam giác bằng nhau.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$IH$ là tiếp tuyến của $(O)$ tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_vg",
+          "content": "$IH \\perp OH$ tại $H \\in (O)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g90",
+          "content": "$\\widehat{IHO} = \\widehat{IAO} = 90^\\circ$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_tg",
+          "content": "$\\triangle IHO = \\triangle IAO$ (c.c.c)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b2_c1",
+          "content": "$IH = IA$ (cmt), $IO$ chung",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_c2",
+          "content": "$OH = OA$ ($= R_{(O)}$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_c1",
+          "b2_tg"
+        ],
+        [
+          "b2_c2",
+          "b2_tg"
+        ],
+        [
+          "b2_tg",
+          "b2_g90"
+        ],
+        [
+          "b2_g90",
+          "b2_vg"
+        ],
+        [
+          "b2_vg",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_vg",
+        "b2_g90",
+        "b2_tg",
+        "b2_c1",
+        "b2_c2"
+      ],
+      "forward": [
+        "b2_c1",
+        "b2_c2",
+        "b2_tg",
+        "b2_g90",
+        "b2_vg",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh tứ giác $BOHE$ nội tiếp",
+      "moTa": "Hai tam giác vuông $\\triangle BOE$ và $\\triangle HOE$ cùng có cạnh huyền $OE$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Tứ giác $BOHE$ nội tiếp đường tròn đường kính $OE$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_4d",
+          "content": "Bốn điểm $B, O, H, E$ cùng thuộc đường tròn đường kính $OE$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_t1",
+          "content": "$\\triangle BOE$ vuông tại $B$ ($BE \\perp OB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_t2",
+          "content": "$\\triangle HOE$ vuông tại $H$ ($EH \\perp OH$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_t1",
+          "c1_4d"
+        ],
+        [
+          "c1_t2",
+          "c1_4d"
+        ],
+        [
+          "c1_4d",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_4d",
+        "c1_t1",
+        "c1_t2"
+      ],
+      "forward": [
+        "c1_t1",
+        "c1_t2",
+        "c1_4d",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích đường tròn ngoại tiếp $BOHE$",
+      "moTa": "Chứng minh $OE \\parallel AH$ để suy ra $\\cos\\widehat{BOE} = \\cos\\widehat{BAH} = \\dfrac{3}{5}$, từ đó tính đường kính $OE$ và bán kính $R'$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S = \\pi R'^2 = \\dfrac{400\\pi}{9}\\text{ cm}^2 \\approx 139,63\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_r",
+          "content": "Bán kính $R' = \\dfrac{OE}{2} = \\dfrac{20}{3}\\text{ cm}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_oe",
+          "content": "$OE = \\dfrac{OB}{\\cos\\widehat{BOE}} = \\dfrac{8}{3/5} = \\dfrac{40}{3}\\text{ cm}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_cos",
+          "content": "$\\cos\\widehat{BOE} = \\cos\\widehat{BAH} = \\dfrac{AH}{AB} = \\dfrac{3}{5}$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_ob",
+          "content": "$OB = \\dfrac{AB}{2} = 8\\text{ cm}$ ($\\triangle BOE$ vuông tại $B$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_ss",
+          "content": "$OE \\parallel AH$ (cùng vuông góc $BH$) $\\Rightarrow \\widehat{BOE} = \\widehat{BAH}$",
+          "level": 4,
+          "col": -1,
+          "kind": "reason"
+        },
+        {
+          "id": "c2_tt",
+          "content": "$OB = OH$, $EB = EH \\Rightarrow OE$ là trung trực $BH$",
+          "level": 5,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_tt",
+          "c2_ss"
+        ],
+        [
+          "c2_ss",
+          "c2_cos"
+        ],
+        [
+          "c2_cos",
+          "c2_oe"
+        ],
+        [
+          "c2_ob",
+          "c2_oe"
+        ],
+        [
+          "c2_oe",
+          "c2_r"
+        ],
+        [
+          "c2_r",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_r",
+        "c2_oe",
+        "c2_cos",
+        "c2_ob",
+        "c2_ss",
+        "c2_tt"
+      ],
+      "forward": [
+        "c2_tt",
+        "c2_ss",
+        "c2_cos",
+        "c2_ob",
+        "c2_oe",
+        "c2_r",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh $AH \\perp BC$ và tính độ dài $AH, BH$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $AH \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{AHB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $AB$).<br>Suy ra $AH \\perp BC$ tại $H$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính độ dài các đoạn thẳng $AH$ và $BH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$ vuông tại $A$, theo định lí Pythagore ta có:<br>$BC^2 = AB^2 + AC^2 = 16^2 + 12^2 = 256 + 144 = 400 \\Rightarrow BC = \\sqrt{400} = 20\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $S_{\\triangle ABC} = \\dfrac{1}{2}AH \\cdot BC = \\dfrac{1}{2}AB \\cdot AC$.<br>Suy ra $AH = \\dfrac{AB \\cdot AC}{BC} = \\dfrac{16 \\cdot 12}{20} = 9,6\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABH$ vuông tại $H$, theo định lí Pythagore ta có:<br>$BH^2 = AB^2 - AH^2 = 16^2 - 9,6^2 = 256 - 92,16 = 163,84 \\Rightarrow BH = \\sqrt{163,84} = 12,8\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $IO \\perp AH$ và $IH$ là tiếp tuyến của $(O)$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $IO \\perp AH$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle AHC$ vuông tại $H$ (vì $AH \\perp BC$), có $HI$ là đường trung tuyến ứng với cạnh huyền $AC$ ($I$ là trung điểm của $AC$).<br>Suy ra $HI = IA = \\dfrac{1}{2}AC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $OA = OH$ (cùng bằng bán kính đường tròn $(O)$) và $IA = IH$ (cmt).<br>Suy ra $IO$ là đường trung trực của đoạn thẳng $AH$, do đó $IO \\perp AH$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $IH$ là tiếp tuyến của $(O)$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle IHO$ và $\\triangle IAO$, ta có: $IH = IA$ (cmt), $IO$ chung, $OH = OA$ ($= R_{(O)}$).<br>Suy ra $\\triangle IHO = \\triangle IAO$ (c.c.c).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\widehat{IHO} = \\widehat{IAO} = 90^\\circ$ (hai góc tương ứng, vì $\\triangle ABC$ vuông tại $A$).<br>Do đó $IH \\perp OH$ tại $H \\in (O)$. Vậy $IH$ là tiếp tuyến của $(O)$ tại $H$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh tứ giác $BOHE$ nội tiếp và tính diện tích đường tròn ngoại tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BOHE$ nội tiếp đường tròn",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\triangle BOE$ vuông tại $B$ ($BE \\perp OB$ vì $BE$ là tiếp tuyến của $(O)$ tại $B$), nên $\\triangle BOE$ nội tiếp đường tròn đường kính $OE$ $(1)$.<br>Tương tự, $\\triangle HOE$ vuông tại $H$ ($EH \\perp OH$ vì $IH$ là tiếp tuyến của $(O)$ tại $H$), nên $\\triangle HOE$ nội tiếp đường tròn đường kính $OE$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra $4$ điểm $B, O, H, E$ cùng thuộc đường tròn đường kính $OE$. Vậy tứ giác $BOHE$ nội tiếp đường tròn đường kính $OE$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích đường tròn ngoại tiếp tứ giác $BOHE$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OB = OH$ ($= R_{(O)}$) và $EB = EH$ (tính chất hai tiếp tuyến cắt nhau tại $E$).<br>Suy ra $OE$ là đường trung trực của đoạn $BH$, nên $OE \\perp BH$.<br>Mà $AH \\perp BH$ (cmt), suy ra $OE \\parallel AH$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABH$ vuông tại $H$, ta có $\\cos\\widehat{BAH} = \\dfrac{AH}{AB} = \\dfrac{9,6}{16} = \\dfrac{3}{5}$.<br>Vì $OE \\parallel AH$ nên $\\widehat{BOE} = \\widehat{BAH}$ (hai góc đồng vị), suy ra $\\cos\\widehat{BOE} = \\dfrac{3}{5}$.<br>Xét $\\triangle BOE$ vuông tại $B$ với $OB = \\dfrac{AB}{2} = 8\\text{ cm}$, ta có $\\cos\\widehat{BOE} = \\dfrac{OB}{OE} = \\dfrac{3}{5} \\Rightarrow OE = \\dfrac{5}{3}OB = \\dfrac{5}{3}\\cdot 8 = \\dfrac{40}{3}\\text{ cm}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Bán kính đường tròn ngoại tiếp tứ giác $BOHE$ là $R' = \\dfrac{OE}{2} = \\dfrac{20}{3}\\text{ cm}$.<br>Diện tích đường tròn này là $S = \\pi R'^2 = \\pi \\left(\\dfrac{20}{3}\\right)^2 = \\dfrac{400\\pi}{9}\\text{ cm}^2 \\approx 139,63\\text{ cm}^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Điểm $H$ nằm trên đường tròn đường kính $AB$, vậy $\\widehat{AHB} = 90^\\circ$ suy ra điều gì?",
+        "Tính $BC$ bằng định lí Pythagore trong $\\triangle ABC$, dùng công thức diện tích để tìm $AH$, rồi dùng Pythagore trong $\\triangle ABH$ để tìm $BH$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Trong $\\triangle AHC$ vuông tại $H$, $HI$ là đường trung tuyến ứng với cạnh huyền $AC$. Em so sánh được $IH$ với $IA$ như thế nào?",
+        "Từ $OA = OH$ và $IA = IH$ suy ra $IO \\perp AH$. Xét hai tam giác $\\triangle IHO$ và $\\triangle IAO$ bằng nhau (c.c.c) để suy ra $\\widehat{IHO} = \\widehat{IAO} = 90^\\circ$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Hai tam giác vuông $\\triangle BOE$ và $\\triangle HOE$ có chung cạnh huyền nào để suy ra bốn điểm $B, O, H, E$ cùng thuộc một đường tròn?",
+        "Chứng minh $OE$ là trung trực của $BH$ để suy ra $OE \\parallel AH$, từ đó dùng tỉ số lượng giác $\\cos\\widehat{BOE} = \\cos\\widehat{BAH}$ tính $OE$ với $R = 8\\text{ cm}$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_17_hinh_hoc_10.mp4",
+    "tieuDe": "Bài 17 · Đường tròn đường kính AB, tiếp tuyến và tứ giác nội tiếp BOHE",
+    "thoiLuong": "08:00",
+    "thoiLuongGiay": 479.64,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 45,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 87,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 134,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 165,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 211,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 256,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 309,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 361,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 444,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

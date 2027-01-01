@@ -1,0 +1,47 @@
+<svg id="hinh-ve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" role="img" aria-label="Hình vẽ Bài 17: Tam giác ABC vuông tại A, đường tròn (O) đường kính AB, trung điểm I và tứ giác nội tiếp BOHE">
+  <defs>
+    <radialGradient id="bgGlow17" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7fcfc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="480" height="480" rx="14" fill="url(#bgGlow17)"/>
+
+  <!-- Lớp phụ 1: Đường trung trực IO ⊥ AH -->
+
+  <!-- Lớp phụ 2: Tiếp tuyến IH và BE -->
+
+  <!-- Lớp phụ 3: Đường tròn ngoại tiếp BOHE và OE // AH -->
+
+  <!-- Đường tròn (O) đường kính AB -->
+  <circle cx="218.0" cy="290.0" r="156.0" fill="none" stroke="#C62828" stroke-width="1.9"/>
+
+  <!-- Ký hiệu góc vuông cơ bản -->
+  <path d="M 62.00,290.00 L 74.00,290.00 L 74.00,278.00 L 62.00,278.00 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 174.32,140.24 L 167.72,149.04 L 176.52,155.64 L 183.12,146.84 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.1"/>
+  <path d="M 374.00,290.00 L 363.00,290.00 L 363.00,279.00 L 374.00,279.00 Z" fill="#d0d8df" stroke="#1E1A1B" stroke-width="1.0"/>
+
+  <!-- Các đoạn thẳng chính -->
+  <line x1="62.0" y1="290.0" x2="374.0" y2="290.0" stroke="#1E1A1B" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="62.0" y1="290.0" x2="62.0" y2="56.0" stroke="#1E1A1B" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="374.0" y1="290.0" x2="62.0" y2="56.0" stroke="#1E1A1B" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="62.0" y1="290.0" x2="174.32" y2="140.24" stroke="#1565C0" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="218.0" y1="290.0" x2="174.32" y2="140.24" stroke="#1565C0" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="62.0" y1="173.0" x2="218.0" y2="290.0" stroke="#1565C0" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="62.0" y1="173.0" x2="374.0" y2="82.0" stroke="#0277BD" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="374.0" y1="290.0" x2="374.0" y2="82.0" stroke="#0277BD" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="218.0" y1="290.0" x2="374.0" y2="82.0" stroke="#0277BD" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Ký hiệu trung điểm I của AC -->
+  <line x1="57.0" y1="231.5" x2="67.0" y2="231.5" stroke="#1E1A1B" stroke-width="1.4"/>
+  <line x1="57.0" y1="114.5" x2="67.0" y2="114.5" stroke="#1E1A1B" stroke-width="1.4"/>
+
+  <!-- Các điểm và nhãn -->
+  <circle cx="62.0" cy="290.0" r="3.3" fill="#1E1A1B"/><text x="47.0" y="306.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">A</text>
+  <circle cx="374.0" cy="290.0" r="3.3" fill="#1E1A1B"/><text x="389.0" y="306.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">B</text>
+  <circle cx="62.0" cy="56.0" r="3.3" fill="#1E1A1B"/><text x="48.0" y="52.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">C</text>
+  <circle cx="218.0" cy="290.0" r="3.3" fill="#1E1A1B"/><text x="218.0" y="310.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">O</text>
+  <circle cx="174.32" cy="140.24" r="3.3" fill="#1E1A1B"/><text x="178.32" y="128.24" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">H</text>
+  <circle cx="62.0" cy="173.0" r="3.3" fill="#1E1A1B"/><text x="47.0" y="178.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">I</text>
+  <circle cx="374.0" cy="82.0" r="3.3" fill="#1E1A1B"/><text x="388.0" y="76.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-size="18.5" font-weight="700" fill="#123e68" stroke="#fff" stroke-width="3" paint-order="stroke">E</text>
+</svg>

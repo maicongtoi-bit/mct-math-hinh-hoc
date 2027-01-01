@@ -1,0 +1,731 @@
+{
+  "ma": "bai-22",
+  "soThuTu": 22,
+  "tongSoBaiDuAn": 40,
+  "ten": "Bài 22 — Tiếp tuyến, tứ giác nội tiếp, song song và diện tích tam giác",
+  "tenNgan": "Bài 22 — Đường tròn, tiếp tuyến và diện tích tam giác",
+  "chuDe": "Đường tròn · Tiếp tuyến · Định lí Thalès",
+  "lop": "9",
+  "diemToiDa": "3,0 điểm",
+  "trangThai": "da-dang",
+  "tomTat": "Cho nửa/đường tròn (O; R) đường kính AB, hai tiếp tuyến Ax, By, tiếp tuyến tại Q cắt Ax, By ở D, C, kẻ QH ⊥ AB: chứng minh BOQC nội tiếp, DC = AD + BC, DO ∥ BQ và KH/AD = QK/MD. Khi BM = 4AD, chứng minh KH = KQ và tính diện tích tam giác AKH bằng (R²√3)/16.",
+  "deBai": {
+    "moDau": "Cho đường tròn $(O; R)$ đường kính $AB$. Trên đường tròn $(O)$ lấy điểm $Q$ sao cho $AQ < BQ$. Tiếp tuyến tại $Q$ của $(O)$ lần lượt cắt hai tiếp tuyến $Ax$, $By$ của $(O)$ (cùng phía với $Q$ so với $AB$) tại $D$ và $C$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $BOQC$ nội tiếp và $DC = AD + BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ $QH$ vuông góc với $AB$ tại $H$, gọi $K$ là giao điểm của $BD$ và $QH$. Tia $BQ$ cắt $Ax$ tại $M$. Chứng minh $DO \\parallel BQ$ và $\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $BM = 4AD$. Chứng minh $KH = KQ$ và tính diện tích $\\triangle AKH$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.1,
+        -0.75
+      ],
+      "A": [
+        -1.25,
+        -0.75
+      ],
+      "B": [
+        1.45,
+        -0.75
+      ],
+      "Q": [
+        -0.575,
+        0.4191
+      ],
+      "D": [
+        -1.25,
+        0.0294
+      ],
+      "C": [
+        1.45,
+        1.5883
+      ],
+      "H": [
+        -0.575,
+        -0.75
+      ],
+      "K": [
+        -0.575,
+        -0.1654
+      ],
+      "M": [
+        -1.25,
+        0.8088
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $BOQC$ nội tiếp",
+      "moTa": "Xét hai tam giác vuông có chung cạnh huyền $OC$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $BOQC$ nội tiếp đường tròn đường kính $OC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$B, O, Q, C$ cùng thuộc đường tròn đường kính $OC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_boc",
+          "content": "$\\triangle BOC$ nội tiếp đường tròn đường kính $OC$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_qoc",
+          "content": "$\\triangle QOC$ nội tiếp đường tròn đường kính $OC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle BOC$ vuông tại $B$ ($BC \\perp OB$, tiếp tuyến $By$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle QOC$ vuông tại $Q$ ($CQ \\perp OQ$, tiếp tuyến tại $Q$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_v1",
+          "a1_boc"
+        ],
+        [
+          "a1_v2",
+          "a1_qoc"
+        ],
+        [
+          "a1_boc",
+          "a1_4d"
+        ],
+        [
+          "a1_qoc",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_boc",
+        "a1_qoc",
+        "a1_v1",
+        "a1_v2"
+      ],
+      "forward": [
+        "a1_v1",
+        "a1_v2",
+        "a1_boc",
+        "a1_qoc",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $DC = AD + BC$",
+      "moTa": "Tách đoạn $DC$ qua điểm $Q$ rồi áp dụng tính chất hai tiếp tuyến cắt nhau.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$DC = AD + BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_sum",
+          "content": "$QD + QC = AD + BC$ (vì $Q$ nằm giữa $D, C$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_d",
+          "content": "$QD = AD$ (hai tiếp tuyến cắt nhau tại $D$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_c",
+          "content": "$QC = BC$ (hai tiếp tuyến cắt nhau tại $C$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_d",
+          "a2_sum"
+        ],
+        [
+          "a2_c",
+          "a2_sum"
+        ],
+        [
+          "a2_sum",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_sum",
+        "a2_d",
+        "a2_c"
+      ],
+      "forward": [
+        "a2_d",
+        "a2_c",
+        "a2_sum",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $DO \\parallel BQ$",
+      "moTa": "Chứng minh $DO$ và $BQ$ cùng vuông góc với đoạn thẳng $AQ$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$DO \\parallel BQ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_od",
+          "content": "$DO \\perp AQ$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_bq",
+          "content": "$BQ \\perp AQ$",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$OD$ là đường trung trực của $AQ$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_nt",
+          "content": "$\\widehat{AQB} = 90^\\circ$ (chắn nửa $(O)$ đường kính $AB$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$OA = OQ = R$ và $DA = DQ$ (tiếp tuyến cắt nhau)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_tt"
+        ],
+        [
+          "b1_tt",
+          "b1_od"
+        ],
+        [
+          "b1_nt",
+          "b1_bq"
+        ],
+        [
+          "b1_od",
+          "b1_kl"
+        ],
+        [
+          "b1_bq",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_od",
+        "b1_bq",
+        "b1_tt",
+        "b1_nt",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_tt",
+        "b1_od",
+        "b1_nt",
+        "b1_bq",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$",
+      "moTa": "Dùng tỉ số trung gian $\\dfrac{BK}{BD}$ bằng hệ quả định lí Thalès.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_t1",
+          "content": "$\\dfrac{KH}{AD} = \\dfrac{BK}{BD}$ (HQ Thalès trong $\\triangle BAD$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_t2",
+          "content": "$\\dfrac{QK}{MD} = \\dfrac{BK}{BD}$ (HQ Thalès trong $\\triangle BMD$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ss",
+          "content": "$QH \\parallel Ax$ nên $KH \\parallel AD$ và $QK \\parallel MD$",
+          "level": 2,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_gt",
+          "content": "$QH \\perp AB$ (gt) và $Ax \\perp AB$ (tiếp tuyến tại $A$)",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_gt",
+          "b2_ss"
+        ],
+        [
+          "b2_ss",
+          "b2_t1"
+        ],
+        [
+          "b2_ss",
+          "b2_t2"
+        ],
+        [
+          "b2_t1",
+          "b2_kl"
+        ],
+        [
+          "b2_t2",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_t1",
+        "b2_t2",
+        "b2_ss",
+        "b2_gt"
+      ],
+      "forward": [
+        "b2_gt",
+        "b2_ss",
+        "b2_t1",
+        "b2_t2",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Chứng minh $KH = KQ$",
+      "moTa": "Từ tỉ lệ thức ở câu b, chỉ cần chứng minh $D$ là trung điểm của $AM$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$KH = KQ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_tl",
+          "content": "$\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$ (cmt ở câu b)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_eq",
+          "content": "$AD = MD$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c1_td",
+          "content": "$D$ là trung điểm của $AM$ (xét $\\triangle ABM$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$O$ là trung điểm $AB$ và $OD \\parallel BM$ (cmt)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt",
+          "c1_td"
+        ],
+        [
+          "c1_td",
+          "c1_eq"
+        ],
+        [
+          "c1_tl",
+          "c1_kl"
+        ],
+        [
+          "c1_eq",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_tl",
+        "c1_eq",
+        "c1_td",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_gt",
+        "c1_td",
+        "c1_eq",
+        "c1_tl",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle AKH$ theo $R$",
+      "moTa": "Tìm $\\widehat{BAQ} = 60^\\circ$ từ $BM = 2AM$, rồi tính hai cạnh góc vuông $AH$ và $KH$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle AKH} = \\dfrac{1}{2} AH \\cdot KH = \\dfrac{R^2\\sqrt{3}}{16}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ah",
+          "content": "$AH = AQ\\cos 60^\\circ = \\dfrac{R}{2}$",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_kh",
+          "content": "$KH = \\dfrac{QH}{2} = \\dfrac{R\\sqrt{3}}{4}$ (vì $KH = KQ$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_aq",
+          "content": "$AQ = AB\\cos 60^\\circ = R$ và $QH = AQ\\sin 60^\\circ = \\dfrac{R\\sqrt{3}}{2}$",
+          "level": 2,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_g",
+          "content": "$\\widehat{BAQ} = \\widehat{AMB} = 60^\\circ$ (cùng phụ $\\widehat{ABM}$)",
+          "level": 3,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c2_cos",
+          "content": "$\\cos\\widehat{AMB} = \\dfrac{AM}{BM} = \\dfrac{1}{2}$ (vì $BM = 4AD = 2AM$)",
+          "level": 4,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_cos",
+          "c2_g"
+        ],
+        [
+          "c2_g",
+          "c2_aq"
+        ],
+        [
+          "c2_aq",
+          "c2_ah"
+        ],
+        [
+          "c2_aq",
+          "c2_kh"
+        ],
+        [
+          "c2_ah",
+          "c2_kl"
+        ],
+        [
+          "c2_kh",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ah",
+        "c2_kh",
+        "c2_aq",
+        "c2_g",
+        "c2_cos"
+      ],
+      "forward": [
+        "c2_cos",
+        "c2_g",
+        "c2_aq",
+        "c2_ah",
+        "c2_kh",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $BOQC$ nội tiếp và $DC = AD + BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $BOQC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $By$ là tiếp tuyến của $(O)$ tại $B$ nên $BC \\perp OB$, suy ra $\\triangle BOC$ vuông tại $B$. Do đó $\\triangle BOC$ nội tiếp đường tròn đường kính $OC$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $DC$ là tiếp tuyến của $(O)$ tại $Q$ nên $CQ \\perp OQ$, suy ra $\\triangle QOC$ vuông tại $Q$. Do đó $\\triangle QOC$ nội tiếp đường tròn đường kính $OC$ $(2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $B, O, Q, C$ cùng thuộc đường tròn đường kính $OC$. Vậy tứ giác $BOQC$ nội tiếp đường tròn đường kính $OC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $DC = AD + BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Theo tính chất hai tiếp tuyến cắt nhau của $(O)$, ta có $QC = BC$ (tại $C$) và $QD = AD$ (tại $D$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Cộng vế theo vế, ta được $QD + QC = AD + BC$. Vì điểm $Q$ nằm giữa $D$ và $C$ nên $QD + QC = DC$. Vậy $DC = AD + BC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $DO \\parallel BQ$ và $\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $DO \\parallel BQ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $(O)$ đường kính $AB$ có $\\widehat{AQB} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn), nên $AQ \\perp BQ$ (hay $AQ \\perp BM$ tại $Q$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $OA = OQ = R$ và $DA = DQ$ (tính chất hai tiếp tuyến cắt nhau tại $D$), suy ra $OD$ là đường trung trực của đoạn thẳng $AQ$, do đó $DO \\perp AQ$.<br>Vì $DO \\perp AQ$ và $BQ \\perp AQ$ nên $DO \\parallel BQ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $QH \\perp AB$ (giả thiết) và $Ax \\perp AB$ (do $Ax$ là tiếp tuyến của $(O)$ tại $A$), suy ra $QH \\parallel Ax$.<br>Vì $K \\in QH$ và $D, M \\in Ax$ nên $KH \\parallel AD$ và $QK \\parallel MD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle BAD$ có $KH \\parallel AD$ nên $\\dfrac{KH}{AD} = \\dfrac{BK}{BD}$ (hệ quả định lí Thalès) $(3)$.<br>Xét $\\triangle BMD$ có $QK \\parallel MD$ nên $\\dfrac{QK}{MD} = \\dfrac{BK}{BD}$ (hệ quả định lí Thalès) $(4)$.<br>Từ $(3)$ và $(4)$ suy ra $\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Chứng minh $KH = KQ$ và tính diện tích $\\triangle AKH$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $KH = KQ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABM$ có $O$ là trung điểm của $AB$ và $OD \\parallel BM$ (vì $DO \\parallel BQ$ và $M$ thuộc tia $BQ$). Suy ra $D$ là trung điểm của $AM$, do đó $AD = MD$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Kết hợp với $\\dfrac{KH}{AD} = \\dfrac{QK}{MD}$ (chứng minh ở câu b) và $AD = MD$, suy ra $KH = QK$ (hay $KH = KQ$).<br><em>(Lưu ý: kết quả $KH = KQ$ luôn đúng với mọi vị trí điểm $Q$ thỏa đề bài.)</em>",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích $\\triangle AKH$ theo $R$ khi $BM = 4AD$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $D$ là trung điểm của $AM$ nên $AM = 2AD$, suy ra $BM = 4AD = 2AM$.<br>Xét $\\triangle ABM$ vuông tại $A$, ta có $\\cos\\widehat{AMB} = \\dfrac{AM}{BM} = \\dfrac{AM}{2AM} = \\dfrac{1}{2}$, suy ra $\\widehat{AMB} = 60^\\circ$.<br>Lại có $\\widehat{BAQ} = \\widehat{AMB} = 60^\\circ$ (cùng phụ với $\\widehat{ABM}$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle ABQ$ vuông tại $Q$: $AQ = AB \\cdot \\cos\\widehat{BAQ} = 2R \\cdot \\cos 60^\\circ = R$.<br>Xét $\\triangle AQH$ vuông tại $H$: $AH = AQ \\cdot \\cos 60^\\circ = \\dfrac{R}{2}$ và $QH = AQ \\cdot \\sin 60^\\circ = \\dfrac{R\\sqrt{3}}{2}$.<br>Vì $K$ thuộc đoạn $QH$ và $KH = KQ$ nên $KH = \\dfrac{QH}{2} = \\dfrac{R\\sqrt{3}}{4}$.<br>Tam giác $AKH$ vuông tại $H$ nên $S_{\\triangle AKH} = \\dfrac{1}{2} AH \\cdot KH = \\dfrac{1}{2} \\cdot \\dfrac{R}{2} \\cdot \\dfrac{R\\sqrt{3}}{4} = \\dfrac{R^2\\sqrt{3}}{16}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Xét hai tam giác $BOC$ và $QOC$. Chúng vuông tại đâu và có chung cạnh huyền nào?",
+        "Áp dụng tính chất hai tiếp tuyến cắt nhau tại $D$ và tại $C$ để so sánh $QD$ với $AD$, $QC$ với $BC$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Muốn chứng minh $DO \\parallel BQ$, hãy kiểm tra xem hai đường thẳng này cùng vuông góc với đoạn thẳng nào?",
+        "Chứng minh $QH \\parallel Ax$ trước (cùng vuông góc $AB$), sau đó áp dụng hệ quả định lí Thalès trong $\\triangle BAD$ và $\\triangle BMD$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Trong $\\triangle ABM$ có $O$ là trung điểm $AB$ và $OD \\parallel BM$, em suy ra $D$ có vị trí gì trên $AM$?",
+        "Biểu diễn $BM = 4AD$ theo $AM$ để tính $\\cos\\widehat{AMB}$, từ đó suy ra $\\widehat{BAQ} = 60^\\circ$ rồi tính lần lượt $AQ$, $AH$, $QH$ và $KH$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_22_hinh_hoc_manim.mp4",
+    "tieuDe": "Bài 22 · Đường tròn, tiếp tuyến, song song và diện tích tam giác",
+    "thoiLuong": "08:08",
+    "thoiLuongGiay": 487.94,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 101,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 144,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 187,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 242,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 282,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 337,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 385,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 448,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

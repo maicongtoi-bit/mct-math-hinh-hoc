@@ -207,6 +207,84 @@ LESSONS = [
             'd0c154f5cd23c0ef39c3355837156a4874385822fd44c434bc3fd6b4cf978be6': 'bản MP4 Bài 15 (faststart, 720p manim)',
         },
     },
+    {
+        'ma': 'bai-17',
+        'html': 'bai-17/bai-17.html',
+        'json': 'bai-17/bai-17-data.json',
+        'hinh': 'assets/bai-17.svg',
+        'video': 'bai-17/video/bai_17_hinh_hoc_10.mp4',
+        'duration': '08:00',
+        'cues': [0, 45, 87, 134, 165, 211, 256, 309, 361, 444],
+        'solutions': {'a': 165, 'b': 256, 'c': 361},
+        'hashes': {
+            '0f5d72eceac94f0cad5d875b516a68a58da5bfb8300eedb8aef3da89cf2d89d3': 'bản MP4 Bài 17 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-18',
+        'html': 'bai-18/bai-18.html',
+        'json': 'bai-18/bai-18-data.json',
+        'hinh': 'assets/bai-18.svg',
+        'video': 'bai-18/video/bai_18_hinh_hoc_manim.mp4',
+        'duration': '09:04',
+        'cues': [0, 53, 95, 138, 184, 241, 297, 368, 424, 496],
+        'solutions': {'a': 184, 'b': 297, 'c': 424},
+        'hashes': {
+            '65ebe34124b955f4daf626c0893c6d52bf838a50b5f3b49d8da6a5cddb799a73': 'bản MP4 Bài 18 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-19',
+        'html': 'bai-19/bai-19.html',
+        'json': 'bai-19/bai-19-data.json',
+        'hinh': 'assets/bai-19.svg',
+        'video': 'bai-19/video/bai_19_hinh_hoc_manim.mp4',
+        'duration': '09:13',
+        'cues': [0, 56, 104, 151, 194, 244, 284, 340, 404, 506],
+        'solutions': {'a': 194, 'b': 284, 'c': 404},
+        'hashes': {
+            'b9b6f8bbe1384f206ab0fed4d514acbb578ff603996097fd3a29e47b54f7bca1': 'bản MP4 Bài 19 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-20',
+        'html': 'bai-20/bai-20.html',
+        'json': 'bai-20/bai-20-data.json',
+        'hinh': 'assets/bai-20.svg',
+        'video': 'bai-20/video/bai_20_huong_dan_giai.mp4',
+        'duration': '08:48',
+        'cues': [0, 52, 97, 137, 186, 238, 288, 351, 409, 487],
+        'solutions': {'a': 186, 'b': 288, 'c': 409},
+        'hashes': {
+            'a62af0585998ee4923dba726658dbe93619143caef78a5c0be375f1bee52628e': 'bản MP4 Bài 20 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-21',
+        'html': 'bai-21/bai-21.html',
+        'json': 'bai-21/bai-21-data.json',
+        'hinh': 'assets/bai-21.svg',
+        'video': 'bai-21/video/bai_21_hinh_hoc_manim.mp4',
+        'duration': '12:37',
+        'cues': [0, 71, 137, 194, 262, 332, 404, 476, 561, 703],
+        'solutions': {'a': 262, 'b': 404, 'c': 561},
+        'hashes': {
+            '37a47e66bcd4857983a5ec2c6824f5000899d1e173c03ce2e67df1d6a969a1d9': 'bản MP4 Bài 21 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-22',
+        'html': 'bai-22/bai-22.html',
+        'json': 'bai-22/bai-22-data.json',
+        'hinh': 'assets/bai-22.svg',
+        'video': 'bai-22/video/bai_22_hinh_hoc_manim.mp4',
+        'duration': '08:08',
+        'cues': [0, 53, 101, 144, 187, 242, 282, 337, 385, 448],
+        'solutions': {'a': 187, 'b': 282, 'c': 385},
+        'hashes': {
+            '165727914216bbea660500bf791aa2c8ed5eb9bfd5b0aed6ec917adb9a0ea7dc': 'bản MP4 Bài 22 (faststart, 720p)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -258,7 +336,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15'}
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,
