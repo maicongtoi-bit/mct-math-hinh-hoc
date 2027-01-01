@@ -208,6 +208,19 @@ LESSONS = [
         },
     },
     {
+        'ma': 'bai-16',
+        'html': 'bai-16/bai-16.html',
+        'json': 'bai-16/bai-16-data.json',
+        'hinh': 'assets/bai-16.svg',
+        'video': 'bai-16/video/bai_16_huong_dan_chi_tiet.mp4',
+        'duration': '06:59',
+        'cues': [0, 46, 83, 124, 147, 193, 218, 264, 307, 379],
+        'solutions': {'a': 147, 'b': 218, 'c': 307},
+        'hashes': {
+            'ebc736421f58e6f5fb2698489b009e5f28e36454dc5429be8bf1e8b2284651a2': 'bản MP4 Bài 16 (faststart, 720p)',
+        },
+    },
+    {
         'ma': 'bai-17',
         'html': 'bai-17/bai-17.html',
         'json': 'bai-17/bai-17-data.json',
@@ -336,7 +349,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22'}
+        locked_ids = {'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

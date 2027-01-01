@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **21 bài** (**Bài 1 đến Bài 15** và **Bài 17 đến Bài 22**; 19 bài còn lại ở trạng thái **Sắp có**).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1 đến Bài 22** (18 bài sau ở trạng thái **Sắp có**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Các bài **Bài 11 đến Bài 15** và **Bài 17 đến Bài 22**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Từ **Bài 11 đến Bài 22**, toàn bộ các mục (**Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -25,6 +25,7 @@ Các bài **Bài 11 đến Bài 15** và **Bài 17 đến Bài 22**, toàn bộ 
 | [Bài 13](bai-13/bai-13.html) | Hình vuông nội tiếp, tứ giác AICJ nội tiếp và diện tích AJC | 3,0 điểm (12 bước) | [07:15 · 14 mốc](bai-13/bai-13.html#video) |
 | [Bài 14](bai-14/bai-14.html) | Tứ giác MNQC nội tiếp, A-K-N thẳng hàng và tính góc BAC, DK | 3,0 điểm (12 bước) | [10:14 · 13 mốc](bai-14/bai-14.html#video) |
 | [Bài 15](bai-15/bai-15.html) | Tứ giác BCEF nội tiếp, AK ⊥ EF và diện tích hình quạt tròn AOB | 3,0 điểm (12 bước) | [06:17 · 10 mốc](bai-15/bai-15.html#video) |
+| [Bài 16](bai-16/bai-16.html) | Đường tròn đường kính AB, tiếp tuyến IH và tứ giác nội tiếp BOHE | 3,0 điểm (12 bước) | [06:59 · 10 mốc](bai-16/bai-16.html#video) |
 | [Bài 17](bai-17/bai-17.html) | Đường tròn đường kính AB, tiếp tuyến và tứ giác nội tiếp BOHE | 3,0 điểm (12 bước) | [08:00 · 10 mốc](bai-17/bai-17.html#video) |
 | [Bài 18](bai-18/bai-18.html) | Tiếp tuyến, tứ giác nội tiếp, đường phân giác và hình bình hành | 3,0 điểm (12 bước) | [09:04 · 10 mốc](bai-18/bai-18.html#video) |
 | [Bài 19](bai-19/bai-19.html) | Hai đường tròn cắt nhau, trực tâm và tứ giác nội tiếp | 3,0 điểm (12 bước) | [09:13 · 10 mốc](bai-19/bai-19.html#video) |
