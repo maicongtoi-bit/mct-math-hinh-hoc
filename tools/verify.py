@@ -818,8 +818,21 @@ LESSONS = [
             '57064051c3e992cf93a25171962f8ce4e841b4e3115917433bbccc65d97dcbf3': 'bản MP4 Bài 62 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-63',
+        'html': 'bai-63/bai-63.html',
+        'json': 'bai-63/bai-63-data.json',
+        'hinh': 'assets/bai-63.svg',
+        'video': 'https://www.youtube.com/watch?v=kNvPMiBwwZc&vq=hd1080',
+        'videoType': 'youtube',
+        'youtubeId': 'kNvPMiBwwZc',
+        'soDoCount': 3,
+        'duration': '07:58',
+        'cues': [0, 53, 104, 154, 177, 219, 255, 322, 361, 434],
+        'solutions': {'a': 177, 'b': 255, 'c': 361},
+    },
 ]
-VIDEOS = {item['video'] for item in LESSONS}
+VIDEOS = {item['video'] for item in LESSONS if item.get('videoType', 'mp4') == 'mp4'}
 RESOURCES = {
     'index.html': 'text/html',
     'data.js': 'application/javascript',
@@ -829,7 +842,8 @@ for _item in LESSONS:
     RESOURCES[_item['hinh']] = 'image/svg+xml'
     RESOURCES[_item['html']] = 'text/html'
     RESOURCES[_item['json']] = 'application/json'
-    RESOURCES[_item['video']] = 'video/mp4'
+    if _item.get('videoType', 'mp4') == 'mp4':
+        RESOURCES[_item['video']] = 'video/mp4'
 
 def ensure(test, message):
     if not test:
@@ -843,7 +857,7 @@ def check_local():
     entry = 'window.WEB_HINH_HOC = '
     ensure(entry in source and 'src="data.js"' in home, 'Không tìm thấy dữ liệu trang chủ.')
     items = json.loads(source.split(entry, 1)[1].strip().rstrip(';'))['baiHoc']
-    ensure(len(items) == len({b['ma'] for b in items}) == 62, 'Kiểm tra lại 62 mã bài.')
+    ensure(len(items) == len({b['ma'] for b in items}) == 63, 'Kiểm tra lại 63 mã bài.')
     published_ids = {item['ma'] for item in items if item['trangThai'] == 'da-dang'}
     expected_ids = {spec['ma'] for spec in LESSONS}
     ensure(published_ids == expected_ids, f'Trạng thái da-dang khác dự kiến: {published_ids} != {expected_ids}')
@@ -861,7 +875,8 @@ def check_local():
             ensure('id="' + element + '"' in lesson, f"Thiếu mục {anchor} trong {spec['ma']}")
         embedded = re.search(r'const LESSON_DATA = (.*);', lesson)
         ensure(embedded and json.loads(embedded[1]) == info, f"Dữ liệu HTML khác tệp JSON ở {spec['ma']}.")
-        ensure(len(info['soDoPhanTich']) == 6 and len(info['loiGiai']) == 3, f"Thiếu sơ đồ hoặc lời giải ở {spec['ma']}.")
+        expected_sodo = spec.get('soDoCount', 6)
+        ensure(len(info['soDoPhanTich']) == expected_sodo and len(info['loiGiai']) == 3, f"Thiếu sơ đồ hoặc lời giải ở {spec['ma']}.")
         ensure(all({'cau','nhanhId','tieuDe','moTa','nodes','edges','backward','forward'} <= set(d) for d in info['soDoPhanTich']),
                f"Cấu trúc sơ đồ chưa đồng bộ ở {spec['ma']}.")
         ensure(all({'cau','tieuDe','tongDiem','cacY'} <= set(lg) for lg in info['loiGiai']),
@@ -869,7 +884,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-41', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60', 'bai-61', 'bai-62'}
+        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-41', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60', 'bai-61', 'bai-62', 'bai-63'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,
@@ -881,17 +896,27 @@ def check_local():
             ensure('khoa' not in item and 'id="sec-khoa"' not in lesson and 'data-locked="true"' not in lesson,
                    f"{spec['ma']} không thuộc nhóm khóa mật khẩu nhưng lại có khóa.")
         video = info['video']
-        prefix = spec['ma'] + '/'
-        ensure(spec['video'] == item['video'] == prefix + video['src'], f"Sai đường dẫn MP4 ở {spec['ma']}.")
-        ensure('href="' + video['src'] + '"' in lesson and 'id="lesson-video"' in lesson,
-               f"Thiếu trình phát hoặc liên kết MP4 ở {spec['ma']}.")
         ensure(video['thoiLuong'] == item['thoiLuong'] == spec['duration'], f"Sai thời lượng video ở {spec['ma']}.")
         ensure([c['giay'] for c in video['moc']] == spec['cues'], f"Sai mốc video ở {spec['ma']}.")
         ensure({c['loiGiaiCau']: c['giay'] for c in video['moc'] if 'loiGiaiCau' in c} == spec['solutions'],
                f"Sai liên kết theo câu ở {spec['ma']}.")
-        variant = spec['hashes'].get(hashlib.sha256((ROOT / spec['video']).read_bytes()).hexdigest())
-        ensure(variant, f"MP4 của {spec['ma']} khác bản đã đối chiếu hoặc là tệp con trỏ LFS.")
-        print(f"OK · {spec['ma'].upper()} có đủ 4 phần, 6 sơ đồ và {len(spec['cues'])} mốc video ({spec['duration']}). Video đúng tệp · {variant}.")
+        if spec.get('videoType') == 'youtube':
+            yt_id = spec['youtubeId']
+            ensure(spec['video'] == item['video'] == video['src'], f"Sai liên kết YouTube ở {spec['ma']}.")
+            ensure(video.get('loai') == 'youtube' and video.get('youtubeId') == yt_id, f"Thiếu metadata YouTube ở {spec['ma']}.")
+            for token in (f'https://www.youtube-nocookie.com/embed/{yt_id}', 'https://www.youtube.com/iframe_api',
+                          'setPlaybackQualityRange', 'setPlaybackQuality', 'vq=hd1080', 'strict-origin-when-cross-origin',
+                          'id="lesson-video"', video['src'].replace('&', '&amp;')):
+                ensure(token in lesson, f"Thiếu cấu hình YouTube HD ({token}) ở {spec['ma']}.")
+            print(f"OK · {spec['ma'].upper()} có đủ 4 phần, {expected_sodo} sơ đồ và {len(spec['cues'])} mốc video ({spec['duration']}). Video YouTube HD · {yt_id}.")
+        else:
+            prefix = spec['ma'] + '/'
+            ensure(spec['video'] == item['video'] == prefix + video['src'], f"Sai đường dẫn MP4 ở {spec['ma']}.")
+            ensure('href="' + video['src'] + '"' in lesson and 'id="lesson-video"' in lesson,
+                   f"Thiếu trình phát hoặc liên kết MP4 ở {spec['ma']}.")
+            variant = spec['hashes'].get(hashlib.sha256((ROOT / spec['video']).read_bytes()).hexdigest())
+            ensure(variant, f"MP4 của {spec['ma']} khác bản đã đối chiếu hoặc là tệp con trỏ LFS.")
+            print(f"OK · {spec['ma'].upper()} có đủ 4 phần, {expected_sodo} sơ đồ và {len(spec['cues'])} mốc video ({spec['duration']}). Video đúng tệp · {variant}.")
 
 def check_online(address):
     u = urlsplit(address)
@@ -926,6 +951,12 @@ def check_online(address):
                     local, remote = [v.replace(b'\r\n', b'\n') for v in (local, remote)]
                 ensure(remote == local, 'Khác bản đã kiểm tra tại ' + path)
             print('OK', response.status, path)
+    for spec in LESSONS:
+        if spec.get('videoType') == 'youtube':
+            oembed = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={spec['youtubeId']}&format=json"
+            with urlopen(Request(oembed, headers={'User-Agent': 'MCT-Math-Verifier/1'}), timeout=20) as response:
+                ensure(response.status == 200, 'YouTube không phản hồi cho ' + spec['ma'])
+                print('OK', response.status, oembed)
 
 class Preview(BaseHTTPRequestHandler):
     def do_HEAD(self):

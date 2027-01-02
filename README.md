@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng đầy đủ **Bài 1 đến Bài 62** (hoàn tất toàn bộ **62/62 bài**).
+**Thầy Mai Công Tới** · Đã đăng đầy đủ **Bài 1 đến Bài 63** (hoàn tất toàn bộ **63/63 bài**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 60 bài còn lại (**Bài 1, Bài 2 và Bài 5–62**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 61 bài còn lại (**Bài 1, Bài 2 và Bài 5–63**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -72,6 +72,7 @@ Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 60 bài còn lại (
 | [Bài 60](bai-60/bai-60.html) | Tiếp tuyến, cát tuyến, hệ thức SB² = SM·SN và diện tích tam giác | 3,0 điểm (12 bước) | [12:46 · 10 mốc](bai-60/bai-60.html#video) |
 | [Bài 61](bai-61/bai-61.html) | Đường tròn, tiếp tuyến và tứ giác nội tiếp | 3,0 điểm (12 bước) | [11:02 · 10 mốc](bai-61/bai-61.html#video) |
 | [Bài 62](bai-62/bai-62.html) | Tiếp tuyến, tứ giác nội tiếp và tính diện tích tứ giác IEFC | 3,0 điểm (12 bước) | [08:36 · 10 mốc](bai-62/bai-62.html#video) |
+| [Bài 63](bai-63/bai-63.html) | Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và đường tròn nội tiếp tam giác SMN | 3,0 điểm (12 bước) | [YouTube HD · 07:58 · 10 mốc](bai-63/bai-63.html#video) |
 
 ## Chạy thử và kiểm tra
 

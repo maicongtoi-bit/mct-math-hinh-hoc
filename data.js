@@ -16,7 +16,7 @@
 window.WEB_HINH_HOC = {
   "tieuDe": "Web Hình Học",
   "phuDe": "MCT MATH – Thầy Mai Công Tới",
-  "moTa": "62 bài hình học chọn lọc dành cho học sinh lớp 9. Hãy thử giải từng câu trước khi mở gợi ý và đối chiếu lời giải.",
+  "moTa": "63 bài hình học chọn lọc dành cho học sinh lớp 9. Hãy thử giải từng câu trước khi mở gợi ý và đối chiếu lời giải.",
   "baiHoc": [
     {
       "ma": "bai-01",
@@ -1191,6 +1191,25 @@ window.WEB_HINH_HOC = {
       "video": "bai-62/video/bai_62_manim_full.mp4",
       "trangVideo": "bai-62/bai-62.html#video",
       "thoiLuong": "08:36",
+      "khoa": true
+    },
+    {
+      "ma": "bai-63",
+      "tenNgan": "Bài 63 — Tiếp tuyến, tứ giác nội tiếp và đường tròn nội tiếp ΔSMN",
+      "hinh": "assets/bai-63.svg",
+      "goiY": "bai-63/bai-63.html#goi-y",
+      "diem": "3,0 điểm",
+      "ten": "Bài 63 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và đường tròn nội tiếp tam giác SMN",
+      "chuDe": "Đường tròn, Tiếp tuyến & Đường tròn nội tiếp",
+      "lop": "9",
+      "trangThai": "da-dang",
+      "tomTat": "Chứng minh tứ giác SMON nội tiếp đường tròn (I), chứng minh đẳng thức MH·KS = KH·MS qua tia phân giác MK, và tính bán kính đường tròn nội tiếp tam giác SMN theo R.",
+      "de": "bai-63/bai-63.html#de",
+      "soDo": "bai-63/bai-63.html#so-do",
+      "loiGiai": "bai-63/bai-63.html#loi-giai",
+      "video": "https://www.youtube.com/watch?v=kNvPMiBwwZc&vq=hd1080",
+      "trangVideo": "bai-63/bai-63.html#video",
+      "thoiLuong": "07:58",
       "khoa": true
     }
   ]

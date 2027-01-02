@@ -1,0 +1,504 @@
+{
+  "ma": "bai-63",
+  "soThuTu": 63,
+  "tongSoBaiDuAn": 63,
+  "ten": "Bài 63 — Hai tiếp tuyến cắt nhau, tứ giác nội tiếp và đường tròn nội tiếp tam giác SMN",
+  "tenNgan": "Bài 63 — Hai tiếp tuyến cắt nhau & đường tròn nội tiếp",
+  "chuDe": "Đường tròn, Tiếp tuyến & Đường tròn nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh tứ giác SMON nội tiếp đường tròn (I), chứng minh đẳng thức MH·KS = KH·MS qua tia phân giác MK, và tính bán kính đường tròn nội tiếp tam giác SMN theo R.",
+  "deBai": {
+    "moDau": "Qua điểm $S$ nằm ngoài đường tròn $(O; R)$ vẽ hai tiếp tuyến $SM, SN$ đến đường tròn $(O)$ ($OS > 2R$ và $M, N$ là các tiếp điểm). Gọi $I$ là trung điểm của đoạn thẳng $SO$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $SMON$ nội tiếp."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $K$ là giao điểm của đoạn thẳng $OS$ và đường tròn $(O)$; $H$ là giao điểm của $SO$ và $MN$. Chứng minh: $MH \\cdot KS = KH \\cdot MS$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Biết $OS = R\\sqrt{5}$. Tính bán kính đường tròn nội tiếp $\\triangle SMN$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "S": [
+        2.2361,
+        0.0
+      ],
+      "H": [
+        0.4472,
+        0.0
+      ],
+      "K": [
+        1.0,
+        0.0
+      ],
+      "I": [
+        1.118,
+        0.0
+      ],
+      "M": [
+        0.4472,
+        0.8944
+      ],
+      "N": [
+        0.4472,
+        -0.8944
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a — Chứng minh tứ giác $SMON$ nội tiếp",
+      "moTa": "Sử dụng trung điểm $I$ của cạnh huyền chung $SO$ trong hai tam giác vuông $\\triangle SMO$ và $\\triangle SNO$.",
+      "nodes": [
+        {
+          "id": "a_kl",
+          "content": "Tứ giác $SMON$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a_4d",
+          "content": "$IM = IN = IO = IS = \\dfrac{SO}{2}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a_smo",
+          "content": "$\\triangle SMO$ vuông tại $M$, $I$ trung điểm $SO$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a_sno",
+          "content": "$\\triangle SNO$ vuông tại $N$, $I$ trung điểm $SO$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a_gt1",
+          "content": "$SM$ là tiếp tuyến $(O)$ tại $M$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a_gt2",
+          "content": "$SN$ là tiếp tuyến $(O)$ tại $N$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a_gt1",
+          "a_smo"
+        ],
+        [
+          "a_gt2",
+          "a_sno"
+        ],
+        [
+          "a_smo",
+          "a_4d"
+        ],
+        [
+          "a_sno",
+          "a_4d"
+        ],
+        [
+          "a_4d",
+          "a_kl"
+        ]
+      ],
+      "backward": [
+        "a_kl",
+        "a_4d",
+        "a_smo",
+        "a_sno",
+        "a_gt1",
+        "a_gt2"
+      ],
+      "forward": [
+        "a_gt1",
+        "a_gt2",
+        "a_smo",
+        "a_sno",
+        "a_4d",
+        "a_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b — Chứng minh $MH \\cdot KS = KH \\cdot MS$",
+      "moTa": "Đưa đẳng thức tích về tỉ số đường phân giác trong $\\triangle SMH$ rồi chứng minh $MK$ là tia phân giác $\\widehat{SMH}$.",
+      "nodes": [
+        {
+          "id": "b_kl",
+          "content": "$MH \\cdot KS = KH \\cdot MS$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b_ti",
+          "content": "$\\dfrac{MH}{MS} = \\dfrac{KH}{KS}$ (tính chất phân giác $\\triangle SMH$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b_pg",
+          "content": "$MK$ là tia phân giác $\\widehat{SMH}$ ($\\widehat{HMK} = \\widehat{SMK}$)",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "b_phu",
+          "content": "$\\widehat{OKM} + \\widehat{HMK} = 90^\\circ$ và $\\widehat{OMK} + \\widehat{SMK} = 90^\\circ$",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b_can",
+          "content": "$\\widehat{OKM} = \\widehat{OMK}$ ($\\triangle OMK$ cân tại $O$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b_vg",
+          "content": "$OS \\perp MN$ tại $H$ và $\\widehat{OMS} = 90^\\circ$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b_bk",
+          "content": "$OM = OK = R$",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b_vg",
+          "b_phu"
+        ],
+        [
+          "b_bk",
+          "b_can"
+        ],
+        [
+          "b_phu",
+          "b_pg"
+        ],
+        [
+          "b_can",
+          "b_pg"
+        ],
+        [
+          "b_pg",
+          "b_ti"
+        ],
+        [
+          "b_ti",
+          "b_kl"
+        ]
+      ],
+      "backward": [
+        "b_kl",
+        "b_ti",
+        "b_pg",
+        "b_phu",
+        "b_can",
+        "b_vg",
+        "b_bk"
+      ],
+      "forward": [
+        "b_vg",
+        "b_bk",
+        "b_phu",
+        "b_can",
+        "b_pg",
+        "b_ti",
+        "b_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c — Tính bán kính đường tròn nội tiếp $\\triangle SMN$",
+      "moTa": "Xác định tâm nội tiếp $K$ là giao điểm hai đường phân giác $MK, SH$, suy ra $r = KH$ và tính bằng kết quả câu b.",
+      "nodes": [
+        {
+          "id": "c_kl",
+          "content": "$r = KH = \\dfrac{5 - \\sqrt{5}}{5}R$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c_tam",
+          "content": "$K$ là tâm nội tiếp $\\triangle SMN$ và $KH \\perp MN$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c_ct",
+          "content": "$KH = \\dfrac{MH \\cdot KS}{MS}$ (từ câu b)",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c_pg2",
+          "content": "$MK$ là phân giác $\\widehat{SMN}$; $SH$ là phân giác $\\widehat{MSN}$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c_mh",
+          "content": "$MH = \\dfrac{2R}{\\sqrt{5}}$ ($\\triangle SMO \\backsim \\triangle MHO$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c_msks",
+          "content": "$MS = 2R$ (Pythagore) và $KS = (\\sqrt{5} - 1)R$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c_pg2",
+          "c_tam"
+        ],
+        [
+          "c_msks",
+          "c_mh"
+        ],
+        [
+          "c_mh",
+          "c_ct"
+        ],
+        [
+          "c_tam",
+          "c_kl"
+        ],
+        [
+          "c_ct",
+          "c_kl"
+        ]
+      ],
+      "backward": [
+        "c_kl",
+        "c_tam",
+        "c_ct",
+        "c_pg2",
+        "c_mh",
+        "c_msks"
+      ],
+      "forward": [
+        "c_pg2",
+        "c_msks",
+        "c_mh",
+        "c_tam",
+        "c_ct",
+        "c_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $SMON$ nội tiếp",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh bốn điểm $S, M, O, N$ cùng thuộc đường tròn tâm $I$, đường kính $SO$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $SM$ là tiếp tuyến của đường tròn $(O)$ tại $M$ nên $SM \\perp OM \\Rightarrow \\widehat{SMO} = 90^\\circ$.<br>Xét $\\triangle SMO$ vuông tại $M$ có $I$ là trung điểm cạnh huyền $SO$ nên $IM = IO = IS = \\dfrac{SO}{2}$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tương tự, vì $SN$ là tiếp tuyến của đường tròn $(O)$ tại $N$ nên $SN \\perp ON \\Rightarrow \\widehat{SNO} = 90^\\circ$.<br>Xét $\\triangle SNO$ vuông tại $N$ có $I$ là trung điểm cạnh huyền $SO$ nên $IN = IO = IS = \\dfrac{SO}{2}$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra $IM = IN = IO = IS = \\dfrac{SO}{2}$. Do đó bốn điểm $S, M, O, N$ cùng thuộc đường tròn tâm $I$, đường kính $SO$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vậy tứ giác $SMON$ nội tiếp đường tròn tâm $I$, đường kính $SO$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MH \\cdot KS = KH \\cdot MS$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $MK$ là tia phân giác trong của $\\triangle SMH$ rồi suy ra đẳng thức tích",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $OM = ON = R$ và $SM = SN$ (tính chất hai tiếp tuyến cắt nhau tại $S$).<br>Suy ra $OS$ là đường trung trực của đoạn thẳng $MN$, do đó $OS \\perp MN$ tại $H$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OMK$ có $OM = OK = R$ (bán kính đường tròn $(O)$) nên $\\triangle OMK$ cân tại $O$, suy ra $\\widehat{OKM} = \\widehat{OMK}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle OMH$ vuông tại $H$ có $OH < OM = R = OK$, nên $H$ nằm giữa $O$ và $K$. Xét $\\triangle HMK$ vuông tại $H$ có $\\widehat{OKM} + \\widehat{HMK} = 90^\\circ$.<br>Mặt khác, vì $K$ thuộc đoạn thẳng $OS$ nên tia $MK$ nằm giữa hai tia $MO$ và $MS$, do đó $\\widehat{OMK} + \\widehat{SMK} = \\widehat{OMS} = 90^\\circ$. Suy ra $\\widehat{HMK} = \\widehat{SMK}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $H$ nằm giữa $O, K$ và $K$ nằm giữa $O, S$ nên $K$ nằm giữa $H$ và $S$, do đó $MK$ là tia phân giác trong của $\\triangle SMH$.<br>Áp dụng tính chất đường phân giác trong $\\triangle SMH$: $\\dfrac{MH}{MS} = \\dfrac{KH}{KS} \\Rightarrow MH \\cdot KS = KH \\cdot MS$ (đpcm).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính bán kính đường tròn nội tiếp $\\triangle SMN$ theo $R$ khi $OS = R\\sqrt{5}$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Xác định tâm nội tiếp $K$ của $\\triangle SMN$ và tính $r = KH$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $H \\in MN$ và $MK$ là tia phân giác $\\widehat{SMH}$ (câu b) nên $MK$ là tia phân giác $\\widehat{SMN}$. Lại có $SH$ là tia phân giác $\\widehat{MSN}$ (tính chất hai tiếp tuyến cắt nhau).<br>Mà $MK \\cap SH = \\{K\\}$ nên $K$ là tâm đường tròn nội tiếp $\\triangle SMN$. Vì $KH \\perp MN$ tại $H$ nên bán kính đường tròn nội tiếp $\\triangle SMN$ là $r = KH$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Áp dụng định lí Pythagore vào $\\triangle SMO$ vuông tại $M$: $MS = \\sqrt{OS^2 - OM^2} = \\sqrt{(R\\sqrt{5})^2 - R^2} = \\sqrt{4R^2} = 2R$ (vì $R > 0$).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle SMO$ và $\\triangle MHO$ có $\\widehat{MOS}$ chung và $\\widehat{SMO} = \\widehat{OHM} = 90^\\circ$, suy ra $\\triangle SMO \\backsim \\triangle MHO$ (g.g).<br>Do đó $\\dfrac{MS}{MH} = \\dfrac{OS}{OM} \\Rightarrow MH = \\dfrac{MS \\cdot OM}{OS} = \\dfrac{2R \\cdot R}{R\\sqrt{5}} = \\dfrac{2R}{\\sqrt{5}}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $K$ nằm trên đoạn $OS$ nên $KS = OS - OK = R\\sqrt{5} - R = (\\sqrt{5} - 1)R$.<br>Từ câu b suy ra $KH = \\dfrac{MH \\cdot KS}{MS} = \\dfrac{\\frac{2R}{\\sqrt{5}} \\cdot (\\sqrt{5} - 1)R}{2R} = \\dfrac{(\\sqrt{5} - 1)R}{\\sqrt{5}} = \\dfrac{5 - \\sqrt{5}}{5}R$.<br>Vậy bán kính đường tròn nội tiếp $\\triangle SMN$ là $r = \\dfrac{5 - \\sqrt{5}}{5}R$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Hai tiếp tuyến $SM, SN$ cho em biết hai tam giác $\\triangle SMO$ và $\\triangle SNO$ vuông tại đâu?",
+        "Gọi $I$ là trung điểm cạnh huyền chung $SO$. Hãy so sánh độ dài bốn đoạn thẳng $IM, IN, IO, IS$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Biến đổi $MH \\cdot KS = KH \\cdot MS$ thành tỉ lệ thức $\\dfrac{MH}{MS} = \\dfrac{KH}{KS}$. Tỉ lệ thức này gợi nhớ đến định lí nào trong $\\triangle SMH$?",
+        "Để chứng minh $\\widehat{HMK} = \\widehat{SMK}$, hãy dùng tính chất phụ nhau với hai góc đáy bằng nhau của tam giác cân $\\triangle OMK$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Giao điểm của hai đường phân giác trong $MK$ và $SH$ của $\\triangle SMN$ chính là điểm nào? Khoảng cách từ điểm đó đến cạnh $MN$ là đoạn nào?",
+        "Tính $MS$ bằng định lí Pythagore, tính $MH$ qua $\\triangle SMO \\backsim \\triangle MHO$ (g.g), rồi thay vào công thức $KH = \\dfrac{MH \\cdot KS}{MS}$ từ câu b và nhớ trục căn thức ở mẫu."
+      ]
+    }
+  ],
+  "video": {
+    "src": "https://www.youtube.com/watch?v=kNvPMiBwwZc&vq=hd1080",
+    "loai": "youtube",
+    "youtubeId": "kNvPMiBwwZc",
+    "embed": "https://www.youtube-nocookie.com/embed/kNvPMiBwwZc",
+    "tieuDe": "Bài 63 · Hai tiếp tuyến cắt nhau & đường tròn nội tiếp",
+    "thoiLuong": "07:58",
+    "thoiLuongGiay": 478.4,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 53,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 104,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 154,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 177,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 219,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 255,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 322,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 361,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 434,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

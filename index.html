@@ -159,7 +159,7 @@
   .khung-khoa-hinh b{font-size:15px}
   .khung-khoa-hinh span{font-size:13px;color:var(--chu-mo)}
 
-  /* Mục lục nhanh (Bookmark) Bài 1–62 ở đầu trang */
+  /* Mục lục nhanh (Bookmark) Bài 1–63 ở đầu trang */
   .muc-luc{background:#fff;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);
            border-radius:14px;padding:14px 16px;margin:14px 0 4px;
            box-shadow:0 3px 14px rgba(28,115,120,.07)}
@@ -221,10 +221,10 @@
 </div></div>
 
 <main class="khung">
-  <nav class="muc-luc" id="muc-luc" aria-label="Mục lục nhanh từ Bài 1 đến Bài 62">
+  <nav class="muc-luc" id="muc-luc" aria-label="Mục lục nhanh từ Bài 1 đến Bài 63">
     <div class="ml-dau">
       <div class="ml-trai">
-        <h2 class="ml-tieu-de"><span aria-hidden="true">🔖</span> Mục lục nhanh (Bài 1 – Bài 62)</h2>
+        <h2 class="ml-tieu-de"><span aria-hidden="true">🔖</span> Mục lục nhanh (Bài 1 – Bài 63)</h2>
         <div class="ml-chu-thich" id="ml-chu-thich"></div>
       </div>
       <button class="ml-toggle" id="ml-toggle" type="button" aria-expanded="true" aria-controls="ml-luoi">Thu gọn ▲</button>
@@ -469,13 +469,14 @@
     var yt = phan.khoa === "video" ? maYoutube(duong) : null;
     if (yt){
       hopThan.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt
-        + '?rel=0" title="' + thoat(phan.ten) + '" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+        + '?rel=0&amp;modestbranding=1&amp;playsinline=1&amp;enablejsapi=1&amp;vq=hd1080" title="' + thoat(phan.ten)
+        + '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>';
     } else if (/\.(mp4|webm|mov)(\?|#|$)/i.test(duong)){
       hopThan.innerHTML = '<video controls playsinline src="' + thoat(duong) + '"></video>';
     } else if (/\.(png|jpe?g|webp|gif|svg)(\?|#|$)/i.test(duong)){
       hopThan.innerHTML = '<img alt="' + thoat(phan.ten) + '" src="' + thoat(duong) + '">';
     } else {
-      hopThan.innerHTML = '<iframe allowfullscreen allow="fullscreen; picture-in-picture" src="' + thoat(duong) + '" title="' + thoat(phan.ten) + '"></iframe>';
+      hopThan.innerHTML = '<iframe allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" src="' + thoat(duong) + '" title="' + thoat(phan.ten) + '"></iframe>';
     }
     lopPhu.classList.add("mo");
     document.getElementById("dong").focus();
