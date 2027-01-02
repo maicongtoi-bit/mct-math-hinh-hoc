@@ -779,6 +779,32 @@ LESSONS = [
             '1bbf770f09490d1450b0baf98aa4a784e232393ee729d46e1bb5e12093ac4b7f': 'bản MP4 Bài 60 (faststart, 720p)',
         },
     },
+    {
+        'ma': 'bai-61',
+        'html': 'bai-61/bai-61.html',
+        'json': 'bai-61/bai-61-data.json',
+        'hinh': 'assets/bai-61.svg',
+        'video': 'bai-61/video/bai_61_manim_full.mp4',
+        'duration': '11:02',
+        'cues': [0, 65, 115, 170, 223, 274, 338, 417, 489, 600],
+        'solutions': {'a': 223, 'b': 338, 'c': 489},
+        'hashes': {
+            '05a7443cb1adb937c554cb71ec2fa7d9c55f2690a293fce48d3085fd42fb335e': 'bản MP4 Bài 61 (faststart, 720p)',
+        },
+    },
+    {
+        'ma': 'bai-62',
+        'html': 'bai-62/bai-62.html',
+        'json': 'bai-62/bai-62-data.json',
+        'hinh': 'assets/bai-62.svg',
+        'video': 'bai-62/video/bai_62_manim_full.mp4',
+        'duration': '08:36',
+        'cues': [0, 43, 90, 138, 173, 213, 258, 326, 373, 475],
+        'solutions': {'a': 173, 'b': 258, 'c': 373},
+        'hashes': {
+            '57064051c3e992cf93a25171962f8ce4e841b4e3115917433bbccc65d97dcbf3': 'bản MP4 Bài 62 (faststart, 720p)',
+        },
+    },
 ]
 VIDEOS = {item['video'] for item in LESSONS}
 RESOURCES = {
@@ -804,7 +830,7 @@ def check_local():
     entry = 'window.WEB_HINH_HOC = '
     ensure(entry in source and 'src="data.js"' in home, 'Không tìm thấy dữ liệu trang chủ.')
     items = json.loads(source.split(entry, 1)[1].strip().rstrip(';'))['baiHoc']
-    ensure(len(items) == len({b['ma'] for b in items}) == 60, 'Kiểm tra lại 60 mã bài.')
+    ensure(len(items) == len({b['ma'] for b in items}) == 62, 'Kiểm tra lại 62 mã bài.')
     published_ids = {item['ma'] for item in items if item['trangThai'] == 'da-dang'}
     expected_ids = {spec['ma'] for spec in LESSONS}
     ensure(published_ids == expected_ids, f'Trạng thái da-dang khác dự kiến: {published_ids} != {expected_ids}')
@@ -830,7 +856,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60'}
+        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60', 'bai-61', 'bai-62'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1–40 và Bài 42–60** (**59/60 bài**; tạm hoãn **Bài 41** chờ thay tệp MP4 gốc không lỗi).
+**Thầy Mai Công Tới** · Đã đăng **Bài 1–40 và Bài 42–62** (**61/62 bài**; tạm hoãn **Bài 41** chờ thay tệp MP4 gốc không lỗi).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 57 bài đã đăng còn lại (**Bài 1, Bài 2, Bài 5–40 và Bài 42–60**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 59 bài đã đăng còn lại (**Bài 1, Bài 2, Bài 5–40 và Bài 42–62**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -70,6 +70,8 @@ Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 57 bài đã đăng 
 | [Bài 58](bai-58/bai-58.html) | Đường tròn, tiếp tuyến và hệ thức đồng dạng | 3,0 điểm (12 bước) | [09:10 · 10 mốc](bai-58/bai-58.html#video) |
 | [Bài 59](bai-59/bai-59.html) | Tiếp tuyến đường tròn, phân giác, hàng điểm điều hòa và trung điểm K | 3,0 điểm (12 bước) | [10:29 · 10 mốc](bai-59/bai-59.html#video) |
 | [Bài 60](bai-60/bai-60.html) | Tiếp tuyến, cát tuyến, hệ thức SB² = SM·SN và diện tích tam giác | 3,0 điểm (12 bước) | [12:46 · 10 mốc](bai-60/bai-60.html#video) |
+| [Bài 61](bai-61/bai-61.html) | Đường tròn, tiếp tuyến và tứ giác nội tiếp | 3,0 điểm (12 bước) | [11:02 · 10 mốc](bai-61/bai-61.html#video) |
+| [Bài 62](bai-62/bai-62.html) | Tiếp tuyến, tứ giác nội tiếp và tính diện tích tứ giác IEFC | 3,0 điểm (12 bước) | [08:36 · 10 mốc](bai-62/bai-62.html#video) |
 
 ## Chạy thử và kiểm tra
 

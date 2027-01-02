@@ -16,7 +16,7 @@
 window.WEB_HINH_HOC = {
   "tieuDe": "Web Hình Học",
   "phuDe": "MCT MATH – Thầy Mai Công Tới",
-  "moTa": "60 bài hình học chọn lọc dành cho học sinh lớp 9. Hãy thử giải từng câu trước khi mở gợi ý và đối chiếu lời giải.",
+  "moTa": "62 bài hình học chọn lọc dành cho học sinh lớp 9. Hãy thử giải từng câu trước khi mở gợi ý và đối chiếu lời giải.",
   "baiHoc": [
     {
       "ma": "bai-01",
@@ -1140,6 +1140,44 @@ window.WEB_HINH_HOC = {
       "video": "bai-60/video/bai_60_manim.mp4",
       "trangVideo": "bai-60/bai-60.html#video",
       "thoiLuong": "12:46",
+      "khoa": true
+    },
+    {
+      "ma": "bai-61",
+      "tenNgan": "Bài 61 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+      "hinh": "assets/bai-61.svg",
+      "goiY": "bai-61/bai-61.html#goi-y",
+      "diem": "3,0 điểm",
+      "ten": "Bài 61 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+      "chuDe": "Tiếp tuyến, tứ giác nội tiếp và tính diện tích tam giác",
+      "lop": "9",
+      "trangThai": "da-dang",
+      "tomTat": "Chứng minh tứ giác nội tiếp đường tròn đường kính OP, chứng minh OP = OQ nhờ hai tứ giác nội tiếp đối xứng, và tính BC, diện tích tam giác OPQ theo R.",
+      "de": "bai-61/bai-61.html#de",
+      "soDo": "bai-61/bai-61.html#so-do",
+      "loiGiai": "bai-61/bai-61.html#loi-giai",
+      "video": "bai-61/video/bai_61_manim_full.mp4",
+      "trangVideo": "bai-61/bai-61.html#video",
+      "thoiLuong": "11:02",
+      "khoa": true
+    },
+    {
+      "ma": "bai-62",
+      "tenNgan": "Bài 62 — Tiếp tuyến, tứ giác nội tiếp và diện tích IEFC",
+      "hinh": "assets/bai-62.svg",
+      "goiY": "bai-62/bai-62.html#goi-y",
+      "diem": "3,0 điểm",
+      "ten": "Bài 62 — Tiếp tuyến, tứ giác nội tiếp và tính diện tích tứ giác IEFC",
+      "chuDe": "Đường tròn, Tiếp tuyến & Diện tích",
+      "lop": "9",
+      "trangThai": "da-dang",
+      "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính OA, quan hệ vuông góc bằng định lí Thalès và hình bình hành, và tính diện tích tứ giác IEFC theo R khi CE = R.",
+      "de": "bai-62/bai-62.html#de",
+      "soDo": "bai-62/bai-62.html#so-do",
+      "loiGiai": "bai-62/bai-62.html#loi-giai",
+      "video": "bai-62/video/bai_62_manim_full.mp4",
+      "trangVideo": "bai-62/bai-62.html#video",
+      "thoiLuong": "08:36",
       "khoa": true
     }
   ]

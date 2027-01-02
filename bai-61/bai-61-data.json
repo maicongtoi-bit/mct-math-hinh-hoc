@@ -1,0 +1,603 @@
+{
+  "ma": "bai-61",
+  "soThuTu": 61,
+  "tongSoBaiDuAn": 62,
+  "ten": "Bài 61 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+  "tenNgan": "Bài 61 — Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+  "chuDe": "Tiếp tuyến, tứ giác nội tiếp và tính diện tích tam giác",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Chứng minh tứ giác nội tiếp đường tròn đường kính OP, chứng minh OP = OQ nhờ hai tứ giác nội tiếp đối xứng, và tính BC, diện tích tam giác OPQ theo R.",
+  "deBai": {
+    "moDau": "Cho điểm $A$ nằm ngoài đường tròn $(O; R)$ sao cho $OA = 2R$. Kẻ hai tiếp tuyến $AB, AC$ với đường tròn $(O; R)$ ($B, C$ là các tiếp điểm), tia $AO$ cắt $BC$ tại $I$. Điểm $H$ thuộc đoạn thẳng $BI$ ($H$ khác $B$ và $I$). Đường thẳng $d$ vuông góc với $OH$ tại $H$; $d$ cắt $AB, AC$ lần lượt tại $P$ và $Q$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $OHBP$ nội tiếp đường tròn."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Chứng minh rằng: $OP = OQ$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Khi $H$ là trung điểm của đoạn thẳng $BI$, tính độ dài đoạn thẳng $BC$ và diện tích của $\\triangle OPQ$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a (Ý 1) — Chỉ ra hai tam giác vuông chung cạnh huyền $OP$",
+      "moTa": "Khai thác tính chất tiếp tuyến $AB$ và giả thiết $d \\perp OH$ tại $H$ để có hai góc vuông tại $B$ và $H$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "$\\triangle OBP$ vuông tại $B$ và $\\triangle OHP$ vuông tại $H$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_g1",
+          "content": "$\\widehat{OBP} = 90^\\circ$ ($AB$ là tiếp tuyến của $(O)$, $P \\in AB$)",
+          "level": 1,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_g2",
+          "content": "$\\widehat{OHP} = 90^\\circ$ ($d \\perp OH$ tại $H$, $P \\in d$)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_g1",
+          "a1_kl"
+        ],
+        [
+          "a1_g2",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_g1",
+        "a1_g2"
+      ],
+      "forward": [
+        "a1_g1",
+        "a1_g2",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a (Ý 2) — Kết luận tứ giác $OHBP$ nội tiếp",
+      "moTa": "Bốn điểm $O, H, B, P$ cùng thuộc đường tròn đường kính $OP$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "Tứ giác $OHBP$ nội tiếp đường tròn",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_dk",
+          "content": "$O, H, B, P$ cùng thuộc đường tròn đường kính $OP$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_g",
+          "content": "$\\triangle OBP$ vuông tại $B$, $\\triangle OHP$ vuông tại $H$ (Ý 1)",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_g",
+          "a2_dk"
+        ],
+        [
+          "a2_dk",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_dk",
+        "a2_g"
+      ],
+      "forward": [
+        "a2_g",
+        "a2_dk",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b (Ý 1) — Tứ giác $OHQC$ nội tiếp và hai cặp góc bằng nhau",
+      "moTa": "Chứng minh $OHQC$ nội tiếp đường tròn đường kính $OQ$, rồi dùng hai góc nội tiếp cùng chắn cung $OH$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$\\widehat{OPH} = \\widehat{OBC}$ và $\\widehat{OQH} = \\widehat{OCB}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_l",
+          "content": "$\\widehat{OPH} = \\widehat{OBH} = \\widehat{OBC}$ ($H \\in BC$)",
+          "level": 1,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_r",
+          "content": "$\\widehat{OQH} = \\widehat{OCH} = \\widehat{OCB}$ ($H \\in BC$)",
+          "level": 1,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_g1",
+          "content": "$OHBP$ nội tiếp (câu a), cùng chắn cung $OH$",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_g2",
+          "content": "$OHQC$ nội tiếp đtr đk $OQ$ ($\\widehat{OHQ} = \\widehat{OCQ} = 90^\\circ$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_g1",
+          "b1_l"
+        ],
+        [
+          "b1_g2",
+          "b1_r"
+        ],
+        [
+          "b1_l",
+          "b1_kl"
+        ],
+        [
+          "b1_r",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_l",
+        "b1_r",
+        "b1_g1",
+        "b1_g2"
+      ],
+      "forward": [
+        "b1_g1",
+        "b1_l",
+        "b1_g2",
+        "b1_r",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b (Ý 2) — Chứng minh $\\triangle OPQ$ cân tại $O$ và $OP = OQ$",
+      "moTa": "Kết hợp Ý 1 với $\\triangle OBC$ cân tại $O$ ($OB = OC = R$).",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$OP = OQ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_can",
+          "content": "$\\triangle OPQ$ cân tại $O$ ($\\widehat{OPQ} = \\widehat{OQP}$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_g1",
+          "content": "$\\widehat{OPH} = \\widehat{OBC}$, $\\widehat{OQH} = \\widehat{OCB}$ (Ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_g2",
+          "content": "$\\widehat{OBC} = \\widehat{OCB}$ ($OB = OC = R$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_g1",
+          "b2_can"
+        ],
+        [
+          "b2_g2",
+          "b2_can"
+        ],
+        [
+          "b2_can",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_can",
+        "b2_g1",
+        "b2_g2"
+      ],
+      "forward": [
+        "b2_g1",
+        "b2_g2",
+        "b2_can",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Tính độ dài đoạn thẳng $BC$ theo $R$",
+      "moTa": "Chứng minh $OA \\perp BC$ tại trung điểm $I$, dùng tam giác đồng dạng tìm $OI$ rồi áp dụng Pythagore tính $BI$ và $BC$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$BC = 2BI = R\\sqrt{3}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_bi",
+          "content": "$BI = \\sqrt{OB^2 - OI^2} = \\dfrac{R\\sqrt{3}}{2}$ ($\\triangle OBI$ vuông tại $I$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_oi",
+          "content": "$OI = \\dfrac{OB^2}{OA} = \\dfrac{R}{2}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$OA \\perp BC$ tại trung điểm $I$ của $BC$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_dd",
+          "content": "$\\triangle OBI \\backsim \\triangle OAB$ (g–g) và $OA = 2R$",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$AB = AC$ (t/c 2 tiếp tuyến), $OB = OC = R$",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_dd",
+          "c1_oi"
+        ],
+        [
+          "c1_gt",
+          "c1_tt"
+        ],
+        [
+          "c1_oi",
+          "c1_bi"
+        ],
+        [
+          "c1_tt",
+          "c1_bi"
+        ],
+        [
+          "c1_bi",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_bi",
+        "c1_oi",
+        "c1_tt",
+        "c1_dd",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_gt",
+        "c1_tt",
+        "c1_dd",
+        "c1_oi",
+        "c1_bi",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính diện tích $\\triangle OPQ$ theo $R$",
+      "moTa": "Tính $OH$ trong $\\triangle OHI$ vuông tại $I$, tính $PH$ nhờ $\\widehat{OPH} = \\widehat{OBI} = 30^\\circ$, và dùng $PQ = 2PH$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{\\triangle OPQ} = \\dfrac{1}{2}OH \\cdot PQ = OH \\cdot PH = \\dfrac{7\\sqrt{3}}{16}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_oh",
+          "content": "$OH = \\sqrt{OI^2 + HI^2} = \\dfrac{R\\sqrt{7}}{4}$ ($\\triangle OHI$ vuông tại $I$)",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ph",
+          "content": "$PH = \\dfrac{OH}{\\tan 30^\\circ} = \\dfrac{R\\sqrt{21}}{4}$ và $PQ = 2PH$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "c2_hi",
+          "content": "$OI = \\dfrac{R}{2}$, $HI = \\dfrac{BI}{2} = \\dfrac{R\\sqrt{3}}{4}$ ($H$ trung điểm $BI$)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_g",
+          "content": "$\\widehat{OPH} = \\widehat{OBI} = 30^\\circ$ ($\\sin\\widehat{OBI} = \\dfrac{1}{2}$) và $\\triangle OPQ$ cân",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_hi",
+          "c2_oh"
+        ],
+        [
+          "c2_g",
+          "c2_ph"
+        ],
+        [
+          "c2_oh",
+          "c2_kl"
+        ],
+        [
+          "c2_ph",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_oh",
+        "c2_ph",
+        "c2_hi",
+        "c2_g"
+      ],
+      "forward": [
+        "c2_hi",
+        "c2_oh",
+        "c2_g",
+        "c2_ph",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $OHBP$ nội tiếp đường tròn",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "Chứng minh $O, H, B, P$ cùng thuộc đường tròn đường kính $OP$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB$ là tiếp tuyến của đường tròn $(O; R)$ tại $B$ nên $OB \\perp AB$ tại $B$. Mà $P \\in AB$ nên $\\widehat{OBP} = 90^\\circ$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $\\triangle OBP$ vuông tại $B$, do đó ba điểm $O, B, P$ cùng thuộc đường tròn đường kính $OP$ $(1)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì đường thẳng $d \\perp OH$ tại $H$ và $P \\in d$ nên $\\widehat{OHP} = 90^\\circ$. Suy ra $\\triangle OHP$ vuông tại $H$, do đó ba điểm $O, H, P$ cùng thuộc đường tròn đường kính $OP$ $(2)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Từ $(1)$ và $(2)$ suy ra bốn điểm $O, H, B, P$ cùng thuộc đường tròn đường kính $OP$. Vậy tứ giác $OHBP$ nội tiếp đường tròn.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $OP = OQ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $OHQC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AC$ là tiếp tuyến của $(O; R)$ tại $C$ và $Q \\in AC$ nên $\\widehat{OCQ} = 90^\\circ$, suy ra $O, C, Q$ thuộc đường tròn đường kính $OQ$.<br>Lại có $d \\perp OH$ tại $H$ và $Q \\in d$ nên $\\widehat{OHQ} = 90^\\circ$, suy ra $O, H, Q$ thuộc đường tròn đường kính $OQ$.<br>Do đó bốn điểm $O, H, Q, C$ cùng thuộc đường tròn đường kính $OQ$, hay tứ giác $OHQC$ nội tiếp đường tròn.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. So sánh hai góc đáy và chứng minh $\\triangle OPQ$ cân tại $O$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì tứ giác $OHQC$ nội tiếp đường tròn nên $\\widehat{OQH} = \\widehat{OCH}$ (hai góc nội tiếp cùng chắn cung $OH$). Vì $H \\in BI \\subset BC$ nên $\\widehat{OQH} = \\widehat{OCB}$ $(3)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tương tự, vì tứ giác $OHBP$ nội tiếp đường tròn (câu a) nên $\\widehat{OPH} = \\widehat{OBH}$ (hai góc nội tiếp cùng chắn cung $OH$). Vì $H \\in BC$ nên $\\widehat{OPH} = \\widehat{OBC}$ $(4)$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle OBC$ có $OB = OC = R$ nên $\\triangle OBC$ cân tại $O$, suy ra $\\widehat{OBC} = \\widehat{OCB}$ $(5)$.<br>Từ $(3)$, $(4)$ và $(5)$ suy ra $\\widehat{OPH} = \\widehat{OQH}$, hay $\\widehat{OPQ} = \\widehat{OQP}$ (vì $H$ nằm giữa $P$ và $Q$).<br>Do đó $\\triangle OPQ$ cân tại $O$. Vậy $OP = OQ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính $BC$ và diện tích $\\triangle OPQ$ theo $R$ khi $H$ là trung điểm $BI$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính độ dài đoạn thẳng $BC$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $AB = AC$ (tính chất hai tiếp tuyến cắt nhau) và $OB = OC = R$ nên $OA$ là đường trung trực của $BC$. Suy ra $OA \\perp BC$ tại trung điểm $I$ của $BC$.<br>Xét $\\triangle OBI$ và $\\triangle OAB$ có $\\widehat{OIB} = \\widehat{OBA} = 90^\\circ$ và $\\widehat{BOI}$ chung nên $\\triangle OBI \\backsim \\triangle OAB$ (g–g).<br>Suy ra $\\dfrac{OI}{OB} = \\dfrac{OB}{OA} \\Rightarrow OI = \\dfrac{OB^2}{OA} = \\dfrac{R^2}{2R} = \\dfrac{R}{2}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Áp dụng định lý Pythagore cho $\\triangle OBI$ vuông tại $I$: $BI = \\sqrt{OB^2 - OI^2} = \\sqrt{R^2 - \\dfrac{R^2}{4}} = \\dfrac{R\\sqrt{3}}{2}$.<br>Vì $I$ là trung điểm của $BC$ nên $BC = 2BI = R\\sqrt{3}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính diện tích $\\triangle OPQ$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $H$ là trung điểm của đoạn thẳng $BI$ nên $HI = \\dfrac{BI}{2} = \\dfrac{R\\sqrt{3}}{4}$.<br>Vì $OA \\perp BC$ tại $I$ và $H \\in BI$ nên $\\triangle OHI$ vuông tại $I$. Áp dụng định lý Pythagore cho $\\triangle OHI$ vuông tại $I$:<br>$OH = \\sqrt{OI^2 + HI^2} = \\sqrt{\\dfrac{R^2}{4} + \\dfrac{3R^2}{16}} = \\sqrt{\\dfrac{7R^2}{16}} = \\dfrac{R\\sqrt{7}}{4}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle OBI$ vuông tại $I$: $\\sin\\widehat{OBI} = \\dfrac{OI}{OB} = \\dfrac{R/2}{R} = \\dfrac{1}{2} \\Rightarrow \\widehat{OBI} = 30^\\circ$. Theo $(4)$ và $H \\in BI$, suy ra $\\widehat{OPH} = \\widehat{OBI} = 30^\\circ$.<br>Trong $\\triangle OPH$ vuông tại $H$: $\\tan\\widehat{OPH} = \\dfrac{OH}{PH} \\Rightarrow PH = \\dfrac{OH}{\\tan 30^\\circ} = \\dfrac{R\\sqrt{7}/4}{1/\\sqrt{3}} = \\dfrac{R\\sqrt{21}}{4}$.<br>Vì $\\triangle OPQ$ cân tại $O$ có đường cao $OH$ nên $H$ là trung điểm của $PQ$, suy ra $PQ = 2PH$.<br>Vậy $S_{\\triangle OPQ} = \\dfrac{1}{2}OH \\cdot PQ = OH \\cdot PH = \\dfrac{R\\sqrt{7}}{4} \\cdot \\dfrac{R\\sqrt{21}}{4} = \\dfrac{7\\sqrt{3}}{16}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Kiểm tra hai góc tại đỉnh $B$ và $H$ cùng nhìn đoạn $OP$ dưới một góc vuông.",
+        "Tiếp tuyến $AB$ cho $\\widehat{OBP} = 90^\\circ$ (do $P \\in AB$), còn $d \\perp OH$ tại $H$ cho $\\widehat{OHP} = 90^\\circ$, suy ra $O, H, B, P$ cùng thuộc đường tròn đường kính $OP$."
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh tương tự tứ giác $OHQC$ nội tiếp đường tròn đường kính $OQ$.",
+        "Khi đó $\\widehat{OPH} = \\widehat{OBH} = \\widehat{OBC}$ và $\\widehat{OQH} = \\widehat{OCH} = \\widehat{OCB}$ (vì $H \\in BC$), kết hợp $\\triangle OBC$ cân tại $O$ để suy ra $\\triangle OPQ$ cân tại $O$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Dùng đường trung trực $OA \\perp BC$ tại trung điểm $I$ và $\\triangle OBI \\backsim \\triangle OAB$ (g–g) để tính $OI = \\dfrac{R}{2}$, từ đó tính $BI$ và $BC = 2BI$.",
+        "Sau đó tính $OH$ trong $\\triangle OHI$ vuông tại $I$ (tránh nhầm vuông tại $H$), suy ra $\\widehat{OPH} = \\widehat{OBI} = 30^\\circ$, tính $PH$ và dùng $PQ = 2PH$ (do $\\triangle OPQ$ cân tại $O$ có đường cao $OH$)."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_61_manim_full.mp4",
+    "tieuDe": "Bài 61 · Đường tròn, tiếp tuyến và tứ giác nội tiếp",
+    "thoiLuong": "11:02",
+    "thoiLuongGiay": 661.6,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 65,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 115,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 170,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 223,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 274,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 338,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 417,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 489,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 600,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

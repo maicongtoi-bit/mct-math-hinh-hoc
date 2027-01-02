@@ -1,0 +1,718 @@
+{
+  "ma": "bai-62",
+  "soThuTu": 62,
+  "tongSoBaiDuAn": 62,
+  "ten": "Bài 62 — Tiếp tuyến, tứ giác nội tiếp và tính diện tích tứ giác IEFC",
+  "tenNgan": "Bài 62 — Tiếp tuyến, tứ giác nội tiếp và diện tích IEFC",
+  "chuDe": "Đường tròn, Tiếp tuyến & Diện tích",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Luyện tập chứng minh tứ giác nội tiếp đường kính OA, quan hệ vuông góc bằng định lí Thalès và hình bình hành, và tính diện tích tứ giác IEFC theo R khi CE = R.",
+  "deBai": {
+    "moDau": "Cho $(O; R)$ và một điểm $A$ nằm ngoài đường tròn sao cho $OA < 2R$. Vẽ hai tiếp tuyến $AB, AC$ đến $(O)$ ($B, C$ là tiếp điểm). Gọi $I$ là giao điểm của $OA$ và $BC$. Vẽ đường kính $CD$ của $(O)$, đoạn $AD$ cắt $(O)$ tại $E$ ($E$ khác $D$).",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh tứ giác $ABOC$ nội tiếp và $BD$ vuông góc với $BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Kẻ $EH$ vuông góc với $AC$ tại $H$, gọi $F$ là giao điểm của $EH$ với $OA$, tia $CF$ cắt đường thẳng $DB$ tại $K$. Chứng minh $F$ là trung điểm $CK$ và $HK \\perp DA$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Giả sử $CE = R$. Tính diện tích tứ giác $IEFC$ theo $R$."
+      }
+    ],
+    "toaDoHinhVe": {
+      "O": [
+        0.0,
+        0.0
+      ],
+      "A": [
+        1.5275,
+        0.0
+      ],
+      "B": [
+        0.6547,
+        0.7559
+      ],
+      "C": [
+        0.6547,
+        -0.7559
+      ],
+      "D": [
+        -0.6547,
+        0.7559
+      ],
+      "I": [
+        0.6547,
+        0.0
+      ],
+      "E": [
+        0.982,
+        0.189
+      ],
+      "F": [
+        1.1456,
+        0.0
+      ],
+      "H": [
+        1.3093,
+        -0.189
+      ],
+      "K": [
+        1.6366,
+        0.7559
+      ]
+    }
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $ABOC$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông $ABO$ và $ACO$ có chung cạnh huyền $OA$.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $ABOC$ nội tiếp",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "$A, B, O, C$ cùng thuộc đường tròn đường kính $OA$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_v1",
+          "content": "$\\triangle ABO$ vuông tại $B$ ($OB \\perp AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_v2",
+          "content": "$\\triangle ACO$ vuông tại $C$ ($OC \\perp AC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt",
+          "content": "$AB, AC$ là hai tiếp tuyến của $(O)$ tại $B, C$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt",
+          "a1_v1"
+        ],
+        [
+          "a1_gt",
+          "a1_v2"
+        ],
+        [
+          "a1_v1",
+          "a1_4d"
+        ],
+        [
+          "a1_v2",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_v1",
+        "a1_v2",
+        "a1_gt"
+      ],
+      "forward": [
+        "a1_gt",
+        "a1_v1",
+        "a1_v2",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $BD \\perp BC$",
+      "moTa": "Dùng góc nội tiếp chắn nửa đường tròn với đường kính $CD$.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$BD \\perp BC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_g90",
+          "content": "$\\widehat{CBD} = 90^\\circ$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_gt",
+          "content": "$B \\in (O)$ và $CD$ là đường kính của $(O)$",
+          "level": 2,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt",
+          "a2_g90"
+        ],
+        [
+          "a2_g90",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_g90",
+        "a2_gt"
+      ],
+      "forward": [
+        "a2_gt",
+        "a2_g90",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $F$ là trung điểm $CK$",
+      "moTa": "Xét $\\triangle CDK$ có $O$ là trung điểm cạnh $CD$ và đường thẳng qua $O$ song song cạnh $DK$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$F$ là trung điểm $CK$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_tb",
+          "content": "Trong $\\triangle CDK$: $O$ là trung điểm $CD$, $OF \\parallel DK$ ($F \\in CK$)",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ss",
+          "content": "$OA \\parallel BD$ (hay $OF \\parallel DK$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_o",
+          "content": "$O$ là trung điểm đường kính $CD$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_vg1",
+          "content": "$OA \\perp BC$ ($OA$ là trung trực của $BC$)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_vg2",
+          "content": "$BD \\perp BC$ (chứng minh câu a)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_tt",
+          "content": "$AB = AC$ (tính chất 2 tiếp tuyến) và $OB = OC = R$",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_tt",
+          "b1_vg1"
+        ],
+        [
+          "b1_vg1",
+          "b1_ss"
+        ],
+        [
+          "b1_vg2",
+          "b1_ss"
+        ],
+        [
+          "b1_ss",
+          "b1_tb"
+        ],
+        [
+          "b1_o",
+          "b1_tb"
+        ],
+        [
+          "b1_tb",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_tb",
+        "b1_ss",
+        "b1_o",
+        "b1_vg1",
+        "b1_vg2",
+        "b1_tt"
+      ],
+      "forward": [
+        "b1_tt",
+        "b1_vg1",
+        "b1_vg2",
+        "b1_ss",
+        "b1_o",
+        "b1_tb",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $HK \\perp DA$",
+      "moTa": "Chứng minh $EKHC$ là hình bình hành để có $HK \\parallel EC$, kết hợp $EC \\perp DA$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$HK \\perp DA$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_ss",
+          "content": "$HK \\parallel EC$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b2_ec",
+          "content": "$EC \\perp DA$ (vì $\\widehat{CED} = 90^\\circ$, chắn nửa đường tròn)",
+          "level": 1,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_hbh",
+          "content": "Tứ giác $EKHC$ là hình bình hành",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_td1",
+          "content": "$F$ là trung điểm $CK$ (ý 1)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_td2",
+          "content": "$F$ là trung điểm $EH$ (hay $EF = FH$)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_thales",
+          "content": "$\\dfrac{EF}{OD} = \\dfrac{AF}{AO} = \\dfrac{FH}{OC}$ và $OD = OC = R$",
+          "level": 4,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_ehcd",
+          "content": "$EH \\parallel CD$ (cùng vuông góc $AC$)",
+          "level": 5,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_ehcd",
+          "b2_thales"
+        ],
+        [
+          "b2_thales",
+          "b2_td2"
+        ],
+        [
+          "b2_td1",
+          "b2_hbh"
+        ],
+        [
+          "b2_td2",
+          "b2_hbh"
+        ],
+        [
+          "b2_hbh",
+          "b2_ss"
+        ],
+        [
+          "b2_ss",
+          "b2_kl"
+        ],
+        [
+          "b2_ec",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_ss",
+        "b2_ec",
+        "b2_hbh",
+        "b2_td1",
+        "b2_td2",
+        "b2_thales",
+        "b2_ehcd"
+      ],
+      "forward": [
+        "b2_ehcd",
+        "b2_thales",
+        "b2_td2",
+        "b2_td1",
+        "b2_hbh",
+        "b2_ss",
+        "b2_ec",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c (Ý 1) — Tính độ dài các đoạn và tỉ số $\\dfrac{IF}{OA}$",
+      "moTa": "Từ $\\triangle CED$ vuông tại $E$ ($CE = R, CD = 2R$), tính $DE, DA, AC, AE$ rồi suy ra $\\dfrac{OF}{OA}$ và $\\dfrac{OI}{OA}$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "$\\dfrac{IF}{OA} = \\dfrac{OF}{OA} - \\dfrac{OI}{OA} = \\dfrac{3}{4} - \\dfrac{3}{7} = \\dfrac{9}{28}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_ofoi",
+          "content": "$\\dfrac{OF}{OA} = 1 - \\dfrac{AE}{AD} = \\dfrac{3}{4}$; $\\dfrac{OI}{OA} = \\dfrac{OC^2}{OA^2} = \\dfrac{3}{7}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_canh",
+          "content": "$DE = R\\sqrt{3}$, $DA = \\dfrac{4R\\sqrt{3}}{3}$, $AC = \\dfrac{2R\\sqrt{3}}{3}$, $AE = \\dfrac{R\\sqrt{3}}{3}$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "c1_gt",
+          "content": "$\\triangle CED$ vuông tại $E$, $CE = R$, $CD = 2R$, $CD \\perp AC$",
+          "level": 3,
+          "col": 0,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_gt",
+          "c1_canh"
+        ],
+        [
+          "c1_canh",
+          "c1_ofoi"
+        ],
+        [
+          "c1_ofoi",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_ofoi",
+        "c1_canh",
+        "c1_gt"
+      ],
+      "forward": [
+        "c1_gt",
+        "c1_canh",
+        "c1_ofoi",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c (Ý 2) — Tính diện tích tứ giác $IEFC$ theo $R$",
+      "moTa": "Tách $S_{IEFC} = S_{\\triangle IEF} + S_{\\triangle ICF} = \\dfrac{IF}{OA}(S_{\\triangle OEA} + S_{\\triangle OCA})$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$S_{IEFC} = \\dfrac{15\\sqrt{3}}{112}R^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ct",
+          "content": "$S_{IEFC} = \\dfrac{IF}{OA}\\left(S_{\\triangle OEA} + S_{\\triangle OCA}\\right)$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ti",
+          "content": "$\\dfrac{IF}{OA} = \\dfrac{9}{28}$ (Ý 1)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_dt",
+          "content": "$S_{\\triangle OCA} = \\dfrac{R^2\\sqrt{3}}{3}$; $S_{\\triangle OEA} = \\dfrac{R^2\\sqrt{3}}{12}$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        }
+      ],
+      "edges": [
+        [
+          "c2_ti",
+          "c2_ct"
+        ],
+        [
+          "c2_dt",
+          "c2_ct"
+        ],
+        [
+          "c2_ct",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ct",
+        "c2_ti",
+        "c2_dt"
+      ],
+      "forward": [
+        "c2_ti",
+        "c2_dt",
+        "c2_ct",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $ABOC$ nội tiếp và $BD \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $ABOC$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là hai tiếp tuyến của $(O)$ tại $B, C$ nên $OB \\perp AB$ tại $B$ và $OC \\perp AC$ tại $C$.<br>Suy ra $\\triangle ABO$ vuông tại $B$ và $\\triangle ACO$ vuông tại $C$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Do đó hai điểm $B$ và $C$ cùng thuộc đường tròn đường kính $OA$.<br>Vậy bốn điểm $A, B, O, C$ cùng thuộc đường tròn đường kính $OA$, hay tứ giác $ABOC$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $BD \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có điểm $B$ thuộc đường tròn $(O)$ và $CD$ là đường kính của $(O)$ nên $\\widehat{CBD} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vậy $BD \\perp BC$ (điều phải chứng minh).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $F$ là trung điểm $CK$ và $HK \\perp DA$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $F$ là trung điểm $CK$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $AB, AC$ là hai tiếp tuyến cắt nhau tại $A$ nên $AB = AC$; lại có $OB = OC = R$ nên $OA$ là đường trung trực của $BC$, suy ra $OA \\perp BC$.<br>Mà $BD \\perp BC$ (chứng minh câu a) nên $OA \\parallel BD$, hay $OF \\parallel DK$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle CDK$ có $O$ là trung điểm $CD$ (vì $CD$ là đường kính) và $OF \\parallel DK$ ($F \\in CK$).<br>Suy ra $F$ là trung điểm của đoạn thẳng $CK$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $HK \\perp DA$",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $EH \\perp AC$ và $CD \\perp AC$ (vì $OC \\perp AC$) nên $EH \\parallel CD$.<br>Áp dụng hệ quả định lí Thalès trong $\\triangle AOD$ (với $EF \\parallel OD$) và $\\triangle AOC$ (với $FH \\parallel OC$), ta được:<br>$\\dfrac{EF}{OD} = \\dfrac{AF}{AO} = \\dfrac{FH}{OC}$. Mà $OD = OC = R$ nên $EF = FH$, tức $F$ là trung điểm của $EH$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Tứ giác $EKHC$ có hai đường chéo $CK$ và $EH$ cắt nhau tại trung điểm $F$ của mỗi đường nên $EKHC$ là hình bình hành, suy ra $HK \\parallel EC$.<br>Mặt khác, $E \\in (O)$ và $CD$ là đường kính nên $\\widehat{CED} = 90^\\circ$ (góc nội tiếp chắn nửa đường tròn), hay $EC \\perp DA$.<br>Từ $HK \\parallel EC$ và $EC \\perp DA$ suy ra $HK \\perp DA$ (điều phải chứng minh).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Giả sử $CE = R$. Tính diện tích tứ giác $IEFC$ theo $R$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Tính các độ dài $DE, DA, AC, AE, OA$ theo $R$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle CED$ vuông tại $E$ có $CD = 2R$ và $CE = R$. Theo định lí Pythagore:<br>$DE = \\sqrt{CD^2 - CE^2} = \\sqrt{4R^2 - R^2} = R\\sqrt{3}$.<br>Xét $\\triangle ACD$ vuông tại $C$ và $\\triangle CED$ vuông tại $E$ có chung $\\widehat{D}$ nên $\\triangle ACD \\backsim \\triangle CED$ (g–g).<br>Suy ra $\\dfrac{AD}{CD} = \\dfrac{CD}{DE} = \\dfrac{AC}{CE}$, do đó $AD = \\dfrac{CD^2}{DE} = \\dfrac{4R^2}{R\\sqrt{3}} = \\dfrac{4R\\sqrt{3}}{3}$ và $AC = \\dfrac{CD \\cdot CE}{DE} = \\dfrac{2R^2}{R\\sqrt{3}} = \\dfrac{2R\\sqrt{3}}{3}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $E$ nằm trên đoạn $AD$ nên $AE = AD - DE = \\dfrac{4R\\sqrt{3}}{3} - R\\sqrt{3} = \\dfrac{R\\sqrt{3}}{3}$, suy ra $\\dfrac{AE}{AD} = \\dfrac{1}{4}$.<br>Xét $\\triangle ACO$ vuông tại $C$, theo định lí Pythagore:<br>$OA = \\sqrt{OC^2 + AC^2} = \\sqrt{R^2 + \\dfrac{4R^2}{3}} = \\dfrac{R\\sqrt{21}}{3}$ (thỏa mãn $OA < 2R$).",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính tỉ số $\\dfrac{IF}{OA}$ và diện tích tứ giác $IEFC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Trong $\\triangle AOD$ có $EF \\parallel OD$, theo định lí Thalès: $\\dfrac{AF}{OA} = \\dfrac{AE}{AD} = \\dfrac{1}{4}$, suy ra $\\dfrac{OF}{OA} = 1 - \\dfrac{1}{4} = \\dfrac{3}{4}$.<br>Xét $\\triangle OIC$ vuông tại $I$ và $\\triangle OCA$ vuông tại $C$ có chung $\\widehat{COA}$ nên $\\triangle OIC \\backsim \\triangle OCA$ (g–g).<br>Suy ra $\\dfrac{OI}{OC} = \\dfrac{OC}{OA} \\Rightarrow \\dfrac{OI}{OA} = \\dfrac{OC^2}{OA^2} = \\dfrac{R^2}{\\frac{7}{3}R^2} = \\dfrac{3}{7}$.<br>Vì $I, F$ cùng thuộc đoạn $OA$ và $\\dfrac{OI}{OA} = \\dfrac{3}{7} < \\dfrac{3}{4} = \\dfrac{OF}{OA}$ nên $I$ nằm giữa $O$ và $F$. Do đó $\\dfrac{IF}{OA} = \\dfrac{OF}{OA} - \\dfrac{OI}{OA} = \\dfrac{3}{4} - \\dfrac{3}{7} = \\dfrac{9}{28}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $S_{\\triangle OCA} = \\dfrac{1}{2}OC \\cdot AC = \\dfrac{1}{2}R \\cdot \\dfrac{2R\\sqrt{3}}{3} = \\dfrac{R^2\\sqrt{3}}{3}$.<br>Vì $O$ là trung điểm $CD$ nên $S_{\\triangle ODA} = S_{\\triangle OCA} = \\dfrac{R^2\\sqrt{3}}{3}$, suy ra $S_{\\triangle OEA} = \\dfrac{AE}{AD}S_{\\triangle ODA} = \\dfrac{1}{4} \\cdot \\dfrac{R^2\\sqrt{3}}{3} = \\dfrac{R^2\\sqrt{3}}{12}$.<br>Vì $E$ và $C$ nằm khác phía đối với đường thẳng $OA$ nên $IF$ là một đường chéo của tứ giác $IEFC$.<br>Suy ra $S_{IEFC} = S_{\\triangle IEF} + S_{\\triangle ICF} = \\dfrac{IF}{OA}\\left(S_{\\triangle OEA} + S_{\\triangle OCA}\\right) = \\dfrac{9}{28}\\left(\\dfrac{R^2\\sqrt{3}}{12} + \\dfrac{R^2\\sqrt{3}}{3}\\right) = \\dfrac{15\\sqrt{3}}{112}R^2$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Từ tính chất tiếp tuyến $AB, AC$ của $(O)$, hai tam giác $ABO$ và $ACO$ vuông tại đâu và có chung cạnh huyền nào?",
+        "Đoạn $CD$ là đường kính của $(O)$ và điểm $B \\in (O)$. Khi đó góc $\\widehat{CBD}$ bằng bao nhiêu độ?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Chứng minh $OA \\perp BC$ rồi kết hợp $BD \\perp BC$ để suy ra $OF \\parallel DK$ trong $\\triangle CDK$ có $O$ là trung điểm $CD$.",
+        "Vì $EH \\parallel CD$ (cùng vuông góc $AC$), hãy dùng hệ quả định lí Thalès trong $\\triangle AOD$ và $\\triangle AOC$ để chứng minh $EF = FH$, từ đó suy ra tứ giác $EKHC$ là hình bình hành."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Trong $\\triangle CED$ vuông tại $E$ ($CE = R, CD = 2R$), tính $DE = R\\sqrt{3}$. Dùng $\\triangle ACD \\backsim \\triangle CED$ để tính $AD, AC, AE$ rồi tính $\\dfrac{AE}{AD} = \\dfrac{1}{4}$.",
+        "Tính $\\dfrac{OF}{OA} = \\dfrac{3}{4}$ (nhờ Thalès) và $\\dfrac{OI}{OA} = \\dfrac{OC^2}{OA^2} = \\dfrac{3}{7}$ để tìm $\\dfrac{IF}{OA} = \\dfrac{9}{28}$. Cuối cùng tách $S_{IEFC} = S_{\\triangle IEF} + S_{\\triangle ICF} = \\dfrac{IF}{OA}(S_{\\triangle OEA} + S_{\\triangle OCA})$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_62_manim_full.mp4",
+    "tieuDe": "Bài 62 · Tiếp tuyến, tứ giác nội tiếp và diện tích IEFC",
+    "thoiLuong": "08:36",
+    "thoiLuongGiay": 515.96,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 43,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 90,
+        "ten": "Dựng hình từng bước"
+      },
+      {
+        "giay": 138,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 173,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 213,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 258,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 326,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 373,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 475,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}
