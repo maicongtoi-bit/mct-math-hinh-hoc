@@ -533,6 +533,19 @@ LESSONS = [
         },
     },
     {
+        'ma': 'bai-41',
+        'html': 'bai-41/bai-41.html',
+        'json': 'bai-41/bai-41-data.json',
+        'hinh': 'assets/bai-41.svg',
+        'video': 'bai-41/video/bai_41_manim_full.mp4',
+        'duration': '10:53',
+        'cues': [0, 61, 119, 181, 232, 285, 350, 424, 493, 590],
+        'solutions': {'a': 232, 'b': 350, 'c': 493},
+        'hashes': {
+            '9444f63a0a3672a9b09ffaf7d4f0c142599376ea3b2407cc3606c8f92cb4c5f0': 'bản MP4 Bài 41 (faststart, 720p manim full)',
+        },
+    },
+    {
         'ma': 'bai-42',
         'html': 'bai-42/bai-42.html',
         'json': 'bai-42/bai-42-data.json',
@@ -856,7 +869,7 @@ def check_local():
         ensure('const eqs=' in lesson and 'function mathText(' in lesson and 'id="diagrams-container"' in lesson and 'id="solutions-container"' in lesson,
                f"HTML chưa đồng bộ cấu trúc kỹ thuật Bài 1 ở {spec['ma']}.")
         ensure('data-mjx-error' not in lesson and 'merror' not in lesson, f"Có lỗi công thức MathJax trong {spec['ma']}.")
-        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60', 'bai-61', 'bai-62'}
+        locked_ids = {'bai-01', 'bai-02', 'bai-05', 'bai-06', 'bai-07', 'bai-08', 'bai-09', 'bai-10', 'bai-11', 'bai-12', 'bai-13', 'bai-14', 'bai-15', 'bai-16', 'bai-17', 'bai-18', 'bai-19', 'bai-20', 'bai-21', 'bai-22', 'bai-23', 'bai-24', 'bai-25', 'bai-26', 'bai-27', 'bai-28', 'bai-29', 'bai-30', 'bai-31', 'bai-32', 'bai-33', 'bai-34', 'bai-35', 'bai-36', 'bai-37', 'bai-38', 'bai-39', 'bai-40', 'bai-41', 'bai-42', 'bai-43', 'bai-44', 'bai-45', 'bai-46', 'bai-47', 'bai-48', 'bai-49', 'bai-50', 'bai-51', 'bai-52', 'bai-53', 'bai-54', 'bai-55', 'bai-56', 'bai-57', 'bai-58', 'bai-59', 'bai-60', 'bai-61', 'bai-62'}
         if spec['ma'] in locked_ids:
             ensure(item.get('khoa') is True, f"{spec['ma']} thiếu cờ khoa=true trong data.js.")
             ensure('id="sec-khoa"' in lesson and 'const LOCK_HASH = "f9b6c6fba125a92de66bb418d0c939d664e4299e344d280269ea56710b0d8216";' in lesson,

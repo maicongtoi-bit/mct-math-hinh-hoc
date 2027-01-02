@@ -777,9 +777,22 @@ window.WEB_HINH_HOC = {
     },
     {
       "ma": "bai-41",
-      "ten": "Bài 41 — Đường tròn đường kính BC, trực tâm và đối xứng (đang chờ thay video gốc sạch)",
+      "tenNgan": "Bài 41 — Đường tròn đường kính BC, trực tâm và đối xứng",
+      "hinh": "assets/bai-41.svg",
+      "goiY": "bai-41/bai-41.html#goi-y",
+      "diem": "3,0 điểm",
+      "ten": "Bài 41 — Đường tròn đường kính BC, trực tâm, hệ thức tích và đối xứng trục",
+      "chuDe": "Đường tròn, Trực tâm & Tứ giác nội tiếp",
       "lop": "9",
-      "trangThai": "sap-co"
+      "trangThai": "da-dang",
+      "tomTat": "Ôn thi tuyển sinh lớp 10 TP.HCM: chứng minh tứ giác nội tiếp, trực tâm, hệ thức tích cát tuyến, quan hệ góc và tính chu vi, diện tích hình tròn ngoại tiếp tam giác.",
+      "de": "bai-41/bai-41.html#de",
+      "soDo": "bai-41/bai-41.html#so-do",
+      "loiGiai": "bai-41/bai-41.html#loi-giai",
+      "video": "bai-41/video/bai_41_manim_full.mp4",
+      "trangVideo": "bai-41/bai-41.html#video",
+      "thoiLuong": "10:53",
+      "khoa": true
     },
     {
       "ma": "bai-42",

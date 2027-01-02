@@ -1,0 +1,725 @@
+{
+  "ma": "bai-41",
+  "soThuTu": 41,
+  "tongSoBaiDuAn": 62,
+  "ten": "Bài 41 — Đường tròn đường kính BC, trực tâm, hệ thức tích và đối xứng trục",
+  "tenNgan": "Bài 41 — Đường tròn đường kính BC, trực tâm và đối xứng",
+  "chuDe": "Đường tròn, Trực tâm & Tứ giác nội tiếp",
+  "lop": "9",
+  "diemToiDa": 3.0,
+  "trangThai": "da-dang",
+  "tomTat": "Ôn thi tuyển sinh lớp 10 TP.HCM: chứng minh tứ giác nội tiếp, trực tâm, hệ thức tích cát tuyến, quan hệ góc và tính chu vi, diện tích hình tròn ngoại tiếp tam giác.",
+  "deBai": {
+    "moDau": "Cho $\\triangle ABC$ nhọn có $AB < AC$. Vẽ đường tròn $(O)$ đường kính $BC$ cắt $AB, AC$ lần lượt tại $F, E$. Gọi $H$ là giao điểm của $BE$ và $CF$, $D$ là giao điểm của $AH$ và $BC$.",
+    "cacCau": [
+      {
+        "id": "a",
+        "nhan": "a)",
+        "noiDung": "Chứng minh: Tứ giác $AEHF$ nội tiếp và $AH \\perp BC$."
+      },
+      {
+        "id": "b",
+        "nhan": "b)",
+        "noiDung": "Gọi $M$ là giao điểm của $CB$ và $EF$. Chứng minh: $MB \\cdot MC = ME \\cdot MF = MO^2 - \\dfrac{BC^2}{4}$ và $\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$."
+      },
+      {
+        "id": "c",
+        "nhan": "c)",
+        "noiDung": "Gọi $N$ đối xứng với $D$ qua $AC$. Biết $\\widehat{ABC} = 60^\\circ$, $BH = 12\\text{ cm}$. Tính chu vi đường tròn và diện tích hình tròn ngoại tiếp $\\triangle DFN$."
+      }
+    ],
+    "toaDoHinhVe": {}
+  },
+  "soDoPhanTich": [
+    {
+      "cau": "a",
+      "nhanhId": "a1",
+      "tieuDe": "Câu a · Ý 1 — Chứng minh tứ giác $AEHF$ nội tiếp",
+      "moTa": "Chỉ ra hai tam giác vuông có chung cạnh huyền $AH$ để xác định đường tròn đi qua bốn đỉnh.",
+      "nodes": [
+        {
+          "id": "a1_kl",
+          "content": "Tứ giác $AEHF$ nội tiếp đường tròn đường kính $AH$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a1_4d",
+          "content": "Bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a1_afh",
+          "content": "$\\triangle AFH$ vuông tại $F$ ($CF \\perp AB$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_aeh",
+          "content": "$\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$)",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "a1_gt1",
+          "content": "$\\widehat{BFC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a1_gt2",
+          "content": "$\\widehat{BEC} = 90^\\circ$ (góc nội tiếp chắn nửa $(O)$)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a1_gt1",
+          "a1_afh"
+        ],
+        [
+          "a1_gt2",
+          "a1_aeh"
+        ],
+        [
+          "a1_afh",
+          "a1_4d"
+        ],
+        [
+          "a1_aeh",
+          "a1_4d"
+        ],
+        [
+          "a1_4d",
+          "a1_kl"
+        ]
+      ],
+      "backward": [
+        "a1_kl",
+        "a1_4d",
+        "a1_afh",
+        "a1_aeh",
+        "a1_gt1",
+        "a1_gt2"
+      ],
+      "forward": [
+        "a1_gt1",
+        "a1_gt2",
+        "a1_afh",
+        "a1_aeh",
+        "a1_4d",
+        "a1_kl"
+      ]
+    },
+    {
+      "cau": "a",
+      "nhanhId": "a2",
+      "tieuDe": "Câu a · Ý 2 — Chứng minh $AH \\perp BC$",
+      "moTa": "Xác định trực tâm $H$ của tam giác $ABC$ từ hai đường cao đã biết.",
+      "nodes": [
+        {
+          "id": "a2_kl",
+          "content": "$AH \\perp BC$ tại $D$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "a2_dc",
+          "content": "$AH$ là đường cao thứ ba của $\\triangle ABC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "a2_ht",
+          "content": "$H$ là trực tâm của $\\triangle ABC$",
+          "level": 2,
+          "col": 0,
+          "kind": "step"
+        },
+        {
+          "id": "a2_gt1",
+          "content": "$BE \\perp AC$ và $CF \\perp AB$ (cmt)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "a2_gt2",
+          "content": "$BE$ cắt $CF$ tại $H$ (gt)",
+          "level": 3,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "a2_gt1",
+          "a2_ht"
+        ],
+        [
+          "a2_gt2",
+          "a2_ht"
+        ],
+        [
+          "a2_ht",
+          "a2_dc"
+        ],
+        [
+          "a2_dc",
+          "a2_kl"
+        ]
+      ],
+      "backward": [
+        "a2_kl",
+        "a2_dc",
+        "a2_ht",
+        "a2_gt1",
+        "a2_gt2"
+      ],
+      "forward": [
+        "a2_gt1",
+        "a2_gt2",
+        "a2_ht",
+        "a2_dc",
+        "a2_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b1",
+      "tieuDe": "Câu b · Ý 1 — Chứng minh $MB \\cdot MC = ME \\cdot MF = MO^2 - \\dfrac{BC^2}{4}$",
+      "moTa": "Ghép tích thành cặp tam giác đồng dạng và tách $MB, MC$ theo $MO$ và bán kính $\\dfrac{BC}{2}$.",
+      "nodes": [
+        {
+          "id": "b1_kl",
+          "content": "$MB \\cdot MC = ME \\cdot MF = MO^2 - \\dfrac{BC^2}{4}$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b1_tich",
+          "content": "$MB \\cdot MC = ME \\cdot MF$",
+          "level": 1,
+          "col": -1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_hdt",
+          "content": "$MB \\cdot MC = \\left(MO - \\dfrac{BC}{2}\\right)\\left(MO + \\dfrac{BC}{2}\\right)$",
+          "level": 1,
+          "col": 1,
+          "kind": "result"
+        },
+        {
+          "id": "b1_ts",
+          "content": "$\\dfrac{MB}{MF} = \\dfrac{ME}{MC}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_bk",
+          "content": "$MB = MO - OB$, $MC = MO + OC$ với $OB = OC = \\dfrac{BC}{2}$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b1_dd",
+          "content": "$\\triangle MBE \\backsim \\triangle MFC$ (g–g)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b1_gt",
+          "content": "$\\widehat{CME}$ chung và $\\widehat{MEB} = \\widehat{MCF}$ (cùng chắn $\\overset{\\frown}{BF}$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b1_gt",
+          "b1_dd"
+        ],
+        [
+          "b1_dd",
+          "b1_ts"
+        ],
+        [
+          "b1_ts",
+          "b1_tich"
+        ],
+        [
+          "b1_bk",
+          "b1_hdt"
+        ],
+        [
+          "b1_tich",
+          "b1_kl"
+        ],
+        [
+          "b1_hdt",
+          "b1_kl"
+        ]
+      ],
+      "backward": [
+        "b1_kl",
+        "b1_tich",
+        "b1_hdt",
+        "b1_ts",
+        "b1_bk",
+        "b1_dd",
+        "b1_gt"
+      ],
+      "forward": [
+        "b1_gt",
+        "b1_dd",
+        "b1_ts",
+        "b1_tich",
+        "b1_bk",
+        "b1_hdt",
+        "b1_kl"
+      ]
+    },
+    {
+      "cau": "b",
+      "nhanhId": "b2",
+      "tieuDe": "Câu b · Ý 2 — Chứng minh $\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$",
+      "moTa": "Chuyển $\\widehat{MBE}$ sang $\\widehat{MFC}$ rồi tách qua tia nằm giữa $FB$.",
+      "nodes": [
+        {
+          "id": "b2_kl",
+          "content": "$\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "b2_tach",
+          "content": "$\\widehat{MBE} = \\widehat{MFB} + \\widehat{BFC}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "b2_goc1",
+          "content": "$\\widehat{MBE} = \\widehat{MFC}$ ($\\triangle MBE \\backsim \\triangle MFC$)",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "b2_goc2",
+          "content": "$\\widehat{MFB} = \\widehat{AFE}$ (đối đỉnh) và $\\widehat{BFC} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "b2_giua",
+          "content": "Tia $FB$ nằm giữa tia $FM$ và $FC$ ($B$ nằm giữa $M, C$)",
+          "level": 3,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "b2_giua",
+          "b2_tach"
+        ],
+        [
+          "b2_goc1",
+          "b2_tach"
+        ],
+        [
+          "b2_tach",
+          "b2_kl"
+        ],
+        [
+          "b2_goc2",
+          "b2_kl"
+        ]
+      ],
+      "backward": [
+        "b2_kl",
+        "b2_tach",
+        "b2_goc1",
+        "b2_goc2",
+        "b2_giua"
+      ],
+      "forward": [
+        "b2_giua",
+        "b2_goc1",
+        "b2_tach",
+        "b2_goc2",
+        "b2_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c1",
+      "tieuDe": "Câu c · Ý 1 — Xác định đường tròn ngoại tiếp $\\triangle DFN$",
+      "moTa": "Chứng minh $F, D, N$ cùng nhìn đoạn $AC$ dưới góc vuông để tìm đường kính $AC$.",
+      "nodes": [
+        {
+          "id": "c1_kl",
+          "content": "Đường tròn ngoại tiếp $\\triangle DFN$ có đường kính $AC$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c1_5d",
+          "content": "$A, F, D, C, N$ cùng thuộc đường tròn đường kính $AC$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c1_vuong1",
+          "content": "$\\widehat{AFC} = \\widehat{ADC} = 90^\\circ$ (câu a)",
+          "level": 2,
+          "col": -1,
+          "kind": "given"
+        },
+        {
+          "id": "c1_vuong2",
+          "content": "$\\widehat{ANC} = \\widehat{ADC} = 90^\\circ$",
+          "level": 2,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_bn",
+          "content": "$\\triangle ADC = \\triangle ANC$ (c–c–c)",
+          "level": 3,
+          "col": 1,
+          "kind": "step"
+        },
+        {
+          "id": "c1_tt",
+          "content": "$AC$ là đường trung trực của $DN$ ($N$ đối xứng $D$ qua $AC$)",
+          "level": 4,
+          "col": 1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c1_tt",
+          "c1_bn"
+        ],
+        [
+          "c1_bn",
+          "c1_vuong2"
+        ],
+        [
+          "c1_vuong1",
+          "c1_5d"
+        ],
+        [
+          "c1_vuong2",
+          "c1_5d"
+        ],
+        [
+          "c1_5d",
+          "c1_kl"
+        ]
+      ],
+      "backward": [
+        "c1_kl",
+        "c1_5d",
+        "c1_vuong1",
+        "c1_vuong2",
+        "c1_bn",
+        "c1_tt"
+      ],
+      "forward": [
+        "c1_tt",
+        "c1_bn",
+        "c1_vuong2",
+        "c1_vuong1",
+        "c1_5d",
+        "c1_kl"
+      ]
+    },
+    {
+      "cau": "c",
+      "nhanhId": "c2",
+      "tieuDe": "Câu c · Ý 2 — Tính $AC$, chu vi và diện tích hình tròn ngoại tiếp $\\triangle DFN$",
+      "moTa": "Dùng $\\triangle BFH \\backsim \\triangle CFA$ và $\\tan 60^\\circ$ trong $\\triangle BFC$ vuông tại $F$.",
+      "nodes": [
+        {
+          "id": "c2_kl",
+          "content": "$C = 12\\pi\\sqrt{3}\\text{ cm}$ và $S = 108\\pi\\text{ cm}^2$",
+          "level": 0,
+          "col": 0,
+          "kind": "goal"
+        },
+        {
+          "id": "c2_ac",
+          "content": "$AC = 12 \\cdot \\tan 60^\\circ = 12\\sqrt{3}\\text{ cm} \\Rightarrow R = 6\\sqrt{3}\\text{ cm}$",
+          "level": 1,
+          "col": 0,
+          "kind": "result"
+        },
+        {
+          "id": "c2_ct",
+          "content": "$CA = BH \\cdot \\dfrac{CF}{BF}$",
+          "level": 2,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_tan",
+          "content": "$\\dfrac{CF}{BF} = \\tan \\widehat{CBF} = \\tan 60^\\circ = \\sqrt{3}$ ($\\triangle BFC$ vuông tại $F$)",
+          "level": 2,
+          "col": 1,
+          "kind": "given"
+        },
+        {
+          "id": "c2_dd",
+          "content": "$\\triangle BFH \\backsim \\triangle CFA$ (g–g)",
+          "level": 3,
+          "col": -1,
+          "kind": "step"
+        },
+        {
+          "id": "c2_gt",
+          "content": "$\\widehat{BFH} = \\widehat{CFA} = 90^\\circ$ và $\\widehat{HBF} = \\widehat{ACF}$ (cùng phụ $\\widehat{BAC}$)",
+          "level": 4,
+          "col": -1,
+          "kind": "given"
+        }
+      ],
+      "edges": [
+        [
+          "c2_gt",
+          "c2_dd"
+        ],
+        [
+          "c2_dd",
+          "c2_ct"
+        ],
+        [
+          "c2_ct",
+          "c2_ac"
+        ],
+        [
+          "c2_tan",
+          "c2_ac"
+        ],
+        [
+          "c2_ac",
+          "c2_kl"
+        ]
+      ],
+      "backward": [
+        "c2_kl",
+        "c2_ac",
+        "c2_ct",
+        "c2_tan",
+        "c2_dd",
+        "c2_gt"
+      ],
+      "forward": [
+        "c2_gt",
+        "c2_dd",
+        "c2_ct",
+        "c2_tan",
+        "c2_ac",
+        "c2_kl"
+      ]
+    }
+  ],
+  "loiGiai": [
+    {
+      "cau": "a",
+      "tieuDe": "Câu a) Chứng minh tứ giác $AEHF$ nội tiếp và $AH \\perp BC$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh tứ giác $AEHF$ nội tiếp",
+          "cacBuoc": [
+            {
+              "noiDung": "Ta có $\\widehat{BEC} = 90^\\circ$ và $\\widehat{BFC} = 90^\\circ$ (các góc nội tiếp chắn nửa đường tròn $(O)$ đường kính $BC$).<br>Suy ra $BE \\perp AC$ tại $E$ và $CF \\perp AB$ tại $F$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Xét $\\triangle AFH$ vuông tại $F$ ($CF \\perp AB$) nên $A, F, H$ thuộc đường tròn đường kính $AH \\quad (1)$.<br>Xét $\\triangle AEH$ vuông tại $E$ ($BE \\perp AC$) nên $A, E, H$ thuộc đường tròn đường kính $AH \\quad (2)$.<br>Từ $(1)$ và $(2)$ suy ra bốn điểm $A, E, H, F$ cùng thuộc đường tròn đường kính $AH$. Vậy tứ giác $AEHF$ nội tiếp.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $AH \\perp BC$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle ABC$, ta có $BE$ là đường cao ($BE \\perp AC$), $CF$ là đường cao ($CF \\perp AB$) và $BE$ cắt $CF$ tại $H$ (gt).<br>Nên $H$ là trực tâm của $\\triangle ABC$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Suy ra $AH$ là đường cao thứ ba của $\\triangle ABC$. Do đó $AH \\perp BC$ tại $D$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "b",
+      "tieuDe": "Câu b) Chứng minh $MB \\cdot MC = ME \\cdot MF = MO^2 - \\dfrac{BC^2}{4}$ và $\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Chứng minh $MB \\cdot MC = ME \\cdot MF = MO^2 - \\dfrac{BC^2}{4}$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle MBE$ và $\\triangle MFC$ có: $\\widehat{CME}$ chung và $\\widehat{MEB} = \\widehat{MCF}$ (hai góc nội tiếp $(O)$ cùng chắn $\\overset{\\frown}{BF}$).<br>Suy ra $\\triangle MBE \\backsim \\triangle MFC$ (g–g). Do đó $\\dfrac{MB}{MF} = \\dfrac{ME}{MC} \\Rightarrow MB \\cdot MC = ME \\cdot MF$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $AB < AC$ và $\\triangle ABC$ nhọn nên $B$ nằm giữa $M$ và $O$, suy ra $MB = MO - OB$ và $MC = MO + OC$.<br>Mà $OB = OC = \\dfrac{BC}{2}$ nên $MB \\cdot MC = \\left(MO - \\dfrac{BC}{2}\\right)\\left(MO + \\dfrac{BC}{2}\\right) = MO^2 - \\dfrac{BC^2}{4}$.<br>Vậy $MB \\cdot MC = ME \\cdot MF = MO^2 - \\dfrac{BC^2}{4}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Chứng minh $\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$",
+          "cacBuoc": [
+            {
+              "noiDung": "Từ $\\triangle MBE \\backsim \\triangle MFC$ (cmt) suy ra $\\widehat{MBE} = \\widehat{MFC}$ (hai góc tương ứng).<br>Vì $B$ nằm giữa $M$ và $C$ nên tia $FB$ nằm giữa hai tia $FM$ và $FC$, do đó $\\widehat{MFC} = \\widehat{MFB} + \\widehat{BFC}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Ta có $\\widehat{MFB} = \\widehat{AFE}$ (hai góc đối đỉnh) và $\\widehat{BFC} = 90^\\circ$ (cmt).<br>Suy ra $\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cau": "c",
+      "tieuDe": "Câu c) Tính chu vi đường tròn và diện tích hình tròn ngoại tiếp $\\triangle DFN$",
+      "tongDiem": "1,0 điểm",
+      "cacY": [
+        {
+          "tieuDeY": "1. Xác định đường tròn ngoại tiếp $\\triangle DFN$",
+          "cacBuoc": [
+            {
+              "noiDung": "Vì $N$ đối xứng với $D$ qua $AC$ (gt) nên $AC$ là đường trung trực của $DN$, suy ra $AD = AN$ và $CD = CN$.<br>Xét $\\triangle ADC$ và $\\triangle ANC$ có $AD = AN$, $CD = CN$, $AC$ chung nên $\\triangle ADC = \\triangle ANC$ (c–c–c).<br>Suy ra $\\widehat{ANC} = \\widehat{ADC} = 90^\\circ$ (hai góc tương ứng).",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Vì $\\widehat{AFC} = \\widehat{ADC} = \\widehat{ANC} = 90^\\circ$ nên ba điểm $F, D, N$ cùng thuộc đường tròn đường kính $AC$.<br>Do đó đường tròn ngoại tiếp $\\triangle DFN$ là đường tròn đường kính $AC$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        },
+        {
+          "tieuDeY": "2. Tính $AC$, chu vi đường tròn và diện tích hình tròn ngoại tiếp $\\triangle DFN$",
+          "cacBuoc": [
+            {
+              "noiDung": "Xét $\\triangle BFH$ và $\\triangle CFA$ có $\\widehat{BFH} = \\widehat{CFA} = 90^\\circ$ và $\\widehat{HBF} = \\widehat{ACF}$ (cùng phụ $\\widehat{BAC}$).<br>Nên $\\triangle BFH \\backsim \\triangle CFA$ (g–g), suy ra $\\dfrac{BH}{CA} = \\dfrac{BF}{CF} \\Rightarrow CA = BH \\cdot \\dfrac{CF}{BF}$.",
+              "diem": "0,25 điểm"
+            },
+            {
+              "noiDung": "Trong $\\triangle BFC$ vuông tại $F$, ta có $\\tan \\widehat{CBF} = \\dfrac{CF}{BF}$.<br>Vậy $AC = BH \\cdot \\tan 60^\\circ = 12 \\cdot \\sqrt{3} = 12\\sqrt{3}\\text{ (cm)}$, suy ra bán kính $R = \\dfrac{AC}{2} = 6\\sqrt{3}\\text{ (cm)}$.<br>Chu vi đường tròn ngoại tiếp $\\triangle DFN$: $C = \\pi \\cdot AC = 12\\pi\\sqrt{3}\\text{ (cm)}$.<br>Diện tích hình tròn ngoại tiếp $\\triangle DFN$: $S = \\pi R^2 = \\pi (6\\sqrt{3})^2 = 108\\pi\\text{ (cm}^2\\text{)}$.",
+              "diem": "0,25 điểm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    {
+      "cau": "a",
+      "cacMuc": [
+        "Các góc $\\widehat{BEC}$ và $\\widehat{BFC}$ chắn nửa đường tròn $(O)$ nên bằng bao nhiêu độ? Từ đó suy ra hai đường cao nào của $\\triangle ABC$?",
+        "Hai tam giác vuông $\\triangle AFH$ và $\\triangle AEH$ có chung cạnh huyền nào?"
+      ]
+    },
+    {
+      "cau": "b",
+      "cacMuc": [
+        "Để chứng minh $MB \\cdot MC = ME \\cdot MF$, em hãy tìm một cặp tam giác đồng dạng có chung góc $\\widehat{CME}$.",
+        "Để chứng minh $\\widehat{MBE} = \\widehat{AFE} + 90^\\circ$, hãy chuyển $\\widehat{MBE}$ thành $\\widehat{MFC}$ rồi tách qua tia $FB$."
+      ]
+    },
+    {
+      "cau": "c",
+      "cacMuc": [
+        "Vì $N$ đối xứng với $D$ qua $AC$, chứng minh $\\triangle ADC = \\triangle ANC$ (c–c–c) để suy ra $\\widehat{ANC} = 90^\\circ$. Đường tròn ngoại tiếp $\\triangle DFN$ có đường kính là đoạn nào?",
+        "Xét $\\triangle BFH \\backsim \\triangle CFA$ để biểu diễn $AC$ theo $BH$ và tỉ số $\\dfrac{CF}{BF} = \\tan 60^\\circ$."
+      ]
+    }
+  ],
+  "video": {
+    "src": "video/bai_41_manim_full.mp4",
+    "tieuDe": "Bài 41 · Đường tròn đường kính BC, trực tâm và đối xứng",
+    "thoiLuong": "10:53",
+    "thoiLuongGiay": 653.32,
+    "moc": [
+      {
+        "giay": 0,
+        "ten": "Đề bài"
+      },
+      {
+        "giay": 61,
+        "ten": "Giả thiết và kết luận"
+      },
+      {
+        "giay": 119,
+        "ten": "Vẽ hình từng bước"
+      },
+      {
+        "giay": 181,
+        "ten": "Câu a · Sơ đồ"
+      },
+      {
+        "giay": 232,
+        "ten": "Câu a · Lời giải",
+        "loiGiaiCau": "a"
+      },
+      {
+        "giay": 285,
+        "ten": "Câu b · Sơ đồ"
+      },
+      {
+        "giay": 350,
+        "ten": "Câu b · Lời giải",
+        "loiGiaiCau": "b"
+      },
+      {
+        "giay": 424,
+        "ten": "Câu c · Sơ đồ"
+      },
+      {
+        "giay": 493,
+        "ten": "Câu c · Lời giải",
+        "loiGiaiCau": "c"
+      },
+      {
+        "giay": 590,
+        "ten": "Sai lầm thường gặp"
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 # MCT MATH · Hình học lớp 9
 
-**Thầy Mai Công Tới** · Đã đăng **Bài 1–40 và Bài 42–62** (**61/62 bài**; tạm hoãn **Bài 41** chờ thay tệp MP4 gốc không lỗi).
+**Thầy Mai Công Tới** · Đã đăng đầy đủ **Bài 1 đến Bài 62** (hoàn tất toàn bộ **62/62 bài**).
 
 Mở [trang chủ](index.html) bằng trình duyệt. Chọn **Video lời giải** để xem bài giảng có mốc chuyển nhanh từng phần. Học sinh cũng có thể tự giải trên giấy, mở từng gợi ý rồi đối chiếu sơ đồ phân tích và lời giải chi tiết.
 
-Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 59 bài đã đăng còn lại (**Bài 1, Bài 2, Bài 5–40 và Bài 42–62**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
+Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 60 bài còn lại (**Bài 1, Bài 2 và Bài 5–62**, gồm **Đề bài**, hình vẽ, **Gợi ý**, **Sơ đồ phân tích**, **Lời giải chi tiết** và **Video lời giải**) được bảo vệ bằng mật khẩu của giáo viên.
 
 ## Danh sách bài đã đăng
 
@@ -50,7 +50,7 @@ Hiện chỉ mở tự do **Bài 3 và Bài 4**; toàn bộ 59 bài đã đăng 
 | [Bài 38](bai-38/bai-38.html) | Đường tròn, trực tâm và bán kính đường tròn ngoại tiếp △NHM | 3,0 điểm (12 bước) | [09:58 · 10 mốc](bai-38/bai-38.html#video) |
 | [Bài 39](bai-39/bai-39.html) | Đường tròn, tiếp tuyến và hình thang vuông DICE | 3,0 điểm (12 bước) | [10:10 · 10 mốc](bai-39/bai-39.html#video) |
 | [Bài 40](bai-40/bai-40.html) | Tiếp tuyến, tứ giác nội tiếp và diện tích tam giác HED | 3,0 điểm (12 bước) | [07:51 · 10 mốc](bai-40/bai-40.html#video) |
-| Bài 41 | Đường tròn đường kính BC, trực tâm và đối xứng (chờ thay video gốc sạch) | 3,0 điểm (12 bước) | Chưa đăng |
+| [Bài 41](bai-41/bai-41.html) | Đường tròn đường kính BC, trực tâm, hệ thức tích và đối xứng trục | 3,0 điểm (12 bước) | [10:53 · 10 mốc](bai-41/bai-41.html#video) |
 | [Bài 42](bai-42/bai-42.html) | Đường tròn, tiếp tuyến, tỉ số Thalès và chu vi tam giác BCK | 3,0 điểm (12 bước) | [07:35 · 10 mốc](bai-42/bai-42.html#video) |
 | [Bài 43](bai-43/bai-43.html) | Hai tiếp tuyến cắt nhau, đường kính BD, trung điểm I và diện tích tứ giác AMOC | 3,0 điểm (12 bước) | [09:46 · 10 mốc](bai-43/bai-43.html#video) |
 | [Bài 44](bai-44/bai-44.html) | Hai tiếp tuyến cắt nhau, đường song song và diện tích hình thoi AOBI | 3,0 điểm (12 bước) | [07:37 · 10 mốc](bai-44/bai-44.html#video) |
